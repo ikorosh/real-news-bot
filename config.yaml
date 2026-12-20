@@ -1,0 +1,99 @@
+# Real News Bot configuration.
+# Add/remove sources, change thresholds, or change the Gemini model here.
+
+telegram:
+  # The bot token and channel ID are read from environment variables / GitHub secrets:
+  # TELEGRAM_BOT_TOKEN and TELEGRAM_CHANNEL_ID.
+  # Do NOT put secrets in this file.
+  channel_id_env: "TELEGRAM_CHANNEL_ID"
+
+gemini:
+  # Current free-tier Flash-Lite model checked in December 2026.
+  # If this model is deprecated, change it to another free-tier model.
+  # Model list: https://aistudio.google.com/docs/models
+  model: "gemini-3.1-flash-lite"
+  batch_size: 10
+  max_calls_per_day: 400
+  # Wait this many seconds between Gemini batches (to stay under rate limits).
+  seconds_between_calls: 6
+
+thresholds:
+  # Minimum importance (0-10) for a normal multi-source item.
+  min_importance: 6
+  # Higher threshold for items that appear ONLY in one Telegram channel.
+  min_importance_single_source: 8
+  # Similarity threshold (SequenceMatcher ratio) for dedupe checks.
+  similarity_threshold: 0.82
+
+limits:
+  max_posts_per_run: 10
+  # Drop items older than this many hours (UTC) after fetching.
+  max_age_hours: 6
+  # Only analyze at most this many newest items per run (after sorting).
+  max_items_per_run: 40
+
+sources:
+  rss:
+    - name: "BBC World"
+      url: "https://feeds.bbci.co.uk/news/world/rss.xml"
+      category_hint: "world"
+      language: "en"
+
+    - name: "Al Jazeera"
+      url: "https://www.aljazeera.com/xml/rss/all.xml"
+      category_hint: "world"
+      language: "en"
+
+    - name: "DW"
+      url: "https://rss.dw.com/rdf/rss-en-all"
+      category_hint: "world"
+      language: "en"
+
+    - name: "Ars Technica"
+      url: "https://feeds.arstechnica.com/arstechnica/index"
+      category_hint: "tech"
+      language: "en"
+
+    - name: "Nature"
+      url: "http://feeds.nature.com/nature/rss/current"
+      category_hint: "science"
+      language: "en"
+
+    # Reuters and AP no longer provide reliable public RSS feeds directly.
+    # These Google News RSS feeds are a working alternative (checked December 2026).
+    - name: "Reuters"
+      url: "https://news.google.com/rss/search?q=site:reuters.com+when:24h&hl=en-US&gl=US&ceid=US:en"
+      category_hint: "world"
+      language: "en"
+
+    - name: "AP"
+      url: "https://news.google.com/rss/search?q=site:apnews.com+when:24h&hl=en-US&gl=US&ceid=US:en"
+      category_hint: "world"
+      language: "en"
+
+  telegram:
+    # Public channels are read from https://t.me/s/<username>.
+    - username: "drtel"
+      name: "DrTel"
+      language: "fa"
+      category_hint: "world"
+
+    - username: "alonews"
+      name: "Alonews"
+      language: "fa"
+      category_hint: "war"
+
+    - username: "tabzlive"
+      name: "TabzLive"
+      language: "en"
+      category_hint: "world"
+
+    - username: "hiaimediaen"
+      name: "HiaimediaEN"
+      language: "en"
+      category_hint: "ai"
+
+    - username: "perplexity"
+      name: "Perplexity"
+      language: "en"
+      category_hint: "tech"

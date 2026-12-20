@@ -1,0 +1,148 @@
+import json
+import time
+from typing import List
+
+from google import genai
+
+from bot.models import NewsItem
+
+CATEGORIES = ["politics", "war", "tech", "ai", "science", "world", "other"]
+
+
+def build_prompt(items: List[NewsItem]) -> str:
+    payload = []
+    for item in items:
+        payload.append(
+            {
+                "id": item.id,
+                "title": item.title,
+                "text": item.text[:1200],
+                "sources": [source.name for source in item.sources],
+                "language": item.sources[0].language if item.sources else "en",
+                "category_hint": item.category_hint,
+            }
+        )
+
+    return f"""
+You are a neutral news editor for a Persian-language Telegram channel.
+
+Read the news items below and return ONLY a JSON array. Do not include any text
+outside the JSON array. Each element must have exactly these keys:
+
+- "id": same string id as the input item
+- "importance": integer from 0 to 10
+- "category": one of {CATEGORIES}
+- "title_fa": a short, neutral, accurate Persian headline. Write it in your own
+  wording. Never copy it verbatim from Persian-language sources. Keep every
+  name, number, and date exact.
+- "summary_fa": 2-3 sentences in fluent professional Persian
+
+Rules:
+1. No personal opinion, no speculation, no added facts.
+2. Keep every name, number, and date exactly as in the source.
+3. If a claim is unverified, mark it as such in Persian (for example "ادعا شده" or "گزارش شده").
+4. Ignore rumors, clickbait, advertisements, sponsored posts, "subscribe/join" posts,
+   bot promotions, giveaways, and channel self-promotion. Give them importance 0.
+5. For Persian-language source posts, never copy sentences verbatim. Rewrite in
+   your own wording while keeping every name, number, and date exact.
+6. If an item is not newsworthy, set importance to 0.
+7. Be strict: most routine items should be below 6. Use 7-10 only for major events.
+
+Input items:
+{json.dumps(payload, ensure_ascii=False)}
+""".strip()
+
+
+def _is_rate_limit_error(exc: Exception) -> bool:
+    if "429" in str(exc):
+        return True
+    if getattr(exc, "status_code", None) == 429:
+        return True
+    if getattr(exc, "code", None) == 429:
+        return True
+    return False
+
+
+def analyze_batch(items: List[NewsItem], api_key: str, model: str) -> list | None:
+    """Send one batch to Gemini and return the parsed JSON list, or None."""
+    client = genai.Client(api_key=api_key)
+    prompt = build_prompt(items)
+
+    for attempt in range(2):
+        try:
+            response = client.models.generate_content(
+                model=model,
+                contents=prompt,
+                config={"temperature": 0.2},
+            )
+            text = getattr(response, "text", None)
+            if not text:
+                print("[WARN] Gemini returned an empty response.")
+                if attempt == 0:
+                    time.sleep(2)
+                continue
+
+            data = parse_json_array(text)
+            if data is not None:
+                return data
+
+            print("[WARN] Gemini returned malformed JSON; retrying once.")
+            if attempt == 0:
+                time.sleep(2)
+
+        except Exception as exc:
+            print(f"[WARN] Gemini request failed: {exc}")
+            if attempt == 0:
+                if _is_rate_limit_error(exc):
+                    print("[WARN] Gemini 429; waiting 30s before retry.")
+                    time.sleep(30)
+                else:
+                    time.sleep(2)
+
+    return None
+
+
+def parse_json_array(text: str) -> list | None:
+    """Parse a JSON array from model output, tolerating markdown fences."""
+    text = (text or "").strip()
+
+    if text.startswith("```"):
+        lines = text.splitlines()
+        if lines and lines[0].startswith("```"):
+            lines = lines[1:]
+        if lines and lines[-1].strip() == "```":
+            lines = lines[:-1]
+        text = "\n".join(lines).strip()
+
+    data = None
+    try:
+        data = json.loads(text)
+    except Exception:
+        start = text.find("[")
+        end = text.rfind("]")
+        if start != -1 and end != -1 and end > start:
+            try:
+                data = json.loads(text[start : end + 1])
+            except Exception:
+                return None
+        else:
+            return None
+
+    if isinstance(data, dict):
+        for key in ("items", "results", "data"):
+            if isinstance(data.get(key), list):
+                data = data[key]
+                break
+
+    if not isinstance(data, list):
+        return None
+
+    return data
+
+
+def safe_int(value) -> int:
+    try:
+        number = int(value)
+    except Exception:
+        return 0
+    return max(0, min(10, number))
