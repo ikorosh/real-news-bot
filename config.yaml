@@ -31,6 +31,8 @@ limits:
   max_age_hours: 6
   # Only analyze at most this many newest items per run (after sorting).
   max_items_per_run: 40
+  # Wait this many seconds between consecutive Telegram posts.
+  seconds_between_posts: 3
 
 sources:
   rss:
@@ -61,15 +63,19 @@ sources:
 
     # Reuters and AP no longer provide reliable public RSS feeds directly.
     # These Google News RSS feeds are a working alternative (checked December 2026).
+    # strip_publisher_suffix removes the trailing " - Publisher" from titles and
+    # drops short/section titles like "Politics - AP News".
     - name: "Reuters"
       url: "https://news.google.com/rss/search?q=site:reuters.com+when:24h&hl=en-US&gl=US&ceid=US:en"
       category_hint: "world"
       language: "en"
+      strip_publisher_suffix: true
 
     - name: "AP"
       url: "https://news.google.com/rss/search?q=site:apnews.com+when:24h&hl=en-US&gl=US&ceid=US:en"
       category_hint: "world"
       language: "en"
+      strip_publisher_suffix: true
 
   telegram:
     # Public channels are read from https://t.me/s/<username>.

@@ -3,7 +3,12 @@ from datetime import timedelta
 
 from bot.config import load_config, validate_secrets
 from bot.dedupe import deduplicate, is_recent_duplicate
-from bot.gemini_client import CATEGORIES, analyze_batch, safe_int
+from bot.gemini_client import (
+    CATEGORIES,
+    analyze_batch,
+    group_same_events,
+    safe_int,
+)
 from bot.models import NewsItem
 from bot.publisher import format_post, send_telegram_message
 from bot.sources import fetch_all
@@ -19,6 +24,10 @@ from bot.state_store import (
 from bot.utils import utc_now
 
 
+def _display_title(item: NewsItem) -> str:
+    return item.title_fa if item.title_fa else item.title
+
+
 def main() -> None:
     config = load_config()
     validate_secrets(config)
@@ -32,6 +41,8 @@ def main() -> None:
     )
     max_age_hours = int(config.get("limits", {}).get("max_age_hours", 6))
     max_items_per_run = int(config.get("limits", {}).get("max_items_per_run", 40))
+    threshold_default = int(config["thresholds"]["min_importance"])
+    threshold_single = int(config["thresholds"]["min_importance_single_source"])
 
     print("[INFO] Fetching sources...")
     all_items = fetch_all(config)
@@ -83,7 +94,7 @@ def main() -> None:
     analyzed = analyze_items(to_analyze, config, state)
     print(f"[INFO] Items analyzed by Gemini: {len(analyzed)}")
 
-    # Cross-run duplicate check AFTER analysis (now title_fa is available)
+    # Cross-run duplicate check AFTER analysis (title_fa now available)
     post_dup_dropped: list[NewsItem] = []
     final_to_publish: list[NewsItem] = []
     for item in analyzed:
@@ -97,15 +108,37 @@ def main() -> None:
             f"(post-analysis)."
         )
 
-    # Publish
+    # Split into items that pass the posting threshold vs. those that do not
+    passing: list[NewsItem] = []
+    failing: list[NewsItem] = []
+    for item in final_to_publish:
+        t = (
+            threshold_single
+            if item.is_single_source_telegram()
+            else threshold_default
+        )
+        if item.importance >= t:
+            passing.append(item)
+        else:
+            failing.append(item)
+
+    # One extra Gemini call: merge same-event candidates BEFORE max_posts_per_run
+    surviving, grouped_dropped = group_candidates(passing, config, state)
+
+    # Publish: surviving (passed threshold, possibly merged) + failing (will be skipped)
+    publish_input = surviving + failing
     published_items, skipped_items, deferred_items, failed_items = publish_items(
-        final_to_publish, config
+        publish_input, config
     )
 
-    # Mark handled URLs as processed (published, low-importance, and dedupe-dropped)
+    # Mark handled URLs as processed
     now_iso = utc_now().isoformat()
     for item in (
-        published_items + skipped_items + pre_dup_dropped + post_dup_dropped
+        published_items
+        + skipped_items
+        + pre_dup_dropped
+        + post_dup_dropped
+        + grouped_dropped
     ):
         for source in item.sources:
             state["processed"][source.url] = now_iso
@@ -129,7 +162,8 @@ def main() -> None:
     print(
         f"[SUMMARY] published={len(published_items)} skipped={len(skipped_items)} "
         f"pre_dup={len(pre_dup_dropped)} post_dup={len(post_dup_dropped)} "
-        f"deferred={len(deferred_items)} failed={len(failed_items)}"
+        f"grouped_dropped={len(grouped_dropped)} deferred={len(deferred_items)} "
+        f"failed={len(failed_items)}"
     )
 
 
@@ -188,14 +222,17 @@ def analyze_items(items: list[NewsItem], config: dict, state: dict) -> list[News
         if result is None:
             continue
 
+        importance = safe_int(result.get("importance", 0))
         title_fa = str(result.get("title_fa", "")).strip()
         summary_fa = str(result.get("summary_fa", "")).strip()
 
-        # Requirement: missing title_fa (or summary) = treat as not analyzed.
-        if not title_fa or not summary_fa:
+        # Only require title_fa and summary_fa when importance > 0.
+        # Importance 0 items are accepted as analyzed and will be skipped by
+        # the publisher and marked processed, so they are never retried.
+        if importance > 0 and (not title_fa or not summary_fa):
             continue
 
-        item.importance = safe_int(result.get("importance", 0))
+        item.importance = importance
         category = str(result.get("category", "world")).lower()
         item.category = category if category in CATEGORIES else "world"
         item.title_fa = title_fa
@@ -206,10 +243,103 @@ def analyze_items(items: list[NewsItem], config: dict, state: dict) -> list[News
     return analyzed
 
 
+def group_candidates(
+    items: list[NewsItem], config: dict, state: dict
+) -> tuple[list[NewsItem], list[NewsItem]]:
+    """
+    One extra Gemini call that groups same-event candidates.
+    Returns (surviving, dropped). Merges sources from dropped items into the
+    survivor with the highest importance (tie: more sources). Never crashes.
+    """
+    if len(items) < 2:
+        return items, []
+
+    max_calls = int(config["gemini"]["max_calls_per_day"])
+    used_today = get_gemini_calls_today(state)
+    if used_today >= max_calls:
+        print("[WARN] Gemini daily call cap reached; skipping grouping call.")
+        return items, []
+
+    model = config["gemini"]["model"]
+    api_key = config["gemini_api_key"]
+
+    candidates = [
+        {
+            "id": item.id,
+            "title_fa": item.title_fa,
+            "category": item.category,
+            "sources": [s.name for s in item.sources],
+        }
+        for item in items
+    ]
+
+    groups = group_same_events(candidates, api_key, model)
+    increment_gemini_calls(state, 1)
+
+    if not groups:
+        return items, []
+
+    by_id = {item.id: item for item in items}
+
+    # Union-find to handle overlapping groups safely.
+    parent: dict = {}
+
+    def find(x: str) -> str:
+        while parent.get(x, x) != x:
+            parent[x] = parent.get(parent[x], parent[x])
+            x = parent[x]
+        return x
+
+    def union(a: str, b: str) -> None:
+        ra, rb = find(a), find(b)
+        if ra != rb:
+            parent[rb] = ra
+
+    for group_ids in groups:
+        valid = [i for i in group_ids if i in by_id]
+        if len(valid) < 2:
+            continue
+        for i in valid[1:]:
+            union(valid[0], i)
+
+    components: dict = {}
+    for item in items:
+        root = find(item.id)
+        components.setdefault(root, []).append(item)
+
+    surviving: list[NewsItem] = []
+    dropped: list[NewsItem] = []
+
+    for component in components.values():
+        if len(component) == 1:
+            surviving.append(component[0])
+            continue
+
+        best = max(component, key=lambda i: (i.importance, len(i.sources)))
+        existing_urls = {s.url for s in best.sources}
+
+        for other in component:
+            if other is best:
+                continue
+            for source in other.sources:
+                if source.url not in existing_urls:
+                    best.sources.append(source)
+                    existing_urls.add(source.url)
+            dropped.append(other)
+
+        surviving.append(best)
+
+    if dropped:
+        print(f"[INFO] Grouping merged {len(dropped)} duplicate item(s).")
+
+    return surviving, dropped
+
+
 def publish_items(items: list[NewsItem], config: dict):
     threshold_default = int(config["thresholds"]["min_importance"])
     threshold_single = int(config["thresholds"]["min_importance_single_source"])
     max_posts = int(config["limits"]["max_posts_per_run"])
+    seconds_between_posts = int(config["limits"].get("seconds_between_posts", 3))
 
     published_items: list[NewsItem] = []
     skipped_items: list[NewsItem] = []
@@ -223,6 +353,7 @@ def publish_items(items: list[NewsItem], config: dict):
     )
 
     posted = 0
+    last_posted_at = 0.0
 
     for item in sorted_items:
         threshold = (
@@ -232,13 +363,12 @@ def publish_items(items: list[NewsItem], config: dict):
         if item.importance < threshold:
             print(
                 f"[INFO] Skipped low importance ({item.importance}): "
-                f"{item.title[:80]}"
+                f"{_display_title(item)[:80]}"
             )
             skipped_items.append(item)
             continue
 
         if posted >= max_posts:
-            print(f"[INFO] Post limit reached ({max_posts}); deferring remaining items.")
             deferred_items.append(item)
             continue
 
@@ -250,7 +380,13 @@ def publish_items(items: list[NewsItem], config: dict):
             print(message)
             published_items.append(item)
             posted += 1
+            last_posted_at = time.time()
             continue
+
+        if last_posted_at:
+            elapsed = time.time() - last_posted_at
+            if elapsed < seconds_between_posts:
+                time.sleep(seconds_between_posts - elapsed)
 
         ok = send_telegram_message(
             config["telegram_bot_token"],
@@ -261,10 +397,17 @@ def publish_items(items: list[NewsItem], config: dict):
         if ok:
             published_items.append(item)
             posted += 1
-            print(f"[INFO] Posted: {item.title[:80]}")
+            last_posted_at = time.time()
+            print(f"[INFO] Posted: {_display_title(item)[:80]}")
         else:
             failed_items.append(item)
-            print(f"[ERROR] Failed to post: {item.title[:80]}")
+            print(f"[ERROR] Failed to post: {_display_title(item)[:80]}")
+
+    if deferred_items:
+        print(
+            f"[INFO] Post limit reached ({max_posts}); "
+            f"deferred {len(deferred_items)} item(s)."
+        )
 
     return published_items, skipped_items, deferred_items, failed_items
 

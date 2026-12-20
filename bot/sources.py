@@ -29,11 +29,19 @@ def fetch_all(config: dict) -> List[NewsItem]:
     return items
 
 
+def _strip_publisher_suffix(title: str) -> str:
+    """Google News titles are 'Headline - Publisher'. Strip the trailing part."""
+    if " - " in title:
+        return title.rsplit(" - ", 1)[0].strip()
+    return title
+
+
 def fetch_rss(source: dict) -> List[NewsItem]:
     name = source.get("name", "RSS")
     url = source.get("url", "")
     language = source.get("language", "en")
     category_hint = source.get("category_hint", "world")
+    strip_publisher = bool(source.get("strip_publisher_suffix", False))
 
     if not url:
         print(f"[WARN] RSS source '{name}' has no URL; skipping.")
@@ -52,12 +60,22 @@ def fetch_rss(source: dict) -> List[NewsItem]:
         return []
 
     items: List[NewsItem] = []
+    dropped_short = 0
 
     for entry in feed.entries:
         title = (entry.get("title") or "").strip()
         link = (entry.get("link") or "").strip()
 
         if not title or not link:
+            continue
+
+        if strip_publisher:
+            title = _strip_publisher_suffix(title)
+            if len(title.split()) < 4:
+                dropped_short += 1
+                continue
+
+        if not title:
             continue
 
         published = parse_feed_datetime(entry)
@@ -85,6 +103,10 @@ def fetch_rss(source: dict) -> List[NewsItem]:
         )
         items.append(item)
 
+    if dropped_short:
+        print(
+            f"[INFO] RSS '{name}': dropped {dropped_short} short/section title(s)"
+        )
     print(f"[INFO] RSS '{name}': {len(items)} items")
     return items
 

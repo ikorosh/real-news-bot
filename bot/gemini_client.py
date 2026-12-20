@@ -53,6 +53,28 @@ Input items:
 """.strip()
 
 
+def build_grouping_prompt(candidates: list) -> str:
+    return f"""
+You are a news editor. The news items below may describe the SAME specific
+real-world event, even if their Persian headlines are worded differently or come
+from different sources.
+
+Return ONLY a JSON array of groups. Each group is an object with a single key
+"ids": a list of item ids that all describe the same real-world event.
+
+Rules:
+1. Only group items that clearly describe the same specific real-world event.
+2. Items about different events must be in different groups.
+3. Groups must contain 2 or more ids. Do not return singleton groups.
+4. Do not include any text outside the JSON array.
+5. Use the exact ids provided in the input.
+6. Every id may appear in at most one group.
+
+Input items:
+{json.dumps(candidates, ensure_ascii=False)}
+""".strip()
+
+
 def _is_rate_limit_error(exc: Exception) -> bool:
     if "429" in str(exc):
         return True
@@ -63,10 +85,9 @@ def _is_rate_limit_error(exc: Exception) -> bool:
     return False
 
 
-def analyze_batch(items: List[NewsItem], api_key: str, model: str) -> list | None:
-    """Send one batch to Gemini and return the parsed JSON list, or None."""
+def _call_gemini_for_json(api_key: str, model: str, prompt: str):
+    """One Gemini JSON call with safe parsing. Returns a list or None."""
     client = genai.Client(api_key=api_key)
-    prompt = build_prompt(items)
 
     for attempt in range(2):
         try:
@@ -100,6 +121,36 @@ def analyze_batch(items: List[NewsItem], api_key: str, model: str) -> list | Non
                     time.sleep(2)
 
     return None
+
+
+def analyze_batch(items: List[NewsItem], api_key: str, model: str) -> list | None:
+    """Send one batch to Gemini and return the parsed JSON list, or None."""
+    return _call_gemini_for_json(api_key, model, build_prompt(items))
+
+
+def group_same_events(
+    candidates: list, api_key: str, model: str
+) -> list[list[str]] | None:
+    """
+    One Gemini call that groups same-event items.
+    Returns a list of id-groups (each group has >= 2 ids), or None on failure.
+    """
+    data = _call_gemini_for_json(api_key, model, build_grouping_prompt(candidates))
+    if data is None:
+        return None
+
+    groups: list[list[str]] = []
+    for g in data:
+        if not isinstance(g, dict):
+            continue
+        ids = g.get("ids")
+        if not isinstance(ids, list):
+            continue
+        clean = [str(x) for x in ids if x is not None and str(x).strip()]
+        if len(clean) >= 2:
+            groups.append(clean)
+
+    return groups
 
 
 def parse_json_array(text: str) -> list | None:
