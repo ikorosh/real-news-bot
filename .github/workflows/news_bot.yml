@@ -2,7 +2,7 @@ name: Real News Bot
 
 on:
   schedule:
-    # Every 30 minutes. GitHub cron uses UTC.
+    # Every 30 minutes (UTC). GitHub Actions schedules can be delayed a few minutes.
     - cron: "*/30 * * * *"
   workflow_dispatch:
 
@@ -16,7 +16,7 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
 
     steps:
       - name: Checkout repository

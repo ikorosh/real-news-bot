@@ -4,17 +4,13 @@ from typing import List
 from bot.models import NewsItem
 from bot.utils import normalize_text
 
-
 SIMILARITY_THRESHOLD = 0.82
 
 
 def deduplicate(
     items: List[NewsItem], threshold: float = SIMILARITY_THRESHOLD
 ) -> List[NewsItem]:
-    """
-    Remove exact URL duplicates and merge near-duplicate titles.
-    Merged items keep all unique sources.
-    """
+    """Remove exact URL duplicates and merge near-duplicate titles."""
     merged: List[NewsItem] = []
 
     for item in items:
@@ -39,6 +35,12 @@ def deduplicate(
         if len(item.text) > len(match.text):
             match.text = item.text
 
+        # Media merge: keep survivor's; else prefer video, then photo.
+        if not match.video_url and item.video_url:
+            match.video_url = item.video_url
+        if not match.image_url and item.image_url:
+            match.image_url = item.image_url
+
     return merged
 
 
@@ -61,11 +63,8 @@ def same_event(
 def is_recent_duplicate(
     title: str, title_fa: str, recent_list: list, threshold: float
 ) -> bool:
-    """
-    True if `title` or `title_fa` is similar (SequenceMatcher, >= threshold)
-    to any title/title_fa stored in recent_list.
-    """
-    candidates: list[str] = []
+    """True if title or title_fa is similar to any stored recent entry."""
+    candidates: list = []
     if title:
         candidates.append(normalize_text(title))
     if title_fa:
@@ -75,13 +74,11 @@ def is_recent_duplicate(
         return False
 
     for entry in recent_list:
-        stored_values: list[str] = []
-        stored_title = entry.get("title_norm", "")
-        stored_title_fa = entry.get("title_fa_norm", "")
-        if stored_title:
-            stored_values.append(stored_title)
-        if stored_title_fa:
-            stored_values.append(stored_title_fa)
+        stored_values: list = []
+        if entry.get("title_norm"):
+            stored_values.append(entry["title_norm"])
+        if entry.get("title_fa_norm"):
+            stored_values.append(entry["title_fa_norm"])
 
         for candidate in candidates:
             for stored in stored_values:

@@ -1,5 +1,6 @@
 import os
 from pathlib import Path
+
 import yaml
 
 
@@ -39,3 +40,13 @@ def validate_secrets(config: dict) -> None:
             raise SystemExit(
                 "Missing TELEGRAM_CHANNEL_ID. Add it as a GitHub secret or set it in PowerShell."
             )
+
+
+def get_path(config: dict, keys: list, default=None):
+    """Safely read a nested config value with a default."""
+    node = config
+    for key in keys:
+        if not isinstance(node, dict) or key not in node:
+            return default
+        node = node[key]
+    return node if node is not None else default

@@ -6,10 +6,19 @@ from google import genai
 
 from bot.models import NewsItem
 
-CATEGORIES = ["politics", "war", "tech", "ai", "science", "world", "other"]
+CATEGORIES = [
+    "politics",
+    "war",
+    "economy",
+    "technology",
+    "ai",
+    "science",
+    "health",
+    "world",
+]
 
 
-def build_prompt(items: List[NewsItem]) -> str:
+def build_prompt(items: List[NewsItem], fallback_emojis: dict) -> str:
     payload = []
     for item in items:
         payload.append(
@@ -23,6 +32,8 @@ def build_prompt(items: List[NewsItem]) -> str:
             }
         )
 
+    emoji_map = json.dumps(fallback_emojis or {}, ensure_ascii=False)
+
     return f"""
 You are a neutral news editor for a Persian-language Telegram channel.
 
@@ -32,21 +43,42 @@ outside the JSON array. Each element must have exactly these keys:
 - "id": same string id as the input item
 - "importance": integer from 0 to 10
 - "category": one of {CATEGORIES}
-- "title_fa": a short, neutral, accurate Persian headline. Write it in your own
-  wording. Never copy it verbatim from Persian-language sources. Keep every
-  name, number, and date exact.
-- "summary_fa": 2-3 sentences in fluent professional Persian
+- "title_fa": a short, neutral, accurate Persian headline in your own wording.
+  Never copy it verbatim from Persian-language sources. Keep every name, number
+  and date exact. Required when importance > 0.
+- "summary_fa": 2-3 sentences of fluent professional Persian. Required when
+  importance > 0.
+- "emoji": exactly ONE emoji that fits the news (country flag for
+  country-specific news, 🤖 AI, 💻 tech, 🚀 space, 🔬 science, ⚔️ war/military,
+  🏛 politics, 🌍 world, 🛡 security, ⚡ energy, 🦠 health, etc.).
+
+Importance rubric:
+- 9-10: major world-changing or breaking events (wars, major attacks, big
+  political decisions, major disasters, landmark AI/science breakthroughs).
+- 7-8: significant developments with broad international impact, or major
+  tech/AI/science news.
+- 5-6: notable but narrower news.
+- 0-4: routine, sports results, entertainment, celebrity, local news, opinion,
+  clickbait, ads.
+
+Prefer first reports of new developments with concrete facts and numbers.
+Give low scores to repeated coverage of old stories.
 
 Rules:
 1. No personal opinion, no speculation, no added facts.
 2. Keep every name, number, and date exactly as in the source.
-3. If a claim is unverified, mark it as such in Persian (for example "ادعا شده" or "گزارش شده").
-4. Ignore rumors, clickbait, advertisements, sponsored posts, "subscribe/join" posts,
-   bot promotions, giveaways, and channel self-promotion. Give them importance 0.
+3. If a claim is unverified, mark it as such in Persian (for example "ادعا شده"
+   or "گزارش شده").
+4. Ignore rumors, clickbait, advertisements, sponsored posts, "subscribe/join"
+   posts, bot promotions, giveaways and channel self-promotion. Give them
+   importance 0.
 5. For Persian-language source posts, never copy sentences verbatim. Rewrite in
-   your own wording while keeping every name, number, and date exact.
-6. If an item is not newsworthy, set importance to 0.
-7. Be strict: most routine items should be below 6. Use 7-10 only for major events.
+   your own wording while keeping every name, number and date exact.
+6. If an item is not newsworthy, set importance 0 and leave title_fa and
+   summary_fa empty.
+
+If you are unsure about the emoji, use the category fallback map:
+{emoji_map}
 
 Input items:
 {json.dumps(payload, ensure_ascii=False)}
@@ -87,7 +119,11 @@ def _is_rate_limit_error(exc: Exception) -> bool:
 
 def _call_gemini_for_json(api_key: str, model: str, prompt: str):
     """One Gemini JSON call with safe parsing. Returns a list or None."""
-    client = genai.Client(api_key=api_key)
+    try:
+        client = genai.Client(api_key=api_key)
+    except Exception as exc:
+        print(f"[WARN] Gemini client init failed: {exc}")
+        return None
 
     for attempt in range(2):
         try:
@@ -123,23 +159,20 @@ def _call_gemini_for_json(api_key: str, model: str, prompt: str):
     return None
 
 
-def analyze_batch(items: List[NewsItem], api_key: str, model: str) -> list | None:
-    """Send one batch to Gemini and return the parsed JSON list, or None."""
-    return _call_gemini_for_json(api_key, model, build_prompt(items))
+def analyze_batch(
+    items: List[NewsItem], api_key: str, model: str, fallback_emojis: dict = None
+) -> list:
+    return _call_gemini_for_json(
+        api_key, model, build_prompt(items, fallback_emojis or {})
+    )
 
 
-def group_same_events(
-    candidates: list, api_key: str, model: str
-) -> list[list[str]] | None:
-    """
-    One Gemini call that groups same-event items.
-    Returns a list of id-groups (each group has >= 2 ids), or None on failure.
-    """
+def group_same_events(candidates: list, api_key: str, model: str):
     data = _call_gemini_for_json(api_key, model, build_grouping_prompt(candidates))
     if data is None:
         return None
 
-    groups: list[list[str]] = []
+    groups = []
     for g in data:
         if not isinstance(g, dict):
             continue
@@ -149,11 +182,10 @@ def group_same_events(
         clean = [str(x) for x in ids if x is not None and str(x).strip()]
         if len(clean) >= 2:
             groups.append(clean)
-
     return groups
 
 
-def parse_json_array(text: str) -> list | None:
+def parse_json_array(text: str):
     """Parse a JSON array from model output, tolerating markdown fences."""
     text = (text or "").strip()
 

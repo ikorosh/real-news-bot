@@ -21,10 +21,16 @@ def fetch_all(config: dict) -> List[NewsItem]:
     items: List[NewsItem] = []
 
     for source in config.get("sources", {}).get("rss", []):
-        items.extend(fetch_rss(source))
+        try:
+            items.extend(fetch_rss(source))
+        except Exception as exc:
+            print(f"[WARN] RSS source crashed: {exc}")
 
     for channel in config.get("sources", {}).get("telegram", []):
-        items.extend(fetch_telegram(channel))
+        try:
+            items.extend(fetch_telegram(channel))
+        except Exception as exc:
+            print(f"[WARN] Telegram source crashed: {exc}")
 
     return items
 
@@ -104,11 +110,43 @@ def fetch_rss(source: dict) -> List[NewsItem]:
         items.append(item)
 
     if dropped_short:
-        print(
-            f"[INFO] RSS '{name}': dropped {dropped_short} short/section title(s)"
-        )
+        print(f"[INFO] RSS '{name}': dropped {dropped_short} short/section title(s)")
     print(f"[INFO] RSS '{name}': {len(items)} items")
     return items
+
+
+def _extract_media_url(message, channel) -> tuple:
+    """Return (image_url, video_url) from a Telegram web message element."""
+    image_url = ""
+    video_url = ""
+
+    try:
+        if channel.get("send_photo"):
+            photo = message.select_one(".tgme_widget_message_photo_wrap")
+            if photo is not None:
+                style = photo.get("style") or ""
+                # style looks like: background-image:url('https://...')
+                marker = "url('"
+                start = style.find(marker)
+                if start != -1:
+                    start += len(marker)
+                    end = style.find("')", start)
+                    if end != -1 and end > start:
+                        image_url = style[start:end].strip()
+
+        if channel.get("send_video"):
+            video_wrap = message.select_one(".tgme_widget_message_video_wrap")
+            if video_wrap is not None:
+                video = video_wrap.select_one("video")
+                if video is not None:
+                    src = (video.get("src") or "").strip()
+                    if src:
+                        video_url = src
+    except Exception as exc:
+        print(f"[WARN] Media parse error: {exc}")
+        return "", ""
+
+    return image_url, video_url
 
 
 def fetch_telegram(channel: dict) -> List[NewsItem]:
@@ -166,6 +204,7 @@ def fetch_telegram(channel: dict) -> List[NewsItem]:
                 published = published.replace(tzinfo=timezone.utc)
 
             post_url = f"https://t.me/{username}/{message_id}"
+            image_url, video_url = _extract_media_url(message, channel)
 
             item = NewsItem(
                 id=f"tg:{username}:{message_id}",
@@ -182,6 +221,8 @@ def fetch_telegram(channel: dict) -> List[NewsItem]:
                     )
                 ],
                 category_hint=category_hint,
+                image_url=image_url,
+                video_url=video_url,
             )
             items.append(item)
 

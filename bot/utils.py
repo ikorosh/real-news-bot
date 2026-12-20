@@ -11,11 +11,11 @@ def utc_now() -> datetime:
     return datetime.now(timezone.utc)
 
 
-def parse_iso(value: str | None) -> datetime | None:
+def parse_iso(value):
     if not value:
         return None
     try:
-        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        dt = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
         if dt.tzinfo is None:
             dt = dt.replace(tzinfo=timezone.utc)
         return dt
@@ -23,7 +23,7 @@ def parse_iso(value: str | None) -> datetime | None:
         return None
 
 
-def parse_feed_datetime(entry: dict) -> datetime | None:
+def parse_feed_datetime(entry: dict):
     """Parse RSS/Atom dates from a feedparser entry."""
     for key in ("published_parsed", "updated_parsed"):
         value = entry.get(key)
@@ -43,7 +43,7 @@ def parse_feed_datetime(entry: dict) -> datetime | None:
     return None
 
 
-def strip_html(text: str | None) -> str:
+def strip_html(text) -> str:
     if not text:
         return ""
     soup = BeautifulSoup(text, "html.parser")
@@ -67,9 +67,30 @@ def truncate(text: str, max_len: int) -> str:
     return text[: max_len - 1].rstrip() + "…"
 
 
-def escape_html(text: str | None) -> str:
+def escape_html(text) -> str:
     return html.escape(text or "", quote=True)
 
 
 def backoff_sleep(attempt: int, base: int = 2) -> None:
     time.sleep(base ** attempt)
+
+
+def is_single_emoji(value: str) -> bool:
+    """Return True when `value` is exactly one emoji-ish character.
+
+    We accept single visible non-ASCII codepoints and common ZWJ sequences.
+    Falls back gracefully: unknown -> False so the caller uses the config map.
+    """
+    if not value:
+        return False
+    v = value.strip()
+    if not v:
+        return False
+    # Strip variation selectors and zero-width joiners for length counting.
+    core = v.replace("\ufe0f", "").replace("\u200d", "")
+    # Common emoji sequences may have 1-2 visible codepoints. Accept up to 2.
+    if len(core) == 1:
+        return True
+    if len(core) == 2 and all(ord(ch) > 127 for ch in core):
+        return True
+    return False

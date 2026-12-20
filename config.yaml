@@ -1,38 +1,75 @@
 # Real News Bot configuration.
 # Add/remove sources, change thresholds, or change the Gemini model here.
 
-telegram:
-  # The bot token and channel ID are read from environment variables / GitHub secrets:
-  # TELEGRAM_BOT_TOKEN and TELEGRAM_CHANNEL_ID.
-  # Do NOT put secrets in this file.
-  channel_id_env: "TELEGRAM_CHANNEL_ID"
-
-gemini:
-  # Current free-tier Flash-Lite model checked in December 2026.
-  # If this model is deprecated, change it to another free-tier model.
-  # Model list: https://aistudio.google.com/docs/models
-  model: "gemini-3.1-flash-lite"
-  batch_size: 10
-  max_calls_per_day: 400
-  # Wait this many seconds between Gemini batches (to stay under rate limits).
-  seconds_between_calls: 6
-
-thresholds:
-  # Minimum importance (0-10) for a normal multi-source item.
-  min_importance: 6
-  # Higher threshold for items that appear ONLY in one Telegram channel.
-  min_importance_single_source: 8
-  # Similarity threshold (SequenceMatcher ratio) for dedupe checks.
-  similarity_threshold: 0.82
-
 limits:
-  max_posts_per_run: 10
   # Drop items older than this many hours (UTC) after fetching.
   max_age_hours: 6
   # Only analyze at most this many newest items per run (after sorting).
   max_items_per_run: 40
-  # Wait this many seconds between consecutive Telegram posts.
-  seconds_between_posts: 3
+  # Cap total Gemini calls per UTC day (well under the 500/day free limit).
+  max_gemini_calls_per_day: 400
+
+gemini:
+  # Current free-tier Flash-Lite model checked December 2026.
+  # If this model is deprecated, change it to a current free-tier model.
+  # Model list: https://aistudio.google.com/docs/models
+  model: "gemini-3.1-flash-lite"
+  batch_size: 10
+  seconds_between_calls: 6
+  max_calls_per_day: 400
+
+thresholds:
+  # Minimum importance (0-10) for a normal multi-source item.
+  min_importance: 7
+  # Lower thresholds for some categories.
+  per_category:
+    technology: 6
+    ai: 6
+    science: 6
+  # Higher threshold for items that appear ONLY in one Telegram channel.
+  single_source_telegram: 8
+  # Similarity threshold (SequenceMatcher ratio) for dedupe checks.
+  similarity_threshold: 0.82
+
+posting:
+  # Publish a random number of queued items per run.
+  min_per_run: 1
+  max_per_run: 3
+  # Random wait before each post, in seconds.
+  jitter_seconds_min: 20
+  jitter_seconds_max: 150
+  # Importance >= this is posted immediately, beyond the per-run quota.
+  breaking_threshold: 9
+  # Queued items older than this are dropped and marked processed.
+  queue_max_age_hours: 8
+  # UTC hours (0-23) during which only breaking news is posted. Empty = none.
+  quiet_hours_utc: []
+
+publishing:
+  # Show Telegram channel names and t.me links in the source line.
+  # Default false: never print Telegram channel names or t.me links.
+  show_telegram_channel_names: false
+  # Add the "تأییدنشده، تک‌منبع" label for single-source Telegram items.
+  label_unconfirmed: true
+  # Signature line at the bottom of every post. Empty = omitted.
+  signature: "@realnewst"
+  # Enable link preview only for non-Google-News RSS article links.
+  link_preview_for_rss: true
+
+media:
+  enabled: true
+  min_importance_for_media: 7
+
+# Fallback emoji per category when the model's emoji is invalid.
+emoji_fallback:
+  politics: "🏛️"
+  war: "⚔️"
+  economy: "💹"
+  technology: "💻"
+  ai: "🤖"
+  science: "🔬"
+  health: "🦠"
+  world: "🌍"
 
 sources:
   rss:
@@ -53,7 +90,7 @@ sources:
 
     - name: "Ars Technica"
       url: "https://feeds.arstechnica.com/arstechnica/index"
-      category_hint: "tech"
+      category_hint: "technology"
       language: "en"
 
     - name: "Nature"
@@ -66,13 +103,13 @@ sources:
     # strip_publisher_suffix removes the trailing " - Publisher" from titles and
     # drops short/section titles like "Politics - AP News".
     - name: "Reuters"
-      url: "https://news.google.com/rss/search?q=site:reuters.com+when:24h&hl=en-US&gl=US&ceid=US:en"
+      url: "https://news.google.com/rss/search?q=site:reuters.com+when:1d&hl=en-US&gl=US&ceid=US:en"
       category_hint: "world"
       language: "en"
       strip_publisher_suffix: true
 
     - name: "AP"
-      url: "https://news.google.com/rss/search?q=site:apnews.com+when:24h&hl=en-US&gl=US&ceid=US:en"
+      url: "https://news.google.com/rss/search?q=site:apnews.com+when:1d&hl=en-US&gl=US&ceid=US:en"
       category_hint: "world"
       language: "en"
       strip_publisher_suffix: true
@@ -98,8 +135,12 @@ sources:
       name: "HiaimediaEN"
       language: "en"
       category_hint: "ai"
+      send_photo: true
+      send_video: false
 
     - username: "perplexity"
       name: "Perplexity"
       language: "en"
-      category_hint: "tech"
+      category_hint: "technology"
+      send_photo: true
+      send_video: false
