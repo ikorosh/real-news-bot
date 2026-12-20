@@ -1,9 +1,103 @@
 {
-  "last_run": null,
-  "processed": {},
-  "gemini_usage": {
-    "date": null,
-    "count": 0
+  "last_run": "2026-12-20T18:51:45.872025+00:00",
+  "processed": {
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5": "2026-12-20T18:51:45.872025+00:00",
+    "https://t.me/tabzlive/113359": "2026-12-20T18:51:45.872025+00:00",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5": "2026-12-20T18:51:45.872025+00:00",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5": "2026-12-20T18:51:45.872025+00:00",
+    "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss": "2026-12-20T18:51:45.872025+00:00",
+    "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss": "2026-12-20T18:51:45.872025+00:00",
+    "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss": "2026-12-20T18:51:45.872025+00:00",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss": "2026-12-20T18:51:45.872025+00:00",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOck1kZXUxd3dhTlNPSzNPTkxYU3I1UHQ4SlVZa2l0ZUFyak42Y2dhUTl1d2ZydjVfcjBjVTZZdEd5bUwxOWI0a3M1T3VZWXEyblYyc2tJcVBPMnFrMllSMkFZRUo5MHhwTW9ZSEp5TEtDWW1WcF93S01LcTRyak53djJTTDF0dExqNjJsRHRadGF0UzMyb2NTUDltVU55NkdjaFlJWWVobEo0TEJWWU4taThzMmVMR2VodHM0?oc=5": "2026-12-20T18:51:45.872025+00:00",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelc4TnFvcWFCMW00V1pHOFRwbjZJQ3A5Z25nTzNJY2ZxSTcwa0w3U21NTnJDbS1fTmk3eXlrZFRVb2xRSV9tbDg5V01ZZjI3czNFRFFtWjJqUGpvbWVXV0dEWFV3MnlfSVNYenlOXzFmdF9XVG1XaXcxMXBIY0YybVRacVgyVHNOcUJFamdZc3lZU3BpbUY1U240RDl2S1NEX2RpU3JPS01JVVRuQ1Z0Y19Uc1FTXzdhVTVyRjNn?oc=5": "2026-12-20T18:51:45.872025+00:00",
+    "https://t.me/alonews/163684": "2026-12-20T18:51:45.872025+00:00",
+    "https://t.me/alonews/163685": "2026-12-20T18:51:45.872025+00:00",
+    "https://t.me/alonews/163686": "2026-12-20T18:51:45.872025+00:00",
+    "https://t.me/alonews/163687": "2026-12-20T18:51:45.872025+00:00",
+    "https://t.me/alonews/163689": "2026-12-20T18:51:45.872025+00:00",
+    "https://t.me/alonews/163690": "2026-12-20T18:51:45.872025+00:00",
+    "https://t.me/alonews/163691": "2026-12-20T18:51:45.872025+00:00",
+    "https://t.me/alonews/163692": "2026-12-20T18:51:45.872025+00:00",
+    "https://t.me/alonews/163693": "2026-12-20T18:51:45.872025+00:00",
+    "https://t.me/alonews/163694": "2026-12-20T18:51:45.872025+00:00",
+    "https://t.me/alonews/163696": "2026-12-20T18:51:45.872025+00:00",
+    "https://t.me/alonews/163697": "2026-12-20T18:51:45.872025+00:00",
+    "https://t.me/alonews/163698": "2026-12-20T18:51:45.872025+00:00",
+    "https://t.me/alonews/163700": "2026-12-20T18:51:45.872025+00:00",
+    "https://t.me/alonews/163701": "2026-12-20T18:51:45.872025+00:00",
+    "https://t.me/alonews/163702": "2026-12-20T18:51:45.872025+00:00",
+    "https://t.me/alonews/163703": "2026-12-20T18:51:45.872025+00:00",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTHpUWDlib2tiNmhwNUVJdVpfLUktSTJ1ZTVtWnE4N1BtYXJOOWVZcTZhelZKYWdIQnZKejhDRGtpQ2VYN1N2ZzFmSzBuME9MR1otRVB5aHVJS3FYcHZCdm45OFVTOHVIVzNob21HRDJfa2pzaUJieDYzcmRBdXZPWFVyX0tmeXVYRlVjRFdTb044c3pRYXFwcGhTYVNjN1RU?oc=5": "2026-12-20T18:51:45.872025+00:00",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeS1RX2NEUGt2Z3dMaU84ZS1yNHNoY2pjUWM1a0FOcFhUMXFPdE5FNzQzS1B5SnFyYk5IdC0ya1VGRWlPVXJ5RURyb0k0RDhWTGJGbHNzTl9lUlVjUzJhSlhzY19VekZxVFRpdlo0eDh6LWlJdHBJMURGci1KOFBXRXFzRXRVM1pURDJHazJCVWM5aDNpWHNJRVdzejJ6Q0EteFNyRHg2bzltQQ?oc=5": "2026-12-20T18:51:45.872025+00:00",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ0puMG5WWlp3SkZLeGYtakhENEFRUnNpVGpwdEVtRjRmSjNFZjRwM0JmRzlMNzVxS01HUzlYRUQzYVZCYzlPUEw2VjE4WmZiTm05ZlAyRUgzSmd3Vm5qZjZNZzFmWm13YlM5MDVwNXpXVGlTSEdxeWtvSUN1WmtTZzFhd0trcExNZ0QwbElldW8xalJSMlMwNnFB?oc=5": "2026-12-20T18:51:45.872025+00:00",
+    "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss": "2026-12-20T18:51:45.872025+00:00",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ1ZEWUJvMURDZ1c3TnNFTWhKeTVNU21hZF9tRkliWjZBX1lKem82RXM1ZFJ3a2R2WHI0U0JKZWgtUmhvZlJ4SjFOZXZ4RlZ6WnVMWHNxYUMwTFctLTI1SU5ZWFE1ZmdIVnktSWd1VzFJLVZQY1J1aEVUQnFveElXS3RpZS1hX1NrVmxOM0VLTXNXd3AxdTFtbw?oc=5": "2026-12-20T18:51:45.872025+00:00",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSzNqU0pFdG5LWHRlUXZTZHl2aGI2QkRNYy1BX0NRMDA2bzFyTl9BYV9uSzZQQ1FfX182QlVIUkl0ZjI1YzB0OEl4TFBwaDd6N3ZJTDd3MWhEQlFkODgzeS1Fd2JaX1R1UDVYSUdTQXdGMDJyNDJVUEZSQURWLXliV3BPNnNidloyT1ZyNXNR?oc=5": "2026-12-20T18:51:45.872025+00:00",
+    "https://t.me/alonews/163699": "2026-12-20T18:51:45.872025+00:00",
+    "https://news.google.com/rss/articles/CBMiQEFVX3lxTE81bWxMYVBCSFBYSVN6N2ZzYTBqWmp4djJTcXJ3bmJENTl5Z2R1YjVFOEE2ck51Ry1PRFZyUEo0Vk4?oc=5": "2026-12-20T18:51:45.872025+00:00",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTTZpR0kxVnctWU12M3BFcW1BZXVBUGh2S1JJeVVyczV6NklOcWVES01zTHBwaUx1ZGJCb3NGcUt1aFc0YTlvZ1BNekY2cS1wakZVSGVuekpIMVI1d1BpWFg4LW9tZlRFOERheEFRLVAyWXpTcW0wUWVMX3pNbzV6a01CaXNqMVpIdU1ZSFljalNQcHpKVVdXcQ?oc=5": "2026-12-20T18:51:45.872025+00:00",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR0dmeVdrcGZmc0hKQko2bW54Rl9velhUcnE0Q2JqNFFVbnMtUTdqaG9mOXhVR01TbkpIREhSY0pDUmpyRF9nTGhSSE5tR3NOUi1Ha1NjVU1pNkl3ems4Y2lvMGo2VHN1LTF5eWc3bWxXaEgwX21kcXlFNFd6dHQ4S2lDcF9DMjlKNzF4OVM2MWc0Nm5HOXM0RDRaNk12X0wwVGJjVTdsV05hbjlWV0dCQVJuQms2eFJPVTNiOU9kUFRKS25z?oc=5": "2026-12-20T18:51:45.872025+00:00",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Bel9xbEQxXzZPQUh1Q2lNcDNILVZTZ2ZaTXgwX1B2bVNLaHpDQzAtMmpvYmNMZ05SU2QxWUh4dFZ0ejlUZTRUMnAzY2N1MEV4cHVRSnpKU3JaU2hx?oc=5": "2026-12-20T18:51:45.872025+00:00",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hY3Z3M0ZYa3B2eWVoUHVxc2hEcWs3Z3huTXpmdDhSLVozTmp6Q3l0NDhZX0o4b3QzQmtJb0NVQzI1U3ZKVTVKRUJDbjE3RVFmcHpxVA?oc=5": "2026-12-20T18:51:45.872025+00:00",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55MXM5MlpRTTFlUTBkcGw2VnpuTERsQWdubVBLNDBiNmNveU5WVE1VU2hFbXhpZWpDSlh5Ujllb0tnazQwRnAzc3BQWHBhcXRDanRJ?oc=5": "2026-12-20T18:51:45.872025+00:00",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSVQwUlllRER3NDBHcnVNbWEzVzl0U3VNb2c3a2J4X0s1UUpsM3ZiaGJ0eEQ3dldDYUZGUWxFNG1SV000Nkpac1pKaFc2bTc4QlJ0dk8zeW01d3lOOTh0VjBaRlNYQnFnX2kwclpvVGdLalVMM3FaS01uTlpqQ3BsZkg0eWNxQVVuUWxQVzNkcw?oc=5": "2026-12-20T18:51:45.872025+00:00",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NY0VvN0oydldhT0l2Q2FxbkJmVzV1Z0ZDUUl2QkczU2JibC00bEZBNVkzLXVRSzVTcEc2TC1nNEdJUmFPMnZjUF8tZkFFdVln?oc=5": "2026-12-20T18:51:45.872025+00:00"
   },
-  "recent_published": []
+  "gemini_usage": {
+    "date": "2026-12-20",
+    "count": 4
+  },
+  "recent_published": [
+    {
+      "title_norm": "two killed after hezbollah stages largest antigovernment rally yet in beirut reuters",
+      "title_fa_norm": "کشته شدن دو نفر در جریان اعتراضات بیروت",
+      "timestamp": "2026-12-20T18:51:45.872061+00:00"
+    },
+    {
+      "title_norm": "🇾🇪",
+      "title_fa_norm": "حملات انصارالله یمن به زیرساختهای نفتی عربستان",
+      "timestamp": "2026-12-20T18:51:45.872146+00:00"
+    },
+    {
+      "title_norm": "hezbollah supporters stream into beirut in biggest antigovernment protest in weeks ap news",
+      "title_fa_norm": "تجمع گسترده حامیان حزبالله در بیروت",
+      "timestamp": "2026-12-20T18:51:45.872174+00:00"
+    },
+    {
+      "title_norm": "netanyahu calls for toppling of eisenkot s government as tel aviv protests again turn violent reuters",
+      "title_fa_norm": "درخواست نتانیاهو برای برکناری دولت آیزنکوت",
+      "timestamp": "2026-12-20T18:51:45.872203+00:00"
+    },
+    {
+      "title_norm": "russiaukraine war spillover why ship attacks are surging in the black sea",
+      "title_fa_norm": "افزایش حملات به کشتیهای تجاری در دریای سیاه",
+      "timestamp": "2026-12-20T18:51:45.872235+00:00"
+    },
+    {
+      "title_norm": "israeli attacks kill 4 in gaza as eisenkot continues netanyahu’s policies",
+      "title_fa_norm": "کشته شدن ۴ فلسطینی در حملات اسرائیل به غزه",
+      "timestamp": "2026-12-20T18:51:45.872265+00:00"
+    },
+    {
+      "title_norm": "tens of thousands of hezbollah supporters stage mass protest in central beirut",
+      "title_fa_norm": "تظاهرات گسترده حامیان حزبالله در بیروت",
+      "timestamp": "2026-12-20T18:51:45.872301+00:00"
+    },
+    {
+      "title_norm": "who chief calls for ceasefire during visit to ebolahit eastern drc",
+      "title_fa_norm": "درخواست رئیس سازمان جهانی بهداشت برای برقراری آتشبس در کنگو",
+      "timestamp": "2026-12-20T18:51:45.872343+00:00"
+    },
+    {
+      "title_norm": "israel’s prime minister condemns antigovernment protest that turned violent ap news",
+      "title_fa_norm": "محکومیت خشونت در اعتراضات ضد دولتی توسط نخستوزیر اسرائیل",
+      "timestamp": "2026-12-20T18:51:45.872387+00:00"
+    },
+    {
+      "title_norm": "exclusive parts of south sudan could face famine as early as this month sources say reuters",
+      "title_fa_norm": "هشدار نسبت به وقوع قحطی در سودان جنوبی",
+      "timestamp": "2026-12-20T18:51:45.872429+00:00"
+    }
+  ]
 }
