@@ -1,88 +1,68 @@
-from dataclasses import dataclass, field
-from datetime import datetime
-from typing import Callable, Dict, List
+"""The data object that travels through the pipeline."""
+from dataclasses import asdict, dataclass, field, fields
+
+from .utils import normalize_url
+
+# Order used to decide which item is analyzed first and kept when merging.
+TIER_PRIORITY = {"official": 0, "media": 1, "persian": 2, "signal": 3, "world": 4}
+TOPICS = ("ai_tech", "iran_internet", "world_major", "other")
+CATEGORIES = ("politics", "war", "economy", "technology", "ai", "science", "health", "world")
 
 
 @dataclass
-class SourceRef:
-    name: str
-    url: str
-    source_type: str  # "rss" or "telegram"
-    language: str = "en"
-
-
-@dataclass
-class NewsItem:
-    id: str
+class Item:
+    url: str                      # identity of the item (article link, or Telegram post link)
     title: str
-    url: str
-    text: str
-    published: datetime
-    sources: List[SourceRef] = field(default_factory=list)
-    category_hint: str = "world"
-
-    # Media (optional).
+    summary: str = ""
+    published: str = ""           # ISO text, UTC
+    source_name: str = ""
+    tier: str = "media"
+    topic_hint: str = ""
     image_url: str = ""
-    video_url: str = ""
-
-    # Filled by Gemini.
+    sources: list = field(default_factory=list)   # {name, tier, type, url, post_url}
+    alias_urls: list = field(default_factory=list)
+    # filled by Gemini
     importance: int = 0
-    category: str = "world"
+    topic: str = ""
+    category: str = ""
     title_fa: str = ""
     summary_fa: str = ""
     emoji: str = ""
+    # queue bookkeeping
+    added_at: str = ""
+    queued_at: str = ""
+    attempts: int = 0
+    photo_sent: bool = False
 
-    def is_single_source_telegram(self) -> bool:
-        """True when this event appears ONLY in one Telegram channel."""
-        return len(self.sources) == 1 and self.sources[0].source_type == "telegram"
-
-    def is_telegram_only(self) -> bool:
-        """True when every source for this item is a Telegram channel."""
-        return bool(self.sources) and all(
-            s.source_type == "telegram" for s in self.sources
-        )
-
-    def rss_sources(self) -> List[SourceRef]:
-        return [s for s in self.sources if s.source_type == "rss"]
-
-    def source_names(self) -> str:
-        return ", ".join(source.name for source in self.sources)
-
-    def source_links_html(self, escape_func: Callable[[str], str]) -> str:
-        parts = []
+    def all_urls(self):
+        urls = [self.url] + list(self.alias_urls)
         for source in self.sources:
-            safe_name = escape_func(source.name)
-            safe_url = escape_func(source.url)
-            parts.append(f'<a href="{safe_url}">{safe_name}</a>')
-        return " | ".join(parts)
+            urls += [source.get("url", ""), source.get("post_url", "")]
+        return {normalize_url(u) for u in urls if u}
 
-    def first_rss_source(self) -> SourceRef | None:
-        for source in self.sources:
-            if source.source_type == "rss":
-                return source
-        return None
+    def tier_rank(self):
+        return min([TIER_PRIORITY.get(s.get("tier"), 9) for s in self.sources]
+                   or [TIER_PRIORITY.get(self.tier, 9)])
 
-    def to_queue_dict(self) -> Dict:
-        """Serialize the fields needed to publish later."""
-        return {
-            "id": self.id,
-            "title": self.title,
-            "url": self.url,
-            "title_fa": self.title_fa,
-            "summary_fa": self.summary_fa,
-            "emoji": self.emoji,
-            "category": self.category,
-            "importance": self.importance,
-            "image_url": self.image_url,
-            "video_url": self.video_url,
-            "sources": [
-                {
-                    "name": s.name,
-                    "url": s.url,
-                    "source_type": s.source_type,
-                    "language": s.language,
-                }
-                for s in self.sources
-            ],
-            "published": self.published.isoformat() if self.published else None,
-        }
+    def to_dict(self):
+        return asdict(self)
+
+    @classmethod
+    def from_dict(cls, data):
+        """Build an Item from saved data, ignoring unknown or wrongly typed keys."""
+        if not isinstance(data, dict):
+            return None
+        values = {}
+        for f in fields(cls):
+            value = data.get(f.name)
+            expected = {"str": str, "int": int, "list": list, "bool": bool}[
+                f.type if isinstance(f.type, str) else f.type.__name__]
+            if isinstance(value, expected):
+                values[f.name] = value
+        values.setdefault("url", "")
+        values.setdefault("title", "")
+        item = cls(**values)
+        item.sources = [s for s in item.sources if isinstance(s, dict)
+                        and all(isinstance(s.get(k, ""), str) for k in ("name", "tier", "type", "url", "post_url"))]
+        item.alias_urls = [u for u in item.alias_urls if isinstance(u, str)]
+        return item

@@ -1,159 +1,158 @@
+"""Load and save state.json, daily counters, and the health monitor bookkeeping."""
 import json
 import os
-from datetime import datetime, timezone, timedelta
-from pathlib import Path
+from datetime import timedelta
 
-from bot.utils import normalize_text, parse_iso
-
-STATE_PATH = Path("state.json")
-RECENT_PUBLISHED_TTL_HOURS = 48
+from .models import Item
+from .utils import from_iso, log, now_utc, to_iso
 
 
-def _empty_state() -> dict:
+def empty_state():
     return {
-        "last_run": None,
-        "processed": {},
-        "gemini_usage": {"date": None, "count": 0},
-        "recent_published": [],
-        "queue": [],
+        "version": 1,
+        "processed": {},          # url -> time first handled
+        "queue": [],              # confirmed items waiting to be posted
+        "waiting": [],            # important items still waiting for a confirming source
+        "recent_published": [],   # {title, title_fa, at}
+        "posted": {"date": "", "total": 0, "topics": {}},
+        "gemini": {"date": "", "calls": 0, "consecutive_failures": 0},
+        "last_post_at": "",
+        "next_gap_minutes": 0,
+        "health": {"sources": {}, "alerts": {"date": "", "count": 0, "keys": []},
+                   "first_run_at": "", "activity_since_post": False},
     }
 
 
-def load_state() -> dict:
-    """Load state.json safely. Missing keys are filled in; unknown keys are kept."""
-    state = _empty_state()
+def _repair(default, loaded):
+    """Keep loaded values only when they have the same type as the default."""
+    if isinstance(default, dict) and default:
+        loaded = loaded if isinstance(loaded, dict) else {}
+        return {key: _repair(value, loaded.get(key)) for key, value in default.items()}
+    if isinstance(default, bool):
+        return loaded if isinstance(loaded, bool) else default
+    if isinstance(default, int):
+        return loaded if isinstance(loaded, int) and not isinstance(loaded, bool) else default
+    return loaded if isinstance(loaded, type(default)) else default
 
-    if not STATE_PATH.exists():
-        return state
 
+def load_state(path="state.json"):
+    """Never raises: a missing or broken file gives a clean state."""
+    loaded = {}
     try:
-        with open(STATE_PATH, "r", encoding="utf-8") as f:
-            data = json.load(f)
-    except Exception as exc:
-        print(f"[WARN] Could not read state.json ({exc}); starting fresh.")
-        return state
-
-    if not isinstance(data, dict):
-        print("[WARN] state.json is not an object; starting fresh.")
-        return state
-
-    # Preserve unknown keys, then make sure our required keys exist.
-    merged = dict(data)
-    merged.setdefault("last_run", None)
-    if not isinstance(merged.get("processed"), dict):
-        merged["processed"] = {}
-    usage = merged.get("gemini_usage")
-    if not isinstance(usage, dict):
-        usage = {"date": None, "count": 0}
-    usage.setdefault("date", None)
-    usage.setdefault("count", 0)
-    merged["gemini_usage"] = usage
-    if not isinstance(merged.get("recent_published"), list):
-        merged["recent_published"] = []
-    if not isinstance(merged.get("queue"), list):
-        merged["queue"] = []
-
-    return merged
+        with open(path, encoding="utf-8-sig") as handle:
+            loaded = json.load(handle)
+    except FileNotFoundError:
+        pass
+    except (OSError, ValueError, RecursionError) as error:
+        log("state.json is unreadable (%s), starting fresh" % type(error).__name__)
+    state = _repair(empty_state(), loaded)
+    for key in ("queue", "waiting"):
+        items = [Item.from_dict(entry) for entry in state[key]]
+        state[key] = [i for i in items if i is not None]
+    state["recent_published"] = [
+        r for r in state["recent_published"]
+        if isinstance(r, dict) and all(isinstance(r.get(k, ""), str) for k in ("title", "title_fa", "at"))]
+    state["processed"] = {k: v for k, v in state["processed"].items() if isinstance(v, str)}
+    state["health"]["sources"] = {
+        name: value for name, value in state["health"]["sources"].items()
+        if isinstance(value, dict) and isinstance(value.get("failures"), int)}
+    state["health"]["alerts"]["keys"] = [k for k in state["health"]["alerts"]["keys"] if isinstance(k, str)]
+    state["posted"]["topics"] = {k: v for k, v in state["posted"]["topics"].items() if isinstance(v, int)}
+    return state
 
 
-def save_state(state: dict) -> None:
-    temp_path = STATE_PATH.with_suffix(".json.tmp")
-    with open(temp_path, "w", encoding="utf-8") as f:
-        json.dump(state, f, ensure_ascii=False, indent=2)
-    os.replace(temp_path, STATE_PATH)
+def save_state(state, path="state.json"):
+    data = dict(state)
+    data["queue"] = [i.to_dict() for i in state["queue"]]
+    data["waiting"] = [i.to_dict() for i in state["waiting"]]
+    temporary = path + ".tmp"
+    with open(temporary, "w", encoding="utf-8") as handle:
+        json.dump(data, handle, ensure_ascii=False, indent=1)
+    os.replace(temporary, path)   # never leaves a half-written file
 
 
-def prune_processed(state: dict, days: int = 7) -> None:
-    """Remove processed URLs older than N days."""
-    cutoff = datetime.now(timezone.utc) - timedelta(days=days)
-    processed = state.get("processed", {})
-    kept = {}
-
-    for url, timestamp in processed.items():
-        parsed = parse_iso(timestamp)
-        if parsed and parsed >= cutoff:
-            kept[url] = timestamp
-
-    state["processed"] = kept
+def roll_over_day(state, now):
+    """Reset the posting counters at UTC midnight."""
+    today = now.strftime("%Y-%m-%d")
+    if state["posted"]["date"] != today:
+        state["posted"] = {"date": today, "total": 0, "topics": {}}
 
 
-def prune_recent_published(state: dict, hours: int = RECENT_PUBLISHED_TTL_HOURS) -> None:
-    cutoff = datetime.now(timezone.utc) - timedelta(hours=hours)
-    recent = state.get("recent_published", [])
-    kept = []
+def mark_processed(state, item, now):
+    for url in item.all_urls():
+        state["processed"].setdefault(url, to_iso(now))
 
-    for entry in recent:
-        if not isinstance(entry, dict):
+
+def prune(state, cfg, now):
+    oldest_processed = now - timedelta(days=cfg["state"]["processed_keep_days"])
+    state["processed"] = {u: t for u, t in state["processed"].items()
+                          if (from_iso(t) or now) >= oldest_processed}
+    oldest_recent = now - timedelta(hours=cfg["dedupe"]["recent_published_hours"])
+    state["recent_published"] = [r for r in state["recent_published"]
+                                 if (from_iso(r.get("at")) or oldest_recent) > oldest_recent]
+    oldest_waiting = now - timedelta(hours=cfg["limits"]["max_age_hours"])
+    state["waiting"] = [i for i in state["waiting"]
+                        if (from_iso(i.added_at) or oldest_waiting) > oldest_waiting][-60:]
+
+
+def record_source_health(state, results):
+    known = state["health"]["sources"]
+    updated = {}
+    for name, ok in results.items():
+        old = known.get(name, {"failures": 0, "alerted": False})
+        updated[name] = {"failures": 0, "alerted": False} if ok else \
+            {"failures": old["failures"] + 1, "alerted": bool(old.get("alerted"))}
+    state["health"]["sources"] = updated
+
+
+def window_hours_between(start, end, cfg):
+    """Hours between two moments that fall inside the posting window."""
+    from .publisher import in_window
+
+    start = max(start, end - timedelta(days=3))
+    step = timedelta(minutes=15)
+    count = 0
+    while start + step <= end:
+        if in_window(start, cfg):
+            count += 1
+        start += step
+    return count / 4
+
+
+def collect_alerts(state, cfg, gemini, now):
+    """Return a list of (key, message) that should be sent to the admin now."""
+    settings, health, alerts = cfg["health"], state["health"], []
+    for name, record in health["sources"].items():
+        if record["failures"] >= settings["source_failure_runs"] and not record.get("alerted"):
+            alerts.append(("source:" + name, "AUREX: source '%s' failed %d runs in a row."
+                           % (name, record["failures"])))
+    if gemini is not None and gemini.cap_hit:
+        alerts.append(("gemini_cap", "AUREX: Gemini daily call cap reached."))
+    if state["gemini"]["consecutive_failures"] >= settings["gemini_failures_alert"]:
+        alerts.append(("gemini_fail", "AUREX: Gemini is failing repeatedly. Check the key, quota and model."))
+    from .publisher import in_window
+
+    since = from_iso(state["last_post_at"]) or from_iso(health["first_run_at"]) or now
+    if (cfg["posting"]["enabled"] and in_window(now, cfg) and health["activity_since_post"]
+            and window_hours_between(since, now, cfg) >= settings["no_post_hours"]):
+        alerts.append(("no_post", "AUREX: nothing was published for %d hours in the posting window."
+                       % settings["no_post_hours"]))
+    return alerts
+
+
+def send_alerts(state, cfg, alerts, send, now=None):
+    """`send(message)` returns True on success. Limits: each key once a day, few per day."""
+    now = now or now_utc()
+    book = state["health"]["alerts"]
+    today = now.strftime("%Y-%m-%d")
+    if book["date"] != today:
+        book.update({"date": today, "count": 0, "keys": []})
+    for key, message in alerts:
+        if key in book["keys"] or book["count"] >= cfg["health"]["max_alerts_per_day"]:
             continue
-        parsed = parse_iso(entry.get("timestamp", ""))
-        if parsed and parsed >= cutoff:
-            kept.append(entry)
-
-    state["recent_published"] = kept
-
-
-def add_recent_published(
-    state: dict,
-    title: str,
-    title_fa: str,
-    when: datetime = None,
-) -> None:
-    if when is None:
-        when = datetime.now(timezone.utc)
-
-    state.setdefault("recent_published", []).append(
-        {
-            "title_norm": normalize_text(title),
-            "title_fa_norm": normalize_text(title_fa) if title_fa else "",
-            "timestamp": when.isoformat(),
-        }
-    )
-
-
-def _today_utc() -> str:
-    return datetime.now(timezone.utc).strftime("%Y-%m-%d")
-
-
-def get_gemini_calls_today(state: dict) -> int:
-    usage = state.setdefault("gemini_usage", {"date": None, "count": 0})
-    if usage.get("date") != _today_utc():
-        usage["date"] = _today_utc()
-        usage["count"] = 0
-    return int(usage.get("count", 0))
-
-
-def increment_gemini_calls(state: dict, amount: int = 1) -> None:
-    usage = state.setdefault("gemini_usage", {"date": None, "count": 0})
-    if usage.get("date") != _today_utc():
-        usage["date"] = _today_utc()
-        usage["count"] = 0
-    usage["count"] = int(usage.get("count", 0)) + amount
-
-
-def add_to_queue(state: dict, queued_item: dict) -> None:
-    """Append an item to the persistent queue (dedupe by id)."""
-    queue = state.setdefault("queue", [])
-    for existing in queue:
-        if existing.get("id") == queued_item.get("id"):
-            return
-    queue.append(queued_item)
-
-
-def prune_queue(state: dict, max_age_hours: int) -> list:
-    """Drop queued items older than max_age_hours. Returns the dropped list."""
-    cutoff = datetime.now(timezone.utc) - timedelta(hours=max_age_hours)
-    queue = state.get("queue", [])
-    kept = []
-    dropped = []
-
-    for entry in queue:
-        if not isinstance(entry, dict):
+        if not send(message):
             continue
-        queued_at = parse_iso(entry.get("queued_at", ""))
-        if queued_at and queued_at >= cutoff:
-            kept.append(entry)
-        else:
-            dropped.append(entry)
-
-    state["queue"] = kept
-    return dropped
+        book["keys"].append(key)
+        book["count"] += 1
+        if key.startswith("source:"):
+            state["health"]["sources"][key[7:]]["alerted"] = True

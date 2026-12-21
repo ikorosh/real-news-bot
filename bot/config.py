@@ -1,52 +1,81 @@
-import os
-from pathlib import Path
+"""Load config.yaml. Every missing or wrongly typed value falls back to a safe default."""
+import copy
 
 import yaml
 
+from .utils import is_web_url, log
 
-def load_config(path: str = "config.yaml") -> dict:
-    """Load config.yaml and inject secrets from environment variables."""
-    config_path = Path(path)
-    if not config_path.exists():
-        raise FileNotFoundError(f"Config file not found: {config_path}")
+DEFAULTS = {
+    "gemini": {"model": "gemini-3.1-flash-lite", "seconds_between_calls": 6, "max_calls_per_day": 400,
+               "batch_size": 10, "retry_429_wait_seconds": 30, "timeout_seconds": 45},
+    "limits": {"max_age_hours": 6, "max_items_per_run": 40, "run_time_budget_seconds": 100,
+               "fetch_timeout_seconds": 12, "fetch_workers": 12},
+    "dedupe": {"similarity_threshold": 0.82, "recent_published_hours": 48},
+    "thresholds": {"per_topic": {"ai_tech": 6, "iran_internet": 8, "world_major": 9},
+                   "breaking_threshold": 9},
+    "posting": {"enabled": True, "target_per_day": 12, "max_per_day": 15,
+                "topic_daily_caps": {"iran_internet": 3, "world_major": 2},
+                "window_utc_start": 4, "window_utc_end": 21,
+                "min_gap_minutes": 35, "max_gap_minutes": 110, "queue_max_age_hours": 12},
+    "publishing": {"signature": ".\n@aurextec", "source_label": "📎Source:", "link_preview": True,
+                   "company_hashtags": []},
+    "media": {"enabled": True, "min_importance_for_media": 6, "max_page_lookups_per_run": 6},
+    "ai_images": {"enabled": False},
+    "health": {"source_failure_runs": 12, "no_post_hours": 10, "gemini_failures_alert": 5,
+               "max_alerts_per_day": 5},
+    "state": {"processed_keep_days": 7},
+    "emoji_fallback": {"politics": "🌍", "war": "⚔️", "economy": "🌍", "technology": "💻",
+                       "ai": "🤖", "science": "🔬", "health": "🦠", "world": "🌍"},
+    "sources": [],
+}
 
-    with open(config_path, "r", encoding="utf-8") as f:
-        config = yaml.safe_load(f)
-
-    if not isinstance(config, dict):
-        raise ValueError("config.yaml must contain a YAML mapping at the top level.")
-
-    config["telegram_bot_token"] = os.getenv("TELEGRAM_BOT_TOKEN", "")
-    config["telegram_channel_id"] = os.getenv("TELEGRAM_CHANNEL_ID", "")
-    config["gemini_api_key"] = os.getenv("GEMINI_API_KEY", "")
-    config["dry_run"] = os.getenv("DRY_RUN", "0").lower() in ("1", "true", "yes")
-
-    return config
-
-
-def validate_secrets(config: dict) -> None:
-    """Fail fast with a clear message when required secrets are missing."""
-    if not config.get("gemini_api_key"):
-        raise SystemExit(
-            "Missing GEMINI_API_KEY. Add it as a GitHub secret or set it in PowerShell before running."
-        )
-
-    if not config.get("dry_run"):
-        if not config.get("telegram_bot_token"):
-            raise SystemExit(
-                "Missing TELEGRAM_BOT_TOKEN. Add it as a GitHub secret or set it in PowerShell."
-            )
-        if not config.get("telegram_channel_id"):
-            raise SystemExit(
-                "Missing TELEGRAM_CHANNEL_ID. Add it as a GitHub secret or set it in PowerShell."
-            )
+TIERS = ("official", "media", "persian", "signal", "world")
 
 
-def get_path(config: dict, keys: list, default=None):
-    """Safely read a nested config value with a default."""
-    node = config
-    for key in keys:
-        if not isinstance(node, dict) or key not in node:
-            return default
-        node = node[key]
-    return node if node is not None else default
+def _merge(default, user, path=""):
+    result = copy.deepcopy(default)
+    if not isinstance(user, dict):
+        return result
+    for key, value in user.items():
+        if key not in result:
+            result[key] = value
+            continue
+        base = result[key]
+        name = path + str(key)
+        if isinstance(base, dict):
+            result[key] = _merge(base, value, name + ".")
+        elif isinstance(base, bool):
+            good = isinstance(value, bool)
+            result[key] = value if good else base
+        else:
+            if isinstance(base, (int, float)):
+                good = isinstance(value, (int, float)) and not isinstance(value, bool)
+            else:
+                good = isinstance(value, type(base))
+            result[key] = value if good else base
+        if not isinstance(base, dict) and result[key] != value:
+            log("config.yaml: '%s' has a wrong type, using the default" % name)
+    return result
+
+
+def _clean_sources(raw):
+    sources = []
+    for entry in raw if isinstance(raw, list) else []:
+        if not (isinstance(entry, dict) and entry.get("name") and is_web_url(entry.get("url"))
+                and entry.get("tier") in TIERS):
+            log("config.yaml: skipping a broken source entry: %r" % (entry,))
+            continue
+        source = dict(entry)
+        source["name"] = str(source["name"])
+        limit = source.get("max_items_per_run", 6)
+        source["max_items_per_run"] = limit if isinstance(limit, int) and limit > 0 else 6
+        sources.append(source)
+    return sources
+
+
+def load_config(path="config.yaml"):
+    with open(path, encoding="utf-8-sig") as handle:
+        raw = yaml.safe_load(handle) or {}
+    cfg = _merge(DEFAULTS, raw)
+    cfg["sources"] = _clean_sources(cfg.get("sources"))
+    return cfg

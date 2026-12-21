@@ -1,272 +1,235 @@
+"""Post formatting, posting rhythm, and sending to Telegram."""
+import html
 import random
+import re
 import time
+from datetime import timedelta
 
 import requests
 
-from bot.models import NewsItem, SourceRef
-from bot.utils import escape_html
+from .utils import (from_iso, is_telegram_link, is_web_url, is_youtube, log, now_utc, to_iso)
 
-REQUEST_TIMEOUT = 30
-TELEGRAM_MSG_LIMIT = 4096
-TELEGRAM_CAPTION_LIMIT = 1024
+CAPTION_LIMIT = 1024
+MESSAGE_LIMIT = 4096
+# Which source link to show: official, media, persian, world, then others.
+LINK_RANK = {"official": 0, "media": 1, "persian": 2, "world": 3, "signal": 4}
 
-CATEGORY_HASHTAG = {
-    "politics": "#سیاست",
-    "war": "#جنگ",
-    "economy": "#اقتصاد",
-    "technology": "#فناوری",
-    "ai": "#هوش_مصنوعی",
-    "science": "#علم",
-    "health": "#سلامت",
-    "world": "#جهان",
-}
-
-DEFAULT_FALLBACK_EMOJI = {
-    "politics": "🏛️",
-    "war": "⚔️",
-    "economy": "💹",
-    "technology": "💻",
-    "ai": "🤖",
-    "science": "🔬",
-    "health": "🦠",
-    "world": "🌍",
-}
+TOPIC_WORDS = (
+    ("#رباتیک", r"robot|humanoid|ربات(?!\s*تلگرام)", "🦾"),
+    ("#خودرو", r"\bevs?\b|electric vehicle|\btesla\b|self.driving|\bcars?\b|خودرو", "🚗"),
+    ("#سخت_افزار", r"\bchips?\b|\bgpus?\b|\bcpus?\b|processor|semiconductor|تراشه|پردازنده", ""),
+)
 
 
-def _resolve_emoji(item: NewsItem, fallback_map: dict) -> str:
-    """Use the model's emoji if valid, else the category fallback."""
-    if item.emoji:
-        core = item.emoji.strip()
-        if core:
-            return core
-    return fallback_map.get(item.category, "🌍")
+# ---------- formatting ----------
+def source_link(item):
+    """The best article link to show, or "" (Telegram links are never shown)."""
+    ordered = sorted(item.sources, key=lambda s: (
+        LINK_RANK.get(s.get("tier"), 9), s.get("type") == "telegram",
+        "news.google.com" in s.get("url", "")))
+    for source in ordered:
+        url = source.get("url", "")
+        if is_web_url(url) and not is_telegram_link(url):
+            return url
+    return ""
 
 
-def _build_source_line(item: NewsItem, publishing: dict) -> str:
-    """Return the source line or '' when it should be omitted."""
-    show_telegram = bool(publishing.get("show_telegram_channel_names", False))
-
-    if show_telegram:
-        sources = item.sources
+def hashtags(item, cfg):
+    text = (item.title + " " + item.title_fa).lower()
+    if item.topic == "iran_internet":
+        tags = ["#اینترنت_ایران"]
+    elif item.topic == "world_major":
+        tags = ["#جهان"]
     else:
-        sources = item.rss_sources()
-
-    if not sources:
-        return ""
-
-    parts = []
-    for source in sources:
-        safe_name = escape_html(source.name)
-        safe_url = escape_html(source.url)
-        parts.append(f'<a href="{safe_url}">{safe_name}</a>')
-
-    return "منبع: " + " | ".join(parts)
-
-
-def build_post_html(item: NewsItem, config: dict) -> str:
-    """Build the full HTML post body (no truncation)."""
-    publishing = config.get("publishing", {})
-    fallback_map = config.get("emoji_fallback", DEFAULT_FALLBACK_EMOJI)
-
-    emoji = _resolve_emoji(item, fallback_map)
-    headline = escape_html(item.title_fa)
-    summary = escape_html(item.summary_fa)
-    hashtag = CATEGORY_HASHTAG.get(item.category, "#جهان")
-    signature = (publishing.get("signature", "") or "").strip()
-    label_unconfirmed = bool(publishing.get("label_unconfirmed", True))
-
-    parts = []
-
-    if label_unconfirmed and item.is_single_source_telegram():
-        parts.append("⚠️ تأییدنشده، تک‌منبع")
-
-    parts.append(f"{emoji} <b>{headline}</b>")
-    parts.append(summary)
-
-    source_line = _build_source_line(item, publishing)
-    if source_line:
-        parts.append(source_line)
-
-    parts.append(hashtag)
-
-    # Signature block: "." on its own line, then the signature directly on the
-    # next line (single "\n" between them, no blank line in between).
-    if signature:
-        parts.append("." + "\n" + signature)
-
-    return "\n\n".join(parts)
+        main = "#هوش_مصنوعی" if item.category == "ai" else "#فناوری"
+        for tag, pattern, emoji in TOPIC_WORDS:
+            if (emoji and item.emoji == emoji) or re.search(pattern, text):
+                main = tag
+                break
+        tags = [main]
+        if item.category == "ai" and main != "#هوش_مصنوعی":
+            tags.append("#هوش_مصنوعی")
+    for company in cfg["publishing"]["company_hashtags"]:
+        company = str(company)
+        if re.search(r"(?<![a-z0-9])" + re.escape(company.lower()) + r"(?![a-z0-9])", text):
+            tags.append("#" + re.sub(r"\W", "", company))
+            break
+    return " ".join(tags[:3])
 
 
-def build_short_caption(item: NewsItem, config: dict) -> str:
-    """A short caption for media fallback: emoji + bold headline + signature."""
-    publishing = config.get("publishing", {})
-    fallback_map = config.get("emoji_fallback", DEFAULT_FALLBACK_EMOJI)
-
-    emoji = _resolve_emoji(item, fallback_map)
-    headline = escape_html(item.title_fa)
-    signature = (publishing.get("signature", "") or "").strip()
-
-    parts = [f"{emoji} <b>{headline}</b>"]
-    if signature:
-        parts.append("." + "\n" + signature)
-    return "\n\n".join(parts)
+def visible_length(text):
+    """Length as Telegram counts it: without tags, in UTF-16 units."""
+    plain = html.unescape(re.sub(r"</?b>", "", text))
+    return len(plain.encode("utf-16-le")) // 2
 
 
-def should_preview_link(item: NewsItem, publishing: dict) -> bool:
-    """Preview only when the first source is an RSS article link, not Google News."""
-    if not publishing.get("link_preview_for_rss", True):
-        return False
-    first = item.first_rss_source()
-    if first is None:
-        return False
-    url = (first.url or "").lower()
-    if "news.google.com" in url:
+def _escape(text):
+    return html.escape(text, quote=False)
+
+
+def build_post(item, cfg):
+    """The complete post in Telegram HTML."""
+    summary = item.summary_fa
+    while True:
+        parts = ["%s <b>%s</b>" % (item.emoji, _escape(item.title_fa)), _escape(summary)]
+        link = source_link(item)
+        if link:
+            parts.append("%s %s" % (cfg["publishing"]["source_label"], _escape(link)))
+        parts.append(hashtags(item, cfg))
+        parts.append(_escape(cfg["publishing"]["signature"].strip("\n")))
+        text = "\n\n".join(p for p in parts if p)
+        excess = visible_length(text) - MESSAGE_LIMIT
+        if excess <= 0 or not summary:
+            return text
+        summary = summary[: max(0, len(summary) - excess - 20)].rstrip() + "…"
+
+
+def plan_messages(item, cfg):
+    """List of Bot API calls (method, payload without chat_id) for one item."""
+    text = build_post(item, cfg)
+    link = source_link(item)
+    youtube = is_youtube(link)
+    preview = youtube and cfg["publishing"]["link_preview"]
+    message = ("sendMessage", {"text": text, "parse_mode": "HTML",
+                               "disable_web_page_preview": "false" if preview else "true"})
+    use_photo = (cfg["media"]["enabled"] and item.image_url and not youtube
+                 and item.importance >= cfg["media"]["min_importance_for_media"])
+    if not use_photo:
+        return [message]
+    if visible_length(text) <= CAPTION_LIMIT:
+        return [("sendPhoto", {"photo": item.image_url, "caption": text, "parse_mode": "HTML"})]
+    short = "%s <b>%s</b>\n\n%s" % (item.emoji, _escape(item.title_fa),
+                                    _escape(cfg["publishing"]["signature"].strip("\n")))
+    return [("sendPhoto", {"photo": item.image_url, "caption": short, "parse_mode": "HTML"}), message]
+
+
+# ---------- rhythm ----------
+def in_window(moment, cfg):
+    start, end = cfg["posting"]["window_utc_start"], cfg["posting"]["window_utc_end"]
+    hour = moment.hour + moment.minute / 60
+    if start <= end:
+        return start <= hour < end
+    return hour >= start or hour < end     # window that crosses midnight
+
+
+def gap_passed(state, now):
+    last = from_iso(state["last_post_at"])
+    return last is None or now - last >= timedelta(minutes=state["next_gap_minutes"])
+
+
+def clean_queue(queue, cfg, now):
+    """Split the queue into (keep, drop): too old or incomplete entries are dropped."""
+    keep, drop = [], []
+    max_age = timedelta(hours=cfg["posting"]["queue_max_age_hours"])
+    for item in queue:
+        queued = from_iso(item.queued_at)
+        bad = (queued is None or now - queued > max_age or item.topic in ("", "other")
+               or item.topic not in cfg["thresholds"]["per_topic"]
+               or not item.title_fa.strip() or not item.summary_fa.strip() or item.attempts >= 3)
+        (drop if bad else keep).append(item)
+    return keep, drop
+
+
+def pick_next(state, cfg, now):
+    """Return the one item to publish now, or None."""
+    posting, posted = cfg["posting"], state["posted"]
+    if posted["total"] >= posting["max_per_day"]:
+        return None
+    ordered = sorted(state["queue"], key=lambda i: (
+        -i.importance, 0 if i.tier_rank() == 0 else 1, i.queued_at))
+    normal_ok = (in_window(now, cfg) and gap_passed(state, now)
+                 and posted["total"] < posting["target_per_day"])
+    for item in ordered:
+        cap = posting["topic_daily_caps"].get(item.topic)
+        if cap is not None and posted["topics"].get(item.topic, 0) >= cap:
+            continue
+        if item.importance >= cfg["thresholds"]["breaking_threshold"] or normal_ok:
+            return item
+    return None
+
+
+def record_post(state, item, cfg, now):
+    posted = state["posted"]
+    posted["total"] += 1
+    posted["topics"][item.topic] = posted["topics"].get(item.topic, 0) + 1
+    low, high = sorted((int(cfg["posting"]["min_gap_minutes"]), int(cfg["posting"]["max_gap_minutes"])))
+    state["last_post_at"] = to_iso(now)
+    state["next_gap_minutes"] = random.randint(low, high)
+    state["recent_published"].append({"title": item.title, "title_fa": item.title_fa, "at": to_iso(now)})
+    state["health"]["activity_since_post"] = False
+
+
+# ---------- Telegram ----------
+class Telegram:
+    def __init__(self, token, sleep=time.sleep):
+        self.base = "https://api.telegram.org/bot%s/" % token
+        self.sleep = sleep
+
+    def call(self, method, payload):
+        """Returns "ok", "retry" (try next run), "bad" (this message is rejected)
+        or "unknown" (the answer was lost; Telegram may have posted it)."""
+        for attempt in range(3):
+            try:
+                response = requests.post(self.base + method, data=payload, timeout=(10, 30))
+            except requests.exceptions.ConnectionError as error:
+                log("Telegram %s: network error (%s)" % (method, type(error).__name__))
+                if attempt < 2:
+                    self.sleep(2 * (attempt + 1))
+                continue
+            except requests.exceptions.Timeout:
+                log("Telegram %s: no answer in time" % method)
+                return "unknown"
+            except requests.RequestException as error:
+                log("Telegram %s failed (%s)" % (method, type(error).__name__))
+                return "retry"
+            try:
+                body = response.json()
+                body = body if isinstance(body, dict) else {}
+            except ValueError:
+                body = {}
+            if response.status_code == 200 and body.get("ok"):
+                return "ok"
+            description = str(body.get("description", ""))[:200]
+            log("Telegram %s: HTTP %s %s" % (method, response.status_code, description))
+            if response.status_code == 429:
+                params = body.get("parameters")
+                wait = params.get("retry_after", 5) if isinstance(params, dict) else 5
+                if isinstance(wait, int) and wait <= 30 and attempt < 2:
+                    self.sleep(wait + 1)
+                    continue
+                return "retry"
+            # Setup problems must not throw posts away.
+            setup = any(w in description.lower() for w in ("chat not found", "rights", "forbidden", "administrator"))
+            if response.status_code == 400 and not setup:
+                return "bad"
+            return "retry"
+        return "retry"
+
+
+def publish(telegram, chat_id, item, cfg):
+    """Send one item. Returns True when it counts as published."""
+    plan = plan_messages(item, cfg)
+    if item.photo_sent and len(plan) == 2:
+        plan = plan[1:]   # the photo already went out on an earlier run
+    for index, (method, payload) in enumerate(plan):
+        result = telegram.call(method, dict(payload, chat_id=chat_id))
+        if result in ("ok", "unknown"):   # "unknown": do not risk posting twice
+            if method == "sendPhoto" and len(plan) == 2:
+                item.photo_sent = True
+            continue
+        if method == "sendPhoto" and result == "bad":
+            log("Photo rejected, sending as text")
+            item.image_url = ""
+            return publish(telegram, chat_id, item, cfg)
+        if result == "bad":
+            item.attempts += 1
         return False
     return True
 
 
-def _telegram_call(bot_token: str, method: str, payload: dict, max_retries: int = 3):
-    """Call a Telegram Bot API method with backoff. Returns (ok, response_json)."""
-    url = f"https://api.telegram.org/bot{bot_token}/{method}"
-
-    for attempt in range(max_retries + 1):
-        try:
-            response = requests.post(url, json=payload, timeout=REQUEST_TIMEOUT)
-
-            if response.status_code == 429:
-                retry_after = 5
-                try:
-                    retry_after = response.json().get("parameters", {}).get(
-                        "retry_after", 5
-                    )
-                except Exception:
-                    pass
-                print(f"[WARN] Telegram rate limit; waiting {retry_after}s.")
-                time.sleep(retry_after + 1)
-                continue
-
-            if response.status_code >= 400:
-                print(
-                    f"[ERROR] Telegram {method} failed: "
-                    f"{response.status_code} {response.text[:300]}"
-                )
-                return False, None
-
-            try:
-                return True, response.json()
-            except Exception:
-                return True, {}
-
-        except requests.RequestException as exc:
-            print(f"[WARN] Telegram network error ({method}): {exc}")
-            time.sleep(2 ** attempt)
-
-    return False, None
-
-
-def send_message(bot_token: str, channel_id: str, text: str, preview: bool) -> bool:
-    if len(text) > TELEGRAM_MSG_LIMIT:
-        text = text[: TELEGRAM_MSG_LIMIT - 1] + "…"
-
-    payload = {
-        "chat_id": channel_id,
-        "text": text,
-        "parse_mode": "HTML",
-        "disable_web_page_preview": not preview,
-    }
-    ok, _ = _telegram_call(bot_token, "sendMessage", payload)
-    return ok
-
-
-def send_photo(bot_token: str, channel_id: str, photo_url: str, caption: str, preview: bool) -> bool:
-    payload = {
-        "chat_id": channel_id,
-        "photo": photo_url,
-        "caption": caption[:TELEGRAM_CAPTION_LIMIT],
-        "parse_mode": "HTML",
-    }
-    ok, _ = _telegram_call(bot_token, "sendPhoto", payload)
-    return ok
-
-
-def send_video(bot_token: str, channel_id: str, video_url: str, caption: str, preview: bool) -> bool:
-    payload = {
-        "chat_id": channel_id,
-        "video": video_url,
-        "caption": caption[:TELEGRAM_CAPTION_LIMIT],
-        "parse_mode": "HTML",
-        "supports_streaming": True,
-    }
-    ok, _ = _telegram_call(bot_token, "sendVideo", payload)
-    return ok
-
-
-def publish_item(item: NewsItem, config: dict) -> bool:
-    """
-    Publish one item, handling media and fallbacks.
-    Returns True if the post was delivered (including fallback text).
-    """
-    bot_token = config["telegram_bot_token"]
-    channel_id = config["telegram_channel_id"]
-    publishing = config.get("publishing", {})
-    media_cfg = config.get("media", {})
-
-    preview = should_preview_link(item, publishing)
-    full_html = build_post_html(item, config)
-
-    if config.get("dry_run"):
-        print("\n" + "=" * 60)
-        print("[DRY RUN] Would send:")
-        print(full_html)
-        if media_cfg.get("enabled") and item.importance >= int(
-            media_cfg.get("min_importance_for_media", 7)
-        ):
-            if item.video_url:
-                print(f"[DRY RUN] media=video url={item.video_url}")
-            elif item.image_url:
-                print(f"[DRY RUN] media=photo url={item.image_url}")
-        return True
-
-    use_media = bool(media_cfg.get("enabled")) and item.importance >= int(
-        media_cfg.get("min_importance_for_media", 7)
-    )
-
-    if use_media and (item.video_url or item.image_url):
-        if len(full_html) <= TELEGRAM_CAPTION_LIMIT:
-            caption = full_html
-        else:
-            caption = build_short_caption(item, config)
-
-        delivered = False
-
-        # Video first.
-        if item.video_url:
-            if send_video(bot_token, channel_id, item.video_url, caption, preview):
-                delivered = True
-
-        # Photo (either as primary or fallback from video).
-        if not delivered and item.image_url:
-            if send_photo(bot_token, channel_id, item.image_url, caption, preview):
-                delivered = True
-
-        # If media posted and the caption was short, we're done.
-        if delivered:
-            if len(full_html) > TELEGRAM_CAPTION_LIMIT:
-                # Media went out with a short caption; send full text now.
-                return send_message(bot_token, channel_id, full_html, preview)
-            return True
-
-        # Media fell through entirely; fall through to text.
-
-    # Plain text fallback (or no media).
-    return send_message(bot_token, channel_id, full_html, preview)
-
-
-def wait_jitter(posting_cfg: dict) -> None:
-    lo = int(posting_cfg.get("jitter_seconds_min", 20))
-    hi = int(posting_cfg.get("jitter_seconds_max", 150))
-    if hi < lo:
-        hi = lo
-    delay = random.randint(lo, hi)
-    print(f"[INFO] Waiting {delay}s before posting.")
-    time.sleep(delay)
+def print_post(item, cfg, label):
+    log("----- %s (topic %s, importance %d) -----" % (label, item.topic, item.importance))
+    for method, payload in plan_messages(item, cfg):
+        print("[%s]" % method + (" photo: " + payload["photo"] if "photo" in payload else ""))
+        print(payload.get("caption") or payload.get("text"))
+        print()

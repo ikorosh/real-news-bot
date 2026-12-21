@@ -1,276 +1,192 @@
-# REAL NEWS — Persian News Bot
+AUREX - Persian technology and AI news bot for Telegram
+=======================================================
+
+WHAT THE BOT DOES
+Every run it reads about 50 news sources, ignores anything older than 6 hours or already seen,
+asks Google Gemini to score each item and write it in Persian, checks that uncertain news is
+confirmed by another source, keeps good items in a queue, and posts AT MOST ONE of them to
+@aurextec. Memory between runs is kept in state.json.
+
+
+READ THIS FIRST: GITHUB FREE MINUTES
+A PUBLIC repository runs Actions for free without a minute limit (standard runners).
+A PRIVATE repository has about 2000 free minutes a month, and every run is rounded UP to a
+whole minute. Every 30 minutes means about 1440 runs a month, so if runs take more than one
+minute (likely), you will use about 2900 minutes and the bot stops before the month ends.
+Choose one:
+  a) Make the repository public. Your secrets stay hidden, but your code and state.json are visible.
+  b) Stay private and run once an hour: in .github/workflows/news_bot.yml change
+         - cron: "*/30 * * * *"
+     to
+         - cron: "0 * * * *"
+
+
+SECRETS
+  TELEGRAM_BOT_TOKEN     required   the token BotFather gave you
+  TELEGRAM_CHANNEL_ID    required   @aurextec
+  GEMINI_API_KEY         required   from https://aistudio.google.com/apikey
+  ADMIN_CHAT_ID          optional   your numeric Telegram id, for private warnings
+  CLOUDFLARE_API_TOKEN   optional   not used yet
+Never write a secret into any file.
+
+How to find ADMIN_CHAT_ID:
+  1. In Telegram open your bot and press Start (the bot cannot message you before that).
+  2. Send it any message.
+  3. In your browser open the address below, with your token in place of TOKEN:
+         https://api.telegram.org/botTOKEN/getUpdates
+  4. Find "chat":{"id":123456789 ... The number is your ADMIN_CHAT_ID. Close the page.
+
+
+TEST ON YOUR WINDOWS PC (recommended before GitHub)
+  1. Install Python 3.11 from https://www.python.org/downloads/windows/
+     Tick "Add python.exe to PATH" if the installer shows it.
+  2. Unzip the project, for example to C:\aurex
+  3. Open the folder in File Explorer, click the address bar, type powershell, press Enter.
+  4. Type these lines one at a time:
+         py -3.11 -m venv .venv
+         .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+  5. Self-test (no internet and no keys needed once the packages are installed):
+         .\.venv\Scripts\python.exe tools\selftest.py
+     The last line should say ALL CHECKS PASSED.
+     The self-test reads your config.yaml, so unusual settings can make some checks fail.
+  6. Dry run: reads real news and calls Gemini, prints posts, sends nothing, saves nothing.
+         $env:DRY_RUN="1"
+         $env:GEMINI_API_KEY="paste-your-key-here"
+         .\.venv\Scripts\python.exe main.py
+     Your PC must be able to reach Google's Gemini service and the news sites.
+     Persian text may look disconnected or reversed in PowerShell. That is only the console;
+     Telegram shows it correctly.
+  Closing the PowerShell window forgets the key.
+
+
+PUT IT ON GITHUB
+  1. Create a repository on github.com.
+  2. The easiest way to upload is GitHub Desktop (https://desktop.github.com): clone your empty
+     repository, copy ALL project files into that folder, including the folder .github,
+     then Commit and Push. Do not copy the .venv folder.
+  3. Check on github.com that .github/workflows/news_bot.yml exists.
+  4. Repository Settings, Secrets and variables, Actions, New repository secret.
+     Add each secret with exactly the names listed above.
+  5. Repository Settings, Actions, General, Workflow permissions:
+     choose "Read and write permissions" and Save.
+
+
+RUN IT MANUALLY
+  Open the Actions tab, choose "Real News Bot", press "Run workflow", then the green button.
+  After that it also runs on its own schedule.
+  Note: there is no dry run on GitHub. A manual run can really post to the channel.
+
+
+READ THE LOG
+  Actions tab, click a run, click the job "run", open "Run news bot". Times are UTC.
+    Fetched 120 items, 51 of 53 sources OK    news read; failing sources are listed above it
+    12 new candidates                         items not seen before
+    Analyzed 12 items, 4 passed               what Gemini liked
+    Queued 2 new items ... waiting 1          waiting = needs a second source
+    Published: ...                            a post was sent
+    Nothing to publish now                    normal: random gap, night time or daily limit
+
+
+CHANGE THE GEMINI MODEL
+  If the log says error 404 or "not found", open config.yaml and change
+      model: "gemini-3.1-flash-lite"
+  to a current model name from https://ai.google.dev/gemini-api/docs/models
+  Choose a "Flash-Lite" or "Flash" model that has a free tier. Commit the change.
+
+
+TURN POSTING ON OR OFF
+  In config.yaml set posting.enabled to false. The bot still collects news but posts nothing,
+  and queued items expire after 12 hours. Set true to resume.
+  To stop completely: Actions tab, Real News Bot, the "..." button, Disable workflow.
+
 
-A free automated Persian news bot that runs on GitHub Actions.
-
-It reads RSS feeds and public Telegram channels, uses Gemini to score and summarize
-news in Persian, and posts important items to a Telegram channel.
-
----
-
-## What you need
-
-1. A Telegram bot token.
-2. A Telegram channel where the bot is an administrator.
-3. A Gemini API key.
-4. A GitHub account.
-5. Python 3.11+ and Git installed on Windows.
-
----
-
-## Step 1 — Create the Telegram bot and channel
-
-1. Open Telegram and search for **@BotFather**.
-2. Send `/newbot`.
-3. Choose a name and a username that ends with `bot`.
-4. Copy the token. This is `TELEGRAM_BOT_TOKEN`.
-5. Create a Telegram channel.
-6. Open the channel settings → **Administrators** → **Add Admin**.
-7. Add your bot and allow it to **Post messages**.
-8. Note the channel username, for example `@my_news_channel`.
-   This is `TELEGRAM_CHANNEL_ID`.
-
----
-
-## Step 2 — Get a Gemini API key
-
-1. Go to https://aistudio.google.com/apikey
-2. Click **Create API key**.
-3. Copy the key. This is `GEMINI_API_KEY`.
-
-The default model in `config.yaml` is `gemini-3.1-flash-lite`, which has a free tier.
-If Google deprecates it, change the `model` value in `config.yaml`.
-
----
-
-## Step 3 — Create the GitHub repository
-
-1. Go to https://github.com/new
-2. Repository name: `real-news-bot`
-3. Choose **Private** or **Public**.
-4. Click **Create repository**.
-5. Copy the repository URL.
-
----
-
-## Step 4 — Clone the project on Windows
-
-Open **PowerShell** and run these commands one by one.
-
-```powershell
-cd $HOME
-git clone https://github.com/YOUR_USERNAME/real-news-bot.git
-cd real-news-bot
-```
-
-Replace `YOUR_USERNAME` with your GitHub username.
-
-### Create a Python virtual environment
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-```
-
-If PowerShell blocks the activation script, run this once and then try again:
-
-```powershell
-Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
-```
-
-Then activate again:
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-### Install dependencies
-
-```powershell
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
-
----
-
-## Step 5 — Run a local dry run
-
-A dry run fetches and summarizes news but **does not send anything to Telegram**.
-It also does **not** save `state.json`.
-
-In PowerShell:
-
-```powershell
-$env:GEMINI_API_KEY="PASTE_YOUR_GEMINI_KEY"
-$env:DRY_RUN="1"
-python main.py
-```
-
-You should see log lines like `[INFO] Fetching sources...` and then
-`[DRY RUN] Would send:` followed by formatted Persian posts.
-
-If it works, you are ready to add the GitHub secrets.
-
----
-
-## Step 6 — Add GitHub secrets
-
-1. Open your repository on GitHub.
-2. Click **Settings**.
-3. In the left sidebar, click **Secrets and variables** → **Actions**.
-4. Click **New repository secret**.
-5. Add these three secrets exactly:
-
-| Name | Value |
-|---|---|
-| `TELEGRAM_BOT_TOKEN` | The token from BotFather |
-| `TELEGRAM_CHANNEL_ID` | `@your_channel_username` |
-| `GEMINI_API_KEY` | Your Gemini API key |
-
-Do not add quotes around the values.
-
----
-
-## Step 7 — Trigger the workflow manually
-
-1. Open your repository on GitHub.
-2. Click the **Actions** tab.
-3. In the left sidebar, click **Real News Bot**.
-4. Click **Run workflow**.
-5. Leave the branch as `main` and click **Run workflow**.
-
-The workflow will:
-
-- install dependencies,
-- run `python main.py`,
-- post new items to Telegram,
-- commit the updated `state.json` back to the repository.
-
-The schedule also runs every 30 minutes automatically.
-
----
-
-## How the workflow state works
-
-The bot saves processed URLs and the last run time in `state.json`.
-The GitHub Actions workflow commits this file back to the repository.
-
-These commits also keep the scheduled workflow active. GitHub automatically
-disables scheduled workflows in repositories with no activity for 60 days.
-Committing `state.json` counts as activity and prevents that.
-
----
-
-## How to change the Gemini model
-
-Edit `config.yaml`:
-
-```yaml
-gemini:
-  model: "gemini-3.1-flash-lite"
-```
-
-Replace the value with any current free-tier model from
-https://aistudio.google.com/docs/models
-
----
-
-## How to change sources and thresholds
-
-All sources are in `config.yaml`.
-
-- Add an RSS feed under `sources.rss`.
-- Add a public Telegram channel under `sources.telegram`.
-- Change `thresholds.min_importance` to control how strict posting is.
-- Change `thresholds.min_importance_single_source` for Telegram-only items.
-- Change `limits.max_posts_per_run` to cap posts per run.
-
----
-
-## Main failure points and how to debug them
-
-### 1. Missing secrets
-
-The bot exits immediately with a message like:
-
-```
-Missing GEMINI_API_KEY
-```
-
-Fix: add the missing secret in GitHub or set the environment variable in PowerShell.
-
-### 2. Telegram returns 403
-
-The bot is not an administrator in the channel.
-
-Fix: open the channel → Administrators → add the bot and allow posting.
-
-### 3. Telegram returns 429
-
-Telegram rate limit. The bot waits and retries automatically.
-If it keeps happening, lower `limits.max_posts_per_run`.
-
-### 4. Gemini returns 429 or quota errors
-
-The bot caps calls per day with `gemini.max_calls_per_day`.
-If the cap is reached, it skips analysis until the next UTC day.
-You can lower the cap to stay well under the free-tier limit.
-
-### 5. RSS feed returns nothing
-
-The source may be down or the URL may have changed.
-Check the log for `[WARN] RSS fetch failed for ...`.
-Open the URL in a browser to confirm it still returns RSS.
-
-### 6. Telegram web preview is disabled
-
-Some channels disable `https://t.me/s/<username>`.
-The bot logs a warning and continues with other sources.
-Remove or replace that channel in `config.yaml`.
-
-### 7. Gemini returns malformed JSON
-
-The bot retries once. If it still fails, that batch is skipped and retried
-on the next run.
-
-### 8. GitHub Actions cannot commit `state.json`
-
-Check that the workflow has:
-
-```yaml
-permissions:
-  contents: write
-```
-
-Also check that the repository is not protected in a way that blocks the
-`github-actions[bot]` user from pushing.
-
-### 9. Windows blocks the virtual environment activation
-
-Run:
-
-```powershell
-Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
-```
-
-Then activate the virtual environment again.
-
-### 10. The model name is deprecated
-
-Google may retire model names. If Gemini returns a model-not-found error,
-change `gemini.model` in `config.yaml` to a current free-tier model.
-
----
-
-## Quick checklist
-
-- [ ] Telegram bot created and token copied
-- [ ] Bot added as channel administrator
-- [ ] Channel username noted
-- [ ] Gemini API key created
-- [ ] GitHub repository created
-- [ ] Project cloned locally
-- [ ] Dependencies installed
-- [ ] Local dry run succeeded
-- [ ] Three GitHub secrets added
-- [ ] Workflow triggered manually
-- [ ] Test post appears in the Telegram channel
+ADD OR REMOVE A SOURCE
+  Each source is one line under "sources:" in config.yaml. To remove one, delete its line
+  (or put # in front). To add one, copy a similar line and change it. Keys:
+    name                 unique name, also used to count independent sources
+    url                  feed address, or https://t.me/s/channelname for a public channel
+    tier                 official, media, persian, signal or world
+    type: telegram       only for Telegram channels
+    topic_hint           ai_tech, iran_internet or world_major (a hint for Gemini)
+    max_items_per_run    newest items taken per run (default 6)
+    keyword_filter       [word1, word2] keep only items containing one of them
+    strip_publisher_suffix: true    remove " - Publisher" from titles
+    use_feed_image: false           ignore pictures inside the feed
+    allow_empty: true               an empty feed is not a failure (used for arXiv weekends)
+
+
+ALL SETTINGS (config.yaml)
+  gemini.model                        model name
+  gemini.seconds_between_calls        pause between requests
+  gemini.max_calls_per_day            our own daily limit (UTC day)
+  gemini.batch_size                   news items in one request
+  gemini.retry_429_wait_seconds       wait before retrying when Google says "too many requests"
+  gemini.timeout_seconds              give up on one request after this
+  limits.max_age_hours                ignore older news; also how long "waiting" items live
+  limits.max_items_per_run            most items analyzed in one run
+  limits.run_time_budget_seconds      no new Gemini batches after this
+  limits.fetch_timeout_seconds        timeout per source
+  limits.fetch_workers                sources read in parallel
+  dedupe.similarity_threshold         how alike two titles must be to count as the same
+  dedupe.recent_published_hours       how long published titles are remembered
+  thresholds.per_topic                minimum score for each topic
+  thresholds.breaking_threshold       score that may skip the gap, window and daily target
+  posting.enabled                     true or false
+  posting.target_per_day              normal posts per UTC day
+  posting.max_per_day                 hard limit
+  posting.topic_daily_caps            hard limit per topic
+  posting.window_utc_start / end      posting hours in UTC (4 to 21 = 07:30 to 00:30 Tehran)
+  posting.min_gap_minutes / max       the random pause between posts
+  posting.queue_max_age_hours         older queued items are dropped
+  publishing.signature                last lines of every post
+  publishing.source_label             text before the link
+  publishing.link_preview             preview for YouTube links
+  publishing.company_hashtags         names that become a hashtag
+  media.enabled                       send pictures
+  media.min_importance_for_media      minimum score for a picture
+  media.max_page_lookups_per_run      article pages opened to find pictures
+  ai_images.enabled                   reserved, does nothing
+  health.source_failure_runs          failed runs in a row before a warning
+  health.no_post_hours                silent hours before a warning
+  health.gemini_failures_alert        failed Gemini requests in a row before a warning
+  health.max_alerts_per_day           most warnings per day
+  state.processed_keep_days           how long handled links are remembered
+  emoji_fallback                      emoji per category when Gemini gives none
+
+
+KNOWN LIMITS
+  - Telegram fetches photos by address, up to about 5 MB. If a photo is refused, text is sent.
+  - GitHub schedules are often late by several minutes and can sometimes be skipped.
+  - Feeds and the Telegram web preview can change or break without notice.
+  - Gemini can make mistakes in facts or Persian. Read your channel regularly.
+  - Reuters and AP links come through Google News and are long redirect links.
+  - Feeds that give only a date (no time) may look older than 6 hours and be skipped.
+    Items with no date at all are always skipped.
+  - The posting window and daily counters use UTC.
+
+
+TODO (later version)
+  - Check Cloudflare Radar data to confirm Iran internet disruptions. Not implemented.
+    Read Cloudflare's official documentation before adding it.
+  - AI-generated images (ai_images.enabled). Not implemented.
+
+
+TROUBLESHOOTING
+  "Missing secrets"              a secret is absent or misspelled in GitHub
+  Telegram HTTP 401              wrong bot token
+  "chat not found" / "rights"    channel id is not @aurextec, or the bot is not an admin with
+                                 permission to post
+  Gemini error 400 or 403        wrong key, or the service is not available for your account
+  Gemini error 404               wrong model name (see above)
+  Gemini error 429               free quota used up; check limits in Google AI Studio and
+                                 lower gemini.max_calls_per_day or run less often
+  "config.yaml cannot be read"   a typing mistake; indentation must use spaces
+  "Save state" step fails        set Workflow permissions to "Read and write"; a protected
+                                 main branch also blocks it
+  The same post appears twice    usually state.json was not saved; see the line above
+  Nothing is ever posted         look for "Queued 0" (nothing good enough or unconfirmed),
+                                 posting.enabled, and the posting hours
+  Schedule stopped               GitHub may disable schedules in inactive repositories; open
+                                 the Actions tab and enable the workflow again
+  When you upload a new version  do not overwrite the state.json already on GitHub, or old
+                                 news may be posted again
