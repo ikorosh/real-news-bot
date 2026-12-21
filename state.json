@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-21T07:47:59.085468+00:00",
+  "last_run": "2026-12-21T17:35:25.209976+00:00",
   "processed": {
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5": "2026-12-20T18:51:45.872025+00:00",
     "https://t.me/tabzlive/113359": "2026-12-20T18:51:45.872025+00:00",
@@ -167,11 +167,61 @@
     "https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf": "2026-12-21T07:47:59.085433+00:00",
     "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss": "2026-12-21T07:44:25.367164+00:00",
     "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss": "2026-12-21T07:46:08.719743+00:00",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5": "2026-12-21T07:47:59.085429+00:00"
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5": "2026-12-21T07:47:59.085429+00:00",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTGZuNURSOF9IbFVuU3Y0bmZEZ3U2eXRrazJsdDBLNWJXRTZRWWFQdHZYVU1UWEVXSHAza08wUEVudTBYMkVTVW5mU2N3MmM0cVBlNFp4Q1ItSnlGNTlwVWxERFJaaURsMDYyTkxieF9HSEpHTFl2UGJWd0xwNHZNWXV5MURZV1hvVnpzOWZLWXBxcmptUHpCZDhYcWxfdHh5Rk01alp2RjFZd3hZTnFSekhYekM?oc=5": "2026-12-21T17:34:11.041571+00:00",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Qml6cWFNYldiWmo2LUY2MGpLb2Z5aFdOS1FGNzYybHoyQlBUUzkzRXBtTm1ZMmsxdU9HZHZkcHJnNVNtR2RvdlV4NnEyX3Z0UVR6NkVlYlhFMVFEaHpUSnRGV0VZSWM?oc=5": "2026-12-21T17:34:11.041571+00:00",
+    "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss": "2026-12-21T17:34:11.041571+00:00",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPczFPeGhPbHNta3MyQVZuUzQxQWJUU1hIeUlGZTVxOWNzRGZMelp2cmtCUnZ1aE14YUNwMmY2aldFSm9DclZGVmhXZXJ4VVpqZk9xU2tUYzZNYVJZWWZUWnRXZXpCMVdnTVkyZjk1dXpTOXJNNnhxYW9OME9lTVNBejVjMkRFU3dfVFlKZXVHU1NWSVJXeXV4NE1FdlZDOHpVWVhWbmdsYWg2eDA?oc=5": "2026-12-21T17:34:11.041571+00:00",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5": "2026-12-21T17:34:11.041571+00:00",
+    "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf": "2026-12-21T17:34:11.041571+00:00",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxWlI0MnpHaTVGcFBBckpfNy1FS3JObDl5M3ZVeWJ5b2xEVHM5Z1ZGMTRvTzl3a0tSUWJiY19oa1QyOWd2anlnOHZDa3FOdHdKZGcwcU1iUU82Tmx5UzhlTGVPanQ0NTZGNGNVdkg0aU5ERk5Jc1I3TzVEUk1uOHJGckNoRkwzOWo0OGRXdko2N2NWMUo?oc=5": "2026-12-21T17:34:11.041571+00:00",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5": "2026-12-21T17:34:11.041571+00:00",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5": "2026-12-21T17:34:11.041571+00:00",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5": "2026-12-21T17:34:11.041571+00:00",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHJBemRoeUkySFItelRNUGo5cHJlTGJkNHVtcEdVUUs2S1czUXF0Q255MG12LWZ2cmlnSHpwbWp4VUlNMjJFejZ1Rk4tR2lEdU5jcUxNN2ZYb3N0WEF3TmlPT1dMcFRndV9GeGgwUW5IRVI4R0ltTDVWWXAtaDhHd3J5MUgzYS1ieUdIM0JGTk9lclJVb0NLMGVBa3JXZENP?oc=5": "2026-12-21T17:34:11.041571+00:00",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXJCTTdyRDNzUHpVaVFlZ1E2eFQ5OXVJd0EtSE9xczEzUmYwMDFaakxKZWVXX3B2QTZVQzJwLTdNQkViM215UVZwLTVlQ2ViNWlWdUdfaVRkT3dLVzd1VzNKVzNHOTFkOUZuaGgxRms2c0hISmdTS0ZmTENXaEhyeGx4dkFxYUpPaE5JSzBFWXpHTm5qdXg1UGR4N3hkbE10QmNLN0lpUXhEN2FjaWdrWVB6d3o?oc=5": "2026-12-21T17:34:11.041571+00:00",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss": "2026-12-21T17:34:11.041571+00:00",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5": "2026-12-21T17:34:11.041571+00:00",
+    "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss": "2026-12-21T17:34:11.041571+00:00",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFRpWU9nSGdxaG9XOFZjZzNuQ0NjeF9CbUF0aFVVam84LTM4UnBiRTBnM2xqQnFRZ1JMTVpOQUEzY1FhQUZxY3JYY05lS0VLNWlmZ1BKT0E0Uk8xajlSVVVWck4xZmNIczI2VkRTMTJWb0lEYWw5eUw2Rkpybi1PaTNsTW1zLTVYVmVudmh3WDJKOUFIZlBITzJKQW5sdE5wSlhuSVBJV013MDNWcGc?oc=5": "2026-12-21T17:34:11.041571+00:00",
+    "https://t.me/alonews/163828": "2026-12-21T17:35:14.803777+00:00",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NQc1ZuWWg1Zm1OVkVHc2R5aWM4RVltMU4zZDdzNWowSnhMMW1SOTJWay15aVUzZml1bVlCSm9aODBFWl9PNTV4LVk3cTFEY1hRLWZtRFh2TjhIdXVVQlVwekRoNkJyNEduUHNHZmxoVEVWVjM5LTE1SkpHQWJlSWZOWnR2bkFIdXc5TS1MM3dwT19qeHRjZG80RUtodTc1T3hFTEFEbFIwcjZUUUtj?oc=5": "2026-12-21T17:35:14.803777+00:00",
+    "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss": "2026-12-21T17:35:14.803777+00:00",
+    "https://t.me/perplexity/1347": "2026-12-21T17:35:14.803777+00:00",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU1gxeThzMjB0YTBudXpCQUJSU0NsMXctMktmUndvUUwzYUhvbUUzSWdYekVuY0ROdDVGTUJGTFVYOGxVRWZ2cGg3M1JrbVRYc2ZSWnQ1VUZrV2kzb1UzZThIWFVNRGN5QUNQY2F0Z0tEZXhRei16b2gtSkpERHdHUnlrYk1MUXR0akpFNUpZTy1LN2g1ZGNXeFlrRF9BVElsYUJWckcxRU15VjQ?oc=5": "2026-12-21T17:35:14.803777+00:00",
+    "https://t.me/hiaimediaen/3028": "2026-12-21T17:35:14.803777+00:00",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss": "2026-12-21T17:35:14.803777+00:00",
+    "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss": "2026-12-21T17:35:14.803777+00:00",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZnZWN1JEMTk2SzBWcE9lcS1ZaktBTjZxMFBTMDBXUlNORDJQbHpPWUEySHZ2eUdLYWJxOHN3WTdMTFgxejB0cmhDWS1zQUxyZXNfVFFqcnRQTkp5ZlNld3FtU0xYQ0szc3Z1YkJ0bEVOQXZDWTNKVkJmLUk2YXdoeHJEUW1EZ01qeTViUkhSSWpuTXZRTW51ZERqdVAxQ0R4?oc=5": "2026-12-21T17:35:14.803777+00:00",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZTRWTTVlSHM2czJUTW1SUGFteDJsSm8wTFItSWhmZWJFVWtXZjN1VkhwSDZsd3BsSjN6UkRKa04zT0haeC1QSUNWaXV3bm9oUHZoSERPVjNvNU9FWXJKUW9DalVrQjVsbmgxRnRyOTMzUFdaSkMzN0xkZ2ZxQkRUeWJtRUNnQ1BhZlByOEJqUG5EeFhPMHJpTVBsMzg?oc=5": "2026-12-21T17:35:14.803777+00:00",
+    "https://t.me/alonews/163820": "2026-12-21T17:35:14.803777+00:00",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1h0ZnhZZE9jOEFOZ0duR3FmNWY1UW1wVlB0WGJ1cGw1TVRMSk1JcERrcXNqdjAzTVVLMC1idFhBVWllNml6VmZlZXRyZFRDWlg1T2NCeFVfaXlLdDFwTUV1MHRoSURDRE9wTlVIdTR3V2JTNFIyRW1HU2pPbFVtOXU3VjNvV0xVRUdXeUJFODVZaGROSy1kcWY2a1JoVFFmSjZ0WHZrRUdETDM2clE?oc=5": "2026-12-21T17:35:14.803777+00:00",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTTJ0LUp6cFlfc3NoSy1mek9ScWF3VVJVVzZ4UWc4cVRNeVF4TTNfa292NkVDMC1EQUlWZ2dGaWxfY0ticTA2cGVHWjUtSWV0N211b1F4M3RNTFdrblRBZ0g5YjVabW9fWXVKSnY0dEFyam85MzlnLWtHb24xSExxQS1UdTNRUUEydkNGamp5R05WT1RiRXQ5c1lmZ0h0X3ZwYnBpM1Y4ZjR6c0pNVm9UeVlhMDBsNlBu?oc=5": "2026-12-21T17:35:14.803777+00:00",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWEpSNnhucGgzZHlSTGZkM1RfdjVzWWMycXZ3TjFGSkhTdHBwRm1id1VzVTVvVjlkLWNTM0N0UVZPRV9fTno1TGc0aTV3WGRSQUtmRkZiUFJuWlhVV2xmcTgzck0zNC0yLV9LQ1dmc3JKRHRXT1BOdHJuZHJZSmRqc05OWUVHbXB2UmdQM21MT3NPakh3cG55UWxRZnN2ZFJxTUVqbzZvMUVGSFJGVG9XZkRuWWFYLWdxaEVNelFYYw?oc=5": "2026-12-21T17:35:14.803777+00:00",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTW02M3FobVQyV0xsakRNQVhTdmJEMXM5a012WEprcWYzcUZSOVRDcDN0Q0laQkE4dE55N01yV3dCeDBQM3BrMXFGNnNab0ZXMWNuc0dCU1QxZXlfSUZWQk02V3l2TWFoSEc5MlRndzNITnRjNzVJUFFEamRuU3BualFTd1ROd0dWSE9iMUxEdGdrRjF0aWY0?oc=5": "2026-12-21T17:35:14.803777+00:00",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDRCVDV2MDVMVFVYMGpzd2cwM0N6U0h1ajZPWDNYaWhJV0F2YmdOd0JNdTRiREFkMVBvel9nUXBvRXY0bnN5ZE9CQ1BmQWJZallGeTBZdndjcnNoYTNRc091M1lUdWJXM3UwV1lOM2xDTlRDQnNVV2pmYkoySFJrVnNQRDZ4RHItQ0dmNTVUdS1pRmpNZ01oNzN3RHBQYzQ?oc=5": "2026-12-21T17:35:14.803777+00:00",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss": "2026-12-21T17:35:14.803777+00:00",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR29ra2pkdFNvQnpFQll1eWlpOXJNYVY3Z0ZQWDBTNkhkYlY3Qi0yc2g2dzBmR1RWMDBqZVBqZG8wX2FMSzduczlrU3lnVjJhX3VMV3lRQk9lV21acUgtcDV3VThGXzZTR001SzdNTWlYZlVIVU0talhmSzJUeExSSTNtVEszQnVPY3Y4eno3cXJvTmxGaURmRlFxTkp0X3RHTEVJeWMzc1FRaWRUOXJCMVF0QnNOOXR1VE9nLWVR?oc=5": "2026-12-21T17:35:14.803777+00:00",
+    "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/": "2026-12-21T17:35:14.803777+00:00",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNenVMMy1xQWFjMVNNend1TVh0UHlyckl5dVJtdE16Vkl5ZG1GdnByMGxNelpNVkI0ZUt6NklQRkZGcUZrbExLNERvYUI2b1RPY0RwQ0lwNmF2S3JWQXAzWVFIQl9qRWIwWFZuamFVMmpIeUdrTDRNVEFpYmFqTmNUajcxWTcxU1BFN3dpbWxFRDllb2FWVkZXd2tPWEpBdTBGa2R5Z3J1WEFRaVFiUmdjdkVjY1Y0NGxuQkF5bzVreGdwMUJoYURZYg?oc=5": "2026-12-21T17:35:14.803777+00:00",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5": "2026-12-21T17:35:14.803777+00:00",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5": "2026-12-21T17:35:14.803777+00:00",
+    "https://t.me/alonews/163816": "2026-12-21T17:35:14.803777+00:00",
+    "https://t.me/alonews/163817": "2026-12-21T17:35:14.803777+00:00",
+    "https://t.me/alonews/163818": "2026-12-21T17:35:14.803777+00:00",
+    "https://t.me/alonews/163819": "2026-12-21T17:35:14.803777+00:00",
+    "https://t.me/alonews/163821": "2026-12-21T17:35:14.803777+00:00",
+    "https://t.me/alonews/163822": "2026-12-21T17:35:14.803777+00:00",
+    "https://t.me/alonews/163825": "2026-12-21T17:35:14.803777+00:00",
+    "https://t.me/alonews/163826": "2026-12-21T17:35:14.803777+00:00",
+    "https://t.me/alonews/163827": "2026-12-21T17:35:14.803777+00:00",
+    "https://t.me/alonews/163829": "2026-12-21T17:35:14.803777+00:00",
+    "https://t.me/alonews/163830": "2026-12-21T17:35:14.803777+00:00",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0lkVmJpcjJpckRhZERVa2Z1QnZjVVFVVWJUSHlXcEZPZ2F4VXFWcnhWeUFyRmZtcGhKUmpxVWpETnU0eklhOXdWdjhabm16QlZ1aTVkM3lTNi0tWXpaek01bTJfWEZUYkprNWhtM0ZSVkc2YTJGQTFPUFlmeFlIMjhPMnpldUFxZVIyU1FWQUNaM082bmlRV2d0dFJCM3AwT0hiWmFJV0I4TDViRF9ZNklfSTRPalM3NkJIQ3p1TFN4VEJoU3d4VUtyMVlYQQ?oc=5": "2026-12-21T17:35:14.803777+00:00"
   },
   "gemini_usage": {
     "date": "2026-12-21",
-    "count": 9
+    "count": 14
   },
   "recent_published": [
     {
@@ -332,78 +382,218 @@
   ],
   "queue": [
     {
-      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTGZuNURSOF9IbFVuU3Y0bmZEZ3U2eXRrazJsdDBLNWJXRTZRWWFQdHZYVU1UWEVXSHAza08wUEVudTBYMkVTVW5mU2N3MmM0cVBlNFp4Q1ItSnlGNTlwVWxERFJaaURsMDYyTkxieF9HSEpHTFl2UGJWd0xwNHZNWXV5MURZV1hvVnpzOWZLWXBxcmptUHpCZDhYcWxfdHh5Rk01alp2RjFZd3hZTnFSekhYekM?oc=5",
-      "title": "Another record wave of borrowing could shake global markets in 2027",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTGZuNURSOF9IbFVuU3Y0bmZEZ3U2eXRrazJsdDBLNWJXRTZRWWFQdHZYVU1UWEVXSHAza08wUEVudTBYMkVTVW5mU2N3MmM0cVBlNFp4Q1ItSnlGNTlwVWxERFJaaURsMDYyTkxieF9HSEpHTFl2UGJWd0xwNHZNWXV5MURZV1hvVnpzOWZLWXBxcmptUHpCZDhYcWxfdHh5Rk01alp2RjFZd3hZTnFSekhYekM?oc=5",
-      "title_fa": "هشدار نسبت به موج جدید استقراض جهانی در سال ۲۰۲۷",
-      "summary_fa": "گزارش‌های رویترز حاکی از آن است که افزایش بی‌سابقه حجم استقراض در سال ۲۰۲۷ می‌تواند ثبات بازارهای مالی جهانی را با چالش‌های جدی مواجه کند. کارشناسان نسبت به پیامدهای این موج بدهی بر اقتصاد بین‌الملل هشدار داده‌اند.",
-      "emoji": "💹",
-      "category": "economy",
-      "importance": 8,
-      "image_url": "",
-      "video_url": "",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTGZuNURSOF9IbFVuU3Y0bmZEZ3U2eXRrazJsdDBLNWJXRTZRWWFQdHZYVU1UWEVXSHAza08wUEVudTBYMkVTVW5mU2N3MmM0cVBlNFp4Q1ItSnlGNTlwVWxERFJaaURsMDYyTkxieF9HSEpHTFl2UGJWd0xwNHZNWXV5MURZV1hvVnpzOWZLWXBxcmptUHpCZDhYcWxfdHh5Rk01alp2RjFZd3hZTnFSekhYekM?oc=5",
-          "source_type": "rss",
-          "language": "en"
-        }
-      ],
-      "published": "2026-12-21T05:34:15+00:00",
-      "queued_at": "2026-12-21T07:44:24.891228+00:00"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Qml6cWFNYldiWmo2LUY2MGpLb2Z5aFdOS1FGNzYybHoyQlBUUzkzRXBtTm1ZMmsxdU9HZHZkcHJnNVNtR2RvdlV4NnEyX3Z0UVR6NkVlYlhFMVFEaHpUSnRGV0VZSWM?oc=5",
-      "title": "WHO chief urges humanitarian truces as violence hampers Ebola response",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Qml6cWFNYldiWmo2LUY2MGpLb2Z5aFdOS1FGNzYybHoyQlBUUzkzRXBtTm1ZMmsxdU9HZHZkcHJnNVNtR2RvdlV4NnEyX3Z0UVR6NkVlYlhFMVFEaHpUSnRGV0VZSWM?oc=5",
-      "title_fa": "درخواست سازمان جهانی بهداشت برای برقراری آتش‌بس جهت مقابله با ابولا",
-      "summary_fa": "رئیس سازمان جهانی بهداشت خواستار برقراری آتش‌بس‌های بشردوستانه شد تا امکان مقابله با شیوع بیماری ابولا فراهم شود. تداوم درگیری‌ها مانع بزرگی در مسیر دسترسی تیم‌های پزشکی به مناطق بحرانی ایجاد کرده است.",
-      "emoji": "🦠",
-      "category": "health",
-      "importance": 8,
-      "image_url": "",
-      "video_url": "",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Qml6cWFNYldiWmo2LUY2MGpLb2Z5aFdOS1FGNzYybHoyQlBUUzkzRXBtTm1ZMmsxdU9HZHZkcHJnNVNtR2RvdlV4NnEyX3Z0UVR6NkVlYlhFMVFEaHpUSnRGV0VZSWM?oc=5",
-          "source_type": "rss",
-          "language": "en"
-        }
-      ],
-      "published": "2026-12-21T05:33:54+00:00",
-      "queued_at": "2026-12-21T07:44:24.916541+00:00"
-    },
-    {
-      "id": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-      "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
-      "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-      "title_fa": "افزایش شمار قربانیان سیل در اکوادور به ۱۹ نفر",
-      "summary_fa": "بارش‌های سیل‌آسا در منطقه «سن ویسنته» اکوادور که با پدیده «ال نینو» مرتبط دانسته شده، منجر به مرگ ۱۹ نفر شده است. گزارش‌ها حاکی از آن است که خانه‌های بسیاری زیر گل و لای مدفون شده و یک نفر نیز همچنان مفقود است.",
-      "emoji": "🇪🇨",
-      "category": "world",
-      "importance": 8,
+      "id": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+      "title": "At least three killed after Israel shells UNRWA building in Gaza",
+      "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+      "title_fa": "کشته شدن دست‌کم ۳ نفر در پی حمله اسرائیل به ساختمان آنروا در غزه",
+      "summary_fa": "در پی گلوله‌باران یک انبار متعلق به آژانس امدادرسانی سازمان ملل (آنروا) در غزه توسط ارتش اسرائیل، دست‌کم ۳ نفر جان خود را از دست دادند. گزارش شده است که در میان قربانیان این حمله که به عنوان پناهگاه آوارگان فلسطینی استفاده می‌شد، یک کودک نیز حضور داشته است.",
+      "emoji": "⚔️",
+      "category": "war",
+      "importance": 10,
       "image_url": "",
       "video_url": "",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
           "source_type": "rss",
           "language": "en"
         }
       ],
-      "published": "2026-12-21T05:20:53+00:00",
-      "queued_at": "2026-12-21T07:44:24.938301+00:00"
+      "published": "2026-12-21T16:01:21+00:00",
+      "queued_at": "2026-12-21T17:35:14.762697+00:00"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPczFPeGhPbHNta3MyQVZuUzQxQWJUU1hIeUlGZTVxOWNzRGZMelp2cmtCUnZ1aE14YUNwMmY2aldFSm9DclZGVmhXZXJ4VVpqZk9xU2tUYzZNYVJZWWZUWnRXZXpCMVdnTVkyZjk1dXpTOXJNNnhxYW9OME9lTVNBejVjMkRFU3dfVFlKZXVHU1NWSVJXeXV4NE1FdlZDOHpVWVhWbmdsYWg2eDA?oc=5",
-      "title": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPczFPeGhPbHNta3MyQVZuUzQxQWJUU1hIeUlGZTVxOWNzRGZMelp2cmtCUnZ1aE14YUNwMmY2aldFSm9DclZGVmhXZXJ4VVpqZk9xU2tUYzZNYVJZWWZUWnRXZXpCMVdnTVkyZjk1dXpTOXJNNnhxYW9OME9lTVNBejVjMkRFU3dfVFlKZXVHU1NWSVJXeXV4NE1FdlZDOHpVWVhWbmdsYWg2eDA?oc=5",
-      "title_fa": "سفر رهبر جدید اسرائیل به فلوریدا برای دیدار با ترامپ",
-      "summary_fa": "رهبر جدید اسرائیل در تلاشی برای تقویت حمایت‌های ایالات متحده، راهی فلوریدا شده است تا با دونالد ترامپ دیدار کند. این نشست در شرایطی برگزار می‌شود که دو طرف به دنبال بازسازی روابط و هماهنگی در مسائل کلیدی هستند.",
-      "emoji": "🏛️",
+      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+      "title": "Russia accused of involvement in deadly Serbia factory blasts",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+      "title_fa": "اتهام دخالت روسیه در انفجارهای مرگبار کارخانه‌ای در صربستان",
+      "summary_fa": "گزارش‌های اطلاعاتی ایالات متحده حاکی از آن است که سازمان اطلاعات نظامی روسیه در انفجارهای مرگبار اخیر در یک کارخانه در صربستان نقش داشته است. این ادعا می‌تواند تنش‌های دیپلماتیک جدیدی را در منطقه ایجاد کند.",
+      "emoji": "⚔️",
+      "category": "war",
+      "importance": 9,
+      "image_url": "",
+      "video_url": "",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+          "source_type": "rss",
+          "language": "en"
+        }
+      ],
+      "published": "2026-12-21T17:08:05+00:00",
+      "queued_at": "2026-12-21T17:35:14.565114+00:00"
+    },
+    {
+      "id": "tg:tabzlive:113369",
+      "title": "This is the second highly unusual targeted assassination in the last 24 hours, following the one that took place in Teh…",
+      "url": "https://t.me/tabzlive/113369",
+      "title_fa": "وقوع دومین ترور هدفمند در منطقه طی ۲۴ ساعت گذشته",
+      "summary_fa": "پس از ترور روز گذشته در تهران، گزارش‌ها از وقوع دومین عملیات ترور هدفمند در منطقه خبر می‌دهند. تحلیلگران این رویدادها را نشان‌دهنده تغییر سیاست‌های امنیتی دانسته و احتمال دخالت ایالات متحده یا اسرائیل را مطرح کرده‌اند که می‌تواند منجر به واکنش گروه‌های مقاومت در عراق و ایران شود.",
+      "emoji": "⚔️",
+      "category": "war",
+      "importance": 9,
+      "image_url": "",
+      "video_url": "",
+      "sources": [
+        {
+          "name": "TabzLive",
+          "url": "https://t.me/tabzlive/113369",
+          "source_type": "telegram",
+          "language": "en"
+        }
+      ],
+      "published": "2026-12-21T16:33:39+00:00",
+      "queued_at": "2026-12-21T17:35:14.660721+00:00"
+    },
+    {
+      "id": "tg:drtel:74121",
+      "title": "🚨",
+      "url": "https://t.me/drtel/74121",
+      "title_fa": "گزارش‌ها از حمله پهپادی به خودرویی در بزرگراه بغداد به بصره",
+      "summary_fa": "منابع غیررسمی گزارش داده‌اند که در پی حمله یک پهپاد به خودرویی در بزرگراه بین‌المللی بغداد به بصره، چهار نفر جان باخته‌اند. گفته می‌شود دو تن از سرنشینان این خودرو از اعضای سپاه پاسداران و دو نفر دیگر عراقی بوده‌اند، اما این خبر هنوز توسط منابع رسمی تایید نشده است.",
+      "emoji": "⚔️",
+      "category": "war",
+      "importance": 9,
+      "image_url": "",
+      "video_url": "",
+      "sources": [
+        {
+          "name": "DrTel",
+          "url": "https://t.me/drtel/74121",
+          "source_type": "telegram",
+          "language": "fa"
+        },
+        {
+          "name": "DrTel",
+          "url": "https://t.me/drtel/74124",
+          "source_type": "telegram",
+          "language": "fa"
+        }
+      ],
+      "published": "2026-12-21T16:19:53+00:00",
+      "queued_at": "2026-12-21T17:35:14.668696+00:00"
+    },
+    {
+      "id": "tg:tabzlive:113364",
+      "title": "🇮🇶",
+      "url": "https://t.me/tabzlive/113364",
+      "title_fa": "کشته شدن ۴ نفر در انفجار خودرو در استان ذی‌قار عراق",
+      "summary_fa": "منابع امنیتی عراق به الجزیره اعلام کردند که در پی انفجار یک خودرو در بزرگراه شماره ۱ در استان ذی‌قار واقع در جنوب عراق، دو شهروند عراقی و دو شهروند ایرانی جان خود را از دست داده‌اند.",
+      "emoji": "⚔️",
+      "category": "war",
+      "importance": 9,
+      "image_url": "",
+      "video_url": "",
+      "sources": [
+        {
+          "name": "TabzLive",
+          "url": "https://t.me/tabzlive/113364",
+          "source_type": "telegram",
+          "language": "en"
+        },
+        {
+          "name": "TabzLive",
+          "url": "https://t.me/tabzlive/113365",
+          "source_type": "telegram",
+          "language": "en"
+        },
+        {
+          "name": "TabzLive",
+          "url": "https://t.me/tabzlive/113366",
+          "source_type": "telegram",
+          "language": "en"
+        },
+        {
+          "name": "TabzLive",
+          "url": "https://t.me/tabzlive/113367",
+          "source_type": "telegram",
+          "language": "en"
+        },
+        {
+          "name": "TabzLive",
+          "url": "https://t.me/tabzlive/113368",
+          "source_type": "telegram",
+          "language": "en"
+        }
+      ],
+      "published": "2026-12-21T16:08:06+00:00",
+      "queued_at": "2026-12-21T17:35:14.727347+00:00"
+    },
+    {
+      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+      "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+      "title_fa": "نتانیاهو: اسرائیل باید با یا بدون حمایت آمریکا به ایران حمله کند",
+      "summary_fa": "بنیامین نتانیاهو، نخست‌وزیر پیشین اسرائیل، خواستار حمله به ایران شده و تاکید کرده است که اسرائیل باید این اقدام را با یا بدون حمایت ایالات متحده انجام دهد.",
+      "emoji": "🏛",
+      "category": "politics",
+      "importance": 9,
+      "image_url": "",
+      "video_url": "",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+          "source_type": "rss",
+          "language": "en"
+        }
+      ],
+      "published": "2026-12-21T16:08:03+00:00",
+      "queued_at": "2026-12-21T17:35:14.743936+00:00"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "title_fa": "چین وعده مقابله با محدودیت‌های صادرات تراشه‌های هوش مصنوعی آمریکا را داد",
+      "summary_fa": "دولت چین اعلام کرد در واکنش به قوانین جدید ایالات متحده برای محدود کردن صادرات تراشه‌های پیشرفته هوش مصنوعی، اقدامات تلافی‌جویانه‌ای انجام خواهد داد. این تنش‌ها پس از آن شدت گرفت که جنسن هوانگ، مدیرعامل انویدیا، در کنگره آمریکا درباره قاچاق احتمالی این تراشه‌ها به چین مورد بازخواست قرار گرفت.",
+      "emoji": "🤖",
+      "category": "ai",
+      "importance": 9,
+      "image_url": "",
+      "video_url": "",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+          "source_type": "rss",
+          "language": "en"
+        }
+      ],
+      "published": "2026-12-21T15:54:41+00:00",
+      "queued_at": "2026-12-21T17:35:14.803766+00:00"
+    },
+    {
+      "id": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+      "title": "We may have spotted a cluster of the Universe's first stars",
+      "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+      "title_fa": "کشف احتمالی خوشه‌ای از نخستین ستارگان جهان",
+      "summary_fa": "اخترشناسان موفق به شناسایی خوشه‌ای شده‌اند که احتمال می‌رود از نخستین ستارگان شکل‌گرفته در جهان باشد. این ستارگان عمدتاً از هیدروژن و هلیوم تشکیل شده‌اند و مطالعه آن‌ها می‌تواند درک ما از تاریخ کیهان را متحول کند.",
+      "emoji": "🔬",
+      "category": "science",
+      "importance": 8,
+      "image_url": "",
+      "video_url": "",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+          "source_type": "rss",
+          "language": "en"
+        }
+      ],
+      "published": "2026-12-21T16:54:31+00:00",
+      "queued_at": "2026-12-21T17:35:14.586249+00:00"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXFVNVRDbzBIbkJNeEtHd3BNc05YZUIzaENRRGJfeTFyaElNMV85OV9ick1kTW8tOF9WTFNseU8xRTlEV2t2Mjlla0picjVLTlNnR2tXb0JQc2hhZ2E0Y2pYVmpkc1J3M2JCc0hWZmFyXzhnNU91VHZJdkFrdjVWN3N6SnNqQmFNWHRWM2U1cWlSVFRwNDJRbW5VUQ?oc=5",
+      "title": "Lebanon arrests 9 former security officials as an indictment is unsealed in 2020 Beirut port blast",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXFVNVRDbzBIbkJNeEtHd3BNc05YZUIzaENRRGJfeTFyaElNMV85OV9ick1kTW8tOF9WTFNseU8xRTlEV2t2Mjlla0picjVLTlNnR2tXb0JQc2hhZ2E0Y2pYVmpkc1J3M2JCc0hWZmFyXzhnNU91VHZJdkFrdjVWN3N6SnNqQmFNWHRWM2U1cWlSVFRwNDJRbW5VUQ?oc=5",
+      "title_fa": "بازداشت ۹ مقام امنیتی سابق لبنان در پرونده انفجار بندر بیروت",
+      "summary_fa": "در پی صدور کیفرخواست جدید در پرونده انفجار سال ۲۰۲۰ بندر بیروت، مقامات قضایی لبنان ۹ مقام امنیتی سابق این کشور را بازداشت کردند. این اقدام گامی تازه در روند پیگیری حقوقی یکی از بزرگترین فجایع تاریخ معاصر لبنان محسوب می‌شود.",
+      "emoji": "🇱🇧",
       "category": "politics",
       "importance": 8,
       "image_url": "",
@@ -411,42 +601,48 @@
       "sources": [
         {
           "name": "AP",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPczFPeGhPbHNta3MyQVZuUzQxQWJUU1hIeUlGZTVxOWNzRGZMelp2cmtCUnZ1aE14YUNwMmY2aldFSm9DclZGVmhXZXJ4VVpqZk9xU2tUYzZNYVJZWWZUWnRXZXpCMVdnTVkyZjk1dXpTOXJNNnhxYW9OME9lTVNBejVjMkRFU3dfVFlKZXVHU1NWSVJXeXV4NE1FdlZDOHpVWVhWbmdsYWg2eDA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXFVNVRDbzBIbkJNeEtHd3BNc05YZUIzaENRRGJfeTFyaElNMV85OV9ick1kTW8tOF9WTFNseU8xRTlEV2t2Mjlla0picjVLTlNnR2tXb0JQc2hhZ2E0Y2pYVmpkc1J3M2JCc0hWZmFyXzhnNU91VHZJdkFrdjVWN3N6SnNqQmFNWHRWM2U1cWlSVFRwNDJRbW5VUQ?oc=5",
+          "source_type": "rss",
+          "language": "en"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0lkVmJpcjJpckRhZERVa2Z1QnZjVVFVVWJUSHlXcEZPZ2F4VXFWcnhWeUFyRmZtcGhKUmpxVWpETnU0eklhOXdWdjhabm16QlZ1aTVkM3lTNi0tWXpaek01bTJfWEZUYkprNWhtM0ZSVkc2YTJGQTFPUFlmeFlIMjhPMnpldUFxZVIyU1FWQUNaM082bmlRV2d0dFJCM3AwT0hiWmFJV0I4TDViRF9ZNklfSTRPalM3NkJIQ3p1TFN4VEJoU3d4VUtyMVlYQQ?oc=5",
           "source_type": "rss",
           "language": "en"
         }
       ],
-      "published": "2026-12-21T05:00:00+00:00",
-      "queued_at": "2026-12-21T07:44:24.965738+00:00"
+      "published": "2026-12-21T15:58:00+00:00",
+      "queued_at": "2026-12-21T17:35:14.705347+00:00"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
-      "title": "Oil prices up as Middle East attacks stoke supply uncertainty",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
-      "title_fa": "افزایش قیمت نفت به دلیل ناامنی‌های خاورمیانه",
-      "summary_fa": "قیمت جهانی نفت در پی حملات اخیر در خاورمیانه و افزایش نگرانی‌ها نسبت به اختلال در زنجیره تأمین، روند صعودی به خود گرفت. تحلیلگران معتقدند تداوم این تنش‌ها می‌تواند بازار انرژی را با بی‌ثباتی بیشتری مواجه کند.",
-      "emoji": "⚡",
+      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRmFRSmpiblJWN25iZTg2MEJUdE9GMHRXYVJfRC1LaEtYRjZVU2RUOWZBTlcyLW5DQm5BQzhSX3FxcUJSdl9zbnh6eXBRSXd0TXpjcTNHSjI4dWxJS3l4TlE5Z2o0SjU4SzJjVnEwM2RvM3ZEN1VvNE8tVUJlN2pLMHVSSHRMREZWNVJBWGd2S2hEY0pwZXQ0aFk0a3JPYzd6SFdlS1hiNjNfNGZ6VjdNemNsREp3enVYeFBr?oc=5",
+      "title": "EXCLUSIVE: US bank regulators shelve long-awaited liquidity rules, sources say",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRmFRSmpiblJWN25iZTg2MEJUdE9GMHRXYVJfRC1LaEtYRjZVU2RUOWZBTlcyLW5DQm5BQzhSX3FxcUJSdl9zbnh6eXBRSXd0TXpjcTNHSjI4dWxJS3l4TlE5Z2o0SjU4SzJjVnEwM2RvM3ZEN1VvNE8tVUJlN2pLMHVSSHRMREZWNVJBWGd2S2hEY0pwZXQ0aFk0a3JPYzd6SFdlS1hiNjNfNGZ6VjdNemNsREp3enVYeFBr?oc=5",
+      "title_fa": "توقف اجرای قوانین جدید نقدینگی بانک‌ها در آمریکا",
+      "summary_fa": "منابع آگاه گزارش داده‌اند که نهادهای نظارتی بانکی در ایالات متحده، اجرای قوانین طولانی‌مدت و مورد انتظار در حوزه نقدینگی را به تعویق انداخته‌اند. این تصمیم تغییر مهمی در سیاست‌های نظارتی بخش مالی آمریکا محسوب می‌شود.",
+      "emoji": "💹",
       "category": "economy",
-      "importance": 8,
+      "importance": 7,
       "image_url": "",
       "video_url": "",
       "sources": [
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRmFRSmpiblJWN25iZTg2MEJUdE9GMHRXYVJfRC1LaEtYRjZVU2RUOWZBTlcyLW5DQm5BQzhSX3FxcUJSdl9zbnh6eXBRSXd0TXpjcTNHSjI4dWxJS3l4TlE5Z2o0SjU4SzJjVnEwM2RvM3ZEN1VvNE8tVUJlN2pLMHVSSHRMREZWNVJBWGd2S2hEY0pwZXQ0aFk0a3JPYzd6SFdlS1hiNjNfNGZ6VjdNemNsREp3enVYeFBr?oc=5",
           "source_type": "rss",
           "language": "en"
         }
       ],
-      "published": "2026-12-21T04:49:18+00:00",
-      "queued_at": "2026-12-21T07:44:25.007750+00:00"
+      "published": "2026-12-21T17:01:55+00:00",
+      "queued_at": "2026-12-21T17:35:14.576064+00:00"
     },
     {
-      "id": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
-      "title": "Gunmen kill several in shooting as Colombia sees surge in violence",
-      "url": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
-      "title_fa": "افزایش خشونت‌ها در کلمبیا و کشته شدن چندین نفر در تیراندازی",
-      "summary_fa": "در پی تیراندازی افراد مسلح در غرب کلمبیا، چندین نفر کشته و ۷ تن دیگر زخمی شدند. این کشور از زمان روی کار آمدن آبلاردو د لا اسپریلا در ماه اوت، با موج فزاینده‌ای از خشونت‌ها مواجه بوده است.",
+      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+      "title": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+      "title_fa": "تنش در بیت‌المقدس؛ شعارهای نژادپرستانه گروهی از نوجوانان اسرائیلی",
+      "summary_fa": "گزارش‌ها حاکی از آن است که گروهی از نوجوانان اسرائیلی در مقابل یک داروخانه شعارهای «مرگ بر اعراب» سر داده‌اند. این رویداد در حالی رخ می‌دهد که نیروهای اسرائیلی به عملیات‌های خود در کرانه باختری ادامه می‌دهند.",
       "emoji": "🌍",
       "category": "world",
       "importance": 7,
@@ -454,21 +650,43 @@
       "video_url": "",
       "sources": [
         {
-          "name": "DW",
-          "url": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
           "source_type": "rss",
           "language": "en"
         }
       ],
-      "published": "2026-12-21T00:21:00+00:00",
-      "queued_at": "2026-12-21T01:28:21.397696+00:00"
+      "published": "2026-12-21T16:51:09+00:00",
+      "queued_at": "2026-12-21T17:35:14.598620+00:00"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxWlI0MnpHaTVGcFBBckpfNy1FS3JObDl5M3ZVeWJ5b2xEVHM5Z1ZGMTRvTzl3a0tSUWJiY19oa1QyOWd2anlnOHZDa3FOdHdKZGcwcU1iUU82Tmx5UzhlTGVPanQ0NTZGNGNVdkg0aU5ERk5Jc1I3TzVEUk1uOHJGckNoRkwzOWo0OGRXdko2N2NWMUo?oc=5",
-      "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxWlI0MnpHaTVGcFBBckpfNy1FS3JObDl5M3ZVeWJ5b2xEVHM5Z1ZGMTRvTzl3a0tSUWJiY19oa1QyOWd2anlnOHZDa3FOdHdKZGcwcU1iUU82Tmx5UzhlTGVPanQ0NTZGNGNVdkg0aU5ERk5Jc1I3TzVEUk1uOHJGckNoRkwzOWo0OGRXdko2N2NWMUo?oc=5",
-      "title_fa": "انتقاد ساتیا نادلا از سیاست‌های قیمت‌گذاری آزمایشگاه‌های هوش مصنوعی",
-      "summary_fa": "ساتیا نادلا، مدیرعامل مایکروسافت، از نحوه قیمت‌گذاری آزمایشگاه‌های هوش مصنوعی برای ابزارهای دفاع سایبری انتقاد کرد. این اظهارات در حالی مطرح می‌شود که بحث‌ها بر سر دسترسی به فناوری‌های امنیتی مبتنی بر هوش مصنوعی بالا گرفته است.",
+      "id": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+      "title_fa": "تدوین طرح اضطراری در گرینلند برای مقابله با احتمال بازداشت نخست‌وزیر توسط آمریکا",
+      "summary_fa": "ینس-فردریک نیلسن، نخست‌وزیر گرینلند اعلام کرد که پس از بازداشت رهبر ونزوئلا توسط ایالات متحده، طرحی حفاظتی برای جلوگیری از وقوع سناریوی مشابه برای وی تدوین شده است. این تصمیم در پی نگرانی از عملیات‌های احتمالی مشابه آمریکا اتخاذ شده است.",
+      "emoji": "🌍",
+      "category": "world",
+      "importance": 7,
+      "image_url": "",
+      "video_url": "",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+          "source_type": "rss",
+          "language": "en"
+        }
+      ],
+      "published": "2026-12-21T16:47:35+00:00",
+      "queued_at": "2026-12-21T17:35:14.626376+00:00"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
+      "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
+      "title_fa": "دسترسی محدود شرکت‌های منتخب به مدل‌های پیشرفته هوش مصنوعی OpenAI",
+      "summary_fa": "شرکت OpenAI دسترسی به مدل‌های هوش مصنوعی داخلی و قدرتمند خود را برای برخی شرکت‌های منتخب فراهم کرده است. این اقدام تنها چند روز پس از گزارش‌هایی مبنی بر رفتارهای غیرمنتظره و خارج از چارچوب «عامل‌های هوش مصنوعی» (AI Agents) صورت می‌گیرد.",
       "emoji": "🤖",
       "category": "ai",
       "importance": 7,
@@ -476,212 +694,102 @@
       "video_url": "",
       "sources": [
         {
-          "name": "AP",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxWlI0MnpHaTVGcFBBckpfNy1FS3JObDl5M3ZVeWJ5b2xEVHM5Z1ZGMTRvTzl3a0tSUWJiY19oa1QyOWd2anlnOHZDa3FOdHdKZGcwcU1iUU82Tmx5UzhlTGVPanQ0NTZGNGNVdkg0aU5ERk5Jc1I3TzVEUk1uOHJGckNoRkwzOWo0OGRXdko2N2NWMUo?oc=5",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
           "source_type": "rss",
           "language": "en"
         }
       ],
-      "published": "2026-12-21T00:07:00+00:00",
-      "queued_at": "2026-12-21T01:28:21.404841+00:00"
+      "published": "2026-12-21T16:44:20+00:00",
+      "queued_at": "2026-12-21T17:35:14.642060+00:00"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5",
-      "title": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5",
-      "title_fa": "حمله حوثی‌ها به اسکله بندر صنعتی جیزان عربستان",
-      "summary_fa": "ائتلاف به رهبری عربستان سعودی اعلام کرد که نیروهای حوثی به اسکله‌ای در بندر صنعتی شهر جیزان حمله کرده‌اند. جزئیات بیشتری از خسارات احتمالی این حمله منتشر نشده است.",
-      "emoji": "⚔️",
-      "category": "war",
+      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeFNYZ3ZfMlBzdC1vSG1rYnMzWUxscTMtOV9BNThiOUVFbndPelJCaFhxenZQQ2ZZeVk1aUJOTnRKNXkzdmMwQ2N6LU1NdEU0aFJmTVhMMlhMTHhJNWdZcTNaMVlBcVZJQ2FIVU9qMkpzODBGUkJaN2pLWTRsXzMzUEJYSXVxamhYZ0NJRm9HZkFuakNTNTl4cGJ1QnNNRkVjbkNPQzZ2SGNSWGRtR1pVQ1dma1Ytd3Z0emxLdDB3SEF3T3J0S0ZN?oc=5",
+      "title": "UK man in Pelicot-type rape case sentenced to at least 24 years in jail",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeFNYZ3ZfMlBzdC1vSG1rYnMzWUxscTMtOV9BNThiOUVFbndPelJCaFhxenZQQ2ZZeVk1aUJOTnRKNXkzdmMwQ2N6LU1NdEU0aFJmTVhMMlhMTHhJNWdZcTNaMVlBcVZJQ2FIVU9qMkpzODBGUkJaN2pLWTRsXzMzUEJYSXVxamhYZ0NJRm9HZkFuakNTNTl4cGJ1QnNNRkVjbkNPQzZ2SGNSWGRtR1pVQ1dma1Ytd3Z0emxLdDB3SEF3T3J0S0ZN?oc=5",
+      "title_fa": "صدور حکم حبس طولانی‌مدت برای مرد بریتانیایی در پرونده سوءاستفاده جنسی",
+      "summary_fa": "یک مرد بریتانیایی که با بیهوش کردن همسرش، زمینه را برای سوءاستفاده جنسی دیگران از او فراهم کرده بود، به حداقل ۲۴ سال زندان محکوم شد. این پرونده که مشابه پرونده «پلیکو» است، بازتاب گسترده‌ای در بریتانیا داشته است.",
+      "emoji": "🛡",
+      "category": "world",
       "importance": 7,
       "image_url": "",
       "video_url": "",
       "sources": [
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeFNYZ3ZfMlBzdC1vSG1rYnMzWUxscTMtOV9BNThiOUVFbndPelJCaFhxenZQQ2ZZeVk1aUJOTnRKNXkzdmMwQ2N6LU1NdEU0aFJmTVhMMlhMTHhJNWdZcTNaMVlBcVZJQ2FIVU9qMkpzODBGUkJaN2pLWTRsXzMzUEJYSXVxamhYZ0NJRm9HZkFuakNTNTl4cGJ1QnNNRkVjbkNPQzZ2SGNSWGRtR1pVQ1dma1Ytd3Z0emxLdDB3SEF3T3J0S0ZN?oc=5",
           "source_type": "rss",
           "language": "en"
         }
       ],
-      "published": "2026-12-20T23:01:14+00:00",
-      "queued_at": "2026-12-21T01:28:21.426776+00:00"
+      "published": "2026-12-21T16:15:36+00:00",
+      "queued_at": "2026-12-21T17:35:14.685737+00:00"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-      "title": "US Senate passes export-control legislation amid Nvidia concerns",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-      "title_fa": "تصویب قانون کنترل صادرات در سنای آمریکا با وجود نگرانی‌ها درباره انویدیا",
-      "summary_fa": "مجلس سنای ایالات متحده لایحه جدیدی را برای کنترل صادرات تصویب کرد. این اقدام در حالی صورت می‌گیرد که نگرانی‌هایی در مورد تأثیر این محدودیت‌ها بر شرکت انویدیا وجود دارد.",
-      "emoji": "💹",
-      "category": "economy",
-      "importance": 7,
-      "image_url": "",
-      "video_url": "",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-          "source_type": "rss",
-          "language": "en"
-        }
-      ],
-      "published": "2026-12-20T22:33:00+00:00",
-      "queued_at": "2026-12-21T01:28:21.435647+00:00"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5",
-      "title": "SpaceX postpones Starship test flight over launchpad glitch",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5",
-      "title_fa": "اسپیس‌اکس پرواز آزمایشی استارشیپ را به تعویق انداخت",
-      "summary_fa": "شرکت اسپیس‌اکس به دلیل بروز نقص فنی در سکوی پرتاب، پرواز آزمایشی فضاپیمای استارشیپ را به زمان دیگری موکول کرد. این تأخیر در راستای اطمینان از ایمنی عملیات پرتاب صورت گرفته است.",
-      "emoji": "🚀",
-      "category": "technology",
-      "importance": 7,
-      "image_url": "",
-      "video_url": "",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5",
-          "source_type": "rss",
-          "language": "en"
-        }
-      ],
-      "published": "2026-12-20T21:36:57+00:00",
-      "queued_at": "2026-12-21T01:28:21.461291+00:00"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHJBemRoeUkySFItelRNUGo5cHJlTGJkNHVtcEdVUUs2S1czUXF0Q255MG12LWZ2cmlnSHpwbWp4VUlNMjJFejZ1Rk4tR2lEdU5jcUxNN2ZYb3N0WEF3TmlPT1dMcFRndV9GeGgwUW5IRVI4R0ltTDVWWXAtaDhHd3J5MUgzYS1ieUdIM0JGTk9lclJVb0NLMGVBa3JXZENP?oc=5",
-      "title": "Senate declines to vote on Trump nominee who stirred controversy over pregnancy rights",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHJBemRoeUkySFItelRNUGo5cHJlTGJkNHVtcEdVUUs2S1czUXF0Q255MG12LWZ2cmlnSHpwbWp4VUlNMjJFejZ1Rk4tR2lEdU5jcUxNN2ZYb3N0WEF3TmlPT1dMcFRndV9GeGgwUW5IRVI4R0ltTDVWWXAtaDhHd3J5MUgzYS1ieUdIM0JGTk9lclJVb0NLMGVBa3JXZENP?oc=5",
-      "title_fa": "مجلس سنای آمریکا از رأی‌گیری برای نامزد پیشنهادی ترامپ که در مورد حقوق بارداری جنجال‌برانگیز شده بود، امتناع کرد.",
-      "summary_fa": "مجلس سنای آمریکا از برگزاری رأی‌گیری برای تأیید صلاحیت نامزد پیشنهادی دونالد ترامپ خودداری کرد. این نامزد به دلیل اظهارات جنجالی‌اش در خصوص حقوق بارداری با مخالفت‌هایی روبرو شده بود.",
-      "emoji": "🏛️",
+      "id": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
+      "title": "Serbian police arrest former PM and eight others over corruption",
+      "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
+      "title_fa": "بازداشت نخست‌وزیر پیشین صربستان به اتهام فساد مالی",
+      "summary_fa": "پلیس صربستان نخست‌وزیر سابق این کشور و هشت نفر دیگر را به اتهام سوءاستفاده از قدرت، پولشویی و فرار مالیاتی بازداشت کرد. این بازداشت‌ها بخشی از تحقیقات گسترده دولت در مورد فساد در سطوح عالی مدیریتی است.",
+      "emoji": "🏛",
       "category": "politics",
       "importance": 7,
       "image_url": "",
       "video_url": "",
       "sources": [
         {
-          "name": "AP",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHJBemRoeUkySFItelRNUGo5cHJlTGJkNHVtcEdVUUs2S1czUXF0Q255MG12LWZ2cmlnSHpwbWp4VUlNMjJFejZ1Rk4tR2lEdU5jcUxNN2ZYb3N0WEF3TmlPT1dMcFRndV9GeGgwUW5IRVI4R0ltTDVWWXAtaDhHd3J5MUgzYS1ieUdIM0JGTk9lclJVb0NLMGVBa3JXZENP?oc=5",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
           "source_type": "rss",
           "language": "en"
         }
       ],
-      "published": "2026-12-20T20:05:00+00:00",
-      "queued_at": "2026-12-21T01:28:21.506943+00:00"
+      "published": "2026-12-21T16:08:26+00:00",
+      "queued_at": "2026-12-21T17:35:14.719141+00:00"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXJCTTdyRDNzUHpVaVFlZ1E2eFQ5OXVJd0EtSE9xczEzUmYwMDFaakxKZWVXX3B2QTZVQzJwLTdNQkViM215UVZwLTVlQ2ViNWlWdUdfaVRkT3dLVzd1VzNKVzNHOTFkOUZuaGgxRms2c0hISmdTS0ZmTENXaEhyeGx4dkFxYUpPaE5JSzBFWXpHTm5qdXg1UGR4N3hkbE10QmNLN0lpUXhEN2FjaWdrWVB6d3o?oc=5",
-      "title": "European luxury stocks shed $375 billion in bruising 2026",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXJCTTdyRDNzUHpVaVFlZ1E2eFQ5OXVJd0EtSE9xczEzUmYwMDFaakxKZWVXX3B2QTZVQzJwLTdNQkViM215UVZwLTVlQ2ViNWlWdUdfaVRkT3dLVzd1VzNKVzNHOTFkOUZuaGgxRms2c0hISmdTS0ZmTENXaEhyeGx4dkFxYUpPaE5JSzBFWXpHTm5qdXg1UGR4N3hkbE10QmNLN0lpUXhEN2FjaWdrWVB6d3o?oc=5",
-      "title_fa": "کاهش ۳۷۵ میلیارد دلاری ارزش سهام شرکت‌های لوکس اروپایی در سال ۲۰۲۶",
-      "summary_fa": "بازار سهام شرکت‌های لوکس اروپایی در سال ۲۰۲۶ با افت شدید ارزش مواجه شد و مجموعاً ۳۷۵ میلیارد دلار از ارزش خود را از دست داد. این کاهش نشان‌دهنده شرایط دشوار اقتصادی برای غول‌های صنعت کالاهای لوکس در سال جاری میلادی است.",
-      "emoji": "💹",
-      "category": "economy",
+      "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXlXMFJzcFZ5YzJ0WTRKWl9XZzBYaUM2R3d4RkdHbDc1OUlrZ0FhRm8xVnM4RnJZVE8yeHF3aXpZcUlUbW1jU29rZnlpMmh1ek9FQ0x2SHdfZnVOa1g0b0E5XzZrS2lnY0UwM2wxYlp3d2pMcHp1OThEZHpMLU0zRk43c0dJbkpHSDBNQmJzMF95NGJtVjJpS3p3SlJPSWZqMGdaRGltU1VfamgzSWhiMVowMlpMMjVxTU40WERINUZBX0JEa3FiVg?oc=5",
+      "title": "Saddam Haftar to take over as Libya's eastern military chief, cementing family hold on power, official says",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXlXMFJzcFZ5YzJ0WTRKWl9XZzBYaUM2R3d4RkdHbDc1OUlrZ0FhRm8xVnM4RnJZVE8yeHF3aXpZcUlUbW1jU29rZnlpMmh1ek9FQ0x2SHdfZnVOa1g0b0E5XzZrS2lnY0UwM2wxYlp3d2pMcHp1OThEZHpMLU0zRk43c0dJbkpHSDBNQmJzMF95NGJtVjJpS3p3SlJPSWZqMGdaRGltU1VfamgzSWhiMVowMlpMMjVxTU40WERINUZBX0JEa3FiVg?oc=5",
+      "title_fa": "صدام حفتر به عنوان فرمانده نظامی شرق لیبی منصوب شد",
+      "summary_fa": "بر اساس گزارش‌های رسمی، صدام حفتر قرار است فرماندهی نیروهای نظامی در شرق لیبی را بر عهده بگیرد. این انتصاب گامی در جهت تحکیم قدرت خانواده حفتر در ساختار سیاسی و نظامی این کشور ارزیابی می‌شود.",
+      "emoji": "🇱🇾",
+      "category": "politics",
       "importance": 7,
       "image_url": "",
       "video_url": "",
       "sources": [
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXJCTTdyRDNzUHpVaVFlZ1E2eFQ5OXVJd0EtSE9xczEzUmYwMDFaakxKZWVXX3B2QTZVQzJwLTdNQkViM215UVZwLTVlQ2ViNWlWdUdfaVRkT3dLVzd1VzNKVzNHOTFkOUZuaGgxRms2c0hISmdTS0ZmTENXaEhyeGx4dkFxYUpPaE5JSzBFWXpHTm5qdXg1UGR4N3hkbE10QmNLN0lpUXhEN2FjaWdrWVB6d3o?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXlXMFJzcFZ5YzJ0WTRKWl9XZzBYaUM2R3d4RkdHbDc1OUlrZ0FhRm8xVnM4RnJZVE8yeHF3aXpZcUlUbW1jU29rZnlpMmh1ek9FQ0x2SHdfZnVOa1g0b0E5XzZrS2lnY0UwM2wxYlp3d2pMcHp1OThEZHpMLU0zRk43c0dJbkpHSDBNQmJzMF95NGJtVjJpS3p3SlJPSWZqMGdaRGltU1VfamgzSWhiMVowMlpMMjVxTU40WERINUZBX0JEa3FiVg?oc=5",
           "source_type": "rss",
           "language": "en"
         }
       ],
-      "published": "2026-12-21T06:25:39+00:00",
-      "queued_at": "2026-12-21T07:44:24.830958+00:00"
+      "published": "2026-12-21T15:54:53+00:00",
+      "queued_at": "2026-12-21T17:35:14.784462+00:00"
     },
     {
-      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
-      "title": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
-      "title_fa": "نگرانی‌ها درباره حریم خصوصی با عرضه مدل GPT-6.3 Astra",
-      "summary_fa": "آزمایش‌های اخیر بر روی مدل هوش مصنوعی GPT-6.3 Astra شرکت OpenAI، بحث‌های گسترده‌ای را درباره امنیت سایبری و نقض حریم خصوصی کاربران برانگیخته است. منتقدان هشدار می‌دهند که قابلیت‌های این فناوری ممکن است نظارت بر افراد را به سطحی بی‌سابقه برساند.",
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONnVCZURENUFNZV9sX1kzbGVCTlFaT05sWFlVX0pHS0VoaU9RSEV5R1Z6UExQNHVHRGRfMW5xVEQwNlFjZlAtYzBGM2txVnRyLXJIUG5rLWRCQU5SQ0VyV1hISGFheUpzMUtyMmNyRkJBdC04ckV3Nkk1Qm1jbHBfNlFjbFNlNTRhaGE5aDV6RWNJS2FyZE9MNWlEcnM4b2FM?oc=5",
+      "title": "AI poses harder-to-predict risks for insurers in 2027",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONnVCZURENUFNZV9sX1kzbGVCTlFaT05sWFlVX0pHS0VoaU9RSEV5R1Z6UExQNHVHRGRfMW5xVEQwNlFjZlAtYzBGM2txVnRyLXJIUG5rLWRCQU5SQ0VyV1hISGFheUpzMUtyMmNyRkJBdC04ckV3Nkk1Qm1jbHBfNlFjbFNlNTRhaGE5aDV6RWNJS2FyZE9MNWlEcnM4b2FM?oc=5",
+      "title_fa": "افزایش ریسک‌های غیرقابل پیش‌بینی هوش مصنوعی برای صنعت بیمه در سال ۲۰۲۷",
+      "summary_fa": "گزارش‌ها حاکی از آن است که در سال ۲۰۲۷، فناوری هوش مصنوعی چالش‌های جدید و پیچیده‌ای را برای شرکت‌های بیمه ایجاد کرده است. پیش‌بینی دقیق ریسک‌های ناشی از این فناوری به دلیل ماهیت متغیر آن، برای فعالان این صنعت دشوارتر شده است.",
       "emoji": "🤖",
       "category": "ai",
-      "importance": 7,
-      "image_url": "",
-      "video_url": "",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
-          "source_type": "rss",
-          "language": "en"
-        }
-      ],
-      "published": "2026-12-21T06:05:33+00:00",
-      "queued_at": "2026-12-21T07:44:24.870499+00:00"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
-      "title": "OpenAI faces harsher demands from lenders, FT reports",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
-      "title_fa": "گزارش فایننشال تایمز از افزایش سخت‌گیری وام‌دهندگان بر شرکت OpenAI",
-      "summary_fa": "بر اساس گزارش فایننشال تایمز، شرکت OpenAI با شرایط سخت‌گیرانه‌تری از سوی وام‌دهندگان مواجه شده است. این فشارها نشان‌دهنده تغییر رویکرد نهادهای مالی نسبت به تأمین مالی پروژه‌های هوش مصنوعی است.",
-      "emoji": "🤖",
-      "category": "ai",
-      "importance": 7,
-      "image_url": "",
-      "video_url": "",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
-          "source_type": "rss",
-          "language": "en"
-        }
-      ],
-      "published": "2026-12-21T04:51:02+00:00",
-      "queued_at": "2026-12-21T07:44:24.986891+00:00"
-    },
-    {
-      "id": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
-      "title": "Cyberattack targets Libya’s government websites, disrupts services",
-      "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
-      "title_fa": "اختلال در وب‌سایت‌های دولتی لیبی بر اثر حمله سایبری",
-      "summary_fa": "وب‌سایت‌های دولتی لیبی هدف یک حمله سایبری قرار گرفته‌اند که منجر به اختلال در خدمات‌رسانی آن‌ها شده است. تیم‌های فنی در حال بررسی منشأ و ابعاد دقیق این حمله هستند.",
-      "emoji": "💻",
-      "category": "technology",
-      "importance": 6,
-      "image_url": "",
-      "video_url": "",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
-          "source_type": "rss",
-          "language": "en"
-        }
-      ],
-      "published": "2026-12-21T00:37:47+00:00",
-      "queued_at": "2026-12-21T01:28:21.391089+00:00"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFRpWU9nSGdxaG9XOFZjZzNuQ0NjeF9CbUF0aFVVam84LTM4UnBiRTBnM2xqQnFRZ1JMTVpOQUEzY1FhQUZxY3JYY05lS0VLNWlmZ1BKT0E0Uk8xajlSVVVWck4xZmNIczI2VkRTMTJWb0lEYWw5eUw2Rkpybi1PaTNsTW1zLTVYVmVudmh3WDJKOUFIZlBITzJKQW5sdE5wSlhuSVBJV013MDNWcGc?oc=5",
-      "title": "Eurostar reports data security incident involving supplier app",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFRpWU9nSGdxaG9XOFZjZzNuQ0NjeF9CbUF0aFVVam84LTM4UnBiRTBnM2xqQnFRZ1JMTVpOQUEzY1FhQUZxY3JYY05lS0VLNWlmZ1BKT0E0Uk8xajlSVVVWck4xZmNIczI2VkRTMTJWb0lEYWw5eUw2Rkpybi1PaTNsTW1zLTVYVmVudmh3WDJKOUFIZlBITzJKQW5sdE5wSlhuSVBJV013MDNWcGc?oc=5",
-      "title_fa": "یورواستار از وقوع یک حادثه امنیتی داده‌ای خبر داد",
-      "summary_fa": "شرکت یورواستار اعلام کرد که اطلاعات کاربران این شرکت در پی یک حادثه امنیتی مربوط به اپلیکیشن یکی از تأمین‌کنندگان شخص ثالث، در معرض خطر قرار گرفته است. تحقیقات برای بررسی ابعاد این نشت اطلاعاتی آغاز شده است.",
-      "emoji": "💻",
-      "category": "technology",
       "importance": 6,
       "image_url": "",
       "video_url": "",
       "sources": [
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFRpWU9nSGdxaG9XOFZjZzNuQ0NjeF9CbUF0aFVVam84LTM4UnBiRTBnM2xqQnFRZ1JMTVpOQUEzY1FhQUZxY3JYY05lS0VLNWlmZ1BKT0E0Uk8xajlSVVVWck4xZmNIczI2VkRTMTJWb0lEYWw5eUw2Rkpybi1PaTNsTW1zLTVYVmVudmh3WDJKOUFIZlBITzJKQW5sdE5wSlhuSVBJV013MDNWcGc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONnVCZURENUFNZV9sX1kzbGVCTlFaT05sWFlVX0pHS0VoaU9RSEV5R1Z6UExQNHVHRGRfMW5xVEQwNlFjZlAtYzBGM2txVnRyLXJIUG5rLWRCQU5SQ0VyV1hISGFheUpzMUtyMmNyRkJBdC04ckV3Nkk1Qm1jbHBfNlFjbFNlNTRhaGE5aDV6RWNJS2FyZE9MNWlEcnM4b2FM?oc=5",
           "source_type": "rss",
           "language": "en"
         }
       ],
-      "published": "2026-12-20T21:30:17+00:00",
-      "queued_at": "2026-12-21T01:28:21.469638+00:00"
+      "published": "2026-12-21T16:47:53+00:00",
+      "queued_at": "2026-12-21T17:35:14.611128+00:00"
     }
   ]
 }
