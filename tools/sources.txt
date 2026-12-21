@@ -1,0 +1,71 @@
+# ===== Tier 1: Official company sources =====
+OpenAI A | https://openai.com/news/rss.xml
+OpenAI B | https://openai.com/news/rss
+Google Blog AI | https://blog.google/technology/ai/rss/
+Google DeepMind | https://deepmind.google/blog/rss.xml
+NVIDIA Blog | https://blogs.nvidia.com/feed/
+Microsoft Research | https://www.microsoft.com/en-us/research/feed/
+Hugging Face | https://huggingface.co/blog/feed.xml
+Apple ML | https://machinelearning.apple.com/rss.xml
+Mistral | https://mistral.ai/feed.xml
+Cloudflare Blog | https://blog.cloudflare.com/rss/
+
+# ===== Tier 2: Tech media =====
+The Verge | https://www.theverge.com/rss/index.xml
+The Verge AI | https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+TechCrunch | https://techcrunch.com/feed/
+TechCrunch AI | https://techcrunch.com/category/artificial-intelligence/feed/
+TechCrunch Robotics | https://techcrunch.com/category/robotics/feed/
+TechCrunch EVs | https://techcrunch.com/tag/evs/feed/
+Wired | https://www.wired.com/feed/rss
+Wired AI | https://www.wired.com/feed/tag/ai/latest/rss
+MIT Technology Review | https://www.technologyreview.com/topnews.rss
+Ars Technica | https://feeds.arstechnica.com/arstechnica/index
+VentureBeat | https://venturebeat.com/feed/
+Engadget | https://www.engadget.com/rss.xml
+Toms Hardware | https://www.tomshardware.com/feeds/all
+The Register | https://www.theregister.com/headlines.atom
+IEEE Spectrum | https://spectrum.ieee.org/feeds/feed.rss
+The Robot Report | https://www.therobotreport.com/feed/
+Electrek | https://electrek.co/feed/
+InsideEVs | https://insideevs.com/rss/news/all/
+Interesting Engineering | https://interestingengineering.com/feed
+New Atlas | https://newatlas.com/index.rss
+
+# ===== AI-focused media and newsletters =====
+The Decoder | https://the-decoder.com/feed/
+MarkTechPost | https://www.marktechpost.com/feed/
+TLDR AI | https://tldr.tech/api/rss/ai
+Import AI | https://importai.substack.com/feed
+Simon Willison | https://simonwillison.net/atom/everything/
+Product Hunt | https://www.producthunt.com/feed
+
+# ===== Persian tech =====
+Zoomit | https://www.zoomit.ir/feed/
+Digiato | https://digiato.com/feed
+
+# ===== Tier 3: Signals =====
+Hacker News 100+ | https://hnrss.org/frontpage?points=100
+arXiv cs.AI | https://rss.arxiv.org/rss/cs.AI
+arXiv cs.RO | https://rss.arxiv.org/rss/cs.RO
+Reddit LocalLLaMA | https://www.reddit.com/r/LocalLLaMA/.rss
+Reddit MachineLearning | https://www.reddit.com/r/MachineLearning/.rss
+Reddit singularity | https://www.reddit.com/r/singularity/.rss
+Reddit OpenAI | https://www.reddit.com/r/OpenAI/.rss
+Reddit artificial | https://www.reddit.com/r/artificial/.rss
+
+# ===== GitHub releases =====
+ollama | https://github.com/ollama/ollama/releases.atom
+llama.cpp | https://github.com/ggerganov/llama.cpp/releases.atom
+langchain | https://github.com/langchain-ai/langchain/releases.atom
+ComfyUI | https://github.com/comfyanonymous/ComfyUI/releases.atom
+transformers | https://github.com/huggingface/transformers/releases.atom
+vllm | https://github.com/vllm-project/vllm/releases.atom
+
+# ===== YouTube (channel IDs unverified) =====
+YT OpenAI | https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A
+YT DeepMind | https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A
+YT NVIDIA | https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g
+YT Anthropic | https://www.youtube.com/feeds/videos.xml?channel_id=UCiaZbznpWV1o7m2G1wR8C9w
+YT Tesla | https://www.youtube.com/feeds/videos.xml?channel_id=UC5WjFrtBdufl6CZojX3D8dQ
+YT Boston Dynamics | https://www.youtube.com/feeds/videos.xml?channel_id=UC7vVhkEfw4nOGp8TyDk7RcQ
