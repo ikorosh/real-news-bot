@@ -1,29 +1,768 @@
 {
  "version": 1,
- "processed": {},
- "queue": [],
+ "processed": {
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13584": "2026-12-21T23:33:41+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13583": "2026-12-21T23:33:41+00:00",
+  "https://youtube.com/watch?v=Q1ZCj4CJ8-o": "2026-12-21T23:33:41+00:00",
+  "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": "2026-12-21T23:33:41+00:00",
+  "https://insideevs.com/news/819654/ev-sales-record-global-november": "2026-12-21T23:33:41+00:00",
+  "https://engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited": "2026-12-21T23:33:41+00:00",
+  "https://electrek.co/2026/12/21/10-states-have-adopted-plug-in-solar-new-york-just-said-no": "2026-12-21T23:33:41+00:00",
+  "https://interestingengineering.com/ai-robotics/anthropic-claude-opus-sonnet-5-6-models": "2026-12-21T23:33:41+00:00",
+  "https://theverge.com/policy/1060680/congress-chip-export-controls-nvidia": "2026-12-21T23:33:41+00:00",
+  "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death": "2026-12-21T23:33:41+00:00",
+  "https://engadget.com/2353144/samsung-unveils-2027-soundbar-lineup-ahead-of-ces": "2026-12-21T23:33:41+00:00",
+  "https://theverge.com/tech/1060653/fisa-section-702-extension-passed": "2026-12-21T23:33:41+00:00",
+  "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links": "2026-12-21T23:33:41+00:00",
+  "https://theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058": "2026-12-21T23:33:41+00:00",
+  "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it": "2026-12-21T23:33:41+00:00",
+  "https://interestingengineering.com/space/spacex-starship-flight-16-super-heavy-booster-catch": "2026-12-21T23:33:41+00:00",
+  "https://wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands": "2026-12-21T23:33:41+00:00",
+  "https://electrek.co/2026/12/21/kia-takes-electric-hatch-dark-side-new-black-edition": "2026-12-21T23:33:41+00:00",
+  "https://insideevs.com/news/819632/slate-pentagon-sell-ev-trucks": "2026-12-21T23:33:41+00:00",
+  "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory": "2026-12-21T23:33:41+00:00",
+  "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall": "2026-12-21T23:33:41+00:00",
+  "https://theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1": "2026-12-21T23:33:41+00:00",
+  "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade": "2026-12-21T23:33:41+00:00",
+  "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros": "2026-12-21T23:33:41+00:00",
+  "https://engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training": "2026-12-21T23:33:41+00:00",
+  "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck": "2026-12-21T23:33:41+00:00",
+  "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie": "2026-12-21T23:33:41+00:00",
+  "https://interestingengineering.com/ai-robotics/meta-post-quantum-cryptography-2027-deadline": "2026-12-21T23:33:41+00:00",
+  "https://theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047": "2026-12-21T23:33:41+00:00",
+  "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special": "2026-12-21T23:33:41+00:00",
+  "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning": "2026-12-21T23:33:41+00:00",
+  "https://engadget.com/2347126/how-ram-crisis-destroying-budget-friendly-tech": "2026-12-21T23:33:41+00:00",
+  "https://theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended": "2026-12-21T23:33:41+00:00",
+  "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage": "2026-12-21T23:33:41+00:00",
+  "https://simonwillison.net/2026/Dec/21/datasette-files": "2026-12-21T23:33:41+00:00",
+  "https://interestingengineering.com/science/lanthanum-scandium-hydrides-superconductivity-temperatures": "2026-12-21T23:33:41+00:00",
+  "https://electrek.co/2026/12/21/the-chevy-silverado-ev-starts-at-65k-but-300-miles-costs-more": "2026-12-21T23:33:41+00:00",
+  "https://wired.com/story/best-tech-gifts-2026": "2026-12-21T23:33:41+00:00",
+  "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines": "2026-12-21T23:33:41+00:00",
+  "https://insideevs.com/news/819649/slate-ev-production-starts-indiana": "2026-12-21T23:33:41+00:00"
+ },
+ "queue": [
+  {
+   "url": "https://insideevs.com/news/819654/ev-sales-record-global-november/",
+   "title": "Over A Quarter Of Global Car Sales Were Fully Electric In November For The First Time Ever",
+   "summary": "The share of combustion-engine cars sold globally continues to drop as EVs take off.",
+   "published": "2026-12-21T23:15:49+00:00",
+   "source_name": "InsideEVs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cdn.motor1.com/images/mgl/ojJkRq/s3/global-ev-sales.jpg",
+   "sources": [
+    {
+     "name": "InsideEVs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://insideevs.com/news/819654/ev-sales-record-global-november/",
+     "post_url": "https://insideevs.com/news/819654/ev-sales-record-global-november/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "عبور سهم خودروهای برقی از مرز ۲۵ درصد فروش جهانی",
+   "summary_fa": "برای نخستین بار در ماه نوامبر، بیش از یک‌چهارم خودروهای فروخته شده در جهان تمام‌برقی بودند. این آمار نشان‌دهنده کاهش مداوم تقاضا برای خودروهای بنزینی و رشد سریع بازار خودروهای الکتریکی است.",
+   "emoji": "🚗",
+   "added_at": "2026-12-21T23:33:41+00:00",
+   "queued_at": "2026-12-21T23:33:41+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
+   "title": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+   "summary": "The issue \"may have been exploited in an extremely sophisticated attack against specific targeted individuals.\"",
+   "published": "2026-12-21T23:14:35+00:00",
+   "source_name": "Engadget",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://www.engadget.com/img/gallery/apple-fixes-possible-security-flaws-in-the-latest-os-updates/l-intro-1797894469.jpg",
+   "sources": [
+    {
+     "name": "Engadget",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
+     "post_url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 8,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "انتشار آپدیت امنیتی اضطراری اپل برای رفع یک آسیب‌پذیری",
+   "summary_fa": "اپل با انتشار یک به‌روزرسانی، حفره امنیتی مهمی را بست که احتمالاً در حملات هدفمند علیه افراد خاص مورد سوءاستفاده قرار گرفته بود. کاربران باید برای حفظ امنیت دستگاه خود، سیستم‌عامل را سریعاً به‌روزرسانی کنند.",
+   "emoji": "🛡",
+   "added_at": "2026-12-21T23:33:41+00:00",
+   "queued_at": "2026-12-21T23:33:41+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+   "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. According to Artificial Analysis, the cost per task has actually gone down. The article Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning appeared first on The Decoder .",
+   "published": "2026-12-21T21:06:47+00:00",
+   "source_name": "The Decoder",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/opus_sonnet_56.png",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+     "post_url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+    },
+    {
+     "name": "Interesting Engineering",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://interestingengineering.com/ai-robotics/anthropic-claude-opus-sonnet-5-6-models",
+     "post_url": "https://interestingengineering.com/ai-robotics/anthropic-claude-opus-sonnet-5-6-models"
+    }
+   ],
+   "alias_urls": [
+    "https://interestingengineering.com/ai-robotics/anthropic-claude-opus-sonnet-5-6-models",
+    "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning"
+   ],
+   "importance": 8,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "عرضه مدل‌های جدید Claude 5.6 توسط Anthropic",
+   "summary_fa": "شرکت Anthropic مدل‌های Claude Opus 5.6 و Sonnet 5.6 را با قابلیت‌های بهبودیافته در کدنویسی و درک فضایی منتشر کرد. این مدل‌ها با همان قیمت قبلی عرضه شده‌اند و مدل Sonnet 5.6 اکنون به عنوان گزینه پیش‌فرض برای کاربران رایگان در دسترس است.",
+   "emoji": "🤖",
+   "added_at": "2026-12-21T23:33:41+00:00",
+   "queued_at": "2026-12-21T23:33:41+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+   "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+   "published": "2026-12-21T21:52:38+00:00",
+   "source_name": "Wired",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
+   "sources": [
+    {
+     "name": "Wired",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+     "post_url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
+    },
+    {
+     "name": "The Verge",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+     "post_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+    }
+   ],
+   "alias_urls": [
+    "https://theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "https://wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands"
+   ],
+   "importance": 8,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "تشدید محدودیت‌های کنگره آمریکا بر صادرات تراشه‌های هوش مصنوعی به چین",
+   "summary_fa": "کنگره آمریکا با هدف کند کردن پیشرفت چین در حوزه هوش مصنوعی، قوانین سخت‌گیرانه‌ای را برای صادرات تراشه‌های پیشرفته تصویب کرد. این اقدام می‌تواند زنجیره تأمین جهانی سخت‌افزارهای هوش مصنوعی را تحت تأثیر قرار دهد.",
+   "emoji": "💻",
+   "added_at": "2026-12-21T23:33:41+00:00",
+   "queued_at": "2026-12-21T23:33:41+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/",
+   "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
+   "summary": "Tesla (TSLA) is facing a new wrongful-death lawsuit over a fatal “Autopilot” crash. The widow of Dr. Syed Imam, an Illinois physician, says his 2025 Model 3 didn’t stop for a semi truck crossing a rural highway and hit its trailer. It’s the same type of crash that killed Tesla drivers in 2016 and 2019. Federal investigators warned about it after the first one. more…",
+   "published": "2026-12-21T23:02:44+00:00",
+   "source_name": "Electrek",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Syed-Imam-fatal-Tesla-Autopilot-crash.jpeg?quality=82&#038;strip=all&#038;w=1600",
+   "sources": [
+    {
+     "name": "Electrek",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/",
+     "post_url": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 6,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "شکایت جدید از تسلا در پی تصادف مرگبار با اتوپایلوت",
+   "summary_fa": "خانواده یک پزشک در آمریکا از تسلا به دلیل عملکرد سیستم اتوپایلوت در یک تصادف مرگبار شکایت کردند. این حادثه مشابه تصادف‌های قبلی است که در آن خودرو نتوانسته تریلرهای عبوری از عرض جاده را تشخیص دهد.",
+   "emoji": "🚗",
+   "added_at": "2026-12-21T23:33:41+00:00",
+   "queued_at": "2026-12-21T23:33:41+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+   "published": "2026-12-21T21:55:48+00:00",
+   "source_name": "TechCrunch",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+     "post_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+    }
+   ],
+   "alias_urls": [
+    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it"
+   ],
+   "importance": 6,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "انتقاد مدیرعامل مایکروسافت از آزمایشگاه‌های هوش مصنوعی",
+   "summary_fa": "ساتیا نادلا در یادداشتی آزمایشگاه‌های هوش مصنوعی را به ایجاد بحران‌های امنیت سایبری و سپس کسب سود از همان بحران‌ها متهم کرد. این اظهارنظر نشان‌دهنده چالش‌های جدی در مدیریت امنیت و اخلاق در توسعه مدل‌های هوش مصنوعی است.",
+   "emoji": "🤖",
+   "added_at": "2026-12-21T23:33:41+00:00",
+   "queued_at": "2026-12-21T23:33:41+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://interestingengineering.com/space/spacex-starship-flight-16-super-heavy-booster-catch",
+   "title": "SpaceX catches Super Heavy booster after successful Starship Flight 16 launch",
+   "summary": "After a ground-side propellant leak triggered a delay during Sunday’s launch window, Starship’s 16th integrated...",
+   "published": "2026-12-21T21:55:36+00:00",
+   "source_name": "Interesting Engineering",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Spacex-starshipflight-16.jpg",
+   "sources": [
+    {
+     "name": "Interesting Engineering",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://interestingengineering.com/space/spacex-starship-flight-16-super-heavy-booster-catch",
+     "post_url": "https://interestingengineering.com/space/spacex-starship-flight-16-super-heavy-booster-catch"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "science",
+   "title_fa": "موفقیت اسپیس‌اکس در فرود بوستر سوپر هوی",
+   "summary_fa": "اسپیس‌اکس در شانزدهمین پرتاب آزمایشی استارشیپ موفق شد بوستر سوپر هوی را با موفقیت بازیابی کند. این دستاورد گام مهمی در جهت کاهش هزینه‌های پرتاب‌های فضایی و استفاده مجدد از تجهیزات است.",
+   "emoji": "🚀",
+   "added_at": "2026-12-21T23:33:41+00:00",
+   "queued_at": "2026-12-21T23:33:41+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+   "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+   "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]",
+   "published": "2026-12-21T21:42:20+00:00",
+   "source_name": "The Verge",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "sources": [
+    {
+     "name": "The Verge",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+     "post_url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 6,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "پشتیبانی از HDMI 2.1 برای کارت‌های گرافیک AMD در لینوکس",
+   "summary_fa": "هسته لینوکس ۷.۴ با بهبود درایورهای متن‌باز AMD، پشتیبانی از قابلیت‌های پیشرفته HDMI 2.1 را فراهم کرد. این به‌روزرسانی امکان استفاده از نرخ نوسازی بالاتر و کیفیت تصویر بهتر را برای کاربران لینوکس ممکن می‌کند.",
+   "emoji": "💻",
+   "added_at": "2026-12-21T23:33:41+00:00",
+   "queued_at": "2026-12-21T23:33:41+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "published": "2026-12-21T21:35:40+00:00",
+   "source_name": "TechCrunch",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+     "post_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+    }
+   ],
+   "alias_urls": [
+    "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros"
+   ],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "کاهش محدودیت‌های OpenAI برای متخصصان امنیت سایبری",
+   "summary_fa": "شرکت OpenAI مدل جدیدی را برای کمک به متخصصان امنیت جهت شناسایی و رفع سریع‌تر آسیب‌پذیری‌های سیستم‌ها منتشر کرد. این تغییر به کارشناسان اجازه می‌دهد از هوش مصنوعی برای دفاع موثرتر در برابر حملات استفاده کنند.",
+   "emoji": "🤖",
+   "added_at": "2026-12-21T23:33:41+00:00",
+   "queued_at": "2026-12-21T23:33:41+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+   "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+   "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+   "published": "2026-12-21T21:31:09+00:00",
+   "source_name": "TechCrunch",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cdn.motor1.com/images/mgl/ojGlx4/s3/embargo-4-24-10-20-pm-et-slate-auto-truck.jpg",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+     "post_url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
+    },
+    {
+     "name": "InsideEVs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://insideevs.com/news/819649/slate-ev-production-starts-indiana/",
+     "post_url": "https://insideevs.com/news/819649/slate-ev-production-starts-indiana/"
+    }
+   ],
+   "alias_urls": [
+    "https://insideevs.com/news/819649/slate-ev-production-starts-indiana",
+    "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck"
+   ],
+   "importance": 6,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "آغاز تولید وانت برقی ارزان‌قیمت توسط Slate Auto",
+   "summary_fa": "شرکت Slate Auto تولید وانت‌های برقی ساده و بدون تجهیزات پیچیده دیجیتالی را آغاز کرد. این خودرو با تمرکز بر سادگی و قیمت پایین برای استفاده‌های کاربردی طراحی شده است.",
+   "emoji": "🚗",
+   "added_at": "2026-12-21T23:33:41+00:00",
+   "queued_at": "2026-12-21T23:33:41+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://interestingengineering.com/ai-robotics/meta-post-quantum-cryptography-2027-deadline",
+   "title": "Meta fast-tracks post-quantum cryptography upgrades across its critical systems",
+   "summary": "Meta plans to complete its transition to post-quantum cryptography (PQC) by the end of 2027....",
+   "published": "2026-12-21T21:21:38+00:00",
+   "source_name": "Interesting Engineering",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Meta-signboard.jpg",
+   "sources": [
+    {
+     "name": "Interesting Engineering",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://interestingengineering.com/ai-robotics/meta-post-quantum-cryptography-2027-deadline",
+     "post_url": "https://interestingengineering.com/ai-robotics/meta-post-quantum-cryptography-2027-deadline"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "متا سیستم‌های خود را به رمزنگاری مقاوم در برابر کوانتوم مجهز می‌کند",
+   "summary_fa": "شرکت متا قصد دارد تا پایان سال ۲۰۲۷ تمامی سیستم‌های حیاتی خود را به استانداردهای رمزنگاری پساکوانتومی ارتقا دهد. این اقدام برای محافظت از داده‌ها در برابر تهدیدات احتمالی رایانه‌های کوانتومی آینده انجام می‌شود.",
+   "emoji": "🛡",
+   "added_at": "2026-12-21T23:33:41+00:00",
+   "queued_at": "2026-12-21T23:33:41+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+   "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+   "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including […]",
+   "published": "2026-12-21T20:50:41+00:00",
+   "source_name": "The Verge",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "sources": [
+    {
+     "name": "The Verge",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+     "post_url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 6,
+   "topic": "ai_tech",
+   "category": "science",
+   "title_fa": "پایان ماموریت فضاپیمای Mars Odyssey ناسا",
+   "summary_fa": "فضاپیمای Mars Odyssey پس از ۲۵ سال گردش به دور مریخ و ثبت بیش از ۱.۵ میلیون تصویر، به کار خود پایان داد. آخرین تصاویر ارسالی این کاوشگر شامل دهانه Gale است که مریخ‌نورد Curiosity در آن فرود آمده بود.",
+   "emoji": "🚀",
+   "added_at": "2026-12-21T23:33:41+00:00",
+   "queued_at": "2026-12-21T23:33:41+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+   "title": "Robots build solar farms as US solar power growth faces labor shortage",
+   "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+   "published": "2026-12-21T20:29:59+00:00",
+   "source_name": "Ars Technica",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+     "post_url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "استفاده از ربات‌ها برای نصب پنل‌های خورشیدی",
+   "summary_fa": "با توجه به کمبود نیروی کار در صنعت انرژی خورشیدی، ربات‌های جدیدی طراحی شده‌اند که می‌توانند روزانه ۶۰۰ پنل خورشیدی را در کنار نیروی انسانی نصب کنند. این فناوری سرعت توسعه مزارع خورشیدی را به شکل قابل توجهی افزایش می‌دهد.",
+   "emoji": "🦾",
+   "added_at": "2026-12-21T23:33:41+00:00",
+   "queued_at": "2026-12-21T23:33:41+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://interestingengineering.com/science/lanthanum-scandium-hydrides-superconductivity-temperatures",
+   "title": "Superconductivity reaches 20.93°F in lanthanum-scandium hydride under pressure",
+   "summary": "Scientists have found that lanthanum-scandium hydrides become superconducting at temperatures up to 20.93°F. In a...",
+   "published": "2026-12-21T20:24:07+00:00",
+   "source_name": "Interesting Engineering",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-51.jpg",
+   "sources": [
+    {
+     "name": "Interesting Engineering",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://interestingengineering.com/science/lanthanum-scandium-hydrides-superconductivity-temperatures",
+     "post_url": "https://interestingengineering.com/science/lanthanum-scandium-hydrides-superconductivity-temperatures"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "science",
+   "title_fa": "دستیابی به ابررسانایی در دمای بالاتر",
+   "summary_fa": "دانشمندان موفق شدند با استفاده از ترکیبات لانتانیم-اسکاندیم هیدرید تحت فشار، به خاصیت ابررسانایی در دمای حدود ۲۰ درجه فارنهایت دست یابند. این دستاورد گامی مهم در مسیر انتقال انرژی بدون اتلاف محسوب می‌شود.",
+   "emoji": "🔬",
+   "added_at": "2026-12-21T23:33:41+00:00",
+   "queued_at": "2026-12-21T23:33:41+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://electrek.co/2026/12/21/the-chevy-silverado-ev-starts-at-65k-but-300-miles-costs-more/",
+   "title": "The 2027 Chevy Silverado EV starts at $65,000, unless you want 300+ miles of range",
+   "summary": "With the Ford F-150 Lightning gone, Chevy now has America’s most affordable full-size electric pickup. But you’ll have to pay more to get over 300 miles of range in the 2027 Silverado EV . more…",
+   "published": "2026-12-21T20:15:02+00:00",
+   "source_name": "Electrek",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Chevy-Silverado-EV-2027-price-range.jpeg?quality=82&#038;strip=all&#038;w=1400",
+   "sources": [
+    {
+     "name": "Electrek",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://electrek.co/2026/12/21/the-chevy-silverado-ev-starts-at-65k-but-300-miles-costs-more/",
+     "post_url": "https://electrek.co/2026/12/21/the-chevy-silverado-ev-starts-at-65k-but-300-miles-costs-more/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 6,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "قیمت‌گذاری مدل ۲۰۲۷ شورولت Silverado EV",
+   "summary_fa": "نسخه پایه وانت برقی شورولت Silverado EV با قیمت ۶۵ هزار دلار عرضه می‌شود، اما برای دستیابی به برد حرکتی بیش از ۳۰۰ مایل باید هزینه بیشتری پرداخت کرد. این خودرو اکنون یکی از گزینه‌های اصلی در بازار وانت‌های برقی آمریکا است.",
+   "emoji": "🚗",
+   "added_at": "2026-12-21T23:33:41+00:00",
+   "queued_at": "2026-12-21T23:33:41+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  }
+ ],
  "waiting": [],
  "recent_published": [],
  "posted": {
-  "date": "",
+  "date": "2026-12-21",
   "total": 0,
   "topics": {}
  },
  "gemini": {
-  "date": "",
-  "calls": 0,
+  "date": "2026-12-21",
+  "calls": 5,
   "consecutive_failures": 0
  },
  "last_post_at": "",
  "next_gap_minutes": 0,
  "health": {
-  "sources": {},
+  "sources": {
+   "Apple ML": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Google Blog AI": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Google DeepMind": {
+    "failures": 0,
+    "alerted": false
+   },
+   "NVIDIA Blog": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Microsoft Research": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Hugging Face": {
+    "failures": 0,
+    "alerted": false
+   },
+   "OpenAI": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Ollama releases": {
+    "failures": 0,
+    "alerted": false
+   },
+   "llama.cpp releases": {
+    "failures": 0,
+    "alerted": false
+   },
+   "LangChain releases": {
+    "failures": 0,
+    "alerted": false
+   },
+   "ComfyUI releases": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Transformers releases": {
+    "failures": 0,
+    "alerted": false
+   },
+   "vLLM releases": {
+    "failures": 0,
+    "alerted": false
+   },
+   "OpenAI YouTube": {
+    "failures": 0,
+    "alerted": false
+   },
+   "DeepMind YouTube": {
+    "failures": 0,
+    "alerted": false
+   },
+   "NVIDIA YouTube": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Tesla YouTube": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Boston Dynamics YouTube": {
+    "failures": 0,
+    "alerted": false
+   },
+   "The Verge": {
+    "failures": 0,
+    "alerted": false
+   },
+   "The Verge AI": {
+    "failures": 0,
+    "alerted": false
+   },
+   "TechCrunch": {
+    "failures": 0,
+    "alerted": false
+   },
+   "TechCrunch AI": {
+    "failures": 0,
+    "alerted": false
+   },
+   "TechCrunch Robotics": {
+    "failures": 0,
+    "alerted": false
+   },
+   "TechCrunch EVs": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Wired": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Wired AI": {
+    "failures": 0,
+    "alerted": false
+   },
+   "MIT Technology Review": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Ars Technica": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Engadget": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Tom's Hardware": {
+    "failures": 0,
+    "alerted": false
+   },
+   "The Register": {
+    "failures": 0,
+    "alerted": false
+   },
+   "IEEE Spectrum": {
+    "failures": 0,
+    "alerted": false
+   },
+   "The Robot Report": {
+    "failures": 1,
+    "alerted": false
+   },
+   "Electrek": {
+    "failures": 0,
+    "alerted": false
+   },
+   "InsideEVs": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Interesting Engineering": {
+    "failures": 0,
+    "alerted": false
+   },
+   "New Atlas": {
+    "failures": 0,
+    "alerted": false
+   },
+   "The Decoder": {
+    "failures": 0,
+    "alerted": false
+   },
+   "MarkTechPost": {
+    "failures": 0,
+    "alerted": false
+   },
+   "TLDR AI": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Simon Willison": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Zoomit": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Digiato": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Hacker News": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Product Hunt": {
+    "failures": 0,
+    "alerted": false
+   },
+   "arXiv AI": {
+    "failures": 0,
+    "alerted": false
+   },
+   "arXiv Robotics": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Telegram hiaimediaen": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Telegram perplexity": {
+    "failures": 0,
+    "alerted": false
+   },
+   "BBC World": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Al Jazeera": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Reuters": {
+    "failures": 0,
+    "alerted": false
+   },
+   "AP": {
+    "failures": 0,
+    "alerted": false
+   }
+  },
   "alerts": {
-   "date": "",
+   "date": "2026-12-21",
    "count": 0,
    "keys": []
   },
-  "first_run_at": "",
-  "activity_since_post": false
+  "first_run_at": "2026-12-21T23:33:41+00:00",
+  "activity_since_post": true
  }
 }
