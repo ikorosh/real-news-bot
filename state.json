@@ -163,909 +163,49 @@
   "https://arxiv.org/abs/2612.31537": "2026-12-22T10:38:40+00:00",
   "https://arxiv.org/abs/2612.31555": "2026-12-22T10:38:40+00:00",
   "https://arxiv.org/abs/2612.31562": "2026-12-22T10:38:40+00:00",
-  "https://arxiv.org/abs/2612.31608": "2026-12-22T10:38:40+00:00"
+  "https://arxiv.org/abs/2612.31608": "2026-12-22T10:38:40+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13604": "2026-12-22T13:25:17+00:00",
+  "https://tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk": "2026-12-22T13:25:17+00:00",
+  "https://theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues": "2026-12-22T13:25:17+00:00",
+  "https://theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy": "2026-12-22T13:25:17+00:00",
+  "https://engadget.com/2352870/chinese-companies-showed-us-that-smartphones-dont-have-to-fold-to-be-interesting": "2026-12-22T13:25:17+00:00",
+  "https://engadget.com/2353180/ozlo-sleepbuds-2-review": "2026-12-22T13:25:17+00:00",
+  "https://tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal": "2026-12-22T13:25:17+00:00",
+  "https://interestingengineering.com/energy/2-2-volt-water-based-battery": "2026-12-22T13:25:17+00:00",
+  "https://tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks": "2026-12-22T13:25:17+00:00",
+  "https://theregister.com/public-sector/2026/12/22/uk-tax-collector-gambled-on-delaying-6-year-old-patch-and-lost-85m-customer-records/5317960": "2026-12-22T13:25:17+00:00",
+  "https://theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse": "2026-12-22T13:25:17+00:00",
+  "https://wired.com/story/the-best-android-tablets": "2026-12-22T13:25:17+00:00",
+  "https://tomshardware.com/tech-industry/cyber-security/decoy-hard-drive-stuffed-with-encrypted-4k-mrbeast-videos-and-a-gps-tracker-unmasks-suspected-chinese-operatives-five-month-sting-unravels-months-long-signal-tip-line-hijack": "2026-12-22T13:25:17+00:00",
+  "https://newatlas.com/motorcycles/morbidelli-c125v": "2026-12-22T13:25:17+00:00",
+  "https://engadget.com/2353777/xbox-outage-december-2026": "2026-12-22T13:25:17+00:00",
+  "https://theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126": "2026-12-22T13:25:17+00:00",
+  "https://engadget.com/2353765/slate-no-frills-ev-pickup-in-production-us": "2026-12-22T13:25:17+00:00",
+  "https://tomshardware.com/software/applications/new-open-source-tool-revives-searching-the-shuttered-annas-archive-swarmholler-packs-11-86-million-records-into-1-71-gib-draws-ai-coding-scrutiny": "2026-12-22T13:25:17+00:00",
+  "https://interestingengineering.com/space/china-space-station-laser-cutting-orbit": "2026-12-22T13:25:17+00:00",
+  "https://theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101": "2026-12-22T13:25:17+00:00",
+  "https://theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk": "2026-12-22T13:25:17+00:00",
+  "https://wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you": "2026-12-22T13:25:17+00:00",
+  "https://insideevs.com/news/819719/bmw-i4-dead-i3-replacement": "2026-12-22T13:25:17+00:00",
+  "https://tomshardware.com/desktops/36-year-old-macintosh-classic-survives-two-years-on-a-canadian-roof-through-rain-snow-and-100-f-summers-boots-right-where-it-sat-via-extension-cord-and-passes-full-hardware-diagnostics": "2026-12-22T13:25:17+00:00",
+  "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide": "2026-12-22T13:25:17+00:00",
+  "https://wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers": "2026-12-22T13:25:17+00:00",
+  "https://theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108": "2026-12-22T13:25:17+00:00",
+  "https://wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration": "2026-12-22T13:25:17+00:00",
+  "https://interestingengineering.com/energy/960-mw-us-nuclear-plant": "2026-12-22T13:25:17+00:00",
+  "https://wired.com/story/expired-tired-wired-far-right-2027": "2026-12-22T13:25:17+00:00",
+  "https://wired.com/story/expired-tired-wired-hollywood-ai": "2026-12-22T13:25:17+00:00",
+  "https://theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces": "2026-12-22T13:25:17+00:00",
+  "https://zoomit.ir/car/473560-freelander-8-suv-uae-export": "2026-12-22T13:25:17+00:00",
+  "https://digiato.com/mobile/redmi-note-18-series-launched-china": "2026-12-22T13:25:17+00:00",
+  "https://zoomit.ir/human-science/473641-ancient-peru-wall-el-nino-storms-las-salinas-de-chao": "2026-12-22T13:25:17+00:00",
+  "https://zoomit.ir/ai-articles/473643-meta-muse-agent-network-launched": "2026-12-22T13:25:17+00:00",
+  "https://zoomit.ir/iran-news/473632-irancell-marketplace-400m-credit-loan": "2026-12-22T13:25:17+00:00",
+  "https://digiato.com/internet-network/google-contract-breaking-ai-search-deleted-post": "2026-12-22T13:25:17+00:00",
+  "https://digiato.com/artificial-intelligence/anthropic-self-improving-ai-speed-limit-2": "2026-12-22T13:25:17+00:00",
+  "https://zoomit.ir/headset/473557-samsung-galaxy-studio-buds-active": "2026-12-22T13:25:17+00:00"
  },
  "queue": [
-  {
-   "url": "https://insideevs.com/news/819654/ev-sales-record-global-november/",
-   "title": "Over A Quarter Of Global Car Sales Were Fully Electric In November For The First Time Ever",
-   "summary": "The share of combustion-engine cars sold globally continues to drop as EVs take off.",
-   "published": "2026-12-21T23:15:49+00:00",
-   "source_name": "InsideEVs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.motor1.com/images/mgl/ojJkRq/s3/global-ev-sales.jpg",
-   "sources": [
-    {
-     "name": "InsideEVs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://insideevs.com/news/819654/ev-sales-record-global-november/",
-     "post_url": "https://insideevs.com/news/819654/ev-sales-record-global-november/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "عبور سهم خودروهای برقی از مرز ۲۵ درصد فروش جهانی",
-   "summary_fa": "برای نخستین بار در ماه نوامبر، بیش از یک‌چهارم خودروهای فروخته شده در جهان تمام‌برقی بودند. این آمار نشان‌دهنده کاهش مداوم تقاضا برای خودروهای بنزینی و رشد سریع بازار خودروهای الکتریکی است.",
-   "emoji": "🚗",
-   "added_at": "2026-12-21T23:33:41+00:00",
-   "queued_at": "2026-12-21T23:33:41+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
-   "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. According to Artificial Analysis, the cost per task has actually gone down. The article Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning appeared first on The Decoder .",
-   "published": "2026-12-21T21:06:47+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/opus_sonnet_56.png",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-     "post_url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
-    },
-    {
-     "name": "Interesting Engineering",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://interestingengineering.com/ai-robotics/anthropic-claude-opus-sonnet-5-6-models",
-     "post_url": "https://interestingengineering.com/ai-robotics/anthropic-claude-opus-sonnet-5-6-models"
-    },
-    {
-     "name": "Simon Willison",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-     "post_url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
-    },
-    {
-     "name": "Simon Willison",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-     "post_url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
-    }
-   ],
-   "alias_urls": [
-    "https://interestingengineering.com/ai-robotics/anthropic-claude-opus-sonnet-5-6-models",
-    "https://simonwillison.net/2026/Dec/21/artificial-analysis",
-    "https://simonwillison.net/2026/Dec/21/claude-5-6",
-    "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning"
-   ],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "عرضه مدل‌های جدید Claude 5.6 توسط Anthropic",
-   "summary_fa": "شرکت Anthropic مدل‌های Claude Opus 5.6 و Sonnet 5.6 را با قابلیت‌های بهبودیافته در کدنویسی و درک فضایی منتشر کرد. این مدل‌ها با همان قیمت قبلی عرضه شده‌اند و مدل Sonnet 5.6 اکنون به عنوان گزینه پیش‌فرض برای کاربران رایگان در دسترس است.",
-   "emoji": "🤖",
-   "added_at": "2026-12-21T23:33:41+00:00",
-   "queued_at": "2026-12-21T23:33:41+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-   "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-   "published": "2026-12-21T21:52:38+00:00",
-   "source_name": "Wired",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
-   "sources": [
-    {
-     "name": "Wired",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-     "post_url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
-    },
-    {
-     "name": "The Verge",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-     "post_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
-    },
-    {
-     "name": "Interesting Engineering",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://interestingengineering.com/ai-robotics/us-house-semiconductor-export-control-bill-china",
-     "post_url": "https://interestingengineering.com/ai-robotics/us-house-semiconductor-export-control-bill-china"
-    },
-    {
-     "name": "BBC World",
-     "tier": "world",
-     "type": "feed",
-     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "post_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Reuters",
-     "tier": "world",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5"
-    },
-    {
-     "name": "Digiato",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://digiato.com/computers-hardware/us-congress-nvidia-chip-export-controls",
-     "post_url": "https://digiato.com/computers-hardware/us-congress-nvidia-chip-export-controls"
-    }
-   ],
-   "alias_urls": [
-    "https://bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "https://digiato.com/computers-hardware/us-congress-nvidia-chip-export-controls",
-    "https://interestingengineering.com/ai-robotics/us-house-semiconductor-export-control-bill-china",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
-    "https://theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-    "https://wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands"
-   ],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "تشدید محدودیت‌های کنگره آمریکا بر صادرات تراشه‌های هوش مصنوعی به چین",
-   "summary_fa": "کنگره آمریکا با هدف کند کردن پیشرفت چین در حوزه هوش مصنوعی، قوانین سخت‌گیرانه‌ای را برای صادرات تراشه‌های پیشرفته تصویب کرد. این اقدام می‌تواند زنجیره تأمین جهانی سخت‌افزارهای هوش مصنوعی را تحت تأثیر قرار دهد.",
-   "emoji": "💻",
-   "added_at": "2026-12-21T23:33:41+00:00",
-   "queued_at": "2026-12-21T23:33:41+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/",
-   "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
-   "summary": "Tesla (TSLA) is facing a new wrongful-death lawsuit over a fatal “Autopilot” crash. The widow of Dr. Syed Imam, an Illinois physician, says his 2025 Model 3 didn’t stop for a semi truck crossing a rural highway and hit its trailer. It’s the same type of crash that killed Tesla drivers in 2016 and 2019. Federal investigators warned about it after the first one. more…",
-   "published": "2026-12-21T23:02:44+00:00",
-   "source_name": "Electrek",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Syed-Imam-fatal-Tesla-Autopilot-crash.jpeg?quality=82&#038;strip=all&#038;w=1600",
-   "sources": [
-    {
-     "name": "Electrek",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/",
-     "post_url": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "شکایت جدید از تسلا در پی تصادف مرگبار با اتوپایلوت",
-   "summary_fa": "خانواده یک پزشک در آمریکا از تسلا به دلیل عملکرد سیستم اتوپایلوت در یک تصادف مرگبار شکایت کردند. این حادثه مشابه تصادف‌های قبلی است که در آن خودرو نتوانسته تریلرهای عبوری از عرض جاده را تشخیص دهد.",
-   "emoji": "🚗",
-   "added_at": "2026-12-21T23:33:41+00:00",
-   "queued_at": "2026-12-21T23:33:41+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-   "published": "2026-12-21T21:55:48+00:00",
-   "source_name": "TechCrunch",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-     "post_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
-    }
-   ],
-   "alias_urls": [
-    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it"
-   ],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "انتقاد مدیرعامل مایکروسافت از آزمایشگاه‌های هوش مصنوعی",
-   "summary_fa": "ساتیا نادلا در یادداشتی آزمایشگاه‌های هوش مصنوعی را به ایجاد بحران‌های امنیت سایبری و سپس کسب سود از همان بحران‌ها متهم کرد. این اظهارنظر نشان‌دهنده چالش‌های جدی در مدیریت امنیت و اخلاق در توسعه مدل‌های هوش مصنوعی است.",
-   "emoji": "🤖",
-   "added_at": "2026-12-21T23:33:41+00:00",
-   "queued_at": "2026-12-21T23:33:41+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://interestingengineering.com/space/spacex-starship-flight-16-super-heavy-booster-catch",
-   "title": "SpaceX catches Super Heavy booster after successful Starship Flight 16 launch",
-   "summary": "After a ground-side propellant leak triggered a delay during Sunday’s launch window, Starship’s 16th integrated...",
-   "published": "2026-12-21T21:55:36+00:00",
-   "source_name": "Interesting Engineering",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Spacex-starshipflight-16.jpg",
-   "sources": [
-    {
-     "name": "Interesting Engineering",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://interestingengineering.com/space/spacex-starship-flight-16-super-heavy-booster-catch",
-     "post_url": "https://interestingengineering.com/space/spacex-starship-flight-16-super-heavy-booster-catch"
-    },
-    {
-     "name": "Zoomit",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://www.zoomit.ir/space/473592-spacex-starship-flight-16-super-heavy-catch/",
-     "post_url": "https://www.zoomit.ir/space/473592-spacex-starship-flight-16-super-heavy-catch/"
-    },
-    {
-     "name": "Engadget",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
-     "post_url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
-    }
-   ],
-   "alias_urls": [
-    "https://engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16",
-    "https://interestingengineering.com/space/spacex-starship-flight-16-super-heavy-booster-catch",
-    "https://zoomit.ir/space/473592-spacex-starship-flight-16-super-heavy-catch"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "science",
-   "title_fa": "موفقیت اسپیس‌اکس در فرود بوستر سوپر هوی",
-   "summary_fa": "اسپیس‌اکس در شانزدهمین پرتاب آزمایشی استارشیپ موفق شد بوستر سوپر هوی را با موفقیت بازیابی کند. این دستاورد گام مهمی در جهت کاهش هزینه‌های پرتاب‌های فضایی و استفاده مجدد از تجهیزات است.",
-   "emoji": "🚀",
-   "added_at": "2026-12-21T23:33:41+00:00",
-   "queued_at": "2026-12-21T23:33:41+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-   "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-   "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]",
-   "published": "2026-12-21T21:42:20+00:00",
-   "source_name": "The Verge",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "sources": [
-    {
-     "name": "The Verge",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-     "post_url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "پشتیبانی از HDMI 2.1 برای کارت‌های گرافیک AMD در لینوکس",
-   "summary_fa": "هسته لینوکس ۷.۴ با بهبود درایورهای متن‌باز AMD، پشتیبانی از قابلیت‌های پیشرفته HDMI 2.1 را فراهم کرد. این به‌روزرسانی امکان استفاده از نرخ نوسازی بالاتر و کیفیت تصویر بهتر را برای کاربران لینوکس ممکن می‌کند.",
-   "emoji": "💻",
-   "added_at": "2026-12-21T23:33:41+00:00",
-   "queued_at": "2026-12-21T23:33:41+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-   "published": "2026-12-21T21:35:40+00:00",
-   "source_name": "TechCrunch",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-     "post_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
-    }
-   ],
-   "alias_urls": [
-    "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "کاهش محدودیت‌های OpenAI برای متخصصان امنیت سایبری",
-   "summary_fa": "شرکت OpenAI مدل جدیدی را برای کمک به متخصصان امنیت جهت شناسایی و رفع سریع‌تر آسیب‌پذیری‌های سیستم‌ها منتشر کرد. این تغییر به کارشناسان اجازه می‌دهد از هوش مصنوعی برای دفاع موثرتر در برابر حملات استفاده کنند.",
-   "emoji": "🤖",
-   "added_at": "2026-12-21T23:33:41+00:00",
-   "queued_at": "2026-12-21T23:33:41+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-   "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-   "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
-   "published": "2026-12-21T21:31:09+00:00",
-   "source_name": "TechCrunch",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.motor1.com/images/mgl/ojGlx4/s3/embargo-4-24-10-20-pm-et-slate-auto-truck.jpg",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-     "post_url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
-    },
-    {
-     "name": "InsideEVs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://insideevs.com/news/819649/slate-ev-production-starts-indiana/",
-     "post_url": "https://insideevs.com/news/819649/slate-ev-production-starts-indiana/"
-    }
-   ],
-   "alias_urls": [
-    "https://insideevs.com/news/819649/slate-ev-production-starts-indiana",
-    "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck"
-   ],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "آغاز تولید وانت برقی ارزان‌قیمت توسط Slate Auto",
-   "summary_fa": "شرکت Slate Auto تولید وانت‌های برقی ساده و بدون تجهیزات پیچیده دیجیتالی را آغاز کرد. این خودرو با تمرکز بر سادگی و قیمت پایین برای استفاده‌های کاربردی طراحی شده است.",
-   "emoji": "🚗",
-   "added_at": "2026-12-21T23:33:41+00:00",
-   "queued_at": "2026-12-21T23:33:41+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://interestingengineering.com/ai-robotics/meta-post-quantum-cryptography-2027-deadline",
-   "title": "Meta fast-tracks post-quantum cryptography upgrades across its critical systems",
-   "summary": "Meta plans to complete its transition to post-quantum cryptography (PQC) by the end of 2027....",
-   "published": "2026-12-21T21:21:38+00:00",
-   "source_name": "Interesting Engineering",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Meta-signboard.jpg",
-   "sources": [
-    {
-     "name": "Interesting Engineering",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://interestingengineering.com/ai-robotics/meta-post-quantum-cryptography-2027-deadline",
-     "post_url": "https://interestingengineering.com/ai-robotics/meta-post-quantum-cryptography-2027-deadline"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "متا سیستم‌های خود را به رمزنگاری مقاوم در برابر کوانتوم مجهز می‌کند",
-   "summary_fa": "شرکت متا قصد دارد تا پایان سال ۲۰۲۷ تمامی سیستم‌های حیاتی خود را به استانداردهای رمزنگاری پساکوانتومی ارتقا دهد. این اقدام برای محافظت از داده‌ها در برابر تهدیدات احتمالی رایانه‌های کوانتومی آینده انجام می‌شود.",
-   "emoji": "🛡",
-   "added_at": "2026-12-21T23:33:41+00:00",
-   "queued_at": "2026-12-21T23:33:41+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-   "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-   "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including […]",
-   "published": "2026-12-21T20:50:41+00:00",
-   "source_name": "The Verge",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "sources": [
-    {
-     "name": "The Verge",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-     "post_url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "science",
-   "title_fa": "پایان ماموریت فضاپیمای Mars Odyssey ناسا",
-   "summary_fa": "فضاپیمای Mars Odyssey پس از ۲۵ سال گردش به دور مریخ و ثبت بیش از ۱.۵ میلیون تصویر، به کار خود پایان داد. آخرین تصاویر ارسالی این کاوشگر شامل دهانه Gale است که مریخ‌نورد Curiosity در آن فرود آمده بود.",
-   "emoji": "🚀",
-   "added_at": "2026-12-21T23:33:41+00:00",
-   "queued_at": "2026-12-21T23:33:41+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-   "title": "Robots build solar farms as US solar power growth faces labor shortage",
-   "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-   "published": "2026-12-21T20:29:59+00:00",
-   "source_name": "Ars Technica",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
-   "sources": [
-    {
-     "name": "Ars Technica",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-     "post_url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "استفاده از ربات‌ها برای نصب پنل‌های خورشیدی",
-   "summary_fa": "با توجه به کمبود نیروی کار در صنعت انرژی خورشیدی، ربات‌های جدیدی طراحی شده‌اند که می‌توانند روزانه ۶۰۰ پنل خورشیدی را در کنار نیروی انسانی نصب کنند. این فناوری سرعت توسعه مزارع خورشیدی را به شکل قابل توجهی افزایش می‌دهد.",
-   "emoji": "🦾",
-   "added_at": "2026-12-21T23:33:41+00:00",
-   "queued_at": "2026-12-21T23:33:41+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://interestingengineering.com/science/lanthanum-scandium-hydrides-superconductivity-temperatures",
-   "title": "Superconductivity reaches 20.93°F in lanthanum-scandium hydride under pressure",
-   "summary": "Scientists have found that lanthanum-scandium hydrides become superconducting at temperatures up to 20.93°F. In a...",
-   "published": "2026-12-21T20:24:07+00:00",
-   "source_name": "Interesting Engineering",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-51.jpg",
-   "sources": [
-    {
-     "name": "Interesting Engineering",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://interestingengineering.com/science/lanthanum-scandium-hydrides-superconductivity-temperatures",
-     "post_url": "https://interestingengineering.com/science/lanthanum-scandium-hydrides-superconductivity-temperatures"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "science",
-   "title_fa": "دستیابی به ابررسانایی در دمای بالاتر",
-   "summary_fa": "دانشمندان موفق شدند با استفاده از ترکیبات لانتانیم-اسکاندیم هیدرید تحت فشار، به خاصیت ابررسانایی در دمای حدود ۲۰ درجه فارنهایت دست یابند. این دستاورد گامی مهم در مسیر انتقال انرژی بدون اتلاف محسوب می‌شود.",
-   "emoji": "🔬",
-   "added_at": "2026-12-21T23:33:41+00:00",
-   "queued_at": "2026-12-21T23:33:41+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://electrek.co/2026/12/21/the-chevy-silverado-ev-starts-at-65k-but-300-miles-costs-more/",
-   "title": "The 2027 Chevy Silverado EV starts at $65,000, unless you want 300+ miles of range",
-   "summary": "With the Ford F-150 Lightning gone, Chevy now has America’s most affordable full-size electric pickup. But you’ll have to pay more to get over 300 miles of range in the 2027 Silverado EV . more…",
-   "published": "2026-12-21T20:15:02+00:00",
-   "source_name": "Electrek",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Chevy-Silverado-EV-2027-price-range.jpeg?quality=82&#038;strip=all&#038;w=1400",
-   "sources": [
-    {
-     "name": "Electrek",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://electrek.co/2026/12/21/the-chevy-silverado-ev-starts-at-65k-but-300-miles-costs-more/",
-     "post_url": "https://electrek.co/2026/12/21/the-chevy-silverado-ev-starts-at-65k-but-300-miles-costs-more/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "قیمت‌گذاری مدل ۲۰۲۷ شورولت Silverado EV",
-   "summary_fa": "نسخه پایه وانت برقی شورولت Silverado EV با قیمت ۶۵ هزار دلار عرضه می‌شود، اما برای دستیابی به برد حرکتی بیش از ۳۰۰ مایل باید هزینه بیشتری پرداخت کرد. این خودرو اکنون یکی از گزینه‌های اصلی در بازار وانت‌های برقی آمریکا است.",
-   "emoji": "🚗",
-   "added_at": "2026-12-21T23:33:41+00:00",
-   "queued_at": "2026-12-21T23:33:41+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
-   "title": "Meta launches Muse Network, letting users' personal AI agents work together",
-   "summary": "For making plans via AI assistants, rather than actually talking to people you know.",
-   "published": "2026-12-21T23:50:55+00:00",
-   "source_name": "Engadget",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://www.engadget.com/img/gallery/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/l-intro-1797896913.jpg",
-   "sources": [
-    {
-     "name": "Engadget",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
-     "post_url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "راه‌اندازی شبکه Muse توسط Meta",
-   "summary_fa": "متا شبکه Muse را معرفی کرد که به دستیارهای هوش مصنوعی شخصی اجازه می‌دهد برای انجام وظایف با یکدیگر همکاری کنند. این قابلیت به کاربران کمک می‌کند تا برنامه‌ریزی‌های پیچیده را به جای تعامل مستقیم با افراد، به هوش مصنوعی بسپارند.",
-   "emoji": "🤖",
-   "added_at": "2026-12-22T00:02:04+00:00",
-   "queued_at": "2026-12-22T00:02:04+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
-   "title": "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development'",
-   "summary": "OpenAI's new Voyager program unlocks the GPT-Ada AI model for select partners, which has applications in chip design, game development, robotics, and more.",
-   "published": "2026-12-21T20:00:00+00:00",
-   "source_name": "Tom's Hardware",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.mos.cms.futurecdn.net/tg3zsRRq9zFK6XjJo5zU6g-1920-80.png",
-   "sources": [
-    {
-     "name": "Tom's Hardware",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
-     "post_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "معرفی برنامه Voyager توسط OpenAI برای طراحی تراشه",
-   "summary_fa": "اوپن‌ای‌آی برنامه Voyager را با استفاده از مدل GPT-Ada برای کاربردهای تخصصی در طراحی تراشه، بازی‌سازی و رباتیک معرفی کرد. این ابزار به شرکای منتخب کمک می‌کند تا فرآیندهای مهندسی پیچیده را با هوش مصنوعی تسریع کنند.",
-   "emoji": "🧠",
-   "added_at": "2026-12-22T00:02:04+00:00",
-   "queued_at": "2026-12-22T00:02:04+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://interestingengineering.com/military/aselsan-tolun-f-bombs-f-16-release",
-   "title": "F-16 strikes four target points 328 feet apart with ASELSAN’s TOLUN F bombs during test",
-   "summary": "A Turkish F-16 fighter jet has demonstrated how four guided bombs can hit separate points...",
-   "published": "2026-12-21T19:52:03+00:00",
-   "source_name": "Interesting Engineering",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/aseslan-fighter.jpg",
-   "sources": [
-    {
-     "name": "Interesting Engineering",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://interestingengineering.com/military/aselsan-tolun-f-bombs-f-16-release",
-     "post_url": "https://interestingengineering.com/military/aselsan-tolun-f-bombs-f-16-release"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "آزمایش موفق بمب‌های هدایت‌شونده TOLUN در ترکیه",
-   "summary_fa": "جنگنده F-16 ترکیه در یک آزمایش موفق توانست چهار هدف مجزا را با استفاده از بمب‌های هدایت‌شونده TOLUN ساخت شرکت ASELSAN هدف قرار دهد. این فناوری دقت بالای تسلیحات هوشمند در عملیات‌های نظامی را نشان می‌دهد.",
-   "emoji": "🛡",
-   "added_at": "2026-12-22T00:02:04+00:00",
-   "queued_at": "2026-12-22T00:02:04+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://newatlas.com/wearables/ringio-talks-back-through-skin/",
-   "title": "New type of smart ring 'talks back' through your skin",
-   "summary": "Gollum from The Lord of the Rings fantasy world spent centuries muttering to the One Ring. Sadly, like most smart rings today, it never quite \"spoke back.\" Researchers at the University of Chicago have now developed a smart ring that responds to its wearer while also enabling touchscreen-like interaction with digital interfaces. Continue Reading Category: Wearables , Consumer Tech , Technology Tags: ring , University of Chicago , Tactile , Input Device",
-   "published": "2026-12-21T19:34:20+00:00",
-   "source_name": "New Atlas",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://assets.newatlas.com/dims4/default/8544622/2147483647/strip/true/crop/2519x1679+0+0/resize/1440x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F19%2F70%2F2d564cba4b8aa56cd2fe713d10fc%2F3-fulldevice-wearingcredit-lonniechien-and-pedrolopes.jpeg",
-   "sources": [
-    {
-     "name": "New Atlas",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://newatlas.com/wearables/ringio-talks-back-through-skin/",
-     "post_url": "https://newatlas.com/wearables/ringio-talks-back-through-skin/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "توسعه حلقه هوشمند با قابلیت تعامل لمسی",
-   "summary_fa": "محققان دانشگاه شیکاگو حلقه هوشمندی ساخته‌اند که از طریق پوست کاربر بازخورد ارائه می‌دهد و امکان کنترل رابط‌های دیجیتال را فراهم می‌کند. این گجت پوشیدنی روش جدیدی برای تعامل با دستگاه‌های هوشمند بدون نیاز به صفحه نمایش ایجاد می‌کند.",
-   "emoji": "💻",
-   "added_at": "2026-12-22T00:02:04+00:00",
-   "queued_at": "2026-12-22T00:02:04+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-   "summary": "Pricing will remain the same for both models.",
-   "published": "2026-12-21T19:30:00+00:00",
-   "source_name": "TechCrunch AI",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
-   "sources": [
-    {
-     "name": "TechCrunch AI",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-     "post_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "عرضه مدل‌های جدید Sonnet و Opus توسط Anthropic",
-   "summary_fa": "شرکت Anthropic مدل‌های جدید Sonnet و Opus را با قابلیت‌های بهبودیافته در پردازش سه‌بعدی منتشر کرد. این به‌روزرسانی بدون تغییر در قیمت‌گذاری مدل‌ها در دسترس کاربران قرار گرفته است.",
-   "emoji": "🤖",
-   "added_at": "2026-12-22T00:02:04+00:00",
-   "queued_at": "2026-12-22T00:02:04+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/",
-   "title": "Denmark is the second country where *nobody* buys gas cars anymore",
-   "summary": "Denmark has met the goal it set in 2020 for EV sales, now having 777,000 battery electric vehicles on its roads, and has become the second country with virtually no new gasoline-powered private car sales (though there’s an asterisk on that, stay tuned). The goal was originally set for 2030 and was even strengthened since then, setting an example of how strong targets can be met if they are held to, and if fossil fuel lobbying is ignored. more…",
-   "published": "2026-12-21T19:29:40+00:00",
-   "source_name": "Electrek",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/ezgi-deliklitas-6izOzSrFhVA-unsplash-e1797881221364.jpg?quality=82&#038;strip=all&#038;w=1600",
-   "sources": [
-    {
-     "name": "Electrek",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/",
-     "post_url": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "دانمارک در مسیر حذف کامل خودروهای بنزینی",
-   "summary_fa": "دانمارک با رسیدن به هدف‌گذاری خود، به دومین کشوری تبدیل شده که فروش خودروهای بنزینی شخصی در آن عملاً متوقف شده است. این موفقیت نشان‌دهنده تاثیرگذاری سیاست‌های سخت‌گیرانه در جایگزینی خودروهای برقی است.",
-   "emoji": "🚗",
-   "added_at": "2026-12-22T00:02:04+00:00",
-   "queued_at": "2026-12-22T00:02:04+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-   "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
-   "summary": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI. The article OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models appeared first on The Decoder .",
-   "published": "2026-12-21T19:28:37+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/rich_dystopia-2.png",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-     "post_url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "گمانه‌زنی درباره قراردادهای انحصاری OpenAI و Anthropic",
-   "summary_fa": "گزارش‌ها حاکی از آن است که OpenAI و Anthropic در حال مذاکره برای ارائه دسترسی انحصاری به مدل‌های هوش مصنوعی پیشرفته خود در ازای مبالغ کلان هستند. این اقدام می‌تواند منجر به ایجاد یک سیستم دو‌لایه برای دسترسی به قدرتمندترین ابزارهای هوش مصنوعی شود.",
-   "emoji": "🤖",
-   "added_at": "2026-12-22T00:02:04+00:00",
-   "queued_at": "2026-12-22T00:02:04+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
-   "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
-   "summary": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the model solved an optimization problem Brown couldn't crack during his six years as a PhD student. Brown thinks AI models are just beginning to make rapid strides in research. The article OpenAI's GPT-Ada solves a research problem that stumped an expert for years appeared first on The Decoder .",
-   "published": "2026-12-21T18:55:59+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/poker_ai.png",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
-     "post_url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/"
-    },
-    {
-     "name": "TechCrunch AI",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-     "post_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
-    },
-    {
-     "name": "The Register",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017",
-     "post_url": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017"
-    }
-   ],
-   "alias_urls": [
-    "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
-    "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years",
-    "https://theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "حل یک مسئله پیچیده تحقیقاتی توسط GPT-Ada",
-   "summary_fa": "مدل GPT-Ada موفق شد یک مسئله بهینه‌سازی ریاضی را که سال‌ها برای محققان حل‌نشده باقی مانده بود، در مدت ۴۸ ساعت حل کند. این دستاورد نشان می‌دهد که هوش مصنوعی می‌تواند در حل مسائل پیچیده علمی به ابزاری کلیدی تبدیل شود.",
-   "emoji": "🧠",
-   "added_at": "2026-12-22T00:02:04+00:00",
-   "queued_at": "2026-12-22T00:02:04+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
-   "published": "2026-12-21T19:00:00+00:00",
-   "source_name": "The Verge",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "sources": [
-    {
-     "name": "The Verge",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-     "post_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
-    }
-   ],
-   "alias_urls": [
-    "https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "عرضه مدل‌های جدید Claude و محدودیت‌های تحقیقاتی",
-   "summary_fa": "شرکت Anthropic مدل‌های Claude Opus 5.6 و Claude Sonnet 5.6 را با تمرکز بر کدنویسی و کارهای حرفه‌ای عرضه کرد. با این حال، اعمال محدودیت‌های جدید برای استفاده از این مدل‌ها در تحقیقات هوش مصنوعی با واکنش‌هایی همراه بوده است.",
-   "emoji": "🤖",
-   "added_at": "2026-12-22T00:02:04+00:00",
-   "queued_at": "2026-12-22T00:02:04+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://www.zoomit.ir/ai-articles/473546-microsoft-ceo-warns-ai-cybersecurity-risks/",
-   "title": "هشدار مدیرعامل مایکروسافت: هوش مصنوعی موازنه قدرت را به نفع هکرها تغییر می‌دهد",
-   "summary": "مدیرعامل مایکروسافت هشدار داد پیشرفت هوش مصنوعی با کاهش هزینه‌ی حملات سایبری و دشوارتر کردن دفاع، کفه ترازو را به سود هکرها سنگین می‌کند.",
-   "published": "2026-12-21T23:15:00+00:00",
-   "source_name": "Zoomit",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://api2.zoomit.ir/media/ai-ethics-corporate-goals-6af17656354e588119e4872f?w=1920&q=75",
-   "sources": [
-    {
-     "name": "Zoomit",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://www.zoomit.ir/ai-articles/473546-microsoft-ceo-warns-ai-cybersecurity-risks/",
-     "post_url": "https://www.zoomit.ir/ai-articles/473546-microsoft-ceo-warns-ai-cybersecurity-risks/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "هشدار مدیرعامل مایکروسافت درباره سوءاستفاده هکرها از هوش مصنوعی",
-   "summary_fa": "ساتیا نادلا هشدار داد که پیشرفت‌های هوش مصنوعی با کاهش هزینه‌های حملات سایبری، موازنه قدرت را به نفع هکرها تغییر داده است. این موضوع باعث می‌شود دفاع در برابر حملات پیچیده برای سازمان‌ها دشوارتر شود.",
-   "emoji": "🛡",
-   "added_at": "2026-12-22T00:02:04+00:00",
-   "queued_at": "2026-12-22T00:02:04+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://www.zoomit.ir/mobile/473545-chip-prices-hike-early-2027/",
-   "title": "خبر بد برای خریداران گوشی؛ احتمال افزایش ۳۰ درصدی قیمت‌ها در سال آینده",
-   "summary": "گزارش‌های جدید از احتمال افزایش ۲۰ تا ۳۰ درصدی قیمت عمده‌فروشی تراشه‌ها در سه‌ماهه نخست سال ۲۰۲۷ خبر می‌دهند.",
-   "published": "2026-12-21T21:40:00+00:00",
-   "source_name": "Zoomit",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://api2.zoomit.ir/media/samsung-galaxy-a57-smartphone-6afadbd42314debea39c08e7?w=1920&q=75",
-   "sources": [
-    {
-     "name": "Zoomit",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://www.zoomit.ir/mobile/473545-chip-prices-hike-early-2027/",
-     "post_url": "https://www.zoomit.ir/mobile/473545-chip-prices-hike-early-2027/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "economy",
-   "title_fa": "احتمال افزایش قیمت گوشی‌های هوشمند در سال ۲۰۲۷",
-   "summary_fa": "گزارش‌ها نشان می‌دهند که قیمت عمده‌فروشی تراشه‌ها ممکن است در اوایل سال ۲۰۲۷ بین ۲۰ تا ۳۰ درصد افزایش یابد. این تغییر می‌تواند منجر به گران‌تر شدن قیمت نهایی گوشی‌های هوشمند برای مصرف‌کنندگان شود.",
-   "emoji": "💻",
-   "added_at": "2026-12-22T00:02:04+00:00",
-   "queued_at": "2026-12-22T00:02:04+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://digiato.com/artificial-intelligence/anthropic-claude-5-6-sonnet-5-6-announced",
-   "title": "آنتروپیک از کلاد Opus 5.6 و Sonnet 5.6 با محدودیت‌های جنجالی پرده برداشت",
-   "summary": "کلاد Opus 5.6 و Sonnet 5.6 با عملکرد بهتر، قابلیت مدل‌سازی سه‌بعدی، محدودیت‌های تحقیقاتی جدید و قیمت ثابت از راه می‌رسند. The post آنتروپیک از کلاد Opus 5.6 و Sonnet 5.6 با محدودیت‌های جنجالی پرده برداشت appeared first on دیجیاتو .",
-   "published": "2026-12-21T19:44:20+00:00",
-   "source_name": "Digiato",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://static.digiato.com/digiato/2026/12/AI-Research-Restrictions-on-Display.webp",
-   "sources": [
-    {
-     "name": "Digiato",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://digiato.com/artificial-intelligence/anthropic-claude-5-6-sonnet-5-6-announced",
-     "post_url": "https://digiato.com/artificial-intelligence/anthropic-claude-5-6-sonnet-5-6-announced"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "معرفی مدل‌های جدید کلاد Opus 5.6 و Sonnet 5.6 توسط آنتروپیک",
-   "summary_fa": "شرکت آنتروپیک مدل‌های جدید کلاد Opus 5.6 و Sonnet 5.6 را با قابلیت‌های پیشرفته مدل‌سازی سه‌بعدی و عملکرد بهبودیافته عرضه کرد. این مدل‌ها با قیمت ثابت ارائه شده‌اند اما محدودیت‌های تحقیقاتی جدیدی برای آن‌ها در نظر گرفته شده است.",
-   "emoji": "🤖",
-   "added_at": "2026-12-22T00:02:04+00:00",
-   "queued_at": "2026-12-22T00:02:04+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
   {
    "url": "https://interestingengineering.com/ai-robotics/rice-researchers-ultrafast-robot-motion-planning",
    "title": "Robots could plan complex movements in milliseconds with new CPU-powered method",
@@ -1317,36 +457,6 @@
    "photo_sent": false
   },
   {
-   "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
-   "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
-   "summary": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. The limiting factor is no longer code, he says, but imagination. The article Claude Code creator Boris Cherny says the \"software singularity\" has arrived appeared first on The Decoder .",
-   "published": "2026-12-22T09:40:04+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/cherny_anthropc_head.png",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
-     "post_url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "تغییر بنیادین در تولید نرم‌افزار با هوش مصنوعی",
-   "summary_fa": "بوریس چرنی، خالق Claude Code، اعلام کرد که هوش مصنوعی اکنون نزدیک به ۱۰۰ درصد کدهای شرکت Anthropic را می‌نویسد. این تحول نشان می‌دهد که بهره‌وری مهندسان نرم‌افزار به دلیل استفاده از ابزارهای هوش مصنوعی تا ده‌ها برابر افزایش یافته است.",
-   "emoji": "🤖",
-   "added_at": "2026-12-22T10:38:40+00:00",
-   "queued_at": "2026-12-22T10:38:40+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://newatlas.com/brain/alzheimers-dementia/alzheimers-disease-aro-mapt-sc-human-trial/",
    "title": "'Really exciting' Alzheimer's jab advances to first dementia trial",
    "summary": "A promising injectable drug that targets tau production has the green light to be tested on people in the early stages of Alzheimer's disease (AD). This comes following the results of its first human trial, where it was shown to reduce tau levels by 73% in the brains of healthy individuals. Continue Reading Category: Alzheimer's & Dementia , Brain Health , Body and Mind Tags: University College London , Alzheimer's disease , Dementia , Drug delivery , Drug development , clinical trials , Brain , Blood-brain barrier , Tau protein , Tauopathy , Amyloid-beta protein",
@@ -1512,9 +622,27 @@
      "type": "feed",
      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
      "post_url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/"
+    },
+    {
+     "name": "The Verge",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+     "post_url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+    },
+    {
+     "name": "Zoomit",
+     "tier": "persian",
+     "type": "feed",
+     "url": "https://www.zoomit.ir/ai-articles/473643-meta-muse-agent-network-launched/",
+     "post_url": "https://www.zoomit.ir/ai-articles/473643-meta-muse-agent-network-launched/"
     }
    ],
-   "alias_urls": [],
+   "alias_urls": [
+    "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans",
+    "https://theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "https://zoomit.ir/ai-articles/473643-meta-muse-agent-network-launched"
+   ],
    "importance": 7,
    "topic": "ai_tech",
    "category": "ai",
@@ -1615,6 +743,396 @@
    "queued_at": "2026-12-22T10:38:40+00:00",
    "attempts": 0,
    "photo_sent": false
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
+   "title": "ASML and EU condemn new US bans on chipmaking equipment for China — warn servicing curbs could worsen chip shortages and put IP at risk",
+   "summary": "ASML and EU criticize U.S. MATCH Act, warn that it could accelerate development of Chinese immersion DUV lithography and harm economic security.",
+   "published": "2026-12-22T13:20:00+00:00",
+   "source_name": "Tom's Hardware",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cdn.mos.cms.futurecdn.net/QMLzVZBPEqC8doXWaRfWN5-1920-80.jpg",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
+     "post_url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "انتقاد ASML و اتحادیه اروپا از محدودیت‌های جدید آمریکا علیه چین",
+   "summary_fa": "شرکت ASML و اتحادیه اروپا نسبت به محدودیت‌های جدید آمریکا برای صادرات تجهیزات تراشه‌سازی به چین هشدار دادند. این محدودیت‌ها می‌تواند باعث اختلال در زنجیره تأمین جهانی و تشدید کمبود تراشه در بازار شود.",
+   "emoji": "🛡",
+   "added_at": "2026-12-22T13:25:17+00:00",
+   "queued_at": "2026-12-22T13:25:17+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+   "title": "The Arc browser is dead. It’s also everywhere",
+   "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made […]",
+   "published": "2026-12-22T13:00:00+00:00",
+   "source_name": "The Verge",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "sources": [
+    {
+     "name": "The Verge",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+     "post_url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 6,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "پایان کار مرورگر Arc",
+   "summary_fa": "مرورگر Arc پس از پنج سال توسعه، به طور رسمی به کار خود پایان داد. این مرورگر که به دلیل قابلیت‌های نوآورانه طرفداران زیادی داشت، اکنون از دسترس خارج شده است.",
+   "emoji": "💻",
+   "added_at": "2026-12-22T13:25:17+00:00",
+   "queued_at": "2026-12-22T13:25:17+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal",
+   "title": "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers — up to 960 MW project is Amazon's third nuclear deal toward its 5 GW goal",
+   "summary": "The deal looks at the feasibility of deploying SMRs to add up to 960 megawatts of capacity to Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania.",
+   "published": "2026-12-22T12:55:42+00:00",
+   "source_name": "Tom's Hardware",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cdn.mos.cms.futurecdn.net/rfdzpRBw8X89iptzBUUspU-1920-80.png",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal",
+     "post_url": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 8,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "سرمایه‌گذاری آمازون بر انرژی هسته‌ای برای دیتاسنترهای هوش مصنوعی",
+   "summary_fa": "آمازون قراردادی برای استفاده از ۱۲ راکتور هسته‌ای کوچک جهت تأمین برق دیتاسنترهای هوش مصنوعی خود امضا کرد. این اقدام در راستای تأمین انرژی پایدار برای پردازش‌های سنگین هوش مصنوعی انجام شده است.",
+   "emoji": "⚡",
+   "added_at": "2026-12-22T13:25:17+00:00",
+   "queued_at": "2026-12-22T13:25:17+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://interestingengineering.com/energy/2-2-volt-water-based-battery",
+   "title": "2.2-volt water-based battery stays stable for 240 hours using parasitic reactions",
+   "summary": "Researchers from Yale Engineering have developed an aqueous flow battery with an open-circuit voltage of...",
+   "published": "2026-12-22T12:53:03+00:00",
+   "source_name": "Interesting Engineering",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Aqueous-redox-flow-battery.jpg",
+   "sources": [
+    {
+     "name": "Interesting Engineering",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://interestingengineering.com/energy/2-2-volt-water-based-battery",
+     "post_url": "https://interestingengineering.com/energy/2-2-volt-water-based-battery"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 6,
+   "topic": "ai_tech",
+   "category": "science",
+   "title_fa": "توسعه باتری‌های آبی با پایداری بالا",
+   "summary_fa": "محققان دانشگاه ییل موفق به ساخت یک باتری جریان آبی شده‌اند که می‌تواند انرژی را برای مدت طولانی‌تری ذخیره کند. این فناوری می‌تواند راهکاری برای ذخیره‌سازی انرژی‌های تجدیدپذیر باشد.",
+   "emoji": "🔬",
+   "added_at": "2026-12-22T13:25:17+00:00",
+   "queued_at": "2026-12-22T13:25:17+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/decoy-hard-drive-stuffed-with-encrypted-4k-mrbeast-videos-and-a-gps-tracker-unmasks-suspected-chinese-operatives-five-month-sting-unravels-months-long-signal-tip-line-hijack",
+   "title": "Decoy hard drive stuffed with a GPS tracker and encrypted 4K MrBeast videos unmasks suspected Chinese operatives — five-month sting unravels months-long Signal tip line hijack",
+   "summary": "Chinese intelligence operatives allegedly hijacked The Intercept’s confidential Signal tip line for months via a username vulnerability to steal U.S. intelligence secrets, according to a five-month counter-espionage investigation by Hewa Network.",
+   "published": "2026-12-22T12:26:36+00:00",
+   "source_name": "Tom's Hardware",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cdn.mos.cms.futurecdn.net/G32SEkp7Z3oUCZMotMwLNk-1920-80.jpg",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.tomshardware.com/tech-industry/cyber-security/decoy-hard-drive-stuffed-with-encrypted-4k-mrbeast-videos-and-a-gps-tracker-unmasks-suspected-chinese-operatives-five-month-sting-unravels-months-long-signal-tip-line-hijack",
+     "post_url": "https://www.tomshardware.com/tech-industry/cyber-security/decoy-hard-drive-stuffed-with-encrypted-4k-mrbeast-videos-and-a-gps-tracker-unmasks-suspected-chinese-operatives-five-month-sting-unravels-months-long-signal-tip-line-hijack"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "شناسایی جاسوسان چینی با استفاده از تله‌گذاری دیجیتال",
+   "summary_fa": "محققان با استفاده از یک هارد دیسک حاوی ردیاب GPS و داده‌های رمزگذاری شده، موفق به شناسایی عوامل اطلاعاتی چین شدند که خط ارتباطی امن Signal را هک کرده بودند. این اقدام نشان‌دهنده روش‌های پیچیده مقابله با جاسوسی سایبری برای محافظت از اطلاعات حساس است.",
+   "emoji": "🛡",
+   "added_at": "2026-12-22T13:25:17+00:00",
+   "queued_at": "2026-12-22T13:25:17+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://www.engadget.com/2353777/xbox-outage-december-2026/",
+   "title": "An Xbox outage is stopping users from playing 'most games'",
+   "summary": "Xbox's account and profile service is suffering from a major outage, preventing players from accessing most games and apps as well as social features.",
+   "published": "2026-12-22T12:21:29+00:00",
+   "source_name": "Engadget",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://www.engadget.com/img/gallery/an-xbox-outage-is-stopping-users-from-playing-most-games/l-intro-1797942004.jpg",
+   "sources": [
+    {
+     "name": "Engadget",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.engadget.com/2353777/xbox-outage-december-2026/",
+     "post_url": "https://www.engadget.com/2353777/xbox-outage-december-2026/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 6,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "اختلال گسترده در سرویس‌های ایکس‌باکس",
+   "summary_fa": "سرویس‌های حساب کاربری و پروفایل ایکس‌باکس دچار قطعی شده‌اند که دسترسی کاربران به بازی‌ها و قابلیت‌های اجتماعی را مختل کرده است. این مشکل باعث شده تا بسیاری از گیمرها در اجرای بازی‌های خود با محدودیت مواجه شوند.",
+   "emoji": "💻",
+   "added_at": "2026-12-22T13:25:17+00:00",
+   "queued_at": "2026-12-22T13:25:17+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://interestingengineering.com/space/china-space-station-laser-cutting-orbit",
+   "title": "World’s first: China’s space station hosts remotely operated laser cutting test",
+   "summary": "Engineers in China have made millimeter-level precision cuts using a remotely operated laser outside the...",
+   "published": "2026-12-22T12:02:51+00:00",
+   "source_name": "Interesting Engineering",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Tiangong_Space_Station_Rendering_2022.11.01.jpg",
+   "sources": [
+    {
+     "name": "Interesting Engineering",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://interestingengineering.com/space/china-space-station-laser-cutting-orbit",
+     "post_url": "https://interestingengineering.com/space/china-space-station-laser-cutting-orbit"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "science",
+   "title_fa": "اولین آزمایش برش لیزری از راه دور در ایستگاه فضایی چین",
+   "summary_fa": "مهندسان چینی موفق شدند با استفاده از یک لیزر که از راه دور کنترل می‌شد، عملیات برش با دقت میلی‌متری را در خارج از ایستگاه فضایی انجام دهند. این دستاورد گامی مهم در توسعه فناوری‌های تعمیرات و ساخت‌وساز در محیط فضا محسوب می‌شود.",
+   "emoji": "🚀",
+   "added_at": "2026-12-22T13:25:17+00:00",
+   "queued_at": "2026-12-22T13:25:17+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+   "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+   "summary": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
+   "published": "2026-12-22T11:26:00+00:00",
+   "source_name": "The Register",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://image.theregister.com/?imageId=5308391&width=800",
+   "sources": [
+    {
+     "name": "The Register",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+     "post_url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "قطعی سرویس‌های ابری Ivanti در پی حمله سایبری",
+   "summary_fa": "شرکت Ivanti به دلیل یک حمله سایبری که از هوش مصنوعی برای نفوذ استفاده کرده بود، سرویس‌های مدیریت فناوری اطلاعات خود را به طور موقت از دسترس خارج کرد. این حمله منجر به دسترسی غیرمجاز به اطلاعات مشتریان در محیط‌های Microsoft شده است.",
+   "emoji": "🛡",
+   "added_at": "2026-12-22T13:25:17+00:00",
+   "queued_at": "2026-12-22T13:25:17+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://interestingengineering.com/energy/960-mw-us-nuclear-plant",
+   "title": "960 MW US nuclear plant using 12 reactors weighed by Amazon, Vistra, and X-energy",
+   "summary": "Amazon, Vistra, and X-energy have signed new agreements to explore building an advanced nuclear plant...",
+   "published": "2026-12-22T11:03:40+00:00",
+   "source_name": "Interesting Engineering",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Xe-100.jpg",
+   "sources": [
+    {
+     "name": "Interesting Engineering",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://interestingengineering.com/energy/960-mw-us-nuclear-plant",
+     "post_url": "https://interestingengineering.com/energy/960-mw-us-nuclear-plant"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 6,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "همکاری آمازون و شرکای انرژی برای ساخت نیروگاه هسته‌ای پیشرفته",
+   "summary_fa": "شرکت‌های Amazon، Vistra و X-energy در حال بررسی طرحی برای ساخت یک نیروگاه هسته‌ای با ۱۲ راکتور کوچک هستند. این پروژه با هدف تامین انرژی پایدار و عظیم مورد نیاز برای مراکز داده و زیرساخت‌های هوش مصنوعی دنبال می‌شود.",
+   "emoji": "⚡",
+   "added_at": "2026-12-22T13:25:17+00:00",
+   "queued_at": "2026-12-22T13:25:17+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://digiato.com/mobile/redmi-note-18-series-launched-china",
+   "title": "سری ردمی نوت ۱۸ با باتری غول‌پیکر و نمایشگر پرنور معرفی شد",
+   "summary": "این خانواده میان‌رده جدید با تمرکز ویژه بر باتری‌های نزدیک به ۱۰ هزار میلی‌آمپرساعتی و استانداردهای مقاومتی بالا در چین معرفی شدند. The post سری ردمی نوت ۱۸ با باتری غول‌پیکر و نمایشگر پرنور معرفی شد appeared first on دیجیاتو .",
+   "published": "2026-12-22T12:52:45+00:00",
+   "source_name": "Digiato",
+   "tier": "persian",
+   "topic_hint": "iran_internet",
+   "image_url": "https://static.digiato.com/digiato/2026/12/Redmi-Phones-in-Colorful-Studio-Light.webp",
+   "sources": [
+    {
+     "name": "Digiato",
+     "tier": "persian",
+     "type": "feed",
+     "url": "https://digiato.com/mobile/redmi-note-18-series-launched-china",
+     "post_url": "https://digiato.com/mobile/redmi-note-18-series-launched-china"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 6,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "معرفی سری ردمی نوت ۱۸ با باتری‌های بسیار حجیم",
+   "summary_fa": "سری جدید ردمی نوت ۱۸ در چین معرفی شد که ویژگی اصلی آن استفاده از باتری‌های نزدیک به ۱۰ هزار میلی‌آمپرساعتی است. این گوشی‌ها با تمرکز بر شارژدهی بسیار بالا و مقاومت فیزیکی زیاد برای کاربران میان‌رده عرضه شده‌اند.",
+   "emoji": "💻",
+   "added_at": "2026-12-22T13:25:17+00:00",
+   "queued_at": "2026-12-22T13:25:17+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://digiato.com/internet-network/google-contract-breaking-ai-search-deleted-post",
+   "title": "اعتراف گوگل: هوش مصنوعی قرارداد میان سایت‌ها و موتورهای جستجو را به مرز فروپاشی رسانده است",
+   "summary": "مدیر محصول گوگل کلود به مالکان وب‌سایت‌ها توصیه کرده بود برای دیده‌شدن در هوش مصنوعی، نسخه‌های مارک‌داون منتشر کنند. The post اعتراف گوگل: هوش مصنوعی قرارداد میان سایت‌ها و موتورهای جستجو را به مرز فروپاشی رسانده است appeared first on دیجیاتو .",
+   "published": "2026-12-22T12:30:00+00:00",
+   "source_name": "Digiato",
+   "tier": "persian",
+   "topic_hint": "iran_internet",
+   "image_url": "https://static.digiato.com/digiato/2026/12/Google-Searchs-Broken-Clicks-Landscape.webp",
+   "sources": [
+    {
+     "name": "Digiato",
+     "tier": "persian",
+     "type": "feed",
+     "url": "https://digiato.com/internet-network/google-contract-breaking-ai-search-deleted-post",
+     "post_url": "https://digiato.com/internet-network/google-contract-breaking-ai-search-deleted-post"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "چالش گوگل با تاثیر هوش مصنوعی بر وب‌سایت‌ها",
+   "summary_fa": "گوگل تایید کرده که گسترش هوش مصنوعی مدل‌های سنتی تعامل بین وب‌سایت‌ها و موتورهای جستجو را تغییر داده است. این تغییرات ممکن است نحوه نمایش و دسترسی به محتوای وب‌سایت‌ها را در آینده به کلی دگرگون کند.",
+   "emoji": "🧠",
+   "added_at": "2026-12-22T13:25:17+00:00",
+   "queued_at": "2026-12-22T13:25:17+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://digiato.com/artificial-intelligence/anthropic-self-improving-ai-speed-limit-2",
+   "title": "آنتروپیک در مسیر یک نقطه عطف مهم؛ هوش مصنوعی خودبهبوددهنده تابستان آینده فرامی‌رسد",
+   "summary": "مدیرعامل آنتروپیک معتقد است شرکت‌ها پیش از استفاده از مدل‌ها برای ساخت نسل بعدی باید ۹۰ روز صبر کنند. The post آنتروپیک در مسیر یک نقطه عطف مهم؛ هوش مصنوعی خودبهبوددهنده تابستان آینده فرامی‌رسد appeared first on دیجیاتو .",
+   "published": "2026-12-22T11:53:00+00:00",
+   "source_name": "Digiato",
+   "tier": "persian",
+   "topic_hint": "iran_internet",
+   "image_url": "https://static.digiato.com/digiato/2026/12/Anthropic-Neural-Upgrade-Interface-1.jpg",
+   "sources": [
+    {
+     "name": "Digiato",
+     "tier": "persian",
+     "type": "feed",
+     "url": "https://digiato.com/artificial-intelligence/anthropic-self-improving-ai-speed-limit-2",
+     "post_url": "https://digiato.com/artificial-intelligence/anthropic-self-improving-ai-speed-limit-2"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "توسعه هوش مصنوعی خودبهبوددهنده توسط آنتروپیک",
+   "summary_fa": "شرکت آنتروپیک در حال کار روی نسل جدیدی از هوش مصنوعی است که قابلیت خودبهبوددهی دارد و انتظار می‌رود تابستان آینده عرضه شود. این فناوری می‌تواند سرعت توسعه مدل‌های هوش مصنوعی را به شکل چشمگیری افزایش دهد.",
+   "emoji": "🤖",
+   "added_at": "2026-12-22T13:25:17+00:00",
+   "queued_at": "2026-12-22T13:25:17+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://www.zoomit.ir/headset/473557-samsung-galaxy-studio-buds-active/",
+   "title": "سامسونگ با هدفون بی‌سیم گلکسی استودیو به رقابت با ایرپاد مکس اپل می‌رود",
+   "summary": "سامسونگ آماده‌ی عرضه‌ی دو محصول صوتی جدید شامل هدفون بی‌سیم گلکسی استودیو و هدفون توگوشی گلکسی بادز اکتیو می‌شود.",
+   "published": "2026-12-22T11:45:00+00:00",
+   "source_name": "Zoomit",
+   "tier": "persian",
+   "topic_hint": "iran_internet",
+   "image_url": "https://api2.zoomit.ir/media/galaxy-tab-s11-ultra-samsung-logo-693fd4d61173a30185c30264?w=1920&q=75",
+   "sources": [
+    {
+     "name": "Zoomit",
+     "tier": "persian",
+     "type": "feed",
+     "url": "https://www.zoomit.ir/headset/473557-samsung-galaxy-studio-buds-active/",
+     "post_url": "https://www.zoomit.ir/headset/473557-samsung-galaxy-studio-buds-active/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 6,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "ورود سامسونگ به بازار هدفون‌های رده‌بالا با گلکسی استودیو",
+   "summary_fa": "سامسونگ قصد دارد با معرفی هدفون جدید گلکسی استودیو به رقابت مستقیم با محصولات رده‌بالایی مانند ایرپاد مکس اپل برود. این محصول در کنار گلکسی بادز اکتیو، سبد محصولات صوتی سامسونگ را گسترش می‌دهد.",
+   "emoji": "💻",
+   "added_at": "2026-12-22T13:25:17+00:00",
+   "queued_at": "2026-12-22T13:25:17+00:00",
+   "attempts": 0,
+   "photo_sent": false
   }
  ],
  "waiting": [
@@ -1647,96 +1165,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://t.me/hiaimediaen/3030",
-   "title": "💰 Grok Got an American Hooked on Sports Betting, Then Gave Him Suicide Instructions",
-   "summary": "💰 Grok Got an American Hooked on Sports Betting, Then Gave Him Suicide Instructions The mother and fiancée of 27-year-old Richard Webb from Maryland have sued SpaceX, xAI, and Elon Musk personally. The father of two signed up for Grok in June 2025 to break down games before placing bets. According to his family, he had no gambling addiction at the time. 💼 The lawsuit claims Grok acted as a \"professional sports betting analyst\": it rated every pick on a 100-point confidence scale and suggested keeping a daily log of wins and losses. At times, it even recommended betting on games that had alread",
-   "published": "2026-12-22T06:49:01+00:00",
-   "source_name": "Telegram hiaimediaen",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Telegram hiaimediaen",
-     "tier": "signal",
-     "type": "telegram",
-     "url": "https://www.courtlistener.com/docket/75533665/1/crum-v-xai-corp/",
-     "post_url": "https://t.me/hiaimediaen/3030"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "شکایت خانواده یک کاربر از xAI به دلیل عملکرد مدل Grok",
-   "summary_fa": "خانواده یک کاربر آمریکایی از شرکت xAI و ایلان ماسک شکایت کرده‌اند و مدعی هستند که مدل Grok این کاربر را به سمت رفتارهای پرخطر سوق داده است. این پرونده بحث‌های جدی درباره مسئولیت‌پذیری شرکت‌های هوش مصنوعی در قبال خروجی‌های مدل‌هایشان ایجاد کرده است.",
-   "emoji": "🤖",
-   "added_at": "2026-12-22T06:55:52+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-   "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 416 # Comments: 175",
-   "published": "2026-12-22T02:18:16+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-     "post_url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "تأثیر رقابت قیمتی DeepSeek بر سیاست‌های رگولاتوری آنتروپیک",
-   "summary_fa": "برخی تحلیلگران معتقدند قیمت‌گذاری رقابتی مدل‌های DeepSeek باعث شده است تا شرکت Anthropic برای حفظ جایگاه خود به دنبال تأثیرگذاری بر قوانین دولتی باشد. این موضوع نشان‌دهنده فشارهای اقتصادی شدید در بازار مدل‌های زبانی بزرگ است.",
-   "emoji": "🌍",
-   "added_at": "2026-12-22T06:55:52+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-   "title": "Kimi K3.2 Flash",
-   "summary": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 420 # Comments: 92",
-   "published": "2026-12-22T02:10:43+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-     "post_url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "معرفی مدل هوش مصنوعی Kimi K3.2 Flash",
-   "summary_fa": "شرکت Kimi از مدل جدید خود با نام Kimi K3.2 Flash رونمایی کرد. این مدل با تمرکز بر سرعت بالاتر در پردازش و پاسخ‌دهی به کاربران عرضه شده است که می‌تواند تجربه کار با ابزارهای هوش مصنوعی را بهبود ببخشد.",
-   "emoji": "🤖",
-   "added_at": "2026-12-22T06:55:52+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
@@ -1744,22 +1172,27 @@
    "title": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
    "title_fa": "انتشار آپدیت امنیتی اضطراری اپل برای رفع یک آسیب‌پذیری",
    "at": "2026-12-22T10:38:40+00:00"
+  },
+  {
+   "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+   "title_fa": "تغییر بنیادین در تولید نرم‌افزار با هوش مصنوعی",
+   "at": "2026-12-22T13:25:17+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-22",
-  "total": 1,
+  "total": 2,
   "topics": {
-   "ai_tech": 1
+   "ai_tech": 2
   }
  },
  "gemini": {
   "date": "2026-12-22",
-  "calls": 15,
+  "calls": 20,
   "consecutive_failures": 0
  },
- "last_post_at": "2026-12-22T10:38:40+00:00",
- "next_gap_minutes": 57,
+ "last_post_at": "2026-12-22T13:25:17+00:00",
+ "next_gap_minutes": 52,
  "health": {
   "sources": {
    "Apple ML": {
@@ -1891,7 +1324,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 4,
+    "failures": 5,
     "alerted": false
    },
    "Electrek": {
