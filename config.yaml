@@ -37,7 +37,7 @@ posting:
   window_utc_start: 4              # 07:30 Tehran
   window_utc_end: 21               # 00:30 Tehran
   min_gap_minutes: 30              # random gap between posts
-  max_gap_minutes: 60
+  max_gap_minutes: 120
   queue_max_age_hours: 12
 
 publishing:
