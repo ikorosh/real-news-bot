@@ -18,6 +18,7 @@ def empty_state():
         "gemini": {"date": "", "calls": 0, "consecutive_failures": 0},
         "ai_images": {"date": "", "count": 0},
         "last_post_at": "",
+        "last_fetch_at": "",
         "next_gap_minutes": 0,
         "health": {"sources": {}, "alerts": {"date": "", "count": 0, "keys": []},
                    "first_run_at": "", "activity_since_post": False},

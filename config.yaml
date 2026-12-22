@@ -13,6 +13,7 @@ limits:
   max_items_per_run: 40            # items sent to Gemini per run
   run_time_budget_seconds: 100     # do not start new Gemini batches after this
   fetch_timeout_seconds: 12
+  fetch_every_minutes: 25          # runs in between only publish
   fetch_workers: 12                # sources downloaded at the same time
 
 dedupe:
@@ -22,21 +23,21 @@ dedupe:
 thresholds:
   per_topic:                       # minimum importance (0-10)
     ai_tech: 7
-    iran_internet: 8
-    world_major: 9
+    iran_internet: 9                # breaking only
+    world_major: 9                  # breaking only
   breaking_threshold: 9            # may skip the gap, the window and the daily target
 
 posting:
   enabled: true                    # false = collect news but post nothing
-  target_per_day: 8
+  target_per_day: 10
   max_per_day: 10                  # never exceeded
   topic_daily_caps:
     iran_internet: 3
     world_major: 2
   window_utc_start: 4              # 07:30 Tehran
   window_utc_end: 21               # 00:30 Tehran
-  min_gap_minutes: 60
-  max_gap_minutes: 150
+  min_gap_minutes: 30              # random gap between posts
+  max_gap_minutes: 60
   queue_max_age_hours: 12
 
 publishing:
@@ -89,6 +90,8 @@ sources:
   - {name: "Microsoft Research", url: "https://www.microsoft.com/en-us/research/feed/", tier: official, topic_hint: ai_tech}
   - {name: "Hugging Face", url: "https://huggingface.co/blog/feed.xml", tier: official, topic_hint: ai_tech}
   - {name: "OpenAI", url: "https://openai.com/news/rss.xml", tier: official, topic_hint: ai_tech}
+  - {name: "Anthropic", url: "https://news.google.com/rss/search?q=site:anthropic.com+when:2d&hl=en-US&gl=US&ceid=US:en", tier: official, topic_hint: ai_tech, strip_publisher_suffix: true, max_items_per_run: 4}
+  - {name: "GitHub Blog AI", url: "https://github.blog/ai-and-ml/feed/", tier: official, topic_hint: ai_tech, max_items_per_run: 3}
   - {name: "Ollama releases", url: "https://github.com/ollama/ollama/releases.atom", tier: official, topic_hint: ai_tech, max_items_per_run: 2, use_feed_image: false}
   - {name: "llama.cpp releases", url: "https://github.com/ggerganov/llama.cpp/releases.atom", tier: official, topic_hint: ai_tech, max_items_per_run: 2, use_feed_image: false}
   - {name: "LangChain releases", url: "https://github.com/langchain-ai/langchain/releases.atom", tier: official, topic_hint: ai_tech, max_items_per_run: 2, use_feed_image: false}
@@ -123,11 +126,13 @@ sources:
   - {name: "The Decoder", url: "https://the-decoder.com/feed/", tier: media, topic_hint: ai_tech}
   - {name: "MarkTechPost", url: "https://www.marktechpost.com/feed/", tier: media, topic_hint: ai_tech}
   - {name: "TLDR AI", url: "https://tldr.tech/api/rss/ai", tier: media, topic_hint: ai_tech}
+  - {name: "Asian AI labs", url: "https://news.google.com/rss/search?q=(MiniMax+OR+Qwen+OR+Kimi+OR+DeepSeek+OR+Higgsfield+OR+Kling)+AI+when:1d&hl=en-US&gl=US&ceid=US:en", tier: media, topic_hint: ai_tech, strip_publisher_suffix: true, max_items_per_run: 4}
   - {name: "Simon Willison", url: "https://simonwillison.net/atom/everything/", tier: media, topic_hint: ai_tech}
   # --- persian (also the Iran-internet candidates)
   - {name: "Zoomit", url: "https://www.zoomit.ir/feed/", tier: persian, topic_hint: iran_internet}
   - {name: "Digiato", url: "https://digiato.com/feed", tier: persian, topic_hint: iran_internet, max_items_per_run: 5}
   # --- signal (needs confirmation)
+  - {name: "GitHub Trending", url: "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml", tier: signal, topic_hint: ai_tech, max_items_per_run: 4, use_feed_image: false}
   - {name: "Hacker News", url: "https://hnrss.org/frontpage?points=100", tier: signal, topic_hint: ai_tech}
   - {name: "Product Hunt", url: "https://www.producthunt.com/feed", tier: signal, topic_hint: ai_tech, max_items_per_run: 3}
   - {name: "arXiv AI", url: "https://rss.arxiv.org/rss/cs.AI", tier: signal, topic_hint: ai_tech, max_items_per_run: 5, allow_empty: true, keyword_filter: [LLM, language model, agent, GPT, Gemini, Claude, open-source, open weights, benchmark, humanoid, robot, diffusion, multimodal, reasoning, vision-language]}

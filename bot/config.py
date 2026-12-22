@@ -9,7 +9,7 @@ DEFAULTS = {
     "gemini": {"model": "gemini-3.1-flash-lite", "seconds_between_calls": 6, "max_calls_per_day": 400,
                "batch_size": 10, "retry_429_wait_seconds": 30, "timeout_seconds": 45},
     "limits": {"max_age_hours": 6, "max_items_per_run": 40, "run_time_budget_seconds": 100,
-               "fetch_timeout_seconds": 12, "fetch_workers": 12},
+               "fetch_timeout_seconds": 12, "fetch_workers": 12, "fetch_every_minutes": 25},
     "dedupe": {"similarity_threshold": 0.82, "recent_published_hours": 48},
     "thresholds": {"per_topic": {"ai_tech": 6, "iran_internet": 8, "world_major": 9},
                    "breaking_threshold": 9},

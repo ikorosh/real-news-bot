@@ -174,6 +174,13 @@ def run(cfg, state, gemini, telegram, chat_id, admin_id, dry_run, now, save):
     state["health"]["first_run_at"] = state["health"]["first_run_at"] or to_iso(now)
     state_store.prune(state, cfg, now)
 
+    last_fetch = from_iso(state["last_fetch_at"])
+    if last_fetch and now - last_fetch < timedelta(minutes=cfg["limits"]["fetch_every_minutes"]):
+        log("Fetched recently, this run only publishes")
+        publish_step(state, cfg, telegram, chat_id, dry_run, now, save)
+        log("Run finished in %.0f seconds" % (time.monotonic() - started))
+        return
+    state["last_fetch_at"] = to_iso(now)
     items, results = sources.fetch_all(cfg)
     state_store.record_source_health(state, results)
     log("Fetched %d items, %d of %d sources OK" % (len(items), sum(results.values()), len(results)))
