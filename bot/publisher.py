@@ -72,9 +72,6 @@ def build_post(item, cfg):
     summary = item.summary_fa
     while True:
         parts = ["%s <b>%s</b>" % (item.emoji, _escape(item.title_fa)), _escape(summary)]
-        link = source_link(item)
-        if link:
-            parts.append("%s %s" % (cfg["publishing"]["source_label"], _escape(link)))
         parts.append(hashtags(item, cfg))
         parts.append(_escape(cfg["publishing"]["signature"].strip("\n")))
         text = "\n\n".join(p for p in parts if p)
