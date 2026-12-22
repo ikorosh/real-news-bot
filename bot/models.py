@@ -28,6 +28,7 @@ class Item:
     title_fa: str = ""
     summary_fa: str = ""
     emoji: str = ""
+    image_prompt: str = ""         # English scene for the AI image
     # queue bookkeeping
     added_at: str = ""
     queued_at: str = ""

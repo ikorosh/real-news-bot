@@ -3,3 +3,4 @@ feedparser==6.0.11
 beautifulsoup4==4.12.3
 PyYAML==6.0.2
 google-genai>=1.0.0
+Pillow>=10.3

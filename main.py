@@ -4,7 +4,7 @@ import sys
 import time
 from datetime import timedelta
 
-from bot import dedupe, publisher, sources, state_store
+from bot import dedupe, image_gen, publisher, sources, state_store
 from bot.config import load_config
 from bot.gemini_client import Gemini
 from bot.models import Item
@@ -154,6 +154,10 @@ def publish_step(state, cfg, telegram, chat_id, dry_run, now, save):
     if item is None:
         log("Nothing to publish now")
         return
+    if not item.photo_sent:
+        item.ai_image = image_gen.generate(item, cfg, state)
+        if item.ai_image:
+            log("AI image ready (%d today)" % state["ai_images"]["count"])
     if publisher.publish(telegram, chat_id, item, cfg):
         state["queue"] = [i for i in state["queue"] if i is not item]
         publisher.record_post(state, item, cfg, now)

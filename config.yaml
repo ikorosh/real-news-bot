@@ -50,8 +50,14 @@ media:
   min_importance_for_media: 6
   max_page_lookups_per_run: 6
 
-ai_images:
-  enabled: false                   # reserved for a later version; does nothing now
+ai_images:                         # Cloudflare Workers AI (free: 10,000 neurons a day)
+  enabled: true
+  account_id: "0d11926b6704851b59dc9b67832598c9"   # not secret; the token is the CLOUDFLARE_API_TOKEN secret
+  model: "@cf/black-forest-labs/flux-2-klein-9b"
+  width: 1280
+  height: 720
+  max_per_day: 7                   # after this, posts use the source image
+  watermark: "AUREX"
 
 health:
   source_failure_runs: 12

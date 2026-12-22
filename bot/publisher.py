@@ -99,14 +99,17 @@ def plan_messages(item, cfg):
     preview = youtube and cfg["publishing"]["link_preview"]
     message = ("sendMessage", {"text": text, "parse_mode": "HTML",
                                "disable_web_page_preview": "false" if preview else "true"})
-    use_photo = (cfg["media"]["enabled"] and item.image_url and not youtube
-                 and item.importance >= cfg["media"]["min_importance_for_media"])
-    if not use_photo:
+    photo = getattr(item, "ai_image", None)
+    if not photo:
+        use_source = (cfg["media"]["enabled"] and item.image_url and not youtube
+                      and item.importance >= cfg["media"]["min_importance_for_media"])
+        photo = item.image_url if use_source else None
+    if not photo:
         return [message]
     if visible_length(text) <= CAPTION_LIMIT:
-        return [("sendPhoto", {"photo": item.image_url, "caption": text, "parse_mode": "HTML"})]
+        return [("sendPhoto", {"photo": photo, "caption": text, "parse_mode": "HTML"})]
     short = "<b>%s</b>\n\n%s" % (_escape(item.title_fa), footer(item, cfg))
-    return [("sendPhoto", {"photo": item.image_url, "caption": short, "parse_mode": "HTML"}), message]
+    return [("sendPhoto", {"photo": photo, "caption": short, "parse_mode": "HTML"}), message]
 
 
 # ---------- rhythm ----------
@@ -176,7 +179,10 @@ class Telegram:
         or "unknown" (the answer was lost; Telegram may have posted it)."""
         for attempt in range(3):
             try:
-                response = requests.post(self.base + method, data=payload, timeout=(10, 30))
+                data, files = dict(payload), None
+                if isinstance(data.get("photo"), bytes):   # an uploaded AI image
+                    files = {"photo": ("aurex.jpg", data.pop("photo"), "image/jpeg")}
+                response = requests.post(self.base + method, data=data, files=files, timeout=(10, 60))
             except requests.exceptions.ConnectionError as error:
                 log("Telegram %s: network error (%s)" % (method, type(error).__name__))
                 if attempt < 2:
@@ -226,6 +232,7 @@ def publish(telegram, chat_id, item, cfg):
         if method == "sendPhoto" and result == "bad":
             log("Photo rejected, sending as text")
             item.image_url = ""
+            item.ai_image = None
             return publish(telegram, chat_id, item, cfg)
         if result == "bad":
             item.attempts += 1
@@ -236,6 +243,9 @@ def publish(telegram, chat_id, item, cfg):
 def print_post(item, cfg, label):
     log("----- %s (topic %s, importance %d) -----" % (label, item.topic, item.importance))
     for method, payload in plan_messages(item, cfg):
-        print("[%s]" % method + (" photo: " + payload["photo"] if "photo" in payload else ""))
+        photo = payload.get("photo")
+        if isinstance(photo, bytes):
+            photo = "AI image (%d bytes)" % len(photo)
+        print("[%s]" % method + (" photo: " + photo if photo else ""))
         print(payload.get("caption") or payload.get("text"))
         print()

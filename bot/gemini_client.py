@@ -39,6 +39,12 @@ For items with importance above 0 and topic other than "other", also write:
   yet, price not announced). Explain technical terms in simple words when needed.
 - emoji: exactly ONE emoji that fits (country flag for country-specific news, 🤖 AI, 💻 tech, 🚀 space,
   🔬 science, ⚔️ war, 🌍 world, 🛡 security, ⚡ energy, 🦠 health, 🚗 cars, 🦾 robotics, 🧠 research).
+- image_prompt: in ENGLISH, 50 to 100 words: one concrete, detailed visual scene that explains this
+  specific news at a glance as a symbolic editorial collage. Name the main subject, the key objects, what
+  is happening between them, and where they sit in a wide 16:9 frame. Real products should keep their real
+  shape (for example a phone, a chip, a car), but without logos or brand names. Instead of realistic human
+  faces use classical statues, silhouettes, hands, or figures seen from behind. Do not describe the art
+  style or the colors (they are added automatically). Never ask for text, words or numbers in the image.
 Persian style: friendly written colloquial Persian (محاوره‌ای نوشتاری), like a knowledgeable friend
 explaining tech news: "می‌گه"، "اومده"، "داده بیرون"، "یعنی چی؟"، "فعلا". Clear and natural, never stiff
 news language and never slangy or rude. Keep product, model, company and technical names in Latin letters
@@ -47,7 +53,7 @@ and dates exact. Mark unverified claims with "گزارش شده" or "ادعا ش
 from Persian sources. No links, no @usernames, no emoji inside title_fa or summary_fa.
 
 Return ONLY a JSON array with exactly one object per input item, with keys:
-id, importance, topic, category, title_fa, summary_fa, emoji.
+id, importance, topic, category, title_fa, summary_fa, emoji, image_prompt.
 
 ITEMS:
 """
@@ -128,6 +134,7 @@ def apply_analysis(batch, data, fallback_emoji):
             emoji = fallback_emoji.get(category, "💻")
         item.importance, item.topic, item.category = importance, topic, category
         item.title_fa, item.summary_fa, item.emoji = title_fa, summary_fa, emoji
+        item.image_prompt = clean_text(row.get("image_prompt"), 900)
         done.append(item)
     return done
 

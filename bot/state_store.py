@@ -16,6 +16,7 @@ def empty_state():
         "recent_published": [],   # {title, title_fa, at}
         "posted": {"date": "", "total": 0, "topics": {}},
         "gemini": {"date": "", "calls": 0, "consecutive_failures": 0},
+        "ai_images": {"date": "", "count": 0},
         "last_post_at": "",
         "next_gap_minutes": 0,
         "health": {"sources": {}, "alerts": {"date": "", "count": 0, "keys": []},
