@@ -463,7 +463,15 @@
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNUlzdjN5WmNwaXh0VmFicVVmQS14OE1LSUJHVjdLVzJiRkpLSU9lYXVnUHZTcHg2Z0hYSXZqSmhzZkNXSFBQbVNVZWZUeDdNU0xFamJBbWw2XzQ2SVd6R1VnMFNQRmlNU29kay1hSWZuN3poY0VXR1lpQUF6NVdBWFdQYXhqcktMRDZZQXdkY1RmcE1LRjdNUDFWOEdRcWU3MGdqaQ?oc=5": "2026-12-22T20:30:53+00:00",
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPODlCblROS1RFQXpqR3BGRHVYYmdfck5JNG95Q1VaNWFad2J4UVFwQXpnZk5YT2hUTmVIbW9BOWV1a3NWc0ZEcXM2TGRubU9DNU9UZVY3MDdMb1JJOHVwdUZIaU9MeGo2NkFVTHlwU3JEQ2Q4cUFJdF9zM01FT2JfMUYxQWhNV2IxRExxSWY4M2Y5aWNrNEIzMFpGNEIycVc2amNBcVEyQVRpQQ?oc=5": "2026-12-22T20:30:53+00:00",
   "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities": "2026-12-22T20:40:33+00:00",
-  "https://bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss": "2026-12-22T20:40:33+00:00"
+  "https://bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss": "2026-12-22T20:40:33+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13638": "2026-12-22T21:01:02+00:00",
+  "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws": "2026-12-22T21:01:02+00:00",
+  "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness": "2026-12-22T21:01:02+00:00",
+  "https://news.ycombinator.com/item?id=51010557": "2026-12-22T21:01:02+00:00",
+  "https://gradiated.com/library/train-your-own-decision-model": "2026-12-22T21:01:02+00:00",
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJFazJQc0xVRzBPSW1kbWtzaUxGNDkzNWl5NFF1VDlhSmgwYW1aeEFZOTNhRGdEaXpXTUhIUmdEdlV6dTllRDNHanBRM1pVXzVOVVFncHQybFJPM1k5bS0xR1NFOWhlWl9zcVE5b1YydXV6c1JYcXh3djEyR3k3RkJFZjRwVS0tOW9XQzZVNkY1cGxPZnNVaGFYMEE2T3lqcUNSTEdyaUFvdDlCVENKYW11RGVrWXVVb2Q2Wmk1QWxwakE?oc=5": "2026-12-22T21:01:02+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss": "2026-12-22T21:01:02+00:00",
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaTlYMC1LYklfOElMdkZzdXczWDZjaG5yNHpBSzY0VGZCblhLcFNvTDV6QUhXR2FFQnNvT2E4N2ZWYW1ybzNtVS04ZjNVTnJTOWhoM2VnTXhlUTRqYVFSdGI1WFlsOHJWMmpvcmZsVUIyQ3FDd09OUDA5U2NoTnhDdFpwMVEwTTBhNFJUeF9STXhjcUpOWU5VMHNTSVRaTFU?oc=5": "2026-12-22T21:01:02+00:00"
  },
  "queue": [
   {
@@ -1442,9 +1450,19 @@
      "type": "feed",
      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
      "post_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators"
+    },
+    {
+     "name": "Reuters",
+     "tier": "world",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5"
     }
    ],
-   "alias_urls": [],
+   "alias_urls": [
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+    "https://tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators"
+   ],
    "importance": 7,
    "topic": "ai_tech",
    "category": "ai",
@@ -2557,68 +2575,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
-   "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
-   "summary": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters Reuters",
-   "published": "2026-12-22T14:58:25+00:00",
-   "source_name": "Reuters",
-   "tier": "world",
-   "topic_hint": "world_major",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Reuters",
-     "tier": "world",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "افزایش سهم اینتل در بازار تراشه‌های هوش مصنوعی چین",
-   "summary_fa": "گزارش‌ها حاکی از آن است که شرکت اینتل موفق شده قراردادهای مهمی برای تأمین تراشه‌های هوش مصنوعی در چین منعقد کند. این اتفاق در حالی رخ می‌دهد که محدودیت‌های صادراتی برای محصولات انویدیا، فرصت را برای رقبا در بازار چین فراهم کرده است.",
-   "emoji": "⚡",
-   "image_prompt": "",
-   "added_at": "2026-12-22T15:30:57+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://aurorasilicon.org/",
-   "title": "Linux on Apple Silicon M1-M6",
-   "summary": "Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 120 # Comments: 56",
-   "published": "2026-12-22T13:38:26+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://aurorasilicon.org/",
-     "post_url": "https://aurorasilicon.org/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "پیشرفت در اجرای لینوکس روی تراشه‌های Apple Silicon",
-   "summary_fa": "پروژه‌های جدیدی برای بهبود سازگاری سیستم‌عامل لینوکس با تراشه‌های سری M اپل در حال توسعه است. این تلاش‌ها به کاربران اجازه می‌دهد تا کنترل بیشتری بر سخت‌افزار دستگاه‌های مک داشته باشند.",
-   "emoji": "💻",
-   "image_prompt": "",
-   "added_at": "2026-12-22T15:01:00+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
@@ -2667,7 +2623,7 @@
  },
  "gemini": {
   "date": "2026-12-22",
-  "calls": 68,
+  "calls": 70,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2807,7 +2763,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 22,
+    "failures": 23,
     "alerted": true
    },
    "Electrek": {
@@ -2815,7 +2771,7 @@
     "alerted": false
    },
    "InsideEVs": {
-    "failures": 10,
+    "failures": 11,
     "alerted": false
    },
    "Interesting Engineering": {
