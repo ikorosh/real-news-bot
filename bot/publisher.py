@@ -59,7 +59,7 @@ def hashtags(item, cfg):
 
 def visible_length(text):
     """Length as Telegram counts it: without tags, in UTF-16 units."""
-    plain = html.unescape(re.sub(r"</?b>", "", text))
+    plain = html.unescape(re.sub(r"<[^>]+>", "", text))
     return len(plain.encode("utf-16-le")) // 2
 
 
@@ -67,13 +67,23 @@ def _escape(text):
     return html.escape(text, quote=False)
 
 
+def footer(item, cfg):
+    """Source as a short linked word (no visible URL), then the channel line."""
+    lines = []
+    link = source_link(item)
+    label = str(cfg["publishing"].get("source_label", "")).strip()
+    if link and label:
+        lines.append('<a href="%s">%s</a>' % (html.escape(link, quote=True), _escape(label)))
+    lines.append(_escape(cfg["publishing"]["signature"].strip("\n")))
+    return "\n".join(lines)
+
+
 def build_post(item, cfg):
     """The complete post in Telegram HTML."""
     summary = item.summary_fa
     while True:
-        parts = ["%s <b>%s</b>" % (item.emoji, _escape(item.title_fa)), _escape(summary)]
-        parts.append(hashtags(item, cfg))
-        parts.append(_escape(cfg["publishing"]["signature"].strip("\n")))
+        parts = ["<b>%s</b>" % _escape(item.title_fa), _escape(summary)]
+        parts.append(footer(item, cfg))
         text = "\n\n".join(p for p in parts if p)
         excess = visible_length(text) - MESSAGE_LIMIT
         if excess <= 0 or not summary:
@@ -95,8 +105,7 @@ def plan_messages(item, cfg):
         return [message]
     if visible_length(text) <= CAPTION_LIMIT:
         return [("sendPhoto", {"photo": item.image_url, "caption": text, "parse_mode": "HTML"})]
-    short = "%s <b>%s</b>\n\n%s" % (item.emoji, _escape(item.title_fa),
-                                    _escape(cfg["publishing"]["signature"].strip("\n")))
+    short = "<b>%s</b>\n\n%s" % (_escape(item.title_fa), footer(item, cfg))
     return [("sendPhoto", {"photo": item.image_url, "caption": short, "parse_mode": "HTML"}), message]
 
 

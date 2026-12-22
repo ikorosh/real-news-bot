@@ -30,16 +30,21 @@ self-promotion get importance 0.
 "category" is one of: politics, war, economy, technology, ai, science, health, world.
 
 For items with importance above 0 and topic other than "other", also write:
-- title_fa: short, clear Persian headline, at most about 90 characters, in your own words.
-- summary_fa: 2-3 short Persian sentences. The first says what happened; the last briefly says why it
-  matters or what changes for ordinary users. Explain technical terms in simple words when needed.
+- title_fa: a Persian headline that tells the news itself in one line, at most about 90 characters, in
+  your own words, like "OpenAI مدل GPT-Ada رو معرفی کرد؛ با کد ویدئو و بازی می‌سازه".
+- summary_fa: 2 or 3 short Persian paragraphs separated by a blank line ("\n\n"), about 350 to 700
+  characters in total. First paragraph: what exactly happened. Next: the concrete details that matter
+  (numbers, prices, benchmark scores, availability, who can use it). When relevant, end with one honest
+  caveat line starting with "البته" (for example the benchmark is the company's own, it is not public
+  yet, price not announced). Explain technical terms in simple words when needed.
 - emoji: exactly ONE emoji that fits (country flag for country-specific news, 🤖 AI, 💻 tech, 🚀 space,
   🔬 science, ⚔️ war, 🌍 world, 🛡 security, ⚡ energy, 🦠 health, 🚗 cars, 🦾 robotics, 🧠 research).
-Persian style: fluent, natural, understandable for everyone, not stiff news language. Keep product,
-model, company and technical names in Latin letters exactly (GPT-5, Gemini, NVIDIA, LLM). No opinion, no
-speculation, no hype words. Numbers, names and dates exact. Mark unverified claims with "گزارش شده" or
-"ادعا شده". Never copy sentences verbatim from Persian sources. No links, no @usernames, no emoji
-inside title_fa or summary_fa.
+Persian style: friendly written colloquial Persian (محاوره‌ای نوشتاری), like a knowledgeable friend
+explaining tech news: "می‌گه"، "اومده"، "داده بیرون"، "یعنی چی؟"، "فعلا". Clear and natural, never stiff
+news language and never slangy or rude. Keep product, model, company and technical names in Latin letters
+exactly (GPT-5, Gemini, NVIDIA, LLM). No personal opinion, no speculation, no hype words. Numbers, names
+and dates exact. Mark unverified claims with "گزارش شده" or "ادعا شده". Never copy sentences verbatim
+from Persian sources. No links, no @usernames, no emoji inside title_fa or summary_fa.
 
 Return ONLY a JSON array with exactly one object per input item, with keys:
 id, importance, topic, category, title_fa, summary_fa, emoji.
@@ -80,6 +85,14 @@ def clean_text(value, limit):
     return remove_emojis(clean_spaces(text))[:limit].strip()
 
 
+def clean_paragraphs(value, limit):
+    """Like clean_text, but keeps paragraph breaks (blank lines)."""
+    if not isinstance(value, str):
+        return ""
+    parts = [clean_text(part, limit) for part in re.split(r"\n\s*\n|\\n\\n", value)]
+    return "\n\n".join(part for part in parts if part)[:limit].strip()
+
+
 def apply_analysis(batch, data, fallback_emoji):
     """Copy the model's answers into the items. Returns the items that got a valid answer."""
     if isinstance(data, dict):
@@ -105,7 +118,7 @@ def apply_analysis(batch, data, fallback_emoji):
         category = str(row.get("category", "")).strip().lower()
         category = category if category in CATEGORIES else "technology"
         title_fa = clean_text(row.get("title_fa"), 140)
-        summary_fa = clean_text(row.get("summary_fa"), 1500)
+        summary_fa = clean_paragraphs(row.get("summary_fa"), 1500)
         if topic == "other":
             importance = 0
         elif importance > 0 and not (title_fa and summary_fa):

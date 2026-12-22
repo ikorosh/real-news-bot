@@ -21,27 +21,27 @@ dedupe:
 
 thresholds:
   per_topic:                       # minimum importance (0-10)
-    ai_tech: 6
+    ai_tech: 7
     iran_internet: 8
     world_major: 9
   breaking_threshold: 9            # may skip the gap, the window and the daily target
 
 posting:
   enabled: true                    # false = collect news but post nothing
-  target_per_day: 12
-  max_per_day: 15                  # never exceeded
+  target_per_day: 8
+  max_per_day: 10                  # never exceeded
   topic_daily_caps:
     iran_internet: 3
     world_major: 2
   window_utc_start: 4              # 07:30 Tehran
   window_utc_end: 21               # 00:30 Tehran
-  min_gap_minutes: 35
-  max_gap_minutes: 110
+  min_gap_minutes: 60
+  max_gap_minutes: 150
   queue_max_age_hours: 12
 
 publishing:
-  signature: ".\n@aurextec"
-  source_label: "📎Source:"
+  signature: "t.me/aurextec"
+  source_label: "منبع"               # shown as a linked word, no visible URL
   link_preview: true               # preview for YouTube links only
   company_hashtags: [OpenAI, Google, DeepMind, NVIDIA, Apple, Microsoft, Meta, Anthropic, Tesla, Amazon, Samsung, Intel, AMD, xAI, Perplexity, DeepSeek, Mistral]
 
