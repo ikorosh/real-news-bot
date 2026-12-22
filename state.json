@@ -280,7 +280,14 @@
   "https://engadget.com/2353906/the-legend-of-zelda-first-movie-trailer": "2026-12-22T14:48:51+00:00",
   "https://zoomit.ir/iran-news/473639-virtual-queuing-system-active-borders": "2026-12-22T14:48:51+00:00",
   "https://zoomit.ir/internet-network/473648-google-admits-ai-reducing-traffic": "2026-12-22T14:48:51+00:00",
-  "https://aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss": "2026-12-22T14:48:51+00:00"
+  "https://aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss": "2026-12-22T14:48:51+00:00",
+  "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war": "2026-12-22T15:01:00+00:00",
+  "https://interestingengineering.com/military/dasan-jeong-yak-yong-warship": "2026-12-22T15:01:00+00:00",
+  "https://engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs": "2026-12-22T15:01:00+00:00",
+  "https://aurorasilicon.org": "2026-12-22T15:01:00+00:00",
+  "https://aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss": "2026-12-22T15:01:00+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss": "2026-12-22T15:01:00+00:00",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5": "2026-12-22T15:01:00+00:00"
  },
  "queue": [
   {
@@ -1528,9 +1535,101 @@
    "queued_at": "2026-12-22T14:48:51+00:00",
    "attempts": 0,
    "photo_sent": false
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "title": "Are we in the middle of the next crypto war?",
+   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+   "published": "2026-12-22T15:00:00+00:00",
+   "source_name": "TechCrunch",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+     "post_url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+    }
+   ],
+   "alias_urls": [
+    "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war"
+   ],
+   "importance": 6,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "محدودیت‌های جدید آزمایشگاه‌های هوش مصنوعی برای رمزنگاری",
+   "summary_fa": "برخی از آزمایشگاه‌های بزرگ هوش مصنوعی محدودیت‌هایی را برای تحلیل‌های رمزنگاری اعمال کرده‌اند که با واکنش منفی جامعه متخصصان امنیت مواجه شده است. این اقدام بحث‌های قدیمی درباره کنترل و دسترسی به ابزارهای رمزنگاری را دوباره داغ کرده است.",
+   "emoji": "🛡",
+   "added_at": "2026-12-22T15:01:00+00:00",
+   "queued_at": "2026-12-22T15:01:00+00:00",
+   "attempts": 0,
+   "photo_sent": false
   }
  ],
  "waiting": [
+  {
+   "url": "https://aurorasilicon.org/",
+   "title": "Linux on Apple Silicon M1-M6",
+   "summary": "Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 120 # Comments: 56",
+   "published": "2026-12-22T13:38:26+00:00",
+   "source_name": "Hacker News",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://aurorasilicon.org/",
+     "post_url": "https://aurorasilicon.org/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 6,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "پیشرفت در اجرای لینوکس روی تراشه‌های Apple Silicon",
+   "summary_fa": "پروژه‌های جدیدی برای بهبود سازگاری سیستم‌عامل لینوکس با تراشه‌های سری M اپل در حال توسعه است. این تلاش‌ها به کاربران اجازه می‌دهد تا کنترل بیشتری بر سخت‌افزار دستگاه‌های مک داشته باشند.",
+   "emoji": "💻",
+   "added_at": "2026-12-22T15:01:00+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+   "title": "S&P 500, Nasdaq open lower as chip export-control bill hits AI trade",
+   "summary": "S&P 500, Nasdaq open lower as chip export-control bill hits AI trade Reuters",
+   "published": "2026-12-22T14:38:08+00:00",
+   "source_name": "Reuters",
+   "tier": "world",
+   "topic_hint": "world_major",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Reuters",
+     "tier": "world",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "economy",
+   "title_fa": "تاثیر قوانین جدید صادرات تراشه بر بازار سهام فناوری",
+   "summary_fa": "تصویب قوانین جدید برای کنترل صادرات تراشه‌های پیشرفته، باعث کاهش ارزش سهام شرکت‌های بزرگ در شاخص‌های S&P 500 و Nasdaq شده است. این محدودیت‌ها مستقیماً بر زنجیره تامین و تجارت جهانی هوش مصنوعی اثر می‌گذارد.",
+   "emoji": "⚡",
+   "added_at": "2026-12-22T15:01:00+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false
+  },
   {
    "url": "https://t.me/hiaimediaen/3032",
    "title": "💻 An EEG Cap Will Track a Dog's Mood and Health",
@@ -1708,8 +1807,8 @@
  },
  "gemini": {
   "date": "2026-12-22",
-  "calls": 34,
-  "consecutive_failures": 0
+  "calls": 36,
+  "consecutive_failures": 1
  },
  "last_post_at": "2026-12-22T14:30:57+00:00",
  "next_gap_minutes": 87,
@@ -1836,7 +1935,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -1844,7 +1943,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 9,
+    "failures": 10,
     "alerted": false
    },
    "Electrek": {
@@ -1864,7 +1963,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
@@ -1924,7 +2023,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
