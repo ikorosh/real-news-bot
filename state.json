@@ -461,7 +461,9 @@
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5": "2026-12-22T20:30:53+00:00",
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHlZOVpOYjF0ZjdXOVo5OExlaGJuQ0RVdWtXZWkzNExwbXdDUHJ3V29GWDNpOGVscUhmV29hWkJKTXRLV2ZZRXc1eExfQzNGclBsaUE5MERzekZka1hxRkw4RDBGa0o2TDhnaWNGbElROVRkVVVsdTVGMG0yaHVJeDBOTlJVeDFGWXBUR21PMmpQUnZhRUxB?oc=5": "2026-12-22T20:30:53+00:00",
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNUlzdjN5WmNwaXh0VmFicVVmQS14OE1LSUJHVjdLVzJiRkpLSU9lYXVnUHZTcHg2Z0hYSXZqSmhzZkNXSFBQbVNVZWZUeDdNU0xFamJBbWw2XzQ2SVd6R1VnMFNQRmlNU29kay1hSWZuN3poY0VXR1lpQUF6NVdBWFdQYXhqcktMRDZZQXdkY1RmcE1LRjdNUDFWOEdRcWU3MGdqaQ?oc=5": "2026-12-22T20:30:53+00:00",
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPODlCblROS1RFQXpqR3BGRHVYYmdfck5JNG95Q1VaNWFad2J4UVFwQXpnZk5YT2hUTmVIbW9BOWV1a3NWc0ZEcXM2TGRubU9DNU9UZVY3MDdMb1JJOHVwdUZIaU9MeGo2NkFVTHlwU3JEQ2Q4cUFJdF9zM01FT2JfMUYxQWhNV2IxRExxSWY4M2Y5aWNrNEIzMFpGNEIycVc2amNBcVEyQVRpQQ?oc=5": "2026-12-22T20:30:53+00:00"
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPODlCblROS1RFQXpqR3BGRHVYYmdfck5JNG95Q1VaNWFad2J4UVFwQXpnZk5YT2hUTmVIbW9BOWV1a3NWc0ZEcXM2TGRubU9DNU9UZVY3MDdMb1JJOHVwdUZIaU9MeGo2NkFVTHlwU3JEQ2Q4cUFJdF9zM01FT2JfMUYxQWhNV2IxRExxSWY4M2Y5aWNrNEIzMFpGNEIycVc2amNBcVEyQVRpQQ?oc=5": "2026-12-22T20:30:53+00:00",
+  "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities": "2026-12-22T20:40:33+00:00",
+  "https://bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss": "2026-12-22T20:40:33+00:00"
  },
  "queue": [
   {
@@ -2617,37 +2619,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://t.me/hiaimediaen/3032",
-   "title": "💻 An EEG Cap Will Track a Dog's Mood and Health",
-   "summary": "💻 An EEG Cap Will Track a Dog's Mood and Health Chinese startup Woofen will showcase a wearable device designed to continuously monitor a dog's brain activity at CES 2027. ⚙️ The cap uses an eight-channel electroencephalogram system to record electrical signals through the dog's fur with gel-free electrodes. Owners can view the results in a mobile app. The AI algorithm was trained on 480,000 EEG recordings covering over 33 dog breeds. The device promises to help dog owners better understand their pets' moods and preferences. By analyzing brain activity, the AI determines whether a dog is exper",
-   "published": "2026-12-22T14:16:09+00:00",
-   "source_name": "Telegram hiaimediaen",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Telegram hiaimediaen",
-     "tier": "signal",
-     "type": "telegram",
-     "url": "https://woofen.com/",
-     "post_url": "https://t.me/hiaimediaen/3032"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "معرفی کلاه هوشمند برای پایش وضعیت مغزی سگ‌ها",
-   "summary_fa": "استارتاپ چینی Woofen دستگاهی پوشیدنی معرفی کرده که با استفاده از حسگرهای EEG فعالیت مغزی سگ‌ها را بدون نیاز به ژل ثبت می‌کند. این فناوری با کمک هوش مصنوعی وضعیت سلامت و خلق‌وخوی حیوان را از طریق یک اپلیکیشن به صاحبان آن‌ها گزارش می‌دهد.",
-   "emoji": "🤖",
-   "image_prompt": "",
-   "added_at": "2026-12-22T14:30:57+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
@@ -2696,7 +2667,7 @@
  },
  "gemini": {
   "date": "2026-12-22",
-  "calls": 67,
+  "calls": 68,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2836,7 +2807,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 21,
+    "failures": 22,
     "alerted": true
    },
    "Electrek": {
@@ -2844,7 +2815,7 @@
     "alerted": false
    },
    "InsideEVs": {
-    "failures": 9,
+    "failures": 10,
     "alerted": false
    },
    "Interesting Engineering": {
@@ -2928,6 +2899,6 @@
    ]
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
