@@ -500,283 +500,21 @@
   "https://aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss": "2026-12-22T22:30:53+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss": "2026-12-22T22:30:53+00:00",
   "https://aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss": "2026-12-22T22:30:53+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss": "2026-12-22T22:30:53+00:00"
+  "https://aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss": "2026-12-22T22:30:53+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13639": "2026-12-22T23:01:01+00:00",
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jOUZWWG5hS2hxcHljUUNVTk05TTkxbXNoMXFmT05sNS1vTzFmUlJzWTVoZ2Q4Zmpnc3VIa3NTQTY5Y3RJYkNVY0lqVDZNbWxnWmxJNDZuQXVWZXRoZHZ6cFRMMk9VQQ?oc=5": "2026-12-22T23:01:01+00:00",
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USlZBUy05cU5YOV9ZaUZxQWFEREhpTHdZOHd1NHVHWjFsNXItTVk2dURtSFBkZjRBQ2h0NzMycGVZOTViWGZ0bWhpWERtNHNsOGJTNDdqRHZfdDNyckxSYzJSdEE5bS1oUzkySksxbXhnZzB2dWc?oc=5": "2026-12-22T23:01:01+00:00",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXVERFlLbzZQTGduRVRKeDBOQ1J0Tkh6Q05IMExDR2N1RFpCQndPM1laR2xjdkcyYmM1TVNsYVdWSEJUdTJiN0xGV0hQLU8wck5vZms2Zlpyb1ZsV05CQ1liLUk2MkNHVi11YnpiYXBGTThrMzJPb1ZGXzUyajd3SVJHZHZ0bmta?oc=5": "2026-12-22T23:01:01+00:00",
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wVC0wSXlNMlJjbDdsOVZLVy1IZy1hcWEzU0F1aDEycTdaampQY2NnRW5DSXFmaFNJUWJ2NGZHd2hrcl9BQmxIX0MzRXMxNnNGQ2pPcVpCckQyZ2FNSkRIT0tXek82OThrSGNJWGx5VzMwend3LUx3MnVoNA?oc=5": "2026-12-22T23:01:01+00:00",
+  "https://theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement": "2026-12-22T23:01:01+00:00",
+  "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas": "2026-12-22T23:01:01+00:00",
+  "https://skepticalscience.com/ai-worse-for-climate.html": "2026-12-22T23:01:01+00:00",
+  "https://github.com/anthropics/crypto-notes": "2026-12-22T23:01:01+00:00",
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson": "2026-12-22T23:01:01+00:00",
+  "https://aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss": "2026-12-22T23:01:01+00:00",
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5": "2026-12-22T23:01:01+00:00"
  },
  "queue": [
-  {
-   "url": "https://newatlas.com/brain/alzheimers-dementia/alzheimers-disease-aro-mapt-sc-human-trial/",
-   "title": "'Really exciting' Alzheimer's jab advances to first dementia trial",
-   "summary": "A promising injectable drug that targets tau production has the green light to be tested on people in the early stages of Alzheimer's disease (AD). This comes following the results of its first human trial, where it was shown to reduce tau levels by 73% in the brains of healthy individuals. Continue Reading Category: Alzheimer's & Dementia , Brain Health , Body and Mind Tags: University College London , Alzheimer's disease , Dementia , Drug delivery , Drug development , clinical trials , Brain , Blood-brain barrier , Tau protein , Tauopathy , Amyloid-beta protein",
-   "published": "2026-12-22T09:33:07+00:00",
-   "source_name": "New Atlas",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://assets.newatlas.com/dims4/default/f7b601e/2147483647/strip/true/crop/5779x3914+0+0/resize/1417x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F0b%2F2c%2F4e318317475cb3a751aeabfeaec1%2Ftoxic-tau-oligomers-neurofibrillary-tangles-depositphotos-903588944-xl.jpg",
-   "sources": [
-    {
-     "name": "New Atlas",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://newatlas.com/brain/alzheimers-dementia/alzheimers-disease-aro-mapt-sc-human-trial/",
-     "post_url": "https://newatlas.com/brain/alzheimers-dementia/alzheimers-disease-aro-mapt-sc-human-trial/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "health",
-   "title_fa": "آغاز آزمایش انسانی داروی جدید آلزایمر",
-   "summary_fa": "یک داروی تزریقی جدید که پروتئین‌های عامل آلزایمر را هدف قرار می‌دهد، وارد مرحله آزمایش انسانی شد. این دارو در مراحل اولیه توانسته سطح پروتئین‌های مخرب مغز را تا ۷۳ درصد کاهش دهد که امیدی تازه برای درمان این بیماری است.",
-   "emoji": "🦠",
-   "image_prompt": "",
-   "added_at": "2026-12-22T10:38:40+00:00",
-   "queued_at": "2026-12-22T10:38:40+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://interestingengineering.com/innovation/mit-sensor-magnetic-field-gps-backup",
-   "title": "US aircraft could navigate without GPS using MIT sensor that reads Earth’s magnetic field",
-   "summary": "A diamond-based quantum sensor developed by MIT Lincoln Laboratory delivered twice the accuracy of conventional...",
-   "published": "2026-12-22T09:18:46+00:00",
-   "source_name": "Interesting Engineering",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/mit-sensor.jpg",
-   "sources": [
-    {
-     "name": "Interesting Engineering",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://interestingengineering.com/innovation/mit-sensor-magnetic-field-gps-backup",
-     "post_url": "https://interestingengineering.com/innovation/mit-sensor-magnetic-field-gps-backup"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "ناوبری هواپیما بدون نیاز به GPS با حسگر کوانتومی جدید MIT",
-   "summary_fa": "محققان MIT حسگر کوانتومی جدیدی ساخته‌اند که با خواندن میدان مغناطیسی زمین، موقعیت‌یابی دقیق‌تری نسبت به سیستم‌های فعلی ارائه می‌دهد. این فناوری می‌تواند جایگزین مطمئنی برای GPS در شرایطی باشد که سیگنال‌های ماهواره‌ای در دسترس نیستند یا مختل شده‌اند.",
-   "emoji": "🔬",
-   "image_prompt": "",
-   "added_at": "2026-12-22T10:38:40+00:00",
-   "queued_at": "2026-12-22T10:38:40+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://insideevs.com/news/819689/tesla-model-3-freezing-winter-battery-degradation/",
-   "title": "This Tesla Model 3 Lost Just 4% Battery Health After 31,000 Miles In Canada's Frozen North",
-   "summary": "Temperatures as low as -40°F didn’t affect this Model Y’s battery health as much as the owner expected.",
-   "published": "2026-12-22T09:10:01+00:00",
-   "source_name": "InsideEVs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.motor1.com/images/mgl/ojyqP7/s3/a-tesla-model-3-owner-left-his-ev-on-through-the-freezing-night.jpg",
-   "sources": [
-    {
-     "name": "InsideEVs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://insideevs.com/news/819689/tesla-model-3-freezing-winter-battery-degradation/",
-     "post_url": "https://insideevs.com/news/819689/tesla-model-3-freezing-winter-battery-degradation/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "افت ناچیز سلامت باتری تسلا پس از ۵۰ هزار کیلومتر رانندگی در سرمای شدید",
-   "summary_fa": "بررسی یک خودروی تسلا در کانادا نشان می‌دهد که باتری آن پس از طی مسافت ۳۱ هزار مایل در دمای بسیار پایین، تنها ۴ درصد از سلامت خود را از دست داده است. این نتیجه نشان‌دهنده مقاومت بالای سیستم مدیریت حرارتی باتری‌های تسلا در شرایط آب و هوایی سخت است.",
-   "emoji": "🚗",
-   "image_prompt": "",
-   "added_at": "2026-12-22T10:38:40+00:00",
-   "queued_at": "2026-12-22T10:38:40+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://interestingengineering.com/energy/hydrogen-storage-alloy-retains-97-capacity",
-   "title": "New hydrogen storage alloy absorbs fuel 100 times faster even with harmful impurities",
-   "summary": "Scientists at the Korea Advanced Institute of Science and Technology (KAIST) have developed a hydrogen...",
-   "published": "2026-12-22T08:49:40+00:00",
-   "source_name": "Interesting Engineering",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Representational-image-for-hydrogen-tanks.jpg",
-   "sources": [
-    {
-     "name": "Interesting Engineering",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://interestingengineering.com/energy/hydrogen-storage-alloy-retains-97-capacity",
-     "post_url": "https://interestingengineering.com/energy/hydrogen-storage-alloy-retains-97-capacity"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "science",
-   "title_fa": "توسعه آلیاژ جدید برای ذخیره‌سازی سریع‌تر هیدروژن",
-   "summary_fa": "دانشمندان موسسه KAIST آلیاژی ساخته‌اند که می‌تواند هیدروژن را ۱۰۰ برابر سریع‌تر از نمونه‌های قبلی جذب کند. این دستاورد با وجود ناخالصی‌ها در سوخت، مسیر را برای استفاده گسترده‌تر از انرژی هیدروژنی در خودروها و صنایع هموار می‌کند.",
-   "emoji": "⚡",
-   "image_prompt": "",
-   "added_at": "2026-12-22T10:38:40+00:00",
-   "queued_at": "2026-12-22T10:38:40+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
-   "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
-   "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share. But the feature also significantly expands the attack surface for an agent that's had several security flaws in recent months. The article Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans appeared first on The Decoder .",
-   "published": "2026-12-22T08:25:09+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/muse-network-02-agent-dialogue.jpg",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
-     "post_url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/"
-    },
-    {
-     "name": "The Verge",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-     "post_url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
-    },
-    {
-     "name": "Zoomit",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://www.zoomit.ir/ai-articles/473643-meta-muse-agent-network-launched/",
-     "post_url": "https://www.zoomit.ir/ai-articles/473643-meta-muse-agent-network-launched/"
-    },
-    {
-     "name": "TechCrunch",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-     "post_url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
-    }
-   ],
-   "alias_urls": [
-    "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
-    "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans",
-    "https://theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-    "https://zoomit.ir/ai-articles/473643-meta-muse-agent-network-launched"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "قابلیت جدید Meta Muse برای ارتباط مستقیم عامل‌های هوش مصنوعی با یکدیگر",
-   "summary_fa": "متا شبکه Muse را معرفی کرده که به عامل‌های هوش مصنوعی اجازه می‌دهد برای هماهنگی برنامه‌ها و سفرها با یکدیگر گفتگو کنند. این قابلیت با یک لایه امنیتی برای جلوگیری از اشتراک‌گذاری اطلاعات حساس همراه شده است.",
-   "emoji": "🤖",
-   "image_prompt": "",
-   "added_at": "2026-12-22T10:38:40+00:00",
-   "queued_at": "2026-12-22T10:38:40+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://insideevs.com/news/819674/us-ev-sales-forecast-down-2026/",
-   "title": "EV Sales Set To Be Down 24% In 2026",
-   "summary": "The market is finally resetting after everybody rushed to take advantage of the discontinued $7,500 federal tax credit last year.",
-   "published": "2026-12-22T08:01:27+00:00",
-   "source_name": "InsideEVs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.motor1.com/images/mgl/L36RVM/s3/u.s.-ev-sales-expected-to-decrease-24.jpg",
-   "sources": [
-    {
-     "name": "InsideEVs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://insideevs.com/news/819674/us-ev-sales-forecast-down-2026/",
-     "post_url": "https://insideevs.com/news/819674/us-ev-sales-forecast-down-2026/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "economy",
-   "title_fa": "پیش‌بینی کاهش ۲۴ درصدی فروش خودروهای برقی در سال ۲۰۲۶",
-   "summary_fa": "تحلیلگران بازار پیش‌بینی می‌کنند که پس از پایان مشوق‌های مالیاتی دولتی، تقاضا برای خرید خودروهای برقی در سال ۲۰۲۶ با افت قابل توجهی مواجه شود. این روند نشان‌دهنده تنظیم مجدد بازار پس از یک دوره رشد سریع ناشی از یارانه‌های دولتی است.",
-   "emoji": "🚗",
-   "image_prompt": "",
-   "added_at": "2026-12-22T10:38:40+00:00",
-   "queued_at": "2026-12-22T10:38:40+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://digiato.com/mobile/samsung-exynos-modem-2700-announced-satellite-upgrade",
-   "title": "مودم اگزینوس ۲۷۰۰ سامسونگ با ارتقای بزرگ در ارتباطات ماهواره‌ای معرفی شد",
-   "summary": "این مودم ۴ نانومتری با ۱۶ درصد ابعاد کوچک‌تر، علاوه‌بر ارتقای اتصال ماهواره‌ای، به واحد پردازش عصبی اختصاصی برای مدیریت هوشمند سیگنال‌ها مجهز است. The post مودم اگزینوس ۲۷۰۰ سامسونگ با ارتقای بزرگ در ارتباطات ماهواره‌ای معرفی شد appeared first on دیجیاتو .",
-   "published": "2026-12-22T09:48:00+00:00",
-   "source_name": "Digiato",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://static.digiato.com/digiato/2026/12/Samsung-Exynos-2700-Satellite-AI-Chip.webp",
-   "sources": [
-    {
-     "name": "Digiato",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://digiato.com/mobile/samsung-exynos-modem-2700-announced-satellite-upgrade",
-     "post_url": "https://digiato.com/mobile/samsung-exynos-modem-2700-announced-satellite-upgrade"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "معرفی مودم ۴ نانومتری سامسونگ با قابلیت‌های هوش مصنوعی",
-   "summary_fa": "سامسونگ مودم جدید Exynos 2700 را با ابعاد کوچک‌تر و واحد پردازش عصبی اختصاصی معرفی کرد. این مودم با بهبود ارتباطات ماهواره‌ای و مدیریت هوشمند سیگنال‌ها، عملکرد گوشی‌های آینده را در شرایط شبکه ضعیف ارتقا می‌دهد.",
-   "emoji": "⚡",
-   "image_prompt": "",
-   "added_at": "2026-12-22T10:38:40+00:00",
-   "queued_at": "2026-12-22T10:38:40+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://www.zoomit.ir/ai-articles/473551-google-antigravity-remote-agents-free/",
-   "title": "خبر خوش برای برنامه‌نویسان؛ یکی از قابلیت‌های پولی آنتی‌گرویتی رایگان شد",
-   "summary": "گوگل با انتشار به‌روزرسانی جدید پلتفرم Antigravity، قابلیت Remote Agents را برای تمامی کاربران رایگان در دسترس قرار داد.",
-   "published": "2026-12-22T09:30:00+00:00",
-   "source_name": "Zoomit",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://api2.zoomit.ir/media/sample-image-upscaled-6b28c3032f2d1ef62250176f?w=1920&q=75",
-   "sources": [
-    {
-     "name": "Zoomit",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://www.zoomit.ir/ai-articles/473551-google-antigravity-remote-agents-free/",
-     "post_url": "https://www.zoomit.ir/ai-articles/473551-google-antigravity-remote-agents-free/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "رایگان شدن قابلیت Remote Agents در پلتفرم Antigravity گوگل",
-   "summary_fa": "گوگل در به‌روزرسانی جدید پلتفرم Antigravity، دسترسی به قابلیت Remote Agents را برای تمامی کاربران رایگان کرد. این تغییر به برنامه‌نویسان اجازه می‌دهد بدون هزینه اضافی از ابزارهای خودکارسازی در پروژه‌های خود استفاده کنند.",
-   "emoji": "💻",
-   "image_prompt": "",
-   "added_at": "2026-12-22T10:38:40+00:00",
-   "queued_at": "2026-12-22T10:38:40+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
   {
    "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
    "title": "ASML and EU condemn new US bans on chipmaking equipment for China — warn servicing curbs could worsen chip shortages and put IP at risk",
@@ -2542,37 +2280,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://mistral.ai/news/mistral-discovery/",
-   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-   "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 114 # Comments: 22",
-   "published": "2026-12-22T15:58:09+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://mistral.ai/news/mistral-discovery/",
-     "post_url": "https://mistral.ai/news/mistral-discovery/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "معرفی Mistral Discovery برای تحقیقات علمی",
-   "summary_fa": "شرکت Mistral AI پلتفرم جدیدی به نام Mistral Discovery را برای دسترسی دانشمندان به مدل‌های هوش مصنوعی پیشرفته معرفی کرد. این ابزار به محققان کمک می‌کند تا از مدل‌های قدرتمند برای پیشبرد پروژه‌های علمی و تحلیل‌های پیچیده استفاده کنند.",
-   "emoji": "🤖",
-   "image_prompt": "",
-   "added_at": "2026-12-22T17:00:58+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
@@ -2621,7 +2328,7 @@
  },
  "gemini": {
   "date": "2026-12-22",
-  "calls": 76,
+  "calls": 78,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2629,6 +2336,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-22T20:30:53+00:00",
+ "last_fetch_at": "2026-12-22T23:01:01+00:00",
  "next_gap_minutes": 131,
  "health": {
   "sources": {
@@ -2657,6 +2365,14 @@
     "alerted": false
    },
    "OpenAI": {
+    "failures": 0,
+    "alerted": false
+   },
+   "Anthropic": {
+    "failures": 0,
+    "alerted": false
+   },
+   "GitHub Blog AI": {
     "failures": 0,
     "alerted": false
    },
@@ -2761,7 +2477,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 26,
+    "failures": 27,
     "alerted": true
    },
    "Electrek": {
@@ -2769,7 +2485,7 @@
     "alerted": false
    },
    "InsideEVs": {
-    "failures": 14,
+    "failures": 15,
     "alerted": true
    },
    "Interesting Engineering": {
@@ -2792,6 +2508,10 @@
     "failures": 0,
     "alerted": false
    },
+   "Asian AI labs": {
+    "failures": 1,
+    "alerted": false
+   },
    "Simon Willison": {
     "failures": 0,
     "alerted": false
@@ -2804,8 +2524,12 @@
     "failures": 0,
     "alerted": false
    },
+   "GitHub Trending": {
+    "failures": 0,
+    "alerted": false
+   },
    "Hacker News": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Product Hunt": {
@@ -2837,7 +2561,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
