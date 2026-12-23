@@ -963,37 +963,6 @@
  },
  "queue": [
   {
-   "url": "https://www.zoomit.ir/robotics-smart-machines/473659-figure-loop-robot-training-center/",
-   "title": "اینجا «لوپ» است؛ جایی که ۴۰۰ ربات انسان‌نما شبانه‌روز ظرف می‌شویند!",
-   "summary": "شرکت فیگور مرکز تحقیقاتی عجیبی راه‌اندازی کرده است که در آن ۴۰۰ ربات انسان‌نما شبانه‌روز ظرف می‌شویند و از اشتباهات یکدیگر درس می‌گیرند.",
-   "published": "2026-12-23T06:15:00+00:00",
-   "source_name": "Zoomit",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://api2.zoomit.ir/media/humanoid-robots-washing-dishes-loop-6b2b4d04de3707f4e1661224?w=1920&q=75",
-   "sources": [
-    {
-     "name": "Zoomit",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://www.zoomit.ir/robotics-smart-machines/473659-figure-loop-robot-training-center/",
-     "post_url": "https://www.zoomit.ir/robotics-smart-machines/473659-figure-loop-robot-training-center/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مرکز تحقیقاتی فیگور؛ ۴۰۰ ربات انسان‌نما که از اشتباهات هم یاد می‌گیرند",
-   "summary_fa": "شرکت فیگور یک مرکز تحقیقاتی خاص راه انداخته که در آن ۴۰۰ ربات انسان‌نما به صورت شبانه‌روزی مشغول شستن ظرف‌ها هستند. هدف اصلی این پروژه، آموزش جمعی به ربات‌هاست؛ به طوری که اگر یک ربات در انجام کار اشتباه کند، بقیه ربات‌ها از آن تجربه درس می‌گیرند تا در دفعات بعدی عملکرد بهتری داشته باشند.\n\nاین رویکرد که به نوعی یادگیری اشتراکی در دنیای فیزیکی محسوب می‌شود، سرعت پیشرفت ربات‌های انسان‌نما را به شدت افزایش می‌دهد. این ربات‌ها با تحلیل داده‌های حرکتی و خطاهای یکدیگر، به مرور زمان در انجام کارهای ظریف و روزمره انسانی دقیق‌تر می‌شوند.",
-   "emoji": "🦾",
-   "image_prompt": "A wide 16:9 shot of a futuristic, clean industrial laboratory filled with rows of humanoid robot silhouettes. The robots are standing at workstations, performing repetitive tasks with their hands. A central glowing node connects them with thin lines of light, symbolizing shared data and collective learning. The lighting is cool and clinical. In the foreground, a single robot is seen from behind, observing the others, with a blurred background of mechanical arms and sensors.",
-   "added_at": "2026-12-23T06:30:54+00:00",
-   "queued_at": "2026-12-23T06:30:54+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHVnYzZnWkV6U0VPTWl6X251MDVSZTA4Wmh5d2dtWVBBVkZjMjJkVGpPYmxoaHd1MWpoQzNjMUpxQU9jUHY2cmQtckt3YjcwRUJoeVlDVmRISWM3WF9taE4tT3N0WTFLY1MwWkZ6dGhEYXJWZVc0QldmaWd2cmtFRTFMdFYwX0V3eUFQRnRHclJBRDJVU1Q3NC1VcUhibXptbFhCaA?oc=5",
    "title": "Bloomberg: MiniMax, Alibaba and Tencent Redirect 2027 AI Spend From Nvidia to Huawei Ascend and Alibaba Chips",
    "summary": "Bloomberg: MiniMax, Alibaba and Tencent Redirect 2027 AI Spend From Nvidia to Huawei Ascend and Alibaba Chips AI Weekly",
