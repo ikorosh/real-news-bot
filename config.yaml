@@ -67,7 +67,7 @@ inbox:                             # send or forward news to the bot in a privat
 
 edu:                               # educational posts after the daily news limit
   enabled: true
-  max_per_day: 3
+  max_per_day: 1
   retry_minutes: 30                # wait this long after a try that found nothing
   tip_sources:                     # official guides the AI tips are taken from
     - {name: "Claude prompting best practices", url: "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"}
