@@ -582,7 +582,8 @@
   "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVF0ajFORkFROHc5VUZCLUUtWWRHeUZNLXkteXpHNVNVYzE3eGhGbTYyeDVudHB6Q05yZjBFdV9CM0xJQVdHS1NndnpmeU1zcFVZTy0yOWhkYTZvaWJKV0dud1NoekVOcHluMHRuOTQ0ZExfaU43eUNaanhLaUtDaEpqZ09TclpsbllUeG9tQ0tZUER0Z3prNGlKUmpZeGItZ251cXQxVV9Fc0dwVXdUNEZuTVl5TkRTdS1WTkFpQTVBUEZp?oc=5": "2026-12-23T03:10:43+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13640": "2026-12-23T03:35:50+00:00",
   "https://interestingengineering.com/ai-robotics/figure-ai-the-loop-400-humanoid-robots": "2026-12-23T03:35:50+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss": "2026-12-23T03:35:50+00:00"
+  "https://aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss": "2026-12-23T03:35:50+00:00",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5": "2026-12-23T04:00:58+00:00"
  },
  "queue": [
   {
@@ -1028,37 +1029,6 @@
    "image_prompt": "",
    "added_at": "2026-12-22T18:01:03+00:00",
    "queued_at": "2026-12-22T18:01:03+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
-   "title": "Anthropic says AI agents now handle roughly half of its AI research work",
-   "summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result. The article Anthropic says AI agents now handle roughly half of its AI research work appeared first on The Decoder .",
-   "published": "2026-12-22T19:28:55+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/05/anthropic_logo_wall-1.png",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
-     "post_url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "هوش مصنوعی نیمی از کارهای تحقیقاتی Anthropic را انجام می‌دهد",
-   "summary_fa": "شرکت Anthropic اعلام کرده که حالا حدود نیمی از کارهای تحقیقاتی‌اش توسط ایجنت‌های هوش مصنوعی انجام می‌شه. این تغییر باعث شده خروجی کدنویسی به ازای هر نفر، ۱۵۰ برابر بیشتر بشه. این شرکت به خاطر پیشرفت سریع و احتمال خودبهبودی مدل‌ها تا تابستان آینده، سرعت آموزش مدل‌های بزرگ بعدی‌اش رو کمی پایین آورده.\n\nاین یعنی هوش مصنوعی دیگه فقط یه ابزار نیست و عملاً داره توی فرآیند ساخت مدل‌های جدید به محقق‌ها کمک می‌کنه. این جهش در بهره‌وری نشون می‌ده که چطور اتوماسیون می‌تونه سرعت توسعه تکنولوژی رو به شدت بالا ببره.\n\nالبته این آمارها داخلی هستن و هنوز جزئیات دقیق نحوه عملکرد این ایجنت‌ها در مقیاس بزرگ منتشر نشده.",
-   "emoji": "🤖",
-   "image_prompt": "A wide 16:9 shot of a futuristic laboratory workspace. On one side, a classical marble statue of a thinker sits at a desk with multiple holographic screens displaying complex code and neural network graphs. On the other side, a sleek, minimalist robotic arm is interacting with a glowing digital core. The room is filled with floating data streams and abstract geometric shapes representing AI research. The lighting is cool and professional, emphasizing a high-tech environment where human intellect and machine automation collaborate.",
-   "added_at": "2026-12-22T19:30:57+00:00",
-   "queued_at": "2026-12-22T19:30:57+00:00",
    "attempts": 0,
    "photo_sent": false
   },
@@ -1596,25 +1566,32 @@
    "title": "SpaceX recovered Starship and its booster together for the first time",
    "title_fa": "موفقیت تاریخی اسپیس‌ایکس؛ بازیابی همزمان بوستر و فضاپیمای استارشیپ",
    "at": "2026-12-22T20:30:53+00:00"
+  },
+  {
+   "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+   "title_fa": "هوش مصنوعی نیمی از کارهای تحقیقاتی Anthropic را انجام می‌دهد",
+   "at": "2026-12-23T04:00:58+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-23",
-  "total": 0,
-  "topics": {}
+  "total": 1,
+  "topics": {
+   "ai_tech": 1
+  }
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 16,
+  "calls": 17,
   "consecutive_failures": 0
  },
  "ai_images": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "count": 1
  },
- "last_post_at": "2026-12-22T20:30:53+00:00",
- "last_fetch_at": "2026-12-23T03:35:50+00:00",
- "next_gap_minutes": 131,
+ "last_post_at": "2026-12-23T04:00:58+00:00",
+ "last_fetch_at": "2026-12-23T04:00:58+00:00",
+ "next_gap_minutes": 78,
  "health": {
   "sources": {
    "Apple ML": {
@@ -1646,7 +1623,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -1694,7 +1671,7 @@
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "The Verge": {
@@ -1746,7 +1723,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -1754,7 +1731,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 37,
+    "failures": 38,
     "alerted": true
    },
    "Electrek": {
@@ -1762,7 +1739,7 @@
     "alerted": false
    },
    "InsideEVs": {
-    "failures": 25,
+    "failures": 26,
     "alerted": true
    },
    "Interesting Engineering": {
@@ -1774,7 +1751,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
@@ -1786,7 +1763,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
@@ -1838,11 +1815,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    }
   },
@@ -1852,6 +1829,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
