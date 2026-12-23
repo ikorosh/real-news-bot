@@ -877,7 +877,9 @@
   "https://aljazeera.com/sports/2026/12/23/man-citys-maresca-defends-under-fire-keeper-donnarumma-mistakes-happen?traffic_source=rss": "2026-12-23T15:35:41+00:00",
   "https://aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison?traffic_source=rss": "2026-12-23T15:35:41+00:00",
   "https://bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss": "2026-12-23T15:35:41+00:00",
-  "https://bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss": "2026-12-23T15:35:41+00:00"
+  "https://bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss": "2026-12-23T15:35:41+00:00",
+  "https://aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss": "2026-12-23T16:01:06+00:00",
+  "https://bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss": "2026-12-23T16:01:06+00:00"
  },
  "queue": [
   {
@@ -1336,6 +1338,11 @@
    "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US — ARTEX pentesting tool exploits poor security policies to gain access at a range of institutions",
    "title_fa": "حملات هوش مصنوعی علیه شرکت‌های تراشه‌سازی و نهادهای دولتی آمریکا",
    "at": "2026-12-23T15:10:47+00:00"
+  },
+  {
+   "title": "[edu tool] anarlog",
+   "title_fa": "معرفی anarlog؛ ابزار متن‌باز و محلی برای یادداشت‌برداری هوشمند در جلسات",
+   "at": "2026-12-23T16:01:06+00:00"
   }
  ],
  "posted": {
@@ -1344,14 +1351,14 @@
   "topics": {
    "ai_tech": 10
   },
-  "edu": 0
+  "edu": 1
  },
  "inbox": {
-  "offset": 946222546,
+  "offset": 946222548,
   "drafts": {
-   "11": {
+   "13": {
     "url": "https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA",
-    "title": "اجرای موتور بازی‌سازی در مرورگر با استفاده از Opus 5.6",
+    "title": "اجرای موتور بازی‌سازی در مرورگر با استفاده از WebGPU",
     "summary": "",
     "published": "",
     "source_name": "",
@@ -1371,10 +1378,10 @@
     "importance": 8,
     "topic": "admin",
     "category": "technology",
-    "title_fa": "اجرای موتور بازی‌سازی در مرورگر با استفاده از Opus 5.6",
-    "summary_fa": "مدل هوش مصنوعی Opus 5.6 موفق شده است یک موتور بازی‌سازی را به‌صورت کامل با استفاده از WebGPU تولید کند. این موتور بازی‌سازی بدون نیاز به نرم‌افزار جانبی و مستقیماً در تب مرورگر اجرا می‌شود.\n\nاین دستاورد نشان می‌دهد که مدل‌های هوش مصنوعی اکنون قادر به تولید کدهای پیچیده گرافیکی هستند که در محیط وب اجرا می‌شوند. البته این موضوع در حد یک نمونه اولیه گزارش شده است.",
+    "title_fa": "اجرای موتور بازی‌سازی در مرورگر با استفاده از WebGPU",
+    "summary_fa": "مدل هوش مصنوعی Opus 5.6 توانسته است یک موتور بازی‌سازی را به صورت کامل با استفاده از WebGPU طراحی کند. این موتور بازی‌سازی به طور مستقیم در تب مرورگر اجرا می‌شود و نیازی به نصب نرم‌افزارهای جانبی ندارد.\n\nاین دستاورد نشان‌دهنده توانایی مدل‌های هوش مصنوعی در تولید کدهای پیچیده گرافیکی و اجرای آن‌ها در محیط‌های تحت وب است. این پروژه با بهره‌گیری از قابلیت‌های پردازشی مرورگرها برای رندر کردن محتوای سه‌بعدی ساخته شده است.",
     "emoji": "",
-    "image_prompt": "A minimalist conceptual representation of a digital game engine interface emerging from a web browser window. Abstract geometric shapes, wireframe structures, and glowing nodes floating in a clean, dark digital space. The scene focuses on the intersection of web technology and game development, featuring floating code fragments and graphical rendering elements. No text, no logos, no human figures, high-tech aesthetic with a focus on software architecture and browser-based rendering.",
+    "image_prompt": "A conceptual representation of a complex 3D game engine interface emerging from a web browser window. The scene features abstract geometric shapes, wireframe structures, and glowing nodes connected by lines, symbolizing the integration of high-performance graphics within a browser environment. The background is clean and minimalist, focusing on the interaction between code and visual rendering, without any human figures or text.",
     "added_at": "",
     "queued_at": "",
     "attempts": 0,
@@ -1385,27 +1392,29 @@
       "id": "BAACAgQAAxkBAAMLayvtbMcabo5MRWO-NbcXVTXb9xsAAvUfAAKGrWFRnhMYXVMLhfk9BA"
      }
     ],
-    "created": "2026-12-23T15:51:00+00:00"
+    "created": "2026-12-23T16:01:02+00:00"
    }
   }
  },
  "edu": {
-  "used": [],
-  "last_kind": "",
-  "last_try_at": ""
+  "used": [
+   "https://github.com/fastrepl/anarlog"
+  ],
+  "last_kind": "tool",
+  "last_try_at": "2026-12-23T16:01:06+00:00"
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 78,
+  "calls": 83,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-23",
   "count": 7
  },
- "last_post_at": "2026-12-23T15:10:47+00:00",
- "last_fetch_at": "2026-12-23T15:35:41+00:00",
- "next_gap_minutes": 47,
+ "last_post_at": "2026-12-23T16:01:06+00:00",
+ "last_fetch_at": "2026-12-23T16:01:06+00:00",
+ "next_gap_minutes": 78,
  "health": {
   "sources": {
    "Apple ML": {
@@ -1545,7 +1554,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 62,
+    "failures": 63,
     "alerted": true
    },
    "Electrek": {
@@ -1553,8 +1562,8 @@
     "alerted": false
    },
    "InsideEVs": {
-    "failures": 50,
-    "alerted": true
+    "failures": 0,
+    "alerted": false
    },
    "Interesting Engineering": {
     "failures": 0,
@@ -1589,7 +1598,7 @@
     "alerted": false
    },
    "Digiato": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Trending": {
@@ -1633,7 +1642,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
@@ -1643,6 +1652,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
