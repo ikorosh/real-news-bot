@@ -1222,37 +1222,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://www.producthunt.com/products/lelu-ai",
-   "title": "Lelu",
-   "summary": "Guardrails for Claude Code, Codex and AI Agents Discussion | Link",
-   "published": "2026-12-23T06:23:35+00:00",
-   "source_name": "Product Hunt",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Product Hunt",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://www.producthunt.com/products/lelu-ai",
-     "post_url": "https://www.producthunt.com/products/lelu-ai"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "ابزار Lelu برای مدیریت امنیت و کنترل کدهای تولید شده توسط هوش مصنوعی",
-   "summary_fa": "ابزار Lelu به عنوان یک لایه محافظتی یا Guardrail برای توسعه‌دهندگانی طراحی شده که از ابزارهایی مثل Claude Code یا مدل‌های کدنویسی استفاده می‌کنن. این ابزار کمک می‌کنه تا خروجی‌های هوش مصنوعی قبل از اجرا یا اعمال در پروژه، بررسی بشن تا از بروز خطاهای امنیتی یا رفتارهای ناخواسته جلوگیری بشه.\n\nاین ابزار برای کسانی که از ایجنت‌های هوش مصنوعی برای کدنویسی استفاده می‌کنن خیلی کاربردیه و می‌تونه جلوی دسترسی‌های غیرمجاز یا کدهای مخرب رو بگیره. می‌تونید اون رو از طریق مستنداتش روی سیستم خودتون پیاده‌سازی کنید.\n\nالبته این ابزار برای پروژه‌های پیچیده نیاز به تنظیمات دقیق داره تا جلوی سرعت کار رو نگیره.",
-   "emoji": "🛡",
-   "image_prompt": "A digital shield icon hovering over a complex web of glowing code lines on a dark screen, a robotic hand adjusting a series of glowing nodes in a network, a clean minimalist workspace with a laptop showing a terminal interface, high-tech atmosphere, cinematic lighting, wide 16:9 frame.",
-   "added_at": "2026-12-23T08:31:01+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
@@ -1346,8 +1315,34 @@
   "edu": 0
  },
  "inbox": {
-  "offset": 0,
-  "drafts": {}
+  "offset": 946222540,
+  "drafts": {
+   "4": {
+    "url": "admin:4",
+    "title": "معرفی ابزار ترجمه آنلاین Proton Translate با تمرکز بر حفظ حریم خصوصی",
+    "summary": "",
+    "published": "",
+    "source_name": "",
+    "tier": "media",
+    "topic_hint": "",
+    "image_url": "",
+    "sources": [],
+    "alias_urls": [],
+    "importance": 8,
+    "topic": "admin",
+    "category": "technology",
+    "title_fa": "معرفی ابزار ترجمه آنلاین Proton Translate با تمرکز بر حفظ حریم خصوصی",
+    "summary_fa": "شرکت Proton از ابزار جدیدی به نام Proton Translate رونمایی کرده که امکان ترجمه متن، تصاویر و فایل‌هایی با فرمت‌های PDF، Word و PowerPoint را بین ۷۵ زبان فراهم می‌کند. این سرویس در حال حاضر تنها از طریق وب در دسترس است و برای استفاده از آن نیازی به ساخت حساب کاربری نیست.\n\nکاربران بدون حساب کاربری می‌توانند در هر بار استفاده تا ۲ هزار کاراکتر و با داشتن حساب کاربری تا ۵ هزار کاراکتر را ترجمه کنند. این ابزار دو حالت ترجمه سریع و حالت دقیق‌تر با نام Careful دارد. طبق ادعای Proton، درخواست‌های کاربران ذخیره نمی‌شود و داده‌ها برای آموزش هوش مصنوعی مورد استفاده قرار نمی‌گیرند.\n\nالبته این سرویس در حال حاضر تنها به صورت تحت وب ارائه شده است.",
+    "emoji": "",
+    "image_prompt": "A minimalist conceptual representation of language translation, featuring two abstract geometric shapes exchanging glowing lines of light between them. The scene is clean and professional, symbolizing digital communication and data privacy. The background is neutral and uncluttered, focusing on the flow of information between different linguistic structures without any human figures, text, or specific brand logos.",
+    "added_at": "",
+    "queued_at": "",
+    "attempts": 0,
+    "photo_sent": false,
+    "photo_id": "AgACAgQAAxkBAAMEayvbUWHoF5Fq3HFwoz-a9nLaV7UAAtcQaxtZOlRRVJfBL5ouQbQBAAMCAAN5AAM9BA",
+    "created": "2026-12-23T14:35:36+00:00"
+   }
+  }
  },
  "edu": {
   "used": [],
@@ -1356,7 +1351,7 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 65,
+  "calls": 66,
   "consecutive_failures": 0
  },
  "ai_images": {
