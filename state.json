@@ -748,7 +748,16 @@
   "https://bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss": "2026-12-23T11:30:52+00:00",
   "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEt3UlVJVExRVFVzTHp1Vi0tZUMtZDNnUm53ZktfRWlNOUwxVTFLTnJjVm1qUWMtNHR2YWJCam85eFg4Y01vdnh5aXUxcGRES2Y1ZnBCZDBzaW9xc2lNTEppaDJRclR6b3JVVldYRzdvREpMSkN2ZmwtN3o2LWVpZEJzN2lZWWtGd1hhVldxZzdkTzVLbFZScm1Iaw?oc=5": "2026-12-23T11:30:52+00:00",
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVld1SHZ4TWp3M0RUNk9wNFlzRnBOYWVUOVpkWXlLMExQTGN4OG9SNXgwcUVxSFo5Ri1ZUDV4ZENodGpWNzhTZnp6UGZ6Z1BJc1ltY01jS1ExRkk1Z1FZQ3oyTGV5NW4tX1UzU002b3k3YXlaN3haY0V3SkIxMmJPSUVTcmc0S1JvOUpDYTBKTmdCdlpjZmtfaFd6dFZiOTB6UzYzSTlieFdfaE9y?oc=5": "2026-12-23T11:30:52+00:00",
-  "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5": "2026-12-23T11:30:52+00:00"
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5": "2026-12-23T11:30:52+00:00",
+  "https://interestingengineering.com/science/science-puzzles-unsolved-in-2026": "2026-12-23T11:55:53+00:00",
+  "https://wired.com/story/stratospheric-airships-might-finally-be-ready": "2026-12-23T11:55:53+00:00",
+  "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLQ2U5THBlYUtpZTBHUzh3VUpEWm1iMkxlbk0wWnR4WEFxZUVrMFFWbFJWUS02bVV3c0hiNi05TEc5TVdSVG9lT3dHNG5jVEk?oc=5": "2026-12-23T11:55:53+00:00",
+  "https://wired.com/story/best-unlimited-phone-plans": "2026-12-23T11:55:53+00:00",
+  "https://tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic": "2026-12-23T11:55:53+00:00",
+  "https://digiato.com/growth-hacking/intel-wins-china-ai-chip-commitments": "2026-12-23T11:55:53+00:00",
+  "https://digiato.com/gadgets/msi-unveils-new-qd-oled-gaming-monitors-with-up-to-750hz-refresh-rates": "2026-12-23T11:55:53+00:00",
+  "https://zoomit.ir/health-medical/473657-covid-lockdowns-influenza-b-extinction": "2026-12-23T11:55:53+00:00",
+  "https://aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss": "2026-12-23T11:55:53+00:00"
  },
  "queue": [
   {
@@ -1295,7 +1304,7 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 49,
+  "calls": 50,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1303,7 +1312,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-23T10:20:41+00:00",
- "last_fetch_at": "2026-12-23T11:30:52+00:00",
+ "last_fetch_at": "2026-12-23T11:55:53+00:00",
  "next_gap_minutes": 116,
  "health": {
   "sources": {
@@ -1444,7 +1453,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 53,
+    "failures": 54,
     "alerted": true
    },
    "Electrek": {
@@ -1452,7 +1461,7 @@
     "alerted": false
    },
    "InsideEVs": {
-    "failures": 41,
+    "failures": 42,
     "alerted": true
    },
    "Interesting Engineering": {
@@ -1464,7 +1473,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
