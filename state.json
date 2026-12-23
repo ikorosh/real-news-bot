@@ -801,7 +801,9 @@
   "https://aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss": "2026-12-23T13:15:44+00:00",
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5": "2026-12-23T13:15:44+00:00",
   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanhoRTlqOEZKUUx4ZWpYZ2VaOEFCR21ENV9jYlpVY21IMWRwa3ZyYkhka2hSYkJXcnNHbGtoa2ZPbjFqMkdkQ3NCd0ZBQW14NTFvdXgwMGdpbWRPLVBNMDF2NS1ZQ2lYLW45U3A0WWdzQkIzYzZsVVpkVjY0SW9Va0kyaFNjU0FacHZ3?oc=5": "2026-12-23T13:15:44+00:00",
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaWc2Z1J6OTFTQ24wVjdtaUlVdmlKR1JlYUdVOGtYMkVUMUM2WDhmQ3lCQ1dTU0hXUkRqMzFBWG5vUExqRkVYYU1HQUllXzV4TU55N3ZSTUR4NzBoSDJhY0VrSWgtckg2UVFPOWZ5dEFINVpEbkxNX1kwRzQtWmEta1BoYVRrU04xS1lWblB6ZUdQUVlLV3pDaWNUQTRJVXMzU2kzV1k4VWtKNVpsVmtfVA?oc=5": "2026-12-23T13:15:44+00:00"
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaWc2Z1J6OTFTQ24wVjdtaUlVdmlKR1JlYUdVOGtYMkVUMUM2WDhmQ3lCQ1dTU0hXUkRqMzFBWG5vUExqRkVYYU1HQUllXzV4TU55N3ZSTUR4NzBoSDJhY0VrSWgtckg2UVFPOWZ5dEFINVpEbkxNX1kwRzQtWmEta1BoYVRrU04xS1lWblB6ZUdQUVlLV3pDaWNUQTRJVXMzU2kzV1k4VWtKNVpsVmtfVA?oc=5": "2026-12-23T13:15:44+00:00",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS2pzdm9FVTI1V0h3c0F1dm96aTVHRC1fejQxdG9XdlltNjlMSE9nMDBDQnFqd0NaTVV5eW9xNlVHUFNoV0pSa0RJY0puSHhzWW9pVnhHU3JYVzFabktRUmtxby1Hem0wT1lCcEdPZjRFdW5qelctMzJCaXVudlpmSWRKTGVUV2NDVG9tZkR6eE4?oc=5": "2026-12-23T13:40:45+00:00",
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVW1QMEwzSjFtX2Eyd1hwOC1TLWhqZmpVYzJqUy1BQUpiRDlKWXRrSGY2RmswLVBEQ0Q0eFFwX01tODNFV2tPQVBrT0hJZ0ducE9UVGd6N0JYZU45eDVidFRibTJiS2JJUzk2UFMzcDhwek9Vcy03Y3pvSWxrMEh5c2hNR2owamJVWHNONTc5ZXpUcDlzbFJodXBDUERzZmFsWGpsR2VjUVE?oc=5": "2026-12-23T13:40:45+00:00"
  },
  "queue": [
   {
@@ -1275,7 +1277,7 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 59,
+  "calls": 61,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1283,7 +1285,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-23T13:00:58+00:00",
- "last_fetch_at": "2026-12-23T13:15:44+00:00",
+ "last_fetch_at": "2026-12-23T13:40:45+00:00",
  "next_gap_minutes": 61,
  "health": {
   "sources": {
@@ -1408,7 +1410,7 @@
     "alerted": false
    },
    "Engadget": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Tom's Hardware": {
@@ -1424,7 +1426,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 57,
+    "failures": 58,
     "alerted": true
    },
    "Electrek": {
@@ -1432,7 +1434,7 @@
     "alerted": false
    },
    "InsideEVs": {
-    "failures": 45,
+    "failures": 46,
     "alerted": true
    },
    "Interesting Engineering": {
