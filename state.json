@@ -548,7 +548,12 @@
   "https://aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss": "2026-12-23T00:55:38+00:00",
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWZ3UDRNc1JKeDYtbU50WnFzS3hzRkpwdHRPa19NZzdzbUQzRXV3WTkxX1lQUzRKQnpjUVBRZUM3Q0hvTjl6TDM0RllGM3BPMndBVE1hcjNOaE0zNGhQNmtsRTA2OWdIZDVGTEJDV0lCRFFTMUg5dXl4U2pkdFA5SVdWRjBpVG1WQXlJRlozZ3E3ay1CR2hLdG11SWc?oc=5": "2026-12-23T00:55:38+00:00",
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5": "2026-12-23T00:55:38+00:00",
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbUFJeTR1TTZGdGl1d2hnZUhQZS1GczhlRXlfTm0xQXFwUG5CV0JKcERwaWZuRnR6T1J2Szg3aE8wNlpqRm9DLUNYeEktb2d2d0hQS29jaWlXVFMydldjRnd3UWxhVFpyX1I3dFRrN1Rfa2hCMnBhREZYNkpKcnctZHRqaUdzTUdzYzJWR0hHUjN3bHZwd1l1aVRldEVVTjJIX1E?oc=5": "2026-12-23T00:55:38+00:00"
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbUFJeTR1TTZGdGl1d2hnZUhQZS1GczhlRXlfTm0xQXFwUG5CV0JKcERwaWZuRnR6T1J2Szg3aE8wNlpqRm9DLUNYeEktb2d2d0hQS29jaWlXVFMydldjRnd3UWxhVFpyX1I3dFRrN1Rfa2hCMnBhREZYNkpKcnctZHRqaUdzTUdzYzJWR0hHUjN3bHZwd1l1aVRldEVVTjJIX1E?oc=5": "2026-12-23T00:55:38+00:00",
+  "https://interestingengineering.com/energy/china-10621-laser-elements-world-first": "2026-12-23T01:20:42+00:00",
+  "https://engadget.com/2347941/how-to-clear-cache-apple-tv": "2026-12-23T01:20:42+00:00",
+  "https://aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss": "2026-12-23T01:20:42+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss": "2026-12-23T01:20:42+00:00",
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcVdrbU0xbHNMWTFWRDc1c2tfRmwwSmdVZS1vM3VXcGgzT25EbjFYYXo5ZHMyNWdxTFVYSXFkTGNuT2tpX1N2dlNnYTNPcFlnX3gxRHZod2lvS1pRZE1wbHBqclVQdG1pZDJvSWs2Qi0yc2JFbm9sTzZ4cEp5ZGlYNlowMzFyakpWU0FUTVpNSzZPWmxFdmd3RENOcllZN3VS?oc=5": "2026-12-23T01:20:42+00:00"
  },
  "queue": [
   {
@@ -2473,7 +2478,7 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 4,
+  "calls": 6,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2481,7 +2486,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-22T20:30:53+00:00",
- "last_fetch_at": "2026-12-23T00:55:38+00:00",
+ "last_fetch_at": "2026-12-23T01:20:42+00:00",
  "next_gap_minutes": 131,
  "health": {
   "sources": {
@@ -2622,7 +2627,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 31,
+    "failures": 32,
     "alerted": true
    },
    "Electrek": {
@@ -2630,7 +2635,7 @@
     "alerted": false
    },
    "InsideEVs": {
-    "failures": 19,
+    "failures": 20,
     "alerted": true
    },
    "Interesting Engineering": {
