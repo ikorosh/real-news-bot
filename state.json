@@ -2427,68 +2427,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://lwn.net/Articles/1115634/",
-   "title": "OpenWrt 25.12.7 fixes critical vulnerability",
-   "summary": "Article URL: https://lwn.net/Articles/1115634/ Comments URL: https://news.ycombinator.com/item?id=51006467 Points: 121 # Comments: 54",
-   "published": "2026-12-22T13:37:05+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://lwn.net/Articles/1115634/",
-     "post_url": "https://lwn.net/Articles/1115634/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "انتشار آپدیت امنیتی مهم برای سیستم‌عامل OpenWrt",
-   "summary_fa": "تیم توسعه‌دهنده OpenWrt نسخه 25.12.7 رو منتشر کرده که یک آسیب‌پذیری امنیتی بحرانی رو در این سیستم‌عامل محبوب روترها برطرف می‌کنه. این حفره امنیتی می‌تونست به مهاجمان اجازه بده تا کنترل دستگاه‌های متصل به شبکه رو به دست بگیرن.\n\nبا توجه به اینکه بسیاری از روترهای خانگی و صنعتی از OpenWrt استفاده می‌کنن، نصب این به‌روزرسانی برای تمام کاربران بسیار ضروریه. این آپدیت علاوه بر رفع باگ امنیتی، پایداری کلی سیستم رو هم بهبود داده و از حملات احتمالی جلوگیری می‌کنه.\n\nالبته اگر از نسخه‌های قدیمی‌تر استفاده می‌کنید، حتماً قبل از آپدیت از تنظیمات فعلی خودتون نسخه پشتیبان تهیه کنید تا در صورت بروز مشکل، امکان بازگشت به حالت قبل وجود داشته باشه.",
-   "emoji": "🛡",
-   "image_prompt": "A wide 16:9 frame showing a stylized router with glowing network connections spreading out like a web. A digital shield icon is placed over the router, representing security and protection. In the background, abstract binary code patterns are being patched or fixed by glowing light beams. The scene conveys the importance of network security and the technical nature of firmware updates in a clean, modern style.",
-   "added_at": "2026-12-22T19:01:02+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5",
-   "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
-   "summary": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny Reuters",
-   "published": "2026-12-22T18:47:40+00:00",
-   "source_name": "Reuters",
-   "tier": "world",
-   "topic_hint": "world_major",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Reuters",
-     "tier": "world",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "کاهش رتبه اعتباری NVIDIA توسط S&P به دلیل نگرانی‌های حاکمیتی و صادراتی",
-   "summary_fa": "موسسه اعتبارسنجی S&P رتبه اعتباری شرکت NVIDIA را به دلیل نگرانی‌های مربوط به نحوه مدیریت و همچنین فشارهای ناشی از محدودیت‌های صادراتی یک پله کاهش داده است. این اقدام نشان‌دهنده چالش‌های جدید برای غول تراشه‌سازی جهان است که در ماه‌های اخیر با تقاضای بسیار بالا برای پردازنده‌های هوش مصنوعی روبرو بوده است.\n\nاین کاهش رتبه بیشتر به مسائل ساختاری و ریسک‌های نظارتی مربوط می‌شود تا عملکرد مالی مستقیم شرکت. با این حال، سرمایه‌گذاران نگرانند که سخت‌گیری‌های بین‌المللی بر سر صادرات تراشه‌های پیشرفته به بازارهای خاص، در بلندمدت روی درآمدهای این شرکت تاثیر منفی بگذارد.\n\nالبته این تصمیم به معنای بحران مالی برای NVIDIA نیست و این شرکت همچنان در بازار تراشه‌های هوش مصنوعی پیشتاز است.",
-   "emoji": "💻",
-   "image_prompt": "A wide 16:9 frame showing a stylized, abstract representation of a high-end computer processor chip sitting on a dark, reflective surface. In the background, a large, translucent downward-pointing arrow made of glowing light lines descends behind the chip. Surrounding the chip are silhouettes of complex circuit board patterns and faint, ghostly outlines of shipping containers. The scene is minimalist and professional, focusing on the contrast between the high-tech hardware and the abstract concept of a financial rating adjustment.",
-   "added_at": "2026-12-22T19:01:02+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
