@@ -1345,6 +1345,10 @@
   },
   "edu": 0
  },
+ "inbox": {
+  "offset": 0,
+  "drafts": {}
+ },
  "edu": {
   "used": [],
   "last_kind": "",
