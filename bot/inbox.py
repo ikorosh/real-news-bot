@@ -68,41 +68,57 @@ def _is_admin(user, admin_id, cfg):
 
 
 def _tweet(url):
-    """Text and photo of a public tweet through the fxtwitter mirror (third party), or ("", "")."""
+    """Text and media of a public tweet through the fxtwitter mirror (third party), or ("", [])."""
     match = X_LINK.search(url)
     if not match:
-        return "", ""
+        return "", []
     try:
         data = requests.get("https://api.fxtwitter.com/%s/status/%s" % match.groups(), timeout=15).json()
         tweet = data.get("tweet") or {}
-        photos = ((tweet.get("media") or {}).get("photos") or [])
-        return str(tweet.get("text", "")), (photos[0].get("url", "") if photos else "")
+        media = []
+        for entry in ((tweet.get("media") or {}).get("all") or []):
+            kind = {"photo": "photo", "video": "video", "gif": "animation"}.get(entry.get("type"))
+            if kind and is_web_url(entry.get("url", "")):
+                media.append({"type": kind, "id": entry["url"]})
+        return str(tweet.get("text", "")), media
     except Exception as error:
         log("Inbox: tweet lookup failed (%s)" % type(error).__name__)
-        return "", ""
+        return "", []
 
 
-def _read_message(message):
-    """(text, source_link, photo) from an admin message."""
+def _message_media(message):
+    """The photo, video or GIF attached to one Telegram message, as a list of {type, id}."""
+    if message.get("photo"):
+        return [{"type": "photo", "id": message["photo"][-1].get("file_id", "")}]
+    if message.get("animation"):
+        return [{"type": "animation", "id": message["animation"].get("file_id", "")}]
+    if message.get("video"):
+        return [{"type": "video", "id": message["video"].get("file_id", "")}]
+    document = message.get("document") or {}
+    if str(document.get("mime_type", "")).startswith("video/"):
+        return [{"type": "video", "id": document.get("file_id", "")}]
+    return []
+
+
+def _read_message(message, extra_media=()):
+    """(text, source_link, media) from an admin message (plus the other parts of its album)."""
     text = message.get("text") or message.get("caption") or ""
     links = [u.rstrip(".,)") for u in URL.findall(text)]
     for entity in (message.get("entities") or []) + (message.get("caption_entities") or []):
         if entity.get("type") == "text_link" and entity.get("url"):
             links.append(entity["url"])
-    photo = ""
-    if message.get("photo"):
-        photo = message["photo"][-1].get("file_id", "")
+    media = _message_media(message) + list(extra_media)
     link = next((u for u in links if is_web_url(u) and not is_telegram_link(u)), "")
     if link and X_LINK.search(link):
-        tweet_text, tweet_photo = _tweet(link)
+        tweet_text, tweet_media = _tweet(link)
         if tweet_text:
             text = tweet_text + "\n\n" + URL.sub(" ", text)
-        photo = photo or tweet_photo
+        media = media or tweet_media
     origin = message.get("forward_origin") or {}
     chat = origin.get("chat") or message.get("forward_from_chat") or {}
     if chat.get("title"):
         text = "[forwarded from %s]\n%s" % (chat["title"], text)
-    return text.strip(), link, photo
+    return text.strip(), link, [m for m in media if m.get("id")][:10]
 
 
 def _post_parts(item, cfg):
@@ -115,39 +131,68 @@ def _keyboard(draft_id):
                                             {"text": "رد", "callback_data": "del:%s" % draft_id}]]})
 
 
-def _send(api, chat_id, text, photo, markup=None):
-    """Send a post (photo with caption when it fits). Returns the photo file_id used, or None on failure."""
+SEND = {"photo": "sendPhoto", "video": "sendVideo", "animation": "sendAnimation"}
+
+
+def _ids(result, kind):
+    """The file_id Telegram gives back for a sent photo, video or GIF."""
+    if not isinstance(result, dict):
+        return ""
+    if kind == "photo":
+        sizes = result.get("photo") or []
+        return sizes[-1].get("file_id", "") if sizes else ""
+    part = result.get(kind) or result.get("video") or result.get("animation") or result.get("document") or {}
+    return part.get("file_id", "")
+
+
+def _send(api, chat_id, text, media, markup=None):
+    """Send a post with its media. `media` is a list of {type, id} where id is a file_id, a URL or
+    JPEG bytes. Returns the media as file_ids for reuse (may be []), or None on failure."""
     from .publisher import CAPTION_LIMIT, visible_length
     extra = {"reply_markup": markup} if markup else {}
-    if photo:
-        data = {"chat_id": chat_id, "parse_mode": "HTML"}
-        files = None
-        if isinstance(photo, bytes):
-            files = {"photo": ("aurex.jpg", photo, "image/jpeg")}
+    fits = visible_length(text) <= CAPTION_LIMIT
+
+    def text_message(body, with_markup=True):
+        payload = dict(chat_id=chat_id, text=body, parse_mode="HTML", disable_web_page_preview="true")
+        if with_markup:
+            payload.update(extra)
+        return api.call("sendMessage", payload)
+
+    sent = []
+    if len(media) == 1:
+        one = media[0]
+        data, files = {"chat_id": chat_id, "parse_mode": "HTML"}, None
+        if isinstance(one["id"], bytes):
+            files = {one["type"]: ("aurex.jpg", one["id"], "image/jpeg")}
         else:
-            data["photo"] = photo
-        fits = visible_length(text) <= CAPTION_LIMIT
+            data[one["type"]] = one["id"]
         if fits:
             data.update(extra, caption=text)
-        result = api.call("sendPhoto", data, files)
+        result = api.call(SEND[one["type"]], data, files)
         if result:
-            sizes = result.get("photo") or []
-            file_id = sizes[-1].get("file_id", "") if sizes else ""
+            sent = [{"type": one["type"], "id": _ids(result, one["type"]) or one["id"]}]
             if fits:
-                return file_id or "none"
-            if api.call("sendMessage", dict(extra, chat_id=chat_id, text=text, parse_mode="HTML",
-                                            disable_web_page_preview="true")):
-                return file_id or "none"
-            return None
-        log("Inbox: photo failed, sending text only")
-    result = api.call("sendMessage", dict(extra, chat_id=chat_id, text=text, parse_mode="HTML",
-                                          disable_web_page_preview="true"))
-    return "none" if result else None
+                return sent
+            return sent if text_message(text) else None
+        log("Inbox: %s failed, sending text only" % one["type"])
+    elif len(media) > 1:
+        group = [{"type": "video" if m["type"] == "animation" else m["type"], "media": m["id"]} for m in media]
+        if fits:
+            group[0].update(caption=text, parse_mode="HTML")
+        result = api.call("sendMediaGroup", {"chat_id": chat_id, "media": json.dumps(group)})
+        if isinstance(result, list):
+            sent = [{"type": g["type"], "id": _ids(r, g["type"]) or g["media"]} for g, r in zip(group, result)]
+            if fits and not markup:
+                return sent
+            body = "این پست منتشر شود؟" if fits else text
+            return sent if text_message(body) else None
+        log("Inbox: album failed, sending text only")
+    return sent if text_message(text) else None
 
 
-def _draft(message, state, cfg, gemini, api, chat_id, now):
+def _draft(message, state, cfg, gemini, api, chat_id, now, extra_media=()):
     from . import image_gen
-    text, link, photo = _read_message(message)
+    text, link, media = _read_message(message, extra_media)
     if len(text) < 20:
         api.call("sendMessage", {"chat_id": chat_id, "text": "متنی برای خبر پیدا نکردم. متن یا پست را بفرست."})
         return
@@ -162,15 +207,15 @@ def _draft(message, state, cfg, gemini, api, chat_id, now):
                 sources=[{"name": "admin", "tier": "official", "type": "feed", "url": link, "post_url": ""}]
                 if link else [])
     item.image_prompt = clean_text(data.get("image_prompt"), 900)
-    image = photo
-    if not image:
+    if not media:   # no photo or video of its own: an AI image when the daily quota allows
         image = image_gen.generate(item, cfg, state)
+        media = [{"type": "photo", "id": image}] if image else []
     draft_id = str(message.get("message_id"))
-    used = _send(api, chat_id, _post_parts(item, cfg), image, _keyboard(draft_id))
+    used = _send(api, chat_id, _post_parts(item, cfg), media, _keyboard(draft_id))
     if used is None:
         return
     record = item.to_dict()
-    record["photo_id"] = "" if used == "none" else used
+    record["media"] = [m for m in used if isinstance(m.get("id"), str)]
     record["created"] = to_iso(now)
     state["inbox"]["drafts"][draft_id] = record
 
@@ -187,7 +232,8 @@ def _decide(query, state, cfg, api, channel, now):
         return
     if action == "pub":
         item = Item.from_dict(record)
-        if _send(api, channel, _post_parts(item, cfg), record.get("photo_id") or None) is None:
+        media = [m for m in record.get("media") or [] if isinstance(m, dict) and m.get("type") in SEND]
+        if _send(api, channel, _post_parts(item, cfg), media) is None:
             api.call("answerCallbackQuery", {"callback_query_id": query.get("id"), "text": "انتشار نشد، دوباره بزن"})
             return
         state["recent_published"].append({"title": item.title, "title_fa": item.title_fa, "at": to_iso(now)})
@@ -216,9 +262,21 @@ def process(state, cfg, gemini, token, channel, admin_id, now, save):
                                       "allowed_updates": json.dumps(["message", "callback_query"])})
     if not updates:
         return
+    albums = {}   # media_group_id -> media of the album's later parts
+    for update in updates:
+        message = update.get("message") or {}
+        group = message.get("media_group_id")
+        if group:
+            albums.setdefault(group, []).append(update)
+    skip = set()
+    for parts in albums.values():
+        for later in parts[1:]:
+            skip.add(later.get("update_id"))
     for update in updates:
         box["offset"] = max(box["offset"], int(update.get("update_id", 0)) + 1)
         save()   # never handle the same update twice, even after a crash
+        if update.get("update_id") in skip:
+            continue
         try:
             if "callback_query" in update:
                 query = update["callback_query"]
@@ -233,7 +291,15 @@ def process(state, cfg, gemini, token, channel, admin_id, now, save):
                     api.call("sendMessage", {"chat_id": chat["id"], "text":
                              "سلام. خبر را فوروارد کن یا متن یا لینک توییت را بفرست؛ پیش‌نمایش با دکمهٔ انتشار برایت می‌آید."})
                     continue
-                _draft(message, state, cfg, gemini, api, chat["id"], now)
+                group = albums.get(message.get("media_group_id"), [])
+                extra = [m for u in group[1:] for m in _message_media(u.get("message") or {})]
+                if not (message.get("text") or message.get("caption")):   # caption may sit on a later part
+                    for u in group[1:]:
+                        if (u.get("message") or {}).get("caption"):
+                            message = dict(message, caption=u["message"]["caption"],
+                                           caption_entities=u["message"].get("caption_entities") or [])
+                            break
+                _draft(message, state, cfg, gemini, api, chat["id"], now, extra)
         except Exception as error:
             log("Inbox: update failed (%s: %s)" % (type(error).__name__, str(error)[:150]))
         save()
