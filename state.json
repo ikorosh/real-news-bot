@@ -641,37 +641,6 @@
  },
  "queue": [
   {
-   "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
-   "title": "Create live music videos with Skydive",
-   "summary": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
-   "published": "2026-12-22T21:00:18+00:00",
-   "source_name": "OpenAI YouTube",
-   "tier": "official",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "OpenAI YouTube",
-     "tier": "official",
-     "type": "feed",
-     "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
-     "post_url": "https://www.youtube.com/watch?v=Ja10jidCRf8"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "قابلیت جدید ChatGPT برای ساخت و ویرایش آنی ویدیوهای موزیکال",
-   "summary_fa": "اوپن‌اِی‌آی ابزار جدیدی به اسم Skydive رو به ChatGPT اضافه کرده که اجازه می‌ده ویدیوهای بصری (Visualizer) برای موسیقی بسازید. نکته جالب اینه که می‌تونید در لحظه و همزمان با پخش موسیقی، تغییراتی توی ویدیو ایجاد کنید و اون رو شخصی‌سازی کنید.\n\nاین قابلیت فعلاً برای کاربرانی که به مدل‌های جدید دسترسی دارن فعال شده و هدفش ساده‌تر کردن تولید محتوای بصری برای موزیسین‌ها و تولیدکننده‌های محتواست. در واقع هوش مصنوعی اینجا نقش یک ادیتور زنده رو بازی می‌کنه که با دستورات متنی شما، خروجی تصویری رو تغییر می‌ده.\n\nالبته این ابزار فعلاً در مراحل اولیه است و باید دید در پروژه‌های سنگین چقدر می‌تونه دقیق عمل کنه.",
-   "emoji": "🤖",
-   "image_prompt": "A wide 16:9 shot of a glowing digital interface floating in a dark room. On the screen, abstract colorful waves and geometric shapes are morphing in sync with musical notes. A silhouette of a person is seen from behind, hands hovering over a holographic control panel, adjusting sliders that change the visual patterns. In the background, a sleek modern computer setup with multiple monitors showing code and video timelines. The atmosphere is creative and high-tech, with soft ambient lighting reflecting on the desk surface.",
-   "added_at": "2026-12-22T21:30:56+00:00",
-   "queued_at": "2026-12-22T21:30:56+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://electrek.co/2026/12/22/genesis-gv90-draws-1500-orders-in-20-days-half-want-140k-coach-door-version/",
    "title": "Genesis GV90 draws 1,500 orders in 20 days, half want the $140K coach door version",
    "summary": "Genesis’ first full-size electric flagship is already attracting plenty of attention. The GV90 reportedly drew around 1,500 orders in about 20 days, with half of buyers opting for the ultra-luxury Neolun version with coach doors. more…",
@@ -1251,13 +1220,18 @@
    "title": "Figure AI brings 400 humanoid robots together to learn real-world household tasks",
    "title_fa": "آموزش گروهی ربات‌های انسان‌نمای Figure AI برای کارهای خانه",
    "at": "2026-12-23T06:20:42+00:00"
+  },
+  {
+   "title": "Create live music videos with Skydive",
+   "title_fa": "قابلیت جدید ChatGPT برای ساخت و ویرایش آنی ویدیوهای موزیکال",
+   "at": "2026-12-23T07:16:03+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-23",
-  "total": 3,
+  "total": 4,
   "topics": {
-   "ai_tech": 3
+   "ai_tech": 4
   }
  },
  "gemini": {
@@ -1269,9 +1243,9 @@
   "date": "2026-12-23",
   "count": 7
  },
- "last_post_at": "2026-12-23T06:20:42+00:00",
+ "last_post_at": "2026-12-23T07:16:03+00:00",
  "last_fetch_at": "2026-12-23T07:01:04+00:00",
- "next_gap_minutes": 52,
+ "next_gap_minutes": 86,
  "health": {
   "sources": {
    "Apple ML": {
@@ -1509,6 +1483,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
