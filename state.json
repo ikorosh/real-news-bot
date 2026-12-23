@@ -568,7 +568,14 @@
   "https://aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss": "2026-12-23T02:15:47+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss": "2026-12-23T02:15:47+00:00",
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbEhITDI4WGlpaXJYTmdFcjctYkxkUEwxdFotMUQzcnJ1MS1MeWg5YzV6cTZkMlM5SExGTnUxc19laVY5WjZyc2xtNkgyejZacGxmUGdsaVNWQWVSZTQyN056ZlpkdTNtOWxCOEVrZFRBYUNPTUNfRHN2bktvS2YzWDhSbXZxTnpvMmViXy1udkpIQ2V1bVhiUDVWcFBheFdDWEs5dktwZ01WMjdwbFE?oc=5": "2026-12-23T02:15:47+00:00",
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMF9WcmZSZkQySklDY1dnUVBuUWVuVGZ2NmExSFVLWkMtVU5JeURiRU1UeW5YUElpVzh1dkRpZzJ2Y3EyYnZlUU0yYTZfODNrZUxvbTYzQnNjbWNGWkwtWXdQWFFLZXhHTEw4X1M5X005RC13TVFCOTBsdm5JQmV6YzRoUEJjOVJGNERxZ3I0dWQxVms0YlU4ZHFDbFJOQVA0ZjlHaDE2b2trTl9CRmYwMA?oc=5": "2026-12-23T02:15:47+00:00"
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMF9WcmZSZkQySklDY1dnUVBuUWVuVGZ2NmExSFVLWkMtVU5JeURiRU1UeW5YUElpVzh1dkRpZzJ2Y3EyYnZlUU0yYTZfODNrZUxvbTYzQnNjbWNGWkwtWXdQWFFLZXhHTEw4X1M5X005RC13TVFCOTBsdm5JQmV6YzRoUEJjOVJGNERxZ3I0dWQxVms0YlU4ZHFDbFJOQVA0ZjlHaDE2b2trTl9CRmYwMA?oc=5": "2026-12-23T02:15:47+00:00",
+  "https://newatlas.com/camping-trailers/cedar-ridge-altair-large-squaredrop": "2026-12-23T02:45:43+00:00",
+  "https://newatlas.com/technology/fish-cell-lasers-medical-breakthrough": "2026-12-23T02:45:43+00:00",
+  "https://simonwillison.net/2026/Dec/22/opentelemetry-traces": "2026-12-23T02:45:43+00:00",
+  "https://zoomit.ir/mobile/473606-ikko-mindone-ii-teased-specs": "2026-12-23T02:45:43+00:00",
+  "https://nytimes.com/2026/12/22/movies/clint-eastwood-dead.html": "2026-12-23T02:45:43+00:00",
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlRiSHVJWGhCV0RuU2FTSW8wcjZOSEJBRzRTR2l1MkFSNl84bGxiaFo1dV9FWmdpNnZMRjJsLURxS2pLREVtSHZmU1JYZkFzcFYzQ0liem9ZY3FSMlJIWUNGTFp5STNoSHRqV2VDeUNlWWNXLVpxeUlZNURVc0VONzBFOS16Zw?oc=5": "2026-12-23T02:45:43+00:00",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmhvUjJfVXFzRlVUam41U3RKX2dxbGUtcEpfcm5pWURBN25ULVNuQnJsb29kdjU5QU1iTlEwTWVRbHB1a1psTU9pczBkNFJWeUhJcnRvVVBFaWlmVW5nNUxDSkZhT3dRM2hMM1NOV3c4cm5FZ0RXR2ppUGVINXNFZ3pVX0ZEVFZSSGtvRndHRHN1SHFwVVF5OWZDNlBnMEN3S0pSeUtzUHhFNXdQLVJrX0hlWQ?oc=5": "2026-12-23T02:45:43+00:00"
  },
  "queue": [
   {
@@ -1617,6 +1624,37 @@
    "queued_at": "2026-12-23T01:50:42+00:00",
    "attempts": 0,
    "photo_sent": false
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , ",
+   "published": "2026-12-22T23:58:27+00:00",
+   "source_name": "Simon Willison",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://img.youtube.com/vi/37mhB09h6E4/maxresdefault.jpg",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+     "post_url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "بهینه‌سازی کوئری‌های کند SQL با استفاده از OpenTelemetry در Datasette",
+   "summary_fa": "الکس گارسیا در ویدیوی جدید خود نشان داده که چطور می‌توان با استفاده از ابزار OpenTelemetry در Datasette، کوئری‌های کند دیتابیس را شناسایی و اصلاح کرد. این روش برای توسعه‌دهندگانی که با حجم عظیمی از داده‌ها سر و کار دارند، بسیار کاربردی است.\n\nدر این دمو، او با بررسی یک دیتابیس شامل ۷ میلیون رکورد پرواز، با استفاده از پلاگین datasette-otel-viewer نقاط گلوگاه را پیدا کرده و با اعمال ایندکس‌گذاری، سرعت اجرای کوئری‌ها را به شکل چشمگیری افزایش می‌دهد. این ابزارها برای کسانی که از Datasette برای تحلیل داده استفاده می‌کنند، یک راهکار عالی برای دیباگ کردن است.\n\nالبته این ابزارها برای استفاده نیاز به دانش فنی در زمینه SQL و مدیریت دیتابیس دارند.",
+   "emoji": "💻",
+   "image_prompt": "A digital workspace showing a computer screen with complex database code and performance graphs. A glowing, abstract network of data lines connects different nodes on the screen, representing query optimization. A silhouette of a developer's hands is visible on a keyboard in the foreground. The scene is set in a dark, modern office environment with soft blue ambient light reflecting off the screen.",
+   "added_at": "2026-12-23T02:45:43+00:00",
+   "queued_at": "2026-12-23T02:45:43+00:00",
+   "attempts": 0,
+   "photo_sent": false
   }
  ],
  "waiting": [
@@ -1789,7 +1827,7 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 10,
+  "calls": 12,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1797,7 +1835,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-22T20:30:53+00:00",
- "last_fetch_at": "2026-12-23T02:15:47+00:00",
+ "last_fetch_at": "2026-12-23T02:45:43+00:00",
  "next_gap_minutes": 131,
  "health": {
   "sources": {
@@ -1922,7 +1960,7 @@
     "alerted": false
    },
    "Engadget": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Tom's Hardware": {
@@ -1938,7 +1976,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 34,
+    "failures": 35,
     "alerted": true
    },
    "Electrek": {
@@ -1946,7 +1984,7 @@
     "alerted": false
    },
    "InsideEVs": {
-    "failures": 22,
+    "failures": 23,
     "alerted": true
    },
    "Interesting Engineering": {
