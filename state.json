@@ -772,7 +772,11 @@
   "https://zoomit.ir/headset/473611-edifier-wh950nb-pro-headphones-launch": "2026-12-23T12:25:34+00:00",
   "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5": "2026-12-23T12:25:34+00:00",
   "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MNDE4b2JZVG1NSkVHazNuWUJFZ3dQLU5aa1RNNGptaEtaajBWV2xidXB1MHNpTWZaSWxzdGx6MjdqUjlNSmFNTk95NzE5QzlJSWpCS1lqOHNiX1ZUVHlJaUQ1T1oyMS1WMWQtRGQwaw?oc=5": "2026-12-23T12:25:34+00:00",
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxObUU4eUVnVFhfRWw3MTFPUWctY3VISU1IbWJoU0RXVllteDhIU0lhSlptZkF4ZWZSdzNMZ1MzLXFQUkMyS1pQc3dwSDgtUW5ZUWZubGNfcms5cXZvdHhRcGFTTEc3VnU5bUFFY2NhcUpCZDdHNUZ4anp6bElHN3F6ZGQxeFJIZWhjUUVwVnVDbmkxZUlBSDF4cWQzLUxkNW5keVZYOVM0SXNGVWFnTEhF?oc=5": "2026-12-23T12:25:34+00:00"
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxObUU4eUVnVFhfRWw3MTFPUWctY3VISU1IbWJoU0RXVllteDhIU0lhSlptZkF4ZWZSdzNMZ1MzLXFQUkMyS1pQc3dwSDgtUW5ZUWZubGNfcms5cXZvdHhRcGFTTEc3VnU5bUFFY2NhcUpCZDdHNUZ4anp6bElHN3F6ZGQxeFJIZWhjUUVwVnVDbmkxZUlBSDF4cWQzLUxkNW5keVZYOVM0SXNGVWFnTEhF?oc=5": "2026-12-23T12:25:34+00:00",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaNmlrc3oyWUpTcUJtYjdial8yQ1FsTmRDcUNWdUtwRzdtSG9fZ2ZhckFOVG1wMDVVUHJBdWIzUTF0ZG5HVEM3SDFhcFdINzZZZ0Z1ODN6V0MzOXBZMV9ibjlINFFMaWZpUVJz?oc=5": "2026-12-23T12:50:42+00:00",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS1BZU1JVZVNPSE12MmNMVkh5UXNaeTVMRDdYNzhVWHVjMVppTjJPamk0M25HRjRjVk84SldmS295cldXY3VQYVRteldwTlRRX2JScHU0Q1EyaTFuUnBBeEZfVjFhaGs0ZThYYnBsNy12V1VwVldSeWtJem5wYmF0YlZxMHdwS0YzY056V1MxaW1WU3lQWnFEZnFhZ3lYYlNxX095VWRVUnBWVXdSWW5ySUFBZTFZd2dK?oc=5": "2026-12-23T12:50:42+00:00",
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNDlreDQ3OUJ5TUJFRmFVelFpUWtRd3ZFam1Wb0R4WlZZdDY1VGllcmVhRnM5bUoyODQ4VWg1M2V2Tl9TSjc1eWpZV0ZDdktyLWFoY0tmTndYTGdtbEFpS2NQMkVhY2FWRWNVTWpLQ29aNEpfa09IMTAxZ0xoMHJ2Z1FseFRVNlpRaGpnYmRWNjNuVnZnOEE?oc=5": "2026-12-23T12:50:42+00:00",
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU1EtRW1reThQdmpPTWtjY1JJYTFiSE5mOHg2M3dQTVpqVS1jd1p1dmlVZnozWUpQWFR3MnNhdmNocGZKenVfTHlrS0p4RTFIZzRKSFNqZml1UTNHbVViZm1jVUFZVUFxekltNjFoOWdCWEJBd3B0dXpRSG5ReFdkQkVTLXk?oc=5": "2026-12-23T12:50:42+00:00"
  },
  "queue": [
   {
@@ -1231,7 +1235,7 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 53,
+  "calls": 55,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1239,7 +1243,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-23T12:20:42+00:00",
- "last_fetch_at": "2026-12-23T12:25:34+00:00",
+ "last_fetch_at": "2026-12-23T12:50:42+00:00",
  "next_gap_minutes": 40,
  "health": {
   "sources": {
@@ -1364,7 +1368,7 @@
     "alerted": false
    },
    "Engadget": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Tom's Hardware": {
@@ -1380,7 +1384,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 55,
+    "failures": 56,
     "alerted": true
    },
    "Electrek": {
@@ -1388,7 +1392,7 @@
     "alerted": false
    },
    "InsideEVs": {
-    "failures": 43,
+    "failures": 44,
     "alerted": true
    },
    "Interesting Engineering": {
