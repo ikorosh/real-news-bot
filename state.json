@@ -941,7 +941,15 @@
   "https://aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss": "2026-12-23T17:30:50+00:00",
   "https://bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss": "2026-12-23T17:30:50+00:00",
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdUN0OEpseFg1YTBBTUJ0N1pDMHppVUNqblUzRWZRNmNtY29yN2gxWmVNcnR2S2JKTlpMcUU3dXNoRl93d1JwQ3ZRbEx2cnV2TmxKRTlCWlg0UFBpNVg3QUNsR0k2X3hTemFCNlQxQ29ZbEc3R2p3c0FPdnNDbi0xbUpabWlVSkpWLXROSzZGU1hZMnZOZk1YcG5EYWxvLXluN0Y3MGtGck8wOHhL?oc=5": "2026-12-23T17:30:50+00:00",
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVElydGQ0VkZZUmtIU18xSmU3YkRMNTROVzM1WVBtMHh1ZldadlRpcFZfZHVHYXFMOEZLZHVuZFdseVlLX0NmREg5VnRjMmRxZjZLYmxyRUhYXzhNSDNLNEROV0d3bmJZQ3FPTHVEYlNaTmFoM3hZaVBfTEhOR3F0NGJmVTg3QTFtOXpoREVGa2o0eV92M25EVVd3RGw3a0JqWUE?oc=5": "2026-12-23T17:30:50+00:00"
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVElydGQ0VkZZUmtIU18xSmU3YkRMNTROVzM1WVBtMHh1ZldadlRpcFZfZHVHYXFMOEZLZHVuZFdseVlLX0NmREg5VnRjMmRxZjZLYmxyRUhYXzhNSDNLNEROV0d3bmJZQ3FPTHVEYlNaTmFoM3hZaVBfTEhOR3F0NGJmVTg3QTFtOXpoREVGa2o0eV92M25EVVd3RGw3a0JqWUE?oc=5": "2026-12-23T17:30:50+00:00",
+  "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data": "2026-12-23T17:55:52+00:00",
+  "https://engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k": "2026-12-23T17:55:52+00:00",
+  "https://interestingengineering.com/space/sensor-fengyun-3h-satellite-gases-earth": "2026-12-23T17:55:52+00:00",
+  "https://tomshardware.com/monitors/acer-prodesigner-pe270x-27-inch-5k-professional-monitor-review": "2026-12-23T17:55:52+00:00",
+  "https://eieio.games/shellvetica": "2026-12-23T17:55:52+00:00",
+  "https://aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss": "2026-12-23T17:55:52+00:00",
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlVRZkR0RnAwU0FheHZZRVM5ZVJtdE1OQkthbW14LXNnOG9RVXhuYlBFdkFHa1JIblBvSkFySjJjMGotUDZDVVR1TEJfbDZ4WjBhTGp6WDBrSFZnZkU4ZFhTS3Y3b1loWmNVRXVvLUFrdzUzc2EzTXpDZ2FWaVdFWWViTnBQa0RPQThGSEN2eEdUdXI1RWllU0Q5Q1NOZmY3WkZ6cmNRUERTd2wwUmZQMlVKX1F0NXhETkRV?oc=5": "2026-12-23T17:55:52+00:00",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5": "2026-12-23T17:55:52+00:00"
  },
  "queue": [
   {
@@ -1472,6 +1480,37 @@
  ],
  "waiting": [
   {
+   "url": "https://eieio.games/shellvetica/",
+   "title": "Shellvetica",
+   "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 117 # Comments: 21",
+   "published": "2026-12-23T17:13:48+00:00",
+   "source_name": "Hacker News",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://eieio.games/shellvetica/",
+     "post_url": "https://eieio.games/shellvetica/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "معرفی Shellvetica؛ فونتی که ترمینال شما را به سبک کلاسیک در می‌آورد",
+   "summary_fa": "پروژه Shellvetica یک فونت متن‌باز و جذاب برای کسانی هست که با محیط ترمینال و خط فرمان زیاد کار می‌کنن. این فونت با الهام از تایپوگرافی کلاسیک طراحی شده و هدفش اینه که محیط ترمینال رو خواناتر و در عین حال زیباتر کنه تا خستگی چشم در زمان کدنویسی طولانی کمتر بشه.\n\nاین فونت برای توسعه‌دهندگان و کاربران لینوکس و مک که به شخصی‌سازی محیط کاریشون اهمیت می‌دن، عالیه. می‌تونید این پروژه رو از گیت‌هاب دریافت کنید و به راحتی روی سیستم‌عامل خودتون نصبش کنید تا ظاهر محیط کدنویسی‌تون تغییر کنه.",
+   "emoji": "💻",
+   "image_prompt": "A close-up view of a computer screen showing a terminal window filled with lines of code. The text uses a distinct, elegant, and retro-inspired font style. The background of the terminal is a deep, dark charcoal color, and the code syntax is highlighted in soft, readable colors. The focus is sharp on the characters, with a slight blur on the surrounding desk environment in a 16:9 frame.",
+   "added_at": "2026-12-23T17:55:52+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
    "url": "https://github.com/erfanzar/inferrex",
    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
    "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 137 # Comments: 22",
@@ -1702,7 +1741,7 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 97,
+  "calls": 100,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1710,7 +1749,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-23T17:20:39+00:00",
- "last_fetch_at": "2026-12-23T17:30:50+00:00",
+ "last_fetch_at": "2026-12-23T17:55:52+00:00",
  "next_gap_minutes": 60,
  "health": {
   "sources": {
@@ -1851,7 +1890,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 66,
+    "failures": 67,
     "alerted": true
    },
    "Electrek": {
@@ -1935,7 +1974,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
