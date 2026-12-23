@@ -15,6 +15,7 @@ def empty_state():
         "waiting": [],            # important items still waiting for a confirming source
         "recent_published": [],   # {title, title_fa, at}
         "posted": {"date": "", "total": 0, "topics": {}, "edu": 0},
+        "inbox": {"offset": 0, "drafts": {}},   # admin messages to the bot
         "edu": {"used": [], "last_kind": "", "last_try_at": ""},   # educational posts
         "gemini": {"date": "", "calls": 0, "consecutive_failures": 0},
         "ai_images": {"date": "", "count": 0},

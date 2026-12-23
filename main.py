@@ -4,7 +4,7 @@ import sys
 import time
 from datetime import timedelta
 
-from bot import dedupe, edu, image_gen, publisher, sources, state_store
+from bot import dedupe, edu, image_gen, inbox, publisher, sources, state_store
 from bot.config import load_config
 from bot.gemini_client import Gemini
 from bot.models import Item
@@ -261,6 +261,8 @@ def main():
     try:
         gemini = Gemini(api_key, cfg, state["gemini"])
         telegram = None if dry_run else publisher.Telegram(token)
+        if not dry_run:
+            inbox.process(state, cfg, gemini, token, chat_id, admin_id, now_utc(), save)
         run(cfg, state, gemini, telegram, chat_id, admin_id, dry_run, now_utc(), save)
         return 0
     except Exception as error:
