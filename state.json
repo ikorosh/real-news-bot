@@ -712,37 +712,6 @@
  },
  "queue": [
   {
-   "url": "https://newatlas.com/materials/microwave-plasma-cement-production-process/",
-   "title": "Cement ingredient made in 20 seconds cuts emissions by 90%",
-   "summary": "Cement manufacturing typically involves heating raw materials to extreme temperatures for hours by burning fossil fuels. Researchers from the University of California Berkeley, Stanford University and Lawrence Berkeley National Laboratory have now developed a microwave heating technique that achieves the same result in less time than it takes to heat a cup of coffee in a microwave oven, while dramatically cutting processing time and carbon emissions. Continue Reading Category: Materials , Engineering Tags: University of California Berkeley , UC Berkeley , Cement , Concrete , Environmentally-fr",
-   "published": "2026-12-22T21:30:00+00:00",
-   "source_name": "New Atlas",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://assets.newatlas.com/dims4/default/793a483/2147483647/strip/true/crop/2013x1342+0+0/resize/1440x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F76%2F75%2Fcc0ca42a4b1c97fb930385813338%2Fimg-4150-1.jpeg",
-   "sources": [
-    {
-     "name": "New Atlas",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://newatlas.com/materials/microwave-plasma-cement-production-process/",
-     "post_url": "https://newatlas.com/materials/microwave-plasma-cement-production-process/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "science",
-   "title_fa": "تولید سیمان با روش مایکروویو؛ کاهش ۹۰ درصدی آلایندگی در ۲۰ ثانیه",
-   "summary_fa": "محققان دانشگاه‌های کالیفرنیا برکلی و استنفورد موفق شدن روش جدیدی برای تولید سیمان ابداع کنن که به جای ساعت‌ها حرارت‌دهی با سوخت‌های فسیلی، از تکنولوژی مایکروویو استفاده می‌کنه. این فرآیند فقط ۲۰ ثانیه طول می‌کشه و می‌تونه انتشار گازهای گلخانه‌ای رو تا ۹۰ درصد کاهش بده.\n\nاین دستاورد فنی می‌تونه صنعت ساخت‌وساز رو که یکی از بزرگترین تولیدکننده‌های کربن در دنیاست، متحول کنه. با این روش، مواد اولیه سیمان خیلی سریع‌تر و با انرژی بسیار کمتری آماده می‌شن که هم هزینه‌ها رو پایین میاره و هم به محیط زیست کمک می‌کنه.\n\nالبته این تکنولوژی فعلاً در مراحل تحقیقاتی هست و باید دید در مقیاس صنعتی و برای پروژه‌های بزرگ ساختمانی چطور عمل می‌کنه.",
-   "emoji": "🔬",
-   "image_prompt": "A wide 16:9 shot showing a futuristic industrial laboratory setting. In the center, a glowing microwave-based heating device is processing raw gray cement powder. On the left, a traditional smokestack emitting dark smoke is fading away, while on the right, a clean, modern construction site with sustainable materials is emerging. A silhouette of a researcher in a lab coat is observing the process. The scene is clean, technical, and focused on the contrast between old heavy industry and new efficient technology.",
-   "added_at": "2026-12-22T22:01:02+00:00",
-   "queued_at": "2026-12-22T22:01:02+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmZFSjZxM0tTejlHQ3dGVy1ienI3eV9POXp0Smk5TE54aHI5TDFwSDVtN0l0TW5qOTZCeVlZVV9LRlY2UGVVOC1yMVFMVUU1SFRXMnBSNEs2VEN4NXZMcW5JZ05DUjZlUVY2am1WOEVtMWkwZXFlOXBVU1VyTTlWWmZSTFB2VFZOTmNZTVdFSHl5dkNNbkIxSXpkYm85RTVhRTVYaFQzemVLbDFVa0VGaHRxUHVTdEhXTTFj?oc=5",
    "title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
    "summary": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips Bloomberg.com",
