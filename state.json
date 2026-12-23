@@ -1022,7 +1022,15 @@
   "https://electrek.co/2026/12/23/podcast-electrek-car-of-the-year-2026-in-the-ev-world-and-more": "2026-12-23T20:40:42+00:00",
   "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get": "2026-12-23T20:40:42+00:00",
   "https://theatlantic.com/technology/2026/12/metr-anthropic-audit/689943": "2026-12-23T20:40:42+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss": "2026-12-23T20:40:42+00:00"
+  "https://aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss": "2026-12-23T20:40:42+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13669": "2026-12-23T21:10:43+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13668": "2026-12-23T21:10:43+00:00",
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYTBJcUhWZ2Jlel85TmhwRl9ya2pZMVBURms4R0Z3LXh2N3Y1LU9aakpYVXVHZ0RnTVkxS3ZNTmpFNUlxR2FfdUpHVU9tSEQtRno0c3ZWM1NSSE83ajh5bks1MDNMXzZCR1VmYnZn?oc=5": "2026-12-23T21:10:43+00:00",
+  "https://theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet": "2026-12-23T21:10:43+00:00",
+  "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine": "2026-12-23T21:10:43+00:00",
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEOFI5S1dWcmNmSk9mVkFzaThyQkFvelBNaXVmLWFnRzBlZzhDbEVYdVpMeUdQQ2RKRUVZV0FWWHNLUG5fT0lQd1BhTXhYS0p0cXpYbFBoa0owNVlRTVB4R1dlWmFTeHQ2SkdRUnNCX201WGt2?oc=5": "2026-12-23T21:10:43+00:00",
+  "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT3hvZ2xNeG5CRlloUzcyY1k4WC1RVV93NHdHYVUtMENTYkFwLTQwYU1mbkJCZDh0bVJuTVFZVzBIZkhWdndlczYtdWNGWDRLQjB5MG5RUlVOR0JZV1FOZHdUM3dOLWJuZEFGMU1ubk94czF3QnluenVrWGx6TUZOam1kTlFtNm9jdFVUNjBVRy1KVnRpRTBuZ1JocDEyVFZRaUhPUW1xUDVIMlhpX05EemFzSDI1cXNtSjgtaXlKS2RVVzFGdmRaak0yWHY?oc=5": "2026-12-23T21:10:43+00:00",
+  "https://aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss": "2026-12-23T21:10:43+00:00"
  },
  "queue": [
   {
@@ -1885,7 +1893,7 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 119,
+  "calls": 120,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1893,7 +1901,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-23T18:25:53+00:00",
- "last_fetch_at": "2026-12-23T20:40:42+00:00",
+ "last_fetch_at": "2026-12-23T21:10:43+00:00",
  "next_gap_minutes": 55,
  "health": {
   "sources": {
@@ -2034,7 +2042,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 73,
+    "failures": 74,
     "alerted": true
    },
    "Electrek": {
