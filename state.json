@@ -787,37 +787,6 @@
    "photo_sent": false
   },
   {
-   "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
-   "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
-   "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through OpenAI's expanded Daybreak security program. The article \"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help appeared first on The Decoder .",
-   "published": "2026-12-22T19:11:10+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
-     "post_url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل GPT-6.2 Cyber با روش Vibe hacking حفره‌های امنیتی را پیدا می‌کند",
-   "summary_fa": "مدل جدید OpenAI به نام GPT-6.2 Cyber تونسته با استفاده از روشی به اسم Vibe hacking، حفره‌های امنیتی رو در فریم‌ور دستگاه‌ها و نرم‌افزارهای کامپایل‌شده پیدا و رفع کنه. این مدل حتی بدون دسترسی به سورس‌کد اصلی هم عملکرد خیلی خوبی داشته و در بنچمارک ExploitBench Plus امتیاز ۸۲.۷ رو کسب کرده که از رقبا جلوتره.\n\nاین مدل فعلاً در دسترس عموم نیست و فقط شرکت‌های منتخب از طریق برنامه Daybreak بهش دسترسی دارن. این تکنولوژی می‌تونه امنیت نرم‌افزارها رو به شدت بالا ببره چون می‌تونه با سرعت خیلی زیاد، آسیب‌پذیری‌های پیچیده رو شناسایی کنه.\n\nالبته این مدل فعلاً در مرحله تست‌های محدود هست و هنوز مشخص نیست چه زمانی برای استفاده گسترده‌تر عرضه می‌شه.",
-   "emoji": "🛡",
-   "image_prompt": "A wide 16:9 conceptual image showing a digital landscape of glowing circuit boards and code fragments. A central, abstract glowing core represents the AI model, with streams of light connecting to various digital locks and security shields. Some shields are being bypassed or repaired by the light streams. The scene is dark and atmospheric, with a focus on the contrast between the complex, chaotic code and the precise, glowing intervention of the AI. No text or numbers are visible.",
-   "added_at": "2026-12-22T19:30:57+00:00",
-   "queued_at": "2026-12-22T19:30:57+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
    "title": "Create live music videos with Skydive",
    "summary": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
@@ -1356,13 +1325,18 @@
    "title": "Anthropic says AI agents now handle roughly half of its AI research work",
    "title_fa": "هوش مصنوعی نیمی از کارهای تحقیقاتی Anthropic را انجام می‌دهد",
    "at": "2026-12-23T04:00:58+00:00"
+  },
+  {
+   "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+   "title_fa": "مدل GPT-6.2 Cyber با روش Vibe hacking حفره‌های امنیتی را پیدا می‌کند",
+   "at": "2026-12-23T05:21:02+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-23",
-  "total": 1,
+  "total": 2,
   "topics": {
-   "ai_tech": 1
+   "ai_tech": 2
   }
  },
  "gemini": {
@@ -1372,11 +1346,11 @@
  },
  "ai_images": {
   "date": "2026-12-23",
-  "count": 1
+  "count": 7
  },
- "last_post_at": "2026-12-23T04:00:58+00:00",
+ "last_post_at": "2026-12-23T05:21:02+00:00",
  "last_fetch_at": "2026-12-23T05:01:01+00:00",
- "next_gap_minutes": 78,
+ "next_gap_minutes": 57,
  "health": {
   "sources": {
    "Apple ML": {
@@ -1614,6 +1588,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
