@@ -1590,6 +1590,11 @@
    "title": "[edu tool] anarlog",
    "title_fa": "معرفی anarlog؛ ابزار متن‌باز و محلی برای یادداشت‌برداری هوشمند در جلسات",
    "at": "2026-12-23T16:01:06+00:00"
+  },
+  {
+   "title": "[edu tip] Claude prompting best practices",
+   "title_fa": "استفاده از Git برای مدیریت وضعیت پروژه‌های طولانی با AI",
+   "at": "2026-12-23T17:20:39+00:00"
   }
  ],
  "posted": {
@@ -1598,7 +1603,7 @@
   "topics": {
    "ai_tech": 10
   },
-  "edu": 1
+  "edu": 2
  },
  "inbox": {
   "offset": 946222548,
@@ -1645,23 +1650,24 @@
  },
  "edu": {
   "used": [
-   "https://github.com/fastrepl/anarlog"
+   "https://github.com/fastrepl/anarlog",
+   "tip:state-tracking-with-git"
   ],
-  "last_kind": "tool",
-  "last_try_at": "2026-12-23T16:01:06+00:00"
+  "last_kind": "tip",
+  "last_try_at": "2026-12-23T17:20:39+00:00"
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 92,
+  "calls": 94,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-23",
   "count": 7
  },
- "last_post_at": "2026-12-23T16:01:06+00:00",
+ "last_post_at": "2026-12-23T17:20:39+00:00",
  "last_fetch_at": "2026-12-23T17:01:00+00:00",
- "next_gap_minutes": 78,
+ "next_gap_minutes": 60,
  "health": {
   "sources": {
    "Apple ML": {
@@ -1899,6 +1905,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
