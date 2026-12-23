@@ -4,7 +4,7 @@ import sys
 import time
 from datetime import timedelta
 
-from bot import dedupe, image_gen, publisher, sources, state_store
+from bot import dedupe, edu, image_gen, publisher, sources, state_store
 from bot.config import load_config
 from bot.gemini_client import Gemini
 from bot.models import Item
@@ -131,7 +131,28 @@ def enqueue(merged, state, cfg, now):
         % (len(accepted), len(state["queue"]), len(state["waiting"])))
 
 
-def publish_step(state, cfg, telegram, chat_id, dry_run, now, save):
+def publish_edu(state, cfg, gemini, telegram, chat_id, dry_run, now, save):
+    """Educational post once the daily news limit is reached."""
+    if not publisher.edu_due(state, cfg, now):
+        return
+    item = edu.make_post(state, cfg, gemini, now)
+    save()
+    if item is None:
+        log("No educational post this time")
+        return
+    if dry_run:
+        publisher.print_post(item, cfg, "DRY RUN: educational post")
+        return
+    item.ai_image = image_gen.generate(item, cfg, state)
+    if publisher.publish(telegram, chat_id, item, cfg):
+        publisher.record_edu(state, item, cfg, now)
+        log("Published educational post: %s" % item.title[:80])
+        save()
+    else:
+        log("Educational post failed")
+
+
+def publish_step(state, cfg, telegram, chat_id, dry_run, now, save, gemini=None):
     """Step 11."""
     state["queue"], dropped = publisher.clean_queue(state["queue"], cfg, now)
     for item in dropped:
@@ -153,6 +174,8 @@ def publish_step(state, cfg, telegram, chat_id, dry_run, now, save):
         return
     if item is None:
         log("Nothing to publish now")
+        if gemini is not None:
+            publish_edu(state, cfg, gemini, telegram, chat_id, dry_run, now, save)
         return
     if not item.photo_sent:
         item.ai_image = image_gen.generate(item, cfg, state)
@@ -177,7 +200,7 @@ def run(cfg, state, gemini, telegram, chat_id, admin_id, dry_run, now, save):
     last_fetch = from_iso(state["last_fetch_at"])
     if last_fetch and now - last_fetch < timedelta(minutes=cfg["limits"]["fetch_every_minutes"]):
         log("Fetched recently, this run only publishes")
-        publish_step(state, cfg, telegram, chat_id, dry_run, now, save)
+        publish_step(state, cfg, telegram, chat_id, dry_run, now, save, gemini)
         log("Run finished in %.0f seconds" % (time.monotonic() - started))
         return
     state["last_fetch_at"] = to_iso(now)
@@ -191,7 +214,7 @@ def run(cfg, state, gemini, telegram, chat_id, admin_id, dry_run, now, save):
         state["health"]["activity_since_post"] = True
     survivors = analyze(candidates, state, cfg, gemini, now, started)
     enqueue(group_events(survivors, state, cfg, gemini), state, cfg, now)
-    publish_step(state, cfg, telegram, chat_id, dry_run, now, save)
+    publish_step(state, cfg, telegram, chat_id, dry_run, now, save, gemini)
 
     def send_admin(message):
         if dry_run or not admin_id or telegram is None:

@@ -14,7 +14,8 @@ def empty_state():
         "queue": [],              # confirmed items waiting to be posted
         "waiting": [],            # important items still waiting for a confirming source
         "recent_published": [],   # {title, title_fa, at}
-        "posted": {"date": "", "total": 0, "topics": {}},
+        "posted": {"date": "", "total": 0, "topics": {}, "edu": 0},
+        "edu": {"used": [], "last_kind": "", "last_try_at": ""},   # educational posts
         "gemini": {"date": "", "calls": 0, "consecutive_failures": 0},
         "ai_images": {"date": "", "count": 0},
         "last_post_at": "",
@@ -59,6 +60,7 @@ def load_state(path="state.json"):
         name: value for name, value in state["health"]["sources"].items()
         if isinstance(value, dict) and isinstance(value.get("failures"), int)}
     state["health"]["alerts"]["keys"] = [k for k in state["health"]["alerts"]["keys"] if isinstance(k, str)]
+    state["edu"]["used"] = [u for u in state["edu"]["used"] if isinstance(u, str)]
     state["posted"]["topics"] = {k: v for k, v in state["posted"]["topics"].items() if isinstance(v, int)}
     return state
 
@@ -77,7 +79,7 @@ def roll_over_day(state, now):
     """Reset the posting counters at UTC midnight."""
     today = now.strftime("%Y-%m-%d")
     if state["posted"]["date"] != today:
-        state["posted"] = {"date": today, "total": 0, "topics": {}}
+        state["posted"] = {"date": today, "total": 0, "topics": {}, "edu": 0}
 
 
 def mark_processed(state, item, now):

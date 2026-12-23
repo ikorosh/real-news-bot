@@ -168,6 +168,22 @@ def record_post(state, item, cfg, now):
     state["health"]["activity_since_post"] = False
 
 
+def edu_due(state, cfg, now):
+    """An educational post may go out: news limit reached, edu limit not, window and gap OK."""
+    edu, posted = cfg["edu"], state["posted"]
+    return (edu["enabled"] and posted["total"] >= cfg["posting"]["max_per_day"]
+            and posted.get("edu", 0) < edu["max_per_day"] and in_window(now, cfg) and gap_passed(state, now))
+
+
+def record_edu(state, item, cfg, now):
+    state["posted"]["edu"] = state["posted"].get("edu", 0) + 1
+    low, high = sorted((int(cfg["posting"]["min_gap_minutes"]), int(cfg["posting"]["max_gap_minutes"])))
+    state["last_post_at"] = to_iso(now)
+    state["next_gap_minutes"] = random.randint(low, high)
+    state["recent_published"].append({"title": item.title, "title_fa": item.title_fa, "at": to_iso(now)})
+    state["health"]["activity_since_post"] = False
+
+
 # ---------- Telegram ----------
 class Telegram:
     def __init__(self, token, sleep=time.sleep):

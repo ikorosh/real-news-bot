@@ -22,6 +22,7 @@ DEFAULTS = {
     "media": {"enabled": True, "min_importance_for_media": 6, "max_page_lookups_per_run": 6},
     "ai_images": {"enabled": False, "account_id": "", "model": "@cf/black-forest-labs/flux-2-klein-9b",
                   "width": 1280, "height": 720, "max_per_day": 7, "watermark": "AUREX"},
+    "edu": {"enabled": False, "max_per_day": 3, "retry_minutes": 30, "tip_sources": []},
     "health": {"source_failure_runs": 12, "no_post_hours": 10, "gemini_failures_alert": 5,
                "max_alerts_per_day": 5},
     "state": {"processed_keep_days": 7},
