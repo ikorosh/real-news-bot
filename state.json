@@ -1051,7 +1051,17 @@
   "https://aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss": "2026-12-23T22:05:59+00:00",
   "https://aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss": "2026-12-23T22:05:59+00:00",
   "https://aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss": "2026-12-23T22:05:59+00:00",
-  "https://aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss": "2026-12-23T22:05:59+00:00"
+  "https://aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss": "2026-12-23T22:05:59+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13673": "2026-12-23T22:35:37+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13672": "2026-12-23T22:35:37+00:00",
+  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government": "2026-12-23T22:35:37+00:00",
+  "https://electrek.co/2026/12/23/americas-most-affordable-new-ev-is-finally-rolling-off-the-assembly-line-video": "2026-12-23T22:35:37+00:00",
+  "https://zoomit.ir/cryptocurrency/473670-us-lawmakers-urge-post-quantum": "2026-12-23T22:35:37+00:00",
+  "https://bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss": "2026-12-23T22:35:37+00:00",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5": "2026-12-23T22:35:37+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss": "2026-12-23T22:35:37+00:00",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeXhJRFV5VnFiXzIyNzNqNlZKbEFoUUZyZXdSWEdRYzMyY3dxRXNlVWtVUkVPSHltTlVHUV9IQnRRWEVsOV9lNFNDUVNiWkJOLVlMWFZOaWd0TkszQVp0eWhPbVNBUVl6dFFHbFg5UGI5YTJrdXpseGxqemdTSmR6OTJFR0tsUkhDYXFHeg?oc=5": "2026-12-23T22:35:37+00:00",
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkxIYXYyUzFpRVE0SUxNRjJsRUJMbW91UElOMUlRUHNJNkMxXzhWRGx0c1pLQm9nQ3V1QlQ2YTlRQzBfYVhoVFRpUHMwRVRBRm9IcUdoZXBSMDB0R09CM3cxbkt6VlRzUm9WUDU2Uy1kWVRuanotM0ZnNms4eGRLZ3hocGRmYWplMTBUZVR6Z1B5TzZwamJ2T2VFQjZ6bnVIRHo0RVlyTVlmTmttZnJKaFlUUFhCQXV3VnAyNFBjbmZpWnZkTDlN?oc=5": "2026-12-23T22:35:37+00:00"
  },
  "queue": [
   {
@@ -1676,37 +1686,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://github.com/erfanzar/inferrex",
-   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-   "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 137 # Comments: 22",
-   "published": "2026-12-23T13:43:24+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://github.com/erfanzar/inferrex",
-     "post_url": "https://github.com/erfanzar/inferrex"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "معرفی Inferrax؛ موتور اجرای مدل‌های هوش مصنوعی با بهینه‌سازی بالا",
-   "summary_fa": "پروژه جدیدی به اسم Inferrax معرفی شده که یک موتور اجرای مدل‌های زبانی بزرگ (LLM) هست. این ابزار با استفاده از زبان Rust و فریم‌ورک Metal اپل نوشته شده و تمرکزش روی اجرای مدل‌های سنگین با مصرف حافظه بسیار کمه. نکته جالبش اینه که می‌تونه یک مدل 95B MoE رو تنها با 23 گیگابایت حافظه اجرا کنه.\n\nاین ابزار برای کسانی که می‌خوان مدل‌های هوش مصنوعی قدرتمند رو روی سخت‌افزارهای محدودتر یا سیستم‌های اپل اجرا کنن، خیلی کاربردیه. برای امتحان کردنش می‌تونید به مخزن گیت‌هاب پروژه Inferrax برید و کدهای اون رو بررسی کنید.",
-   "emoji": "💻",
-   "image_prompt": "A wide 16:9 shot showing a sleek, minimalist computer chip glowing with internal light, connected to a complex network of digital gears. A silhouette of a person is adjusting a virtual slider that controls memory usage, represented by a glowing bar filling up. The scene conveys high-performance computing and efficiency, with a focus on hardware optimization and software architecture in a clean, modern workspace.",
-   "added_at": "2026-12-23T16:30:52+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
@@ -1883,7 +1862,7 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 123,
+  "calls": 124,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1891,7 +1870,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-23T18:25:53+00:00",
- "last_fetch_at": "2026-12-23T22:05:59+00:00",
+ "last_fetch_at": "2026-12-23T22:35:37+00:00",
  "next_gap_minutes": 55,
  "health": {
   "sources": {
@@ -2032,7 +2011,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 76,
+    "failures": 77,
     "alerted": true
    },
    "Electrek": {
@@ -2052,7 +2031,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
