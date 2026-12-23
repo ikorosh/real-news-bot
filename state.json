@@ -531,7 +531,17 @@
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTk2UWtlMWJnUUR2RlRlMXY4dnFLWGVkYVlEUzNMRkdDUks1cUtwellYU1ZheXc4aFNKWGJqNHpKMkd1Mk5jc1Z6Z1VPSUdnR3l6RFJOTnF6RVFrblJfWThOVmNKLUVWaWU4SkNxUWc4TS1WTmJQX1ZRRWpiZXZXR01abDVDYXhwSnRZaXVDNUxLQ2FYT3lTRnpPWFpCcFhhYlFuREQ1NmxDamc?oc=5": "2026-12-22T23:55:50+00:00",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5": "2026-12-22T23:55:50+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss": "2026-12-22T23:55:50+00:00",
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVjBqWFNtUldiUnE1anBkZm5MNkJuM1hmdDNsZGdQeFFXZzlINGdvNEU4ai1BeGlhRmxIZnItNm1leUN4WmNMQVR5UklKQ00xeFBYZmcwczZoaGhuUDFhRGp4NVFJTlJ0X1lHV3FncGI1N003Wk1pcTZHZHJzNDZTSEQ3SXJ2bG5meVdwSk16TjZPenNZQTZOZWVhLVNCVl95MkE?oc=5": "2026-12-22T23:55:50+00:00"
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVjBqWFNtUldiUnE1anBkZm5MNkJuM1hmdDNsZGdQeFFXZzlINGdvNEU4ai1BeGlhRmxIZnItNm1leUN4WmNMQVR5UklKQ00xeFBYZmcwczZoaGhuUDFhRGp4NVFJTlJ0X1lHV3FncGI1N003Wk1pcTZHZHJzNDZTSEQ3SXJ2bG5meVdwSk16TjZPenNZQTZOZWVhLVNCVl95MkE?oc=5": "2026-12-22T23:55:50+00:00",
+  "https://engadget.com/2347938/one-ui-9-best-privacy-feature-buried": "2026-12-23T00:25:50+00:00",
+  "https://simonwillison.net/2026/Dec/22/datasette-export-database": "2026-12-23T00:25:50+00:00",
+  "https://simonwillison.net/2026/Dec/22/llm-anthropic": "2026-12-23T00:25:50+00:00",
+  "https://simonwillison.net/2026/Dec/22/asgi-gzip": "2026-12-23T00:25:50+00:00",
+  "https://engadget.com/2354889/google-home-christmas-update-what-is-different": "2026-12-23T00:25:50+00:00",
+  "https://engadget.com/2347935/why-important-regularly-clean-fitbit": "2026-12-23T00:25:50+00:00",
+  "https://theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208": "2026-12-23T00:25:50+00:00",
+  "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations": "2026-12-23T00:25:50+00:00",
+  "https://aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss": "2026-12-23T00:25:50+00:00",
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5": "2026-12-23T00:25:50+00:00"
  },
  "queue": [
   {
@@ -2257,6 +2267,68 @@
  ],
  "waiting": [
   {
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+   "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+   "summary": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.",
+   "published": "2026-12-23T00:00:00+00:00",
+   "source_name": "Al Jazeera",
+   "tier": "world",
+   "topic_hint": "world_major",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "tier": "world",
+     "type": "feed",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+     "post_url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 9,
+   "topic": "world_major",
+   "category": "war",
+   "title_fa": "تنش‌های منطقه‌ای؛ کشته شدن چهار ایرانی در حمله به عراق",
+   "summary_fa": "سپاه پاسداران اعلام کرده که در پی یک حمله در خاک عراق، چهار نفر از اتباع ایرانی جان خودشون رو از دست دادن. این نهاد نظامی با تأیید این خبر، نسبت به واکنش سخت به این اقدام هشدار داده است.\n\nاین حادثه در شرایطی رخ داده که تنش‌های منطقه‌ای در سطح بالایی قرار داره و هرگونه تحرک نظامی می‌تونه پیامدهای گسترده‌ای برای ثبات منطقه داشته باشه. جزئیات بیشتری از نحوه این حمله و هویت دقیق افراد هنوز به طور رسمی منتشر نشده است.",
+   "emoji": "🌍",
+   "image_prompt": "A dramatic scene showing a map of the Middle East with a glowing red marker over Iraq. Dark, stormy clouds loom over the landscape, with silhouettes of military structures visible in the distance. A classical statue of a figure looking away from the viewer stands in the foreground, observing the geopolitical tension. The atmosphere is tense and somber, reflecting the gravity of the international situation.",
+   "added_at": "2026-12-23T00:25:50+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
+   "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
+   "summary": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes Reuters",
+   "published": "2026-12-22T22:47:30+00:00",
+   "source_name": "Reuters",
+   "tier": "world",
+   "topic_hint": "world_major",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Reuters",
+     "tier": "world",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 9,
+   "topic": "world_major",
+   "category": "war",
+   "title_fa": "حمله موشکی گسترده روسیه به زیرساخت‌ها و مناطق مسکونی کی‌یف",
+   "summary_fa": "نیروهای روسیه در یک حمله گسترده، شهر کی‌یف رو با موشک‌های بالستیک هدف قرار دادن. این حملات بخش‌هایی از زیرساخت‌های حیاتی و مناطق مسکونی پایتخت اوکراین رو تخریب کرده و باعث خسارات جدی شده است.\n\nاین اقدام در ادامه درگیری‌های شدید میان دو کشور صورت گرفته و نگرانی‌ها رو درباره وضعیت غیرنظامیان و پایداری شبکه انرژی در اوکراین افزایش داده است. گزارش‌ها حاکی از تلاش تیم‌های امدادی برای رسیدگی به وضعیت مناطق آسیب‌دیده است.",
+   "emoji": "⚔️",
+   "image_prompt": "A wide shot of a cityscape at night with plumes of smoke rising from damaged buildings. Trails of light from ballistic missiles streak across the dark sky. In the foreground, a silhouette of a person stands on a balcony, looking out at the destruction. The scene is chaotic and dark, capturing the impact of the conflict on urban infrastructure. The overall tone is one of crisis and urgency.",
+   "added_at": "2026-12-23T00:25:50+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5",
    "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
    "summary": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says Reuters",
@@ -2424,8 +2496,8 @@
   "topics": {}
  },
  "gemini": {
-  "date": "2026-12-22",
-  "calls": 83,
+  "date": "2026-12-23",
+  "calls": 2,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2433,7 +2505,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-22T20:30:53+00:00",
- "last_fetch_at": "2026-12-22T23:55:50+00:00",
+ "last_fetch_at": "2026-12-23T00:25:50+00:00",
  "next_gap_minutes": 131,
  "health": {
   "sources": {
@@ -2558,7 +2630,7 @@
     "alerted": false
    },
    "Engadget": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "Tom's Hardware": {
@@ -2566,7 +2638,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -2574,7 +2646,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 29,
+    "failures": 30,
     "alerted": true
    },
    "Electrek": {
@@ -2582,7 +2654,7 @@
     "alerted": false
    },
    "InsideEVs": {
-    "failures": 17,
+    "failures": 18,
     "alerted": true
    },
    "Interesting Engineering": {
@@ -2594,7 +2666,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
@@ -2658,7 +2730,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
@@ -2667,12 +2739,9 @@
    }
   },
   "alerts": {
-   "date": "2026-12-22",
-   "count": 2,
-   "keys": [
-    "source:The Robot Report",
-    "source:InsideEVs"
-   ]
+   "date": "2026-12-23",
+   "count": 0,
+   "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
   "activity_since_post": true
