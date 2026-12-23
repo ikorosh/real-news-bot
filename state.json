@@ -606,7 +606,15 @@
   "https://aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss": "2026-12-23T05:30:50+00:00",
   "https://aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss": "2026-12-23T05:30:50+00:00",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5": "2026-12-23T05:30:50+00:00",
-  "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5": "2026-12-23T05:30:50+00:00"
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5": "2026-12-23T05:30:50+00:00",
+  "https://zoomit.ir/time-tunnel/473435-transistor-kidney-transplant-december-23": "2026-12-23T06:00:59+00:00",
+  "https://aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss": "2026-12-23T06:00:59+00:00",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSU5pdmk5OFMzbWxmTjR0OGpkLUI0dUptTXhNTERlQkl0c3dqSzFIbTdCTlBDc3k0QTZvX01GRV9sTDc3QnNBTS1rU2xjVUJFMXZ1bFB3TmI1X2VxbTZJcHV2TERRb05RWXZPcUQyNnh0c3VveUpyQTF4dWNyXzFqNVU3Q042UWNDU3NfNjE4MjdqaFhWOFU5aUVWVmJIUVMweTRmZ0dad2JYYi0wd1E?oc=5": "2026-12-23T06:00:59+00:00",
+  "https://bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss": "2026-12-23T06:00:59+00:00",
+  "https://bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss": "2026-12-23T06:00:59+00:00",
+  "https://bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss": "2026-12-23T06:00:59+00:00",
+  "https://bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss": "2026-12-23T06:00:59+00:00",
+  "https://bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss": "2026-12-23T06:00:59+00:00"
  },
  "queue": [
   {
@@ -984,6 +992,37 @@
  ],
  "waiting": [
   {
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+   "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+   "published": "2026-12-23T03:54:52+00:00",
+   "source_name": "BBC World",
+   "tier": "world",
+   "topic_hint": "world_major",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
+   "sources": [
+    {
+     "name": "BBC World",
+     "tier": "world",
+     "type": "feed",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+     "post_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 9,
+   "topic": "world_major",
+   "category": "war",
+   "title_fa": "تشدید حملات هوایی روسیه به اوکراین در آستانه آتش‌بس",
+   "summary_fa": "در حالی که قرار بود آتش‌بس‌های ۴۸ ساعته در اوکراین برقرار شود، حملات هوایی روسیه در ساعات منتهی به این بازه زمانی شدت گرفته است. این حملات منجر به کشته شدن حداقل هفت نفر شده و زیرساخت‌های حیاتی از جمله پل‌ها را هدف قرار داده است.\n\nاین درگیری‌ها در شرایطی رخ می‌دهد که دو طرف در حال آماده‌سازی برای دوره‌های کوتاه توقف جنگ هستند، اما تنش‌ها در میدان نبرد همچنان در بالاترین سطح باقی مانده است.",
+   "emoji": "⚔️",
+   "image_prompt": "A wide 16:9 shot showing a damaged bridge over a river in a winter landscape. In the background, silhouettes of military aircraft are visible in a cloudy, smoke-filled sky. In the foreground, a classical stone statue stands partially covered in snow, looking towards the horizon. The scene is somber and tense, capturing the destruction of infrastructure during a conflict, with debris scattered around the riverbanks.",
+   "added_at": "2026-12-23T06:00:59+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5",
    "title": "Pakistani airstrike in Afghanistan kills 12, Taliban government says",
    "summary": "Pakistani airstrike in Afghanistan kills 12, Taliban government says Reuters",
@@ -1226,7 +1265,7 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 21,
+  "calls": 23,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1234,7 +1273,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-23T05:21:02+00:00",
- "last_fetch_at": "2026-12-23T05:30:50+00:00",
+ "last_fetch_at": "2026-12-23T06:00:59+00:00",
  "next_gap_minutes": 57,
  "health": {
   "sources": {
@@ -1299,23 +1338,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 3,
+    "failures": 4,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 3,
+    "failures": 4,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 4,
+    "failures": 5,
     "alerted": false
    },
    "The Verge": {
@@ -1375,7 +1414,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 41,
+    "failures": 42,
     "alerted": true
    },
    "Electrek": {
@@ -1383,7 +1422,7 @@
     "alerted": false
    },
    "InsideEVs": {
-    "failures": 29,
+    "failures": 30,
     "alerted": true
    },
    "Interesting Engineering": {
@@ -1407,7 +1446,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -1463,7 +1502,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
