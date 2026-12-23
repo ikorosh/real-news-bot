@@ -633,7 +633,11 @@
   "https://aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss": "2026-12-23T06:30:54+00:00",
   "https://aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss": "2026-12-23T06:30:54+00:00",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0JiMEpxbGVkRjRPbnAxUm5OYWJHWHB5VFcxQXFjSUpETEo2MTRiVEFBTm5Bd1ZpOHJlUGM3MDI3VlB5M1k1cGZfLWpwOUUxMmdCRExraDdJakZWUmlnZ2wza1JQTWFlLUlLZUFOX1l1MW02XzBmUy1jbEtWM1NpbF96c1R3Z05PSmxzM2FxNHFOQ2Q3VldvRndTZFJxQQ?oc=5": "2026-12-23T06:30:54+00:00",
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5": "2026-12-23T06:30:54+00:00"
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5": "2026-12-23T06:30:54+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13643": "2026-12-23T07:01:04+00:00",
+  "https://zoomit.ir/tv/473667-samsung-83-inch-qd-oled": "2026-12-23T07:01:04+00:00",
+  "https://zoomit.ir/ai-articles/473663-vivix-unveils-interactive-model-a12": "2026-12-23T07:01:04+00:00",
+  "https://zoomit.ir/ai-articles/473658-mathematicians-challenge-openai-millennium-prize": "2026-12-23T07:01:04+00:00"
  },
  "queue": [
   {
@@ -1258,7 +1262,7 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 26,
+  "calls": 27,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1266,7 +1270,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-23T06:20:42+00:00",
- "last_fetch_at": "2026-12-23T06:30:54+00:00",
+ "last_fetch_at": "2026-12-23T07:01:04+00:00",
  "next_gap_minutes": 52,
  "health": {
   "sources": {
@@ -1331,15 +1335,15 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 5,
+    "failures": 6,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "Tesla YouTube": {
@@ -1347,7 +1351,7 @@
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 6,
+    "failures": 0,
     "alerted": false
    },
    "The Verge": {
@@ -1407,7 +1411,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 43,
+    "failures": 44,
     "alerted": true
    },
    "Electrek": {
@@ -1415,7 +1419,7 @@
     "alerted": false
    },
    "InsideEVs": {
-    "failures": 31,
+    "failures": 32,
     "alerted": true
    },
    "Interesting Engineering": {
@@ -1439,7 +1443,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
@@ -1459,7 +1463,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Product Hunt": {
@@ -1491,11 +1495,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    }
   },
