@@ -1273,7 +1273,13 @@
   "total": 8,
   "topics": {
    "ai_tech": 8
-  }
+  },
+  "edu": 0
+ },
+ "edu": {
+  "used": [],
+  "last_kind": "",
+  "last_try_at": ""
  },
  "gemini": {
   "date": "2026-12-23",
