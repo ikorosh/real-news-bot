@@ -1195,37 +1195,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-   "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
-   "published": "2026-12-23T03:54:52+00:00",
-   "source_name": "BBC World",
-   "tier": "world",
-   "topic_hint": "world_major",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
-   "sources": [
-    {
-     "name": "BBC World",
-     "tier": "world",
-     "type": "feed",
-     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-     "post_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 9,
-   "topic": "world_major",
-   "category": "war",
-   "title_fa": "تشدید حملات هوایی روسیه به اوکراین در آستانه آتش‌بس",
-   "summary_fa": "در حالی که قرار بود آتش‌بس‌های ۴۸ ساعته در اوکراین برقرار شود، حملات هوایی روسیه در ساعات منتهی به این بازه زمانی شدت گرفته است. این حملات منجر به کشته شدن حداقل هفت نفر شده و زیرساخت‌های حیاتی از جمله پل‌ها را هدف قرار داده است.\n\nاین درگیری‌ها در شرایطی رخ می‌دهد که دو طرف در حال آماده‌سازی برای دوره‌های کوتاه توقف جنگ هستند، اما تنش‌ها در میدان نبرد همچنان در بالاترین سطح باقی مانده است.",
-   "emoji": "⚔️",
-   "image_prompt": "A wide 16:9 shot showing a damaged bridge over a river in a winter landscape. In the background, silhouettes of military aircraft are visible in a cloudy, smoke-filled sky. In the foreground, a classical stone statue stands partially covered in snow, looking towards the horizon. The scene is somber and tense, capturing the destruction of infrastructure during a conflict, with debris scattered around the riverbanks.",
-   "added_at": "2026-12-23T06:00:59+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
