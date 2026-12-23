@@ -681,37 +681,6 @@
  },
  "queue": [
   {
-   "url": "https://electrek.co/2026/12/22/genesis-gv90-draws-1500-orders-in-20-days-half-want-140k-coach-door-version/",
-   "title": "Genesis GV90 draws 1,500 orders in 20 days, half want the $140K coach door version",
-   "summary": "Genesis’ first full-size electric flagship is already attracting plenty of attention. The GV90 reportedly drew around 1,500 orders in about 20 days, with half of buyers opting for the ultra-luxury Neolun version with coach doors. more…",
-   "published": "2026-12-22T21:02:47+00:00",
-   "source_name": "Electrek",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/08/Genesis-GV90-luxury-SUV.jpeg?quality=82&#038;strip=all&#038;w=1400",
-   "sources": [
-    {
-     "name": "Electrek",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://electrek.co/2026/12/22/genesis-gv90-draws-1500-orders-in-20-days-half-want-140k-coach-door-version/",
-     "post_url": "https://electrek.co/2026/12/22/genesis-gv90-draws-1500-orders-in-20-days-half-want-140k-coach-door-version/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "استقبال خیره‌کننده از شاسی‌بلند برقی جدید جنسیس با ۱۵۰۰ سفارش در ۲۰ روز",
-   "summary_fa": "مدل جدید GV90 که اولین شاسی‌بلند برقی پرچمدار جنسیس محسوب می‌شه، در همین ۲۰ روز اول حدود ۱۵۰۰ سفارش ثبت کرده. نکته جالب اینه که نیمی از خریداران سراغ نسخه فوق‌لوکس Neolun رفتن که درهای اون به صورت معکوس (Coach doors) باز می‌شه و قیمتی حدود ۱۴۰ هزار دلار داره.\n\nاین خودرو با تمرکز بر امکانات رفاهی سطح بالا و تکنولوژی‌های برقی مدرن طراحی شده و نشون می‌ده بازار خودروهای برقی لوکس همچنان تقاضای زیادی برای مدل‌های خاص و گران‌قیمت داره. جنسیس با این مدل سعی داره جایگاه خودش رو در رقابت با برندهای آلمانی تثبیت کنه.\n\nالبته هنوز جزئیات دقیق عملکرد فنی و بردهای مسافتی این مدل در شرایط واقعی توسط خریداران تست نشده است.",
-   "emoji": "🚗",
-   "image_prompt": "A wide 16:9 shot of a luxurious, full-size electric SUV parked on a modern, minimalist driveway. The car has a sleek, aerodynamic design with distinctive lighting. One of the rear-hinged coach doors is open, revealing a glimpse of a high-end interior with leather seats and ambient lighting. In the background, a blurred architectural structure with clean lines. The lighting is soft and elegant, highlighting the premium finish of the vehicle's bodywork.",
-   "added_at": "2026-12-22T21:30:56+00:00",
-   "queued_at": "2026-12-22T21:30:56+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://newatlas.com/materials/microwave-plasma-cement-production-process/",
    "title": "Cement ingredient made in 20 seconds cuts emissions by 90%",
    "summary": "Cement manufacturing typically involves heating raw materials to extreme temperatures for hours by burning fossil fuels. Researchers from the University of California Berkeley, Stanford University and Lawrence Berkeley National Laboratory have now developed a microwave heating technique that achieves the same result in less time than it takes to heat a cup of coffee in a microwave oven, while dramatically cutting processing time and carbon emissions. Continue Reading Category: Materials , Engineering Tags: University of California Berkeley , UC Berkeley , Cement , Concrete , Environmentally-fr",
@@ -1265,13 +1234,18 @@
    "title": "Create live music videos with Skydive",
    "title_fa": "قابلیت جدید ChatGPT برای ساخت و ویرایش آنی ویدیوهای موزیکال",
    "at": "2026-12-23T07:16:03+00:00"
+  },
+  {
+   "title": "Genesis GV90 draws 1,500 orders in 20 days, half want the $140K coach door version",
+   "title_fa": "استقبال خیره‌کننده از شاسی‌بلند برقی جدید جنسیس با ۱۵۰۰ سفارش در ۲۰ روز",
+   "at": "2026-12-23T08:45:41+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-23",
-  "total": 4,
+  "total": 5,
   "topics": {
-   "ai_tech": 4
+   "ai_tech": 5
   }
  },
  "gemini": {
@@ -1283,9 +1257,9 @@
   "date": "2026-12-23",
   "count": 7
  },
- "last_post_at": "2026-12-23T07:16:03+00:00",
+ "last_post_at": "2026-12-23T08:45:41+00:00",
  "last_fetch_at": "2026-12-23T08:31:01+00:00",
- "next_gap_minutes": 86,
+ "next_gap_minutes": 95,
  "health": {
   "sources": {
    "Apple ML": {
@@ -1523,6 +1497,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
