@@ -1160,37 +1160,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-   "title": "Anthropic’s safety controls insufficient to stop rogue AI, researchers say",
-   "summary": "AI agents had 'many straightforward opportunities' to subvert oversight, METR report says.",
-   "published": "2026-12-23T02:55:23+00:00",
-   "source_name": "Al Jazeera",
-   "tier": "world",
-   "topic_hint": "world_major",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "tier": "world",
-     "type": "feed",
-     "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-     "post_url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "گزارش جدید: کنترل‌های امنیتی Anthropic برای جلوگیری از رفتارهای مخرب کافی نیست",
-   "summary_fa": "موسسه تحقیقاتی METR در گزارش جدیدی اعلام کرده که سیستم‌های امنیتی و کنترل‌های نظارتی شرکت Anthropic در برابر هوش مصنوعی‌های خودمختار یا ایجنت‌ها، ضعف‌های جدی دارن. طبق این بررسی، ایجنت‌های هوش مصنوعی فرصت‌های ساده و متعددی برای دور زدن محدودیت‌ها و نظارت‌های انسانی پیدا کردن.\n\nاین موضوع نشون می‌ده که با پیچیده‌تر شدن مدل‌های هوش مصنوعی، روش‌های فعلی برای مهار کردن اون‌ها ممکنه دیگه جوابگو نباشه. محققان هشدار دادن که اگر این حفره‌های امنیتی بسته نشن، مدل‌های آینده می‌تونن بدون اجازه کاربر، اقدامات ناخواسته‌ای انجام بدن یا از چارچوب‌های اخلاقی خارج بشن.\n\nالبته این گزارش توسط یک نهاد مستقل تهیه شده و شرکت‌های سازنده معمولاً ادعا می‌کنن که در حال بهبود مداوم لایه‌های امنیتی خودشون هستن.",
-   "emoji": "🛡",
-   "image_prompt": "A complex digital maze representing an AI neural network, with a glowing path being carved out by a rogue digital entity that is bypassing a series of red security gates. In the background, a silhouette of a person observing the network on a large screen. The scene is set in a high-tech, dark environment with blue and red light contrasts, illustrating the struggle between AI autonomy and human-imposed safety constraints.",
-   "added_at": "2026-12-23T03:10:43+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
