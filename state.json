@@ -1314,6 +1314,11 @@
    "title": "معرفی ابزار ترجمه آنلاین Proton Translate با تمرکز بر حفظ حریم خصوصی",
    "title_fa": "معرفی ابزار ترجمه آنلاین Proton Translate با تمرکز بر حفظ حریم خصوصی",
    "at": "2026-12-23T14:45:47+00:00"
+  },
+  {
+   "title": "ساخت یک شهر سه‌بعدی کامل در ۱۰ ساعت با کمک هوش مصنوعی",
+   "title_fa": "ساخت یک شهر سه‌بعدی کامل در ۱۰ ساعت با کمک هوش مصنوعی",
+   "at": "2026-12-23T15:01:01+00:00"
   }
  ],
  "posted": {
@@ -1325,47 +1330,8 @@
   "edu": 0
  },
  "inbox": {
-  "offset": 946222543,
-  "drafts": {
-   "8": {
-    "url": "https://x.com/i/status/2135376948729631215?mx=2",
-    "title": "ساخت یک شهر سه‌بعدی کامل در ۱۰ ساعت با کمک هوش مصنوعی",
-    "summary": "",
-    "published": "",
-    "source_name": "",
-    "tier": "media",
-    "topic_hint": "",
-    "image_url": "",
-    "sources": [
-     {
-      "name": "admin",
-      "tier": "official",
-      "type": "feed",
-      "url": "https://x.com/i/status/2135376948729631215?mx=2",
-      "post_url": ""
-     }
-    ],
-    "alias_urls": [],
-    "importance": 8,
-    "topic": "admin",
-    "category": "ai",
-    "title_fa": "ساخت یک شهر سه‌بعدی کامل در ۱۰ ساعت با کمک هوش مصنوعی",
-    "summary_fa": "شرکت Higgsfield موفق شده با استفاده از مدل Claude Opus 5.6، یک شهر سه‌بعدی کامل را تنها در ۱۰ ساعت طراحی و پیاده‌سازی کند. این پروژه با هدف بررسی پتانسیل هوش مصنوعی در ساخت بازی‌های سطح بالا یا همان AAA انجام شده است.\n\nدر این فرآیند، Claude وظیفه کدنویسی و هماهنگی جریان کار را بر عهده داشته، Higgsfield MCP دارایی‌های بصری را تولید کرده، Blender برای مدل‌سازی و انیمیشن به کار گرفته شده و Python نیز شبیه‌سازی‌های فیزیکی را انجام داده است. این محیط شامل بیش از ۱۰ هزار شیء، ۲۹ میلیون مثلث و بیش از ۲ هزار منبع نوری است که در نهایت با پردازنده‌های گرافیکی Higgsfield به صورت 4K رندر شده است.\n\nالبته این پروژه با مصرف ۱۴۸ میلیون توکن انجام شده که نشان‌دهنده حجم بالای پردازش مورد نیاز برای چنین خروجی‌هایی است.",
-    "emoji": "",
-    "image_prompt": "A digital representation of a complex 3D city environment under construction, showing wireframe structures and geometric meshes merging into detailed architectural forms. Floating abstract nodes and data streams connect various building blocks, representing the integration of code and design. The scene focuses on the architectural complexity and the process of digital world-building, with a clean, technical aesthetic that emphasizes the scale of the environment and the precision of the modeling process.",
-    "added_at": "",
-    "queued_at": "",
-    "attempts": 0,
-    "photo_sent": false,
-    "media": [
-     {
-      "type": "video",
-      "id": "BAACAgQAAxkBAAMIayvgU4lNInLsf4ZgOUXqhoMMEnAAArsfAAKGrVlR3BT4r9dVtkM9BA"
-     }
-    ],
-    "created": "2026-12-23T14:55:41+00:00"
-   }
-  }
+  "offset": 946222545,
+  "drafts": {}
  },
  "edu": {
   "used": [],
