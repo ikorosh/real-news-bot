@@ -1052,68 +1052,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-   "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
-   "summary": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.",
-   "published": "2026-12-23T00:00:00+00:00",
-   "source_name": "Al Jazeera",
-   "tier": "world",
-   "topic_hint": "world_major",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "tier": "world",
-     "type": "feed",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-     "post_url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 9,
-   "topic": "world_major",
-   "category": "war",
-   "title_fa": "تنش‌های منطقه‌ای؛ کشته شدن چهار ایرانی در حمله به عراق",
-   "summary_fa": "سپاه پاسداران اعلام کرده که در پی یک حمله در خاک عراق، چهار نفر از اتباع ایرانی جان خودشون رو از دست دادن. این نهاد نظامی با تأیید این خبر، نسبت به واکنش سخت به این اقدام هشدار داده است.\n\nاین حادثه در شرایطی رخ داده که تنش‌های منطقه‌ای در سطح بالایی قرار داره و هرگونه تحرک نظامی می‌تونه پیامدهای گسترده‌ای برای ثبات منطقه داشته باشه. جزئیات بیشتری از نحوه این حمله و هویت دقیق افراد هنوز به طور رسمی منتشر نشده است.",
-   "emoji": "🌍",
-   "image_prompt": "A dramatic scene showing a map of the Middle East with a glowing red marker over Iraq. Dark, stormy clouds loom over the landscape, with silhouettes of military structures visible in the distance. A classical statue of a figure looking away from the viewer stands in the foreground, observing the geopolitical tension. The atmosphere is tense and somber, reflecting the gravity of the international situation.",
-   "added_at": "2026-12-23T00:25:50+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
-   "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
-   "summary": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes Reuters",
-   "published": "2026-12-22T22:47:30+00:00",
-   "source_name": "Reuters",
-   "tier": "world",
-   "topic_hint": "world_major",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Reuters",
-     "tier": "world",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 9,
-   "topic": "world_major",
-   "category": "war",
-   "title_fa": "حمله موشکی گسترده روسیه به زیرساخت‌ها و مناطق مسکونی کی‌یف",
-   "summary_fa": "نیروهای روسیه در یک حمله گسترده، شهر کی‌یف رو با موشک‌های بالستیک هدف قرار دادن. این حملات بخش‌هایی از زیرساخت‌های حیاتی و مناطق مسکونی پایتخت اوکراین رو تخریب کرده و باعث خسارات جدی شده است.\n\nاین اقدام در ادامه درگیری‌های شدید میان دو کشور صورت گرفته و نگرانی‌ها رو درباره وضعیت غیرنظامیان و پایداری شبکه انرژی در اوکراین افزایش داده است. گزارش‌ها حاکی از تلاش تیم‌های امدادی برای رسیدگی به وضعیت مناطق آسیب‌دیده است.",
-   "emoji": "⚔️",
-   "image_prompt": "A wide shot of a cityscape at night with plumes of smoke rising from damaged buildings. Trails of light from ballistic missiles streak across the dark sky. In the foreground, a silhouette of a person stands on a balcony, looking out at the destruction. The scene is chaotic and dark, capturing the impact of the conflict on urban infrastructure. The overall tone is one of crisis and urgency.",
-   "added_at": "2026-12-23T00:25:50+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
