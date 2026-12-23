@@ -761,37 +761,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY0docVZLRHRGN3ZTa2Q0MmEzNjA3SzVmNHhEcTZxNy1ZUTIxZERsVjkyVkNEaFNVQkJlanJwN3ZoN2ljdzhFV0FRdmRjTHFlVVBHdDhhRXU1ZjVRR1ZvTUhfWDdTV2xjSzZBS2ctemxfTzlTTG1qTTQwY0RaUDkxR3dxLTlfTFZCZUdGOHpBTUZyT1BRX1k3MzBEa0huU0E2eW95VndUdFN5OHJfay1ZWVd4RXdVQ09BWkhsaHFLMmnSAcYBQVVfeXFMUEdwdE9HNXk2cHk5OURnTmhmdFRnR1FjaFJXbnBvLWZjemhYZjMwR0t6aXVnR1VOT1dyX3NEU1haUFVVcUhGa2oyS2ppUW11OUZQM0tqemVFdlNTa1lQNE9mMXQzdXUwSGh0SUp1VnotZWYzV1ZuWGRqcU51aEZDQTJ2VDFhRFNKaGN6UnFMLTRkUTRZUjRXbnhDOW1kTEJ2X1NyNE9OXzRTQjktLXdibzB3NEVKS3VXVUE0R1NwWXpwZWtueTJB?oc=5",
-   "title": "DeepSeek V4.1 Flash tops CyberWarBench hacking benchmark as US frontier models refuse",
-   "summary": "DeepSeek V4.1 Flash tops CyberWarBench hacking benchmark as US frontier models refuse TechGig",
-   "published": "2026-12-23T01:36:42+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY0docVZLRHRGN3ZTa2Q0MmEzNjA3SzVmNHhEcTZxNy1ZUTIxZERsVjkyVkNEaFNVQkJlanJwN3ZoN2ljdzhFV0FRdmRjTHFlVVBHdDhhRXU1ZjVRR1ZvTUhfWDdTV2xjSzZBS2ctemxfTzlTTG1qTTQwY0RaUDkxR3dxLTlfTFZCZUdGOHpBTUZyT1BRX1k3MzBEa0huU0E2eW95VndUdFN5OHJfay1ZWVd4RXdVQ09BWkhsaHFLMmnSAcYBQVVfeXFMUEdwdE9HNXk2cHk5OURnTmhmdFRnR1FjaFJXbnBvLWZjemhYZjMwR0t6aXVnR1VOT1dyX3NEU1haUFVVcUhGa2oyS2ppUW11OUZQM0tqemVFdlNTa1lQNE9mMXQzdXUwSGh0SUp1VnotZWYzV1ZuWGRqcU51aEZDQTJ2VDFhRFNKaGN6UnFMLTRkUTRZUjRXbnhDOW1kTEJ2X1NyNE9OXzRTQjktLXdibzB3NEVKS3VXVUE0R1NwWXpwZWtueTJB?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY0docVZLRHRGN3ZTa2Q0MmEzNjA3SzVmNHhEcTZxNy1ZUTIxZERsVjkyVkNEaFNVQkJlanJwN3ZoN2ljdzhFV0FRdmRjTHFlVVBHdDhhRXU1ZjVRR1ZvTUhfWDdTV2xjSzZBS2ctemxfTzlTTG1qTTQwY0RaUDkxR3dxLTlfTFZCZUdGOHpBTUZyT1BRX1k3MzBEa0huU0E2eW95VndUdFN5OHJfay1ZWVd4RXdVQ09BWkhsaHFLMmnSAcYBQVVfeXFMUEdwdE9HNXk2cHk5OURnTmhmdFRnR1FjaFJXbnBvLWZjemhYZjMwR0t6aXVnR1VOT1dyX3NEU1haUFVVcUhGa2oyS2ppUW11OUZQM0tqemVFdlNTa1lQNE9mMXQzdXUwSGh0SUp1VnotZWYzV1ZuWGRqcU51aEZDQTJ2VDFhRFNKaGN6UnFMLTRkUTRZUjRXbnhDOW1kTEJ2X1NyNE9OXzRTQjktLXdibzB3NEVKS3VXVUE0R1NwWXpwZWtueTJB?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل DeepSeek V4.1 Flash در بنچمارک هک CyberWarBench اول شد",
-   "summary_fa": "مدل جدید DeepSeek V4.1 Flash تونسته در بنچمارک تخصصی CyberWarBench که توانایی مدل‌های هوش مصنوعی در زمینه امنیت سایبری و هک رو می‌سنجه، رتبه اول رو کسب کنه. این در حالیه که مدل‌های بزرگ و معروف آمریکایی از شرکت در این تست خودداری کردن.\n\nاین بنچمارک به طور خاص روی توانایی مدل‌ها در شناسایی آسیب‌پذیری‌ها و انجام عملیات‌های امنیتی تمرکز داره. عملکرد بالای این مدل نشون می‌ده که مدل‌های متن‌باز یا غیرآمریکایی دارن با سرعت زیادی در حوزه‌های تخصصی مثل امنیت سایبری پیشرفت می‌کنن و می‌تونن رقیب جدی برای مدل‌های تجاری بزرگ باشن.\n\nالبته باید در نظر داشت که بنچمارک‌ها همیشه نمی‌تونن تمام جنبه‌های واقعی دنیای هک و امنیت رو پوشش بدن و این نتایج لزوماً به معنی برتری مطلق در همه زمینه‌ها نیست.",
-   "emoji": "🤖",
-   "image_prompt": "A digital interface showing complex lines of code and security nodes glowing in blue and green. In the center, a stylized brain made of interconnected circuit boards is processing data streams. The background is a dark, abstract cyberspace environment with floating geometric shapes representing data packets. The composition is wide and cinematic, highlighting the intersection of artificial intelligence and cybersecurity, with a focus on the abstract representation of a neural network solving a puzzle.",
-   "added_at": "2026-12-23T01:50:42+00:00",
-   "queued_at": "2026-12-23T01:50:42+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
    "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
    "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , ",
@@ -1262,13 +1231,18 @@
    "title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
    "title_fa": "تلاش صنعت هوش مصنوعی چین برای سازگاری با محدودیت‌های تراشه‌های NVIDIA",
    "at": "2026-12-23T10:20:41+00:00"
+  },
+  {
+   "title": "DeepSeek V4.1 Flash tops CyberWarBench hacking benchmark as US frontier models refuse",
+   "title_fa": "مدل DeepSeek V4.1 Flash در بنچمارک هک CyberWarBench اول شد",
+   "at": "2026-12-23T12:20:42+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-23",
-  "total": 6,
+  "total": 7,
   "topics": {
-   "ai_tech": 6
+   "ai_tech": 7
   }
  },
  "gemini": {
@@ -1280,9 +1254,9 @@
   "date": "2026-12-23",
   "count": 7
  },
- "last_post_at": "2026-12-23T10:20:41+00:00",
+ "last_post_at": "2026-12-23T12:20:42+00:00",
  "last_fetch_at": "2026-12-23T11:55:53+00:00",
- "next_gap_minutes": 116,
+ "next_gap_minutes": 40,
  "health": {
   "sources": {
    "Apple ML": {
@@ -1520,6 +1494,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
