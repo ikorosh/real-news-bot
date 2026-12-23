@@ -1061,7 +1061,14 @@
   "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5": "2026-12-23T22:35:37+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss": "2026-12-23T22:35:37+00:00",
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeXhJRFV5VnFiXzIyNzNqNlZKbEFoUUZyZXdSWEdRYzMyY3dxRXNlVWtVUkVPSHltTlVHUV9IQnRRWEVsOV9lNFNDUVNiWkJOLVlMWFZOaWd0TkszQVp0eWhPbVNBUVl6dFFHbFg5UGI5YTJrdXpseGxqemdTSmR6OTJFR0tsUkhDYXFHeg?oc=5": "2026-12-23T22:35:37+00:00",
-  "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkxIYXYyUzFpRVE0SUxNRjJsRUJMbW91UElOMUlRUHNJNkMxXzhWRGx0c1pLQm9nQ3V1QlQ2YTlRQzBfYVhoVFRpUHMwRVRBRm9IcUdoZXBSMDB0R09CM3cxbkt6VlRzUm9WUDU2Uy1kWVRuanotM0ZnNms4eGRLZ3hocGRmYWplMTBUZVR6Z1B5TzZwamJ2T2VFQjZ6bnVIRHo0RVlyTVlmTmttZnJKaFlUUFhCQXV3VnAyNFBjbmZpWnZkTDlN?oc=5": "2026-12-23T22:35:37+00:00"
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkxIYXYyUzFpRVE0SUxNRjJsRUJMbW91UElOMUlRUHNJNkMxXzhWRGx0c1pLQm9nQ3V1QlQ2YTlRQzBfYVhoVFRpUHMwRVRBRm9IcUdoZXBSMDB0R09CM3cxbkt6VlRzUm9WUDU2Uy1kWVRuanotM0ZnNms4eGRLZ3hocGRmYWplMTBUZVR6Z1B5TzZwamJ2T2VFQjZ6bnVIRHo0RVlyTVlmTmttZnJKaFlUUFhCQXV3VnAyNFBjbmZpWnZkTDlN?oc=5": "2026-12-23T22:35:37+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13675": "2026-12-23T23:01:06+00:00",
+  "https://electrek.co/2026/12/23/sweden-has-a-clever-way-to-get-more-solar-power-when-the-sun-is-low": "2026-12-23T23:01:06+00:00",
+  "https://interestingengineering.com/transportation/germany-opens-roads-to-teslas-assisted-driving-after-months-of-regulatory-hurdles": "2026-12-23T23:01:06+00:00",
+  "https://righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html": "2026-12-23T23:01:06+00:00",
+  "https://quin.fyi/posts/skymall.html": "2026-12-23T23:01:06+00:00",
+  "https://aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss": "2026-12-23T23:01:06+00:00",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1hERGVPaTBhQVByaUVrMGt4NlpPMjZqQ2FrQnpMMGFhRHdLYWE3MERjMzA4S3hWdXFZNHRteGZVbnJsVUpRbEYzVk0zaTBaZG9OM3BpblUxS0xYeUF5dW12dHJaSkRXNWJEcGloa1ZsdW1yNXA4NkhITnNfck10blExazZCbkhIS1Ezc1hyaXBLcTdxVENEckZFcGVLY1VRQms4VWZQbXM2T3J1cVE?oc=5": "2026-12-23T23:01:06+00:00"
  },
  "queue": [
   {
@@ -1862,7 +1869,7 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 124,
+  "calls": 125,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1870,7 +1877,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-23T18:25:53+00:00",
- "last_fetch_at": "2026-12-23T22:35:37+00:00",
+ "last_fetch_at": "2026-12-23T23:01:06+00:00",
  "next_gap_minutes": 55,
  "health": {
   "sources": {
@@ -2011,7 +2018,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 77,
+    "failures": 78,
     "alerted": true
    },
    "Electrek": {
@@ -2095,7 +2102,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
