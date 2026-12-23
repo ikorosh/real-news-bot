@@ -587,47 +587,6 @@
  },
  "queue": [
   {
-   "url": "https://www.zoomit.ir/monitor/473567-asus-rog-oled-monitors-leak/",
-   "title": "ایسوس با مانیتورهای اولد ۷۵۰ هرتزی به استقبال سال ۲۰۲۷ می‌رود",
-   "summary": "اطلاعات وب‌سایت ایسوس نشان می‌دهد پنج مانیتور گیمینگ اولد از سری ROG با نرخ نوسازی خارق‌العاده تا ۷۵۰ هرتز در آستانه‌ی رونمایی هستند.",
-   "published": "2026-12-22T15:45:00+00:00",
-   "source_name": "Zoomit",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://api2.zoomit.ir/media/asus-rog-oled-gaming-monitor-6b28d278a1114fa399621904?w=1920&q=75",
-   "sources": [
-    {
-     "name": "Zoomit",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://www.zoomit.ir/monitor/473567-asus-rog-oled-monitors-leak/",
-     "post_url": "https://www.zoomit.ir/monitor/473567-asus-rog-oled-monitors-leak/"
-    },
-    {
-     "name": "Tom's Hardware",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-teases-5-new-next-gen-rog-oled-gaming-monitors-ahead-of-ces-tandem-rgb-qd-oled-and-woled-up-to-720-hz-and-1-800-nits-peak-brightness",
-     "post_url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-teases-5-new-next-gen-rog-oled-gaming-monitors-ahead-of-ces-tandem-rgb-qd-oled-and-woled-up-to-720-hz-and-1-800-nits-peak-brightness"
-    }
-   ],
-   "alias_urls": [
-    "https://tomshardware.com/monitors/gaming-monitors/asus-teases-5-new-next-gen-rog-oled-gaming-monitors-ahead-of-ces-tandem-rgb-qd-oled-and-woled-up-to-720-hz-and-1-800-nits-peak-brightness",
-    "https://zoomit.ir/monitor/473567-asus-rog-oled-monitors-leak"
-   ],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "معرفی مانیتورهای گیمینگ اولد ایسوس با نرخ نوسازی ۷۵۰ هرتز",
-   "summary_fa": "ایسوس قصد دارد سری جدید مانیتورهای گیمینگ ROG خود را با پنل‌های اولد و نرخ نوسازی خیره‌کننده ۷۵۰ هرتز عرضه کند. این مانیتورها با هدف ارائه روان‌ترین تجربه بصری ممکن برای گیمرهای حرفه‌ای طراحی شده‌اند.",
-   "emoji": "💻",
-   "image_prompt": "",
-   "added_at": "2026-12-22T16:01:01+00:00",
-   "queued_at": "2026-12-22T16:01:01+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
    "title": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
    "summary": "The company said this in a blog post that it quickly deleted.",
