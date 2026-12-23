@@ -712,37 +712,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmZFSjZxM0tTejlHQ3dGVy1ienI3eV9POXp0Smk5TE54aHI5TDFwSDVtN0l0TW5qOTZCeVlZVV9LRlY2UGVVOC1yMVFMVUU1SFRXMnBSNEs2VEN4NXZMcW5JZ05DUjZlUVY2am1WOEVtMWkwZXFlOXBVU1VyTTlWWmZSTFB2VFZOTmNZTVdFSHl5dkNNbkIxSXpkYm85RTVhRTVYaFQzemVLbDFVa0VGaHRxUHVTdEhXTTFj?oc=5",
-   "title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
-   "summary": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips Bloomberg.com",
-   "published": "2026-12-22T22:00:00+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmZFSjZxM0tTejlHQ3dGVy1ienI3eV9POXp0Smk5TE54aHI5TDFwSDVtN0l0TW5qOTZCeVlZVV9LRlY2UGVVOC1yMVFMVUU1SFRXMnBSNEs2VEN4NXZMcW5JZ05DUjZlUVY2am1WOEVtMWkwZXFlOXBVU1VyTTlWWmZSTFB2VFZOTmNZTVdFSHl5dkNNbkIxSXpkYm85RTVhRTVYaFQzemVLbDFVa0VGaHRxUHVTdEhXTTFj?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmZFSjZxM0tTejlHQ3dGVy1ienI3eV9POXp0Smk5TE54aHI5TDFwSDVtN0l0TW5qOTZCeVlZVV9LRlY2UGVVOC1yMVFMVUU1SFRXMnBSNEs2VEN4NXZMcW5JZ05DUjZlUVY2am1WOEVtMWkwZXFlOXBVU1VyTTlWWmZSTFB2VFZOTmNZTVdFSHl5dkNNbkIxSXpkYm85RTVhRTVYaFQzemVLbDFVa0VGaHRxUHVTdEhXTTFj?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "تلاش صنعت هوش مصنوعی چین برای سازگاری با محدودیت‌های تراشه‌های NVIDIA",
-   "summary_fa": "صنعت هوش مصنوعی چین در حال بازسازی زیرساخت‌های خود برای ادامه مسیر بدون دسترسی به تراشه‌های پیشرفته NVIDIA است. با توجه به محدودیت‌های صادراتی آمریکا، شرکت‌های چینی به سمت استفاده از سخت‌افزارهای بومی و بهینه‌سازی‌های نرم‌افزاری سنگین روی آورده‌اند تا عقب‌ماندگی سخت‌افزاری را جبران کنند.\n\nاین تغییر استراتژی شامل توسعه معماری‌های جدید برای پردازش‌های سنگین هوش مصنوعی و استفاده از خوشه‌های پردازشی متشکل از تراشه‌های ضعیف‌تر است. این تلاش‌ها نشان‌دهنده عزم جدی چین برای حفظ استقلال در حوزه فناوری‌های استراتژیک است.\n\nالبته کارشناسان معتقدند که بدون دسترسی به پیشرفته‌ترین تراشه‌های جهان، حفظ سرعت رشد فعلی در مدل‌های بزرگ هوش مصنوعی برای شرکت‌های چینی بسیار دشوار خواهد بود.",
-   "emoji": "💻",
-   "image_prompt": "A conceptual image showing a complex circuit board being rewired by robotic arms. The board is missing key central processors, and new, locally-made chips are being integrated into the design. The background features a blurred map of global trade routes with glowing lines connecting different industrial hubs. The scene represents the struggle for technological self-sufficiency in a restricted environment.",
-   "added_at": "2026-12-22T23:30:48+00:00",
-   "queued_at": "2026-12-22T23:30:48+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWFPN0sxZUJ0ZGJ3Wnk1M25KczFfV2hqOUl2dFJHMGZUNWpraXVYY050ZlJ4WDV2aFB3bjc0bGhHTi15aEFSamV4TE44TjZxMzg4RzFTSEM2Y3FOa2xoQ1kyektLNXhJd3pRd0N1XzlyRGpRZW1uUTFLR2tKS1RyYWZCTlJzRnJlWnR6MGJzczZhcFN2a1hUWHl3?oc=5",
    "title": "China AI Usage Tops U.S. for 34th Straight Week, DeepSeek Alone Takes 56%",
    "summary": "China AI Usage Tops U.S. for 34th Straight Week, DeepSeek Alone Takes 56% Seoul Economic Daily",
@@ -1332,13 +1301,18 @@
    "title": "Genesis GV90 draws 1,500 orders in 20 days, half want the $140K coach door version",
    "title_fa": "استقبال خیره‌کننده از شاسی‌بلند برقی جدید جنسیس با ۱۵۰۰ سفارش در ۲۰ روز",
    "at": "2026-12-23T08:45:41+00:00"
+  },
+  {
+   "title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
+   "title_fa": "تلاش صنعت هوش مصنوعی چین برای سازگاری با محدودیت‌های تراشه‌های NVIDIA",
+   "at": "2026-12-23T10:20:41+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-23",
-  "total": 5,
+  "total": 6,
   "topics": {
-   "ai_tech": 5
+   "ai_tech": 6
   }
  },
  "gemini": {
@@ -1350,9 +1324,9 @@
   "date": "2026-12-23",
   "count": 7
  },
- "last_post_at": "2026-12-23T08:45:41+00:00",
+ "last_post_at": "2026-12-23T10:20:41+00:00",
  "last_fetch_at": "2026-12-23T10:01:00+00:00",
- "next_gap_minutes": 95,
+ "next_gap_minutes": 116,
  "health": {
   "sources": {
    "Apple ML": {
@@ -1590,6 +1564,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
