@@ -708,7 +708,20 @@
   "https://digiato.com/growth-hacking/trump-noncommittal-ai-chip-export-control-bill": "2026-12-23T10:01:00+00:00",
   "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart": "2026-12-23T10:01:00+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss": "2026-12-23T10:01:00+00:00",
-  "https://aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss": "2026-12-23T10:01:00+00:00"
+  "https://aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss": "2026-12-23T10:01:00+00:00",
+  "https://wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off": "2026-12-23T10:30:59+00:00",
+  "https://technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars": "2026-12-23T10:30:59+00:00",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUGZBNWZYREdmTk12OXpwSUJtZmhONWthQTFEclM1Qjc1b0p6UjFic1dnTnozZU05NzlIejVJU2pWaTc3dkgzWDhKS1lXOUo2SlRMYVMySGxCeEU0UjB3bzZ2SEVJNWpUREswdkh0N1R1VmxaeEdKbVpMUDRGLTFOZF9zMjRHYVQyQjh5eQ?oc=5": "2026-12-23T10:30:59+00:00",
+  "https://digiato.com/camera/lg-5mp-12gram-miniature-camera-captures-images-of-earth-from-space": "2026-12-23T10:30:59+00:00",
+  "https://digiato.com/artificial-intelligence/epic-games-bans-ai-training-game-code": "2026-12-23T10:30:59+00:00",
+  "https://news.ycombinator.com/item?id=51019938": "2026-12-23T10:30:59+00:00",
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU1dNRWh3dmVzVGFTMzIxcGFMNlhFOU9xVFFSQmJVakdpb1RQT2pNc0ZvQlNxelpZM3QtNHJxVmM2cEVhMW9DTU5ZaHNFSm41UGR4VXZMRmdOTm5vQ2JuY2RNNEVuRXdXRUNiY0NrS09iVTJiRmRiLUR0VlJzVGRkVk10R3p5Mm53OTVXcm12OFdnQnVMdG9wZXpoTQ?oc=5": "2026-12-23T10:30:59+00:00",
+  "https://aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss": "2026-12-23T10:30:59+00:00",
+  "https://aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss": "2026-12-23T10:30:59+00:00",
+  "https://bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss": "2026-12-23T10:30:59+00:00",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMTQ4bDNVRFBZcG5YZ1RJZGU5N0NBbEdBUWU3N1JNRGkxTWJPNERNdTNhRjdiOWZlRHlPejVrQXhBRzlqVE9VSUoyZlBXTkxucTVRVVNrU0lKSDFMTXJybk5SZVU0d3BGRU16MGlrdHg1TUtkYlpLdndCdjlWYXpCc3o3a0p0MlhudkFjX2tOY2dtbXBZT3lwblF2QnI3S2NwSFJXSk5tak52S3cwYmlr?oc=5": "2026-12-23T10:30:59+00:00",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRzI1cWNYQXV1UGhpRV80ZkkxQk5keDliWHNLNGRIVUJuZDlFTDJuUmJKTUxORkFMNEprTmt1TXdRZ05VZWIwd1V6YW1NZk5oN1FwdFM3cTBtWG5Od255TmRuelFORnd4WENqQ0pTc015Z3FaY3h6U1lNMHZWTmdzMVJzSzlmdlZqZ3lwTlhzZFRSWlViYnFSb2dMUHFfSmZkSUdtY0FEclZ2c2tJWGc?oc=5": "2026-12-23T10:30:59+00:00",
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOalBEaW15NnZhMUdzTWZQOWtnQlNoaHBrU1NrcERKLWpfeHh0QWNLYWktcC1sY2hFQmJRYWFnZWRFVkRadm1IZ1habFRSckM2OXNvRGstb2lRWHFTVGpEc0lrOFcyN2JXQmRWZExObVprOTJhTjEwcFVqckZxa2FWT0E4aUVQMUE2Z3dIemttcndEenV3dkR5b3FpTkhoMWRsdGc?oc=5": "2026-12-23T10:30:59+00:00"
  },
  "queue": [
   {
@@ -1317,15 +1330,15 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 40,
-  "consecutive_failures": 1
+  "calls": 43,
+  "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-23",
   "count": 7
  },
  "last_post_at": "2026-12-23T10:20:41+00:00",
- "last_fetch_at": "2026-12-23T10:01:00+00:00",
+ "last_fetch_at": "2026-12-23T10:30:59+00:00",
  "next_gap_minutes": 116,
  "health": {
   "sources": {
@@ -1466,7 +1479,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 50,
+    "failures": 51,
     "alerted": true
    },
    "Electrek": {
@@ -1474,7 +1487,7 @@
     "alerted": false
    },
    "InsideEVs": {
-    "failures": 38,
+    "failures": 39,
     "alerted": true
    },
    "Interesting Engineering": {
@@ -1486,7 +1499,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
@@ -1550,11 +1563,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
@@ -1564,6 +1577,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
