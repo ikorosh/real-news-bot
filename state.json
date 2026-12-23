@@ -579,39 +579,6 @@
  },
  "queue": [
   {
-   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-   "title": "Are we in the middle of the next crypto war?",
-   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
-   "published": "2026-12-22T15:00:00+00:00",
-   "source_name": "TechCrunch",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-     "post_url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
-    }
-   ],
-   "alias_urls": [
-    "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war"
-   ],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "محدودیت‌های جدید آزمایشگاه‌های هوش مصنوعی برای رمزنگاری",
-   "summary_fa": "برخی از آزمایشگاه‌های بزرگ هوش مصنوعی محدودیت‌هایی را برای تحلیل‌های رمزنگاری اعمال کرده‌اند که با واکنش منفی جامعه متخصصان امنیت مواجه شده است. این اقدام بحث‌های قدیمی درباره کنترل و دسترسی به ابزارهای رمزنگاری را دوباره داغ کرده است.",
-   "emoji": "🛡",
-   "image_prompt": "",
-   "added_at": "2026-12-22T15:01:00+00:00",
-   "queued_at": "2026-12-22T15:01:00+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://electrek.co/2026/12/22/vw-already-upgrading-id-4-replacement-with-more-range-and-faster-charging/",
    "title": "VW is already upgrading its ID.4 replacement, with more range and faster charging",
    "summary": "Volkswagen is already upgrading the ID. Tiguan, set to replace the ID.4 , with a bigger battery, more range, and faster charging. more…",
