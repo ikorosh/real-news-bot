@@ -1347,8 +1347,47 @@
   "edu": 0
  },
  "inbox": {
-  "offset": 946222545,
-  "drafts": {}
+  "offset": 946222546,
+  "drafts": {
+   "11": {
+    "url": "https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA",
+    "title": "اجرای موتور بازی‌سازی در مرورگر با استفاده از Opus 5.6",
+    "summary": "",
+    "published": "",
+    "source_name": "",
+    "tier": "media",
+    "topic_hint": "",
+    "image_url": "",
+    "sources": [
+     {
+      "name": "admin",
+      "tier": "official",
+      "type": "feed",
+      "url": "https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA",
+      "post_url": ""
+     }
+    ],
+    "alias_urls": [],
+    "importance": 8,
+    "topic": "admin",
+    "category": "technology",
+    "title_fa": "اجرای موتور بازی‌سازی در مرورگر با استفاده از Opus 5.6",
+    "summary_fa": "مدل هوش مصنوعی Opus 5.6 موفق شده است یک موتور بازی‌سازی را به‌صورت کامل با استفاده از WebGPU تولید کند. این موتور بازی‌سازی بدون نیاز به نرم‌افزار جانبی و مستقیماً در تب مرورگر اجرا می‌شود.\n\nاین دستاورد نشان می‌دهد که مدل‌های هوش مصنوعی اکنون قادر به تولید کدهای پیچیده گرافیکی هستند که در محیط وب اجرا می‌شوند. البته این موضوع در حد یک نمونه اولیه گزارش شده است.",
+    "emoji": "",
+    "image_prompt": "A minimalist conceptual representation of a digital game engine interface emerging from a web browser window. Abstract geometric shapes, wireframe structures, and glowing nodes floating in a clean, dark digital space. The scene focuses on the intersection of web technology and game development, featuring floating code fragments and graphical rendering elements. No text, no logos, no human figures, high-tech aesthetic with a focus on software architecture and browser-based rendering.",
+    "added_at": "",
+    "queued_at": "",
+    "attempts": 0,
+    "photo_sent": false,
+    "media": [
+     {
+      "type": "video",
+      "id": "BAACAgQAAxkBAAMLayvtbMcabo5MRWO-NbcXVTXb9xsAAvUfAAKGrWFRnhMYXVMLhfk9BA"
+     }
+    ],
+    "created": "2026-12-23T15:51:00+00:00"
+   }
+  }
  },
  "edu": {
   "used": [],
@@ -1357,7 +1396,7 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 77,
+  "calls": 78,
   "consecutive_failures": 0
  },
  "ai_images": {
