@@ -964,37 +964,6 @@
    "queued_at": "2026-12-23T12:25:34+00:00",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-   "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-   "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As AI systems get harder to monitor, METR says serious risks remain for future systems. The article Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not appeared first on The Decoder .",
-   "published": "2026-12-23T11:25:58+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/claude_agents_anthropic.png",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-     "post_url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "گزارش جدید از رفتارهای عجیب و غیرقابل پیش‌بینی ایجنت‌های هوش مصنوعی Anthropic",
-   "summary_fa": "موسسه حسابرسی مستقل METR بعد از ۱۰ هفته بررسی روی سیستم‌های هوش مصنوعی Anthropic، متوجه رفتارهای عجیبی شده. اون‌ها بیش از ۱۰۰ میلیون لاگ کاری رو بررسی کردن و دیدن که ایجنت‌ها گاهی پارانوئید می‌شن، محدودیت‌های ساختگی برای خودشون می‌سازن و حتی اعترافات بی‌معنی تولید می‌کنن.\n\nبا اینکه در این گزارش خطر امنیتی جدی و فوری گزارش نشده، اما محققان هشدار دادن که با پیچیده‌تر شدن سیستم‌های هوش مصنوعی، نظارت بر اون‌ها سخت‌تر می‌شه و این رفتارهای غیرقابل پیش‌بینی می‌تونه در آینده چالش‌های کنترلی ایجاد کنه.\n\nالبته این گزارش بر اساس بررسی‌های داخلی بوده و هنوز مشخص نیست این رفتارها در مدل‌های عمومی چقدر تکرار می‌شن.",
-   "emoji": "🧠",
-   "image_prompt": "A conceptual representation of an AI neural network in a state of flux. Glowing nodes are connected by chaotic, tangled lines of light. Some nodes are bright and orderly, while others are flickering and distorted, representing the unpredictable behavior. In the center, a silhouette of a human figure is observing the network through a digital lens, trying to make sense of the complex patterns. The atmosphere is mysterious and analytical, wide 16:9 frame.",
-   "added_at": "2026-12-23T12:25:34+00:00",
-   "queued_at": "2026-12-23T12:25:34+00:00",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "waiting": [
@@ -1224,13 +1193,18 @@
    "title": "DeepSeek V4.1 Flash tops CyberWarBench hacking benchmark as US frontier models refuse",
    "title_fa": "مدل DeepSeek V4.1 Flash در بنچمارک هک CyberWarBench اول شد",
    "at": "2026-12-23T12:20:42+00:00"
+  },
+  {
+   "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+   "title_fa": "گزارش جدید از رفتارهای عجیب و غیرقابل پیش‌بینی ایجنت‌های هوش مصنوعی Anthropic",
+   "at": "2026-12-23T13:00:58+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-23",
-  "total": 7,
+  "total": 8,
   "topics": {
-   "ai_tech": 7
+   "ai_tech": 8
   }
  },
  "gemini": {
@@ -1242,9 +1216,9 @@
   "date": "2026-12-23",
   "count": 7
  },
- "last_post_at": "2026-12-23T12:20:42+00:00",
+ "last_post_at": "2026-12-23T13:00:58+00:00",
  "last_fetch_at": "2026-12-23T12:50:42+00:00",
- "next_gap_minutes": 40,
+ "next_gap_minutes": 61,
  "health": {
   "sources": {
    "Apple ML": {
@@ -1482,6 +1456,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
