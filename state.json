@@ -734,71 +734,23 @@
   "https://zoomit.ir/energy-environment/473656-rare-okapi-calf-born-london-zoo": "2026-12-23T11:01:02+00:00",
   "https://aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss": "2026-12-23T11:01:02+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss": "2026-12-23T11:01:02+00:00",
-  "https://aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss": "2026-12-23T11:01:02+00:00"
+  "https://aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss": "2026-12-23T11:01:02+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13655": "2026-12-23T11:30:52+00:00",
+  "https://wired.com/story/expired-tired-wired-uber-robotaxi": "2026-12-23T11:30:52+00:00",
+  "https://wired.com/story/expired-tired-wired-clockwork-orange-internet": "2026-12-23T11:30:52+00:00",
+  "https://tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence": "2026-12-23T11:30:52+00:00",
+  "https://digiato.com/finance-investment/nvidia-salaries-revealed-across-engineering-and-non-engineering-roles": "2026-12-23T11:30:52+00:00",
+  "https://zoomit.ir/zoomplus/473610-congress-passes-death-bets-act": "2026-12-23T11:30:52+00:00",
+  "https://news.ycombinator.com/item?id=51020354": "2026-12-23T11:30:52+00:00",
+  "https://filfre.net/2026/12/baldurs-gate-ii": "2026-12-23T11:30:52+00:00",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLXQwVVVHbUg5S1I5NzEwSDhUYkxiSWg3UWVLZWJLVU9sekxxVldXRTN0d3dqN0NCR1ZDY2FLSldlNlZsaE1jODJMbjVQQXo0eFI2V2VGSHBnQzFIaWdEM3dPTWtXZ0ZhaVJzbzR2ekxuZHFuN002STZGSFlQTHJRYmk0ZG1QM0VsMDFJRlhsMzNTR2liRkVrNUNNdnpYMGxndV9USk14U2ZuTHlaM1d1ZjlialdTazM1ZDg4U3N5UQ?oc=5": "2026-12-23T11:30:52+00:00",
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR2xraC0zNWtnSGdNaC1XTE9LUWhZRHBjbTJKbkFTWksyWFh4bzl5bkVNOERWdnNJOWdjSkZsenRVWGdSMUppNDNwY2xRZXNnMnpYY2RMOExycEcta1V3MUs5V3VNcVJoNmJtSGhRcHNTVUt3SjBFdHd4cU50U1BvYmhweHVBNnRMdlVwN3U4REJWcnlrQ2xJWnJNaFNTYTRoMnp5Q3dCZ1M5TTFaZHhvU1hvamNFVFpaTkVlbkdhVE9xMVZSMm5pdHNn?oc=5": "2026-12-23T11:30:52+00:00",
+  "https://bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss": "2026-12-23T11:30:52+00:00",
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEt3UlVJVExRVFVzTHp1Vi0tZUMtZDNnUm53ZktfRWlNOUwxVTFLTnJjVm1qUWMtNHR2YWJCam85eFg4Y01vdnh5aXUxcGRES2Y1ZnBCZDBzaW9xc2lNTEppaDJRclR6b3JVVldYRzdvREpMSkN2ZmwtN3o2LWVpZEJzN2lZWWtGd1hhVldxZzdkTzVLbFZScm1Iaw?oc=5": "2026-12-23T11:30:52+00:00",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVld1SHZ4TWp3M0RUNk9wNFlzRnBOYWVUOVpkWXlLMExQTGN4OG9SNXgwcUVxSFo5Ri1ZUDV4ZENodGpWNzhTZnp6UGZ6Z1BJc1ltY01jS1ExRkk1Z1FZQ3oyTGV5NW4tX1UzU002b3k3YXlaN3haY0V3SkIxMmJPSUVTcmc0S1JvOUpDYTBKTmdCdlpjZmtfaFd6dFZiOTB6UzYzSTlieFdfaE9y?oc=5": "2026-12-23T11:30:52+00:00",
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5": "2026-12-23T11:30:52+00:00"
  },
  "queue": [
-  {
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWFPN0sxZUJ0ZGJ3Wnk1M25KczFfV2hqOUl2dFJHMGZUNWpraXVYY050ZlJ4WDV2aFB3bjc0bGhHTi15aEFSamV4TE44TjZxMzg4RzFTSEM2Y3FOa2xoQ1kyektLNXhJd3pRd0N1XzlyRGpRZW1uUTFLR2tKS1RyYWZCTlJzRnJlWnR6MGJzczZhcFN2a1hUWHl3?oc=5",
-   "title": "China AI Usage Tops U.S. for 34th Straight Week, DeepSeek Alone Takes 56%",
-   "summary": "China AI Usage Tops U.S. for 34th Straight Week, DeepSeek Alone Takes 56% Seoul Economic Daily",
-   "published": "2026-12-22T21:00:33+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWFPN0sxZUJ0ZGJ3Wnk1M25KczFfV2hqOUl2dFJHMGZUNWpraXVYY050ZlJ4WDV2aFB3bjc0bGhHTi15aEFSamV4TE44TjZxMzg4RzFTSEM2Y3FOa2xoQ1kyektLNXhJd3pRd0N1XzlyRGpRZW1uUTFLR2tKS1RyYWZCTlJzRnJlWnR6MGJzczZhcFN2a1hUWHl3?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWFPN0sxZUJ0ZGJ3Wnk1M25KczFfV2hqOUl2dFJHMGZUNWpraXVYY050ZlJ4WDV2aFB3bjc0bGhHTi15aEFSamV4TE44TjZxMzg4RzFTSEM2Y3FOa2xoQ1kyektLNXhJd3pRd0N1XzlyRGpRZW1uUTFLR2tKS1RyYWZCTlJzRnJlWnR6MGJzczZhcFN2a1hUWHl3?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "پیشی گرفتن استفاده از هوش مصنوعی در چین نسبت به آمریکا برای ۳۴ هفته متوالی",
-   "summary_fa": "آمارهای جدید نشان می‌دهد که برای ۳۴ هفته پیاپی، میزان استفاده از ابزارهای هوش مصنوعی در چین از آمریکا پیشی گرفته است. در این میان، مدل DeepSeek به تنهایی سهمی ۵۶ درصدی از این بازار را به خود اختصاص داده که نشان‌دهنده محبوبیت خیره‌کننده این مدل در میان کاربران چینی است.\n\nاین رشد سریع ناشی از ادغام گسترده هوش مصنوعی در اپلیکیشن‌های روزمره و خدمات تجاری در چین است. DeepSeek با ارائه عملکردی رقابتی و دسترسی آسان، توانسته بخش بزرگی از بازار را از آن خود کند و به بازیگر اصلی این حوزه تبدیل شود.\n\nالبته این آمارها بر اساس داده‌های داخلی بازار چین است و ممکن است تفاوت‌های ساختاری در نحوه اندازه‌گیری استفاده از هوش مصنوعی در دو کشور وجود داشته باشد.",
-   "emoji": "🧠",
-   "image_prompt": "A digital visualization of two glowing data streams rising from different parts of a globe. The stream originating from China is significantly thicker and brighter, representing higher usage, while the US stream is thinner. A central node labeled with abstract symbols represents the dominant AI model. The background is a dark, abstract network of interconnected nodes and lines, symbolizing global AI traffic.",
-   "added_at": "2026-12-22T23:30:48+00:00",
-   "queued_at": "2026-12-22T23:30:48+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://www.zoomit.ir/gadget/473605-aura-open-source-smart-ring/",
-   "title": "رقیب متفاوت اورا رینگ؛ حلقه‌ای هوشمند که خودتان طراحی می‌کنید",
-   "summary": "پروژه‌ی متن‌باز Aura با الهام از Oura Ring 4 امکان طراحی و ساخت انگشتر هوشمند اختصاصی را فراهم کرد.",
-   "published": "2026-12-22T23:15:00+00:00",
-   "source_name": "Zoomit",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://api2.zoomit.ir/media/oura-ring-smart-ring-design-6b2a06f6a159f456b1b00e20?w=1920&q=75",
-   "sources": [
-    {
-     "name": "Zoomit",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://www.zoomit.ir/gadget/473605-aura-open-source-smart-ring/",
-     "post_url": "https://www.zoomit.ir/gadget/473605-aura-open-source-smart-ring/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "پروژه متن‌باز Aura؛ حلقه‌ای هوشمند که خودتان می‌توانید بسازید",
-   "summary_fa": "پروژه متن‌باز Aura با الهام از Oura Ring 4، امکان طراحی و ساخت یک انگشتر هوشمند شخصی‌سازی شده را فراهم کرده است. این پروژه به کاربران اجازه می‌دهد با استفاده از فایل‌های طراحی و قطعات الکترونیکی در دسترس، حلقه هوشمند خود را بسازند که قابلیت‌های پایش سلامت و فعالیت‌های بدنی را دارد.\n\nاین ابزار برای علاقه‌مندان به گجت‌های پوشیدنی و کسانی که می‌خواهند کنترل کاملی روی سخت‌افزار و داده‌های خود داشته باشند، بسیار جذاب است. تمام نقشه‌ها و کدهای مربوط به این پروژه در پلتفرم‌های متن‌باز منتشر شده تا هر کسی بتواند با دانش فنی پایه، آن را پیاده‌سازی کند.\n\nالبته ساخت این حلقه نیاز به مهارت‌های لحیم‌کاری و کار با قطعات الکترونیکی ظریف دارد و دقت سنسورهای آن ممکن است به اندازه نمونه‌های تجاری گران‌قیمت نباشد.",
-   "emoji": "💍",
-   "image_prompt": "A close-up, high-detail shot of a smart ring being assembled on a workbench. The ring is partially transparent, revealing tiny sensors and a microchip inside. Beside it are various electronic components, a soldering iron, and a tablet displaying 3D design software. The lighting is focused and professional, highlighting the DIY nature of the project.",
-   "added_at": "2026-12-22T23:30:48+00:00",
-   "queued_at": "2026-12-22T23:30:48+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
   {
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY0docVZLRHRGN3ZTa2Q0MmEzNjA3SzVmNHhEcTZxNy1ZUTIxZERsVjkyVkNEaFNVQkJlanJwN3ZoN2ljdzhFV0FRdmRjTHFlVVBHdDhhRXU1ZjVRR1ZvTUhfWDdTV2xjSzZBS2ctemxfTzlTTG1qTTQwY0RaUDkxR3dxLTlfTFZCZUdGOHpBTUZyT1BRX1k3MzBEa0huU0E2eW95VndUdFN5OHJfay1ZWVd4RXdVQ09BWkhsaHFLMmnSAcYBQVVfeXFMUEdwdE9HNXk2cHk5OURnTmhmdFRnR1FjaFJXbnBvLWZjemhYZjMwR0t6aXVnR1VOT1dyX3NEU1haUFVVcUhGa2oyS2ppUW11OUZQM0tqemVFdlNTa1lQNE9mMXQzdXUwSGh0SUp1VnotZWYzV1ZuWGRqcU51aEZDQTJ2VDFhRFNKaGN6UnFMLTRkUTRZUjRXbnhDOW1kTEJ2X1NyNE9OXzRTQjktLXdibzB3NEVKS3VXVUE0R1NwWXpwZWtueTJB?oc=5",
    "title": "DeepSeek V4.1 Flash tops CyberWarBench hacking benchmark as US frontier models refuse",
@@ -951,6 +903,37 @@
    "image_prompt": "A conceptual split-screen image showing a pile of high-end graphics processing units on one side and a stack of domestic-made server chips on the other. A stylized arrow points from the western-style hardware towards the local hardware. In the background, a digital map of the world with glowing data lines connects major tech hubs. The composition is wide 16:9, emphasizing the shift in global supply chains and the strategic move towards technological independence.",
    "added_at": "2026-12-23T10:01:00+00:00",
    "queued_at": "2026-12-23T10:01:00+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence",
+   "title": "ChatGPT Astra decodes handwriting from audio recording of a person writing — model builds its own audio decoder and nails an unfamiliar writer's sentence",
+   "summary": "While 65% might sound low, it's still a feat to guess what someone wrote just by listening to their pen strokes.",
+   "published": "2026-12-23T11:00:00+00:00",
+   "source_name": "Tom's Hardware",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cdn.mos.cms.futurecdn.net/eoGFTAfRVSB6eiHzu5mQr8-1920-80.png",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence",
+     "post_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "توانایی جالب ChatGPT Astra در تشخیص دست‌خط از روی صدای قلم",
+   "summary_fa": "قابلیت جدیدی در مدل ChatGPT Astra دیده شده که می‌تونه با گوش دادن به صدای کشیده شدن قلم روی کاغذ، تشخیص بده فرد چه چیزی نوشته. این مدل با تحلیل الگوهای صوتی، یک رمزگشای صوتی برای خودش می‌سازه و سعی می‌کنه جملات نوشته شده رو حدس بزنه.\n\nاگرچه دقت این سیستم در حال حاضر حدود ۶۵ درصد گزارش شده، اما همین که هوش مصنوعی می‌تونه از روی صدای اصطکاک قلم، دست‌خط یک فرد ناآشنا رو بازسازی کنه، دستاورد جالبی در حوزه پردازش سیگنال و مدل‌های چندوجهی محسوب می‌شه.\n\nالبته دقت ۶۵ درصدی هنوز برای کاربردهای عملی و دقیق کافی نیست و بیشتر یک نمایش قدرت تکنولوژیک محسوب می‌شه.",
+   "emoji": "🤖",
+   "image_prompt": "A close-up of a hand holding a pen writing on a piece of paper, with sound waves visualized as glowing lines emanating from the pen tip. The background is a dark, minimalist workspace. The image captures the intersection of physical writing and digital AI analysis, with a focus on the precision of the movement.",
+   "added_at": "2026-12-23T11:30:52+00:00",
+   "queued_at": "2026-12-23T11:30:52+00:00",
    "attempts": 0,
    "photo_sent": false
   }
@@ -1312,7 +1295,7 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 46,
+  "calls": 49,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1320,7 +1303,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-23T10:20:41+00:00",
- "last_fetch_at": "2026-12-23T11:01:02+00:00",
+ "last_fetch_at": "2026-12-23T11:30:52+00:00",
  "next_gap_minutes": 116,
  "health": {
   "sources": {
@@ -1353,7 +1336,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -1461,7 +1444,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 52,
+    "failures": 53,
     "alerted": true
    },
    "Electrek": {
@@ -1469,7 +1452,7 @@
     "alerted": false
    },
    "InsideEVs": {
-    "failures": 40,
+    "failures": 41,
     "alerted": true
    },
    "Interesting Engineering": {
@@ -1513,7 +1496,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Product Hunt": {
@@ -1545,7 +1528,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
