@@ -128,7 +128,8 @@ def _post_parts(item, cfg):
 
 def _keyboard(draft_id):
     return json.dumps({"inline_keyboard": [[{"text": "انتشار", "callback_data": "pub:%s" % draft_id},
-                                            {"text": "رد", "callback_data": "del:%s" % draft_id}]]})
+                                            {"text": "رد", "callback_data": "del:%s" % draft_id}],
+                                           [{"text": "make picture and share", "callback_data": "ai:%s" % draft_id}]]})
 
 
 SEND = {"photo": "sendPhoto", "video": "sendVideo", "animation": "sendAnimation"}
@@ -230,9 +231,19 @@ def _decide(query, state, cfg, api, channel, now):
     if record is None:
         api.call("answerCallbackQuery", {"callback_query_id": query.get("id"), "text": "این پیش‌نویس دیگر وجود ندارد"})
         return
-    if action == "pub":
+    if action in ("pub", "ai"):
         item = Item.from_dict(record)
         media = [m for m in record.get("media") or [] if isinstance(m, dict) and m.get("type") in SEND]
+        if action == "ai":   # replace the media with a new AI image in the channel style
+            from . import image_gen
+            image = image_gen.generate(item, cfg, state)
+            if not image:
+                api.call("answerCallbackQuery", {"callback_query_id": query.get("id"), "text": "عکس ساخته نشد"})
+                if chat_id:
+                    api.call("sendMessage", {"chat_id": chat_id, "text": "عکس هوش مصنوعی ساخته نشد (سهمیهٔ روزانه تمام شده یا خطا). "
+                                             "پیش‌نویس سر جایش است؛ می‌توانی «انتشار» را بزنی یا بعدا دوباره امتحان کنی."})
+                return
+            media = [{"type": "photo", "id": image}]
         if _send(api, channel, _post_parts(item, cfg), media) is None:
             api.call("answerCallbackQuery", {"callback_query_id": query.get("id"), "text": "انتشار نشد، دوباره بزن"})
             return
