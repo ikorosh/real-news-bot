@@ -1030,7 +1030,16 @@
   "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine": "2026-12-23T21:10:43+00:00",
   "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEOFI5S1dWcmNmSk9mVkFzaThyQkFvelBNaXVmLWFnRzBlZzhDbEVYdVpMeUdQQ2RKRUVZV0FWWHNLUG5fT0lQd1BhTXhYS0p0cXpYbFBoa0owNVlRTVB4R1dlWmFTeHQ2SkdRUnNCX201WGt2?oc=5": "2026-12-23T21:10:43+00:00",
   "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT3hvZ2xNeG5CRlloUzcyY1k4WC1RVV93NHdHYVUtMENTYkFwLTQwYU1mbkJCZDh0bVJuTVFZVzBIZkhWdndlczYtdWNGWDRLQjB5MG5RUlVOR0JZV1FOZHdUM3dOLWJuZEFGMU1ubk94czF3QnluenVrWGx6TUZOam1kTlFtNm9jdFVUNjBVRy1KVnRpRTBuZ1JocDEyVFZRaUhPUW1xUDVIMlhpX05EemFzSDI1cXNtSjgtaXlKS2RVVzFGdmRaak0yWHY?oc=5": "2026-12-23T21:10:43+00:00",
-  "https://aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss": "2026-12-23T21:10:43+00:00"
+  "https://aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss": "2026-12-23T21:10:43+00:00",
+  "https://electrek.co/2026/12/23/8-cheapest-evs-to-lease-right-now-starting-under-400-month": "2026-12-23T21:40:55+00:00",
+  "https://tomshardware.com/peripherals/gaming-mice/keychrons-g6-he-ultralight-wireless-gaming-mouse-is-now-available-for-pre-order-just-49-grams-with-8k-polling-and-40k-dpi": "2026-12-23T21:40:55+00:00",
+  "https://engadget.com/2349483/google-search-tricks-to-improve-results": "2026-12-23T21:40:55+00:00",
+  "https://zoomit.ir/space/473694-curiosity-mars-rover-longevity-record": "2026-12-23T21:40:55+00:00",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkZpdkVGTmdEZ3d0QmRpRXVKQ1hEd05NNXlsbmZfdk13M1FGeXZoU2VzaUdueGtpSkFIbFliRjlXbTk0ZVhxVndkNkdzbkIzY1E3ckJvd0tOV043ckdNS3pieVFZNU94Z2FoYVBBcUVTTmp6SHFvc0VmNFVKbmROSnN0Nl85Ump1d281M1dJTjNGQ2NvR0NPUWl3Z3V6OXhuOEFqQkxiNmJ1Sngtakd6Mm5GV3FXdw?oc=5": "2026-12-23T21:40:55+00:00",
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMVkyUk9CQzJ2a1dBWWtTOTNGN2VTQzBVSEdSSVZJaW1WRTAyb2dMRFoyNkxiR2I2SEZ6dHc4bGphYWRieXVEeWtSd0M0a2NWb09TRWhsc09jcjdaaDg1N1R5SWlobS02eTZFNDh0T2Z2LWlxUEwzWmxBUTBCNWhhdmJjeVVMWWxidXZMcWdVTFVJZWlFRjNsdVJlZ2tnQkU4U1dTdTVlZHJ4a3pMamdOazJ5MS1DYkZwTDEw?oc=5": "2026-12-23T21:40:55+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss": "2026-12-23T21:40:55+00:00",
+  "https://aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss": "2026-12-23T21:40:55+00:00",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOHp4eGQxWThLa3Y1cV9nampvMGpFLVNZR052LTJNa3pyTklneG1EZU5sY0lZQlIwLURxeGQ2S1lFX0MtdkVEbld5TmtnMlZZOHlaNF9nTXlCWHZYbnVlRmplODdUZ2xxZ3c4NTExTjFiUHdoM0xJMFREUTRIUjQwdkNwVmltamhESk4tdU9xNjlzSmFobHltWHA2RUI?oc=5": "2026-12-23T21:40:55+00:00"
  },
  "queue": [
   {
@@ -1893,7 +1902,7 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 120,
+  "calls": 121,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1901,7 +1910,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-23T18:25:53+00:00",
- "last_fetch_at": "2026-12-23T21:10:43+00:00",
+ "last_fetch_at": "2026-12-23T21:40:55+00:00",
  "next_gap_minutes": 55,
  "health": {
   "sources": {
@@ -2034,7 +2043,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -2042,7 +2051,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 74,
+    "failures": 75,
     "alerted": true
    },
    "Electrek": {
