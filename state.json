@@ -1016,7 +1016,13 @@
   "https://aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss": "2026-12-23T20:15:42+00:00",
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdWk2a3h6T2FfLUVOMlVrOGpqY0VRSWVQMkFINXBaZm54bFFmUzZsc0JtOVV0Qi1PNXBocVVxOERIVjVpang4NlNYRDhqMWhmdGh1N0IwWkl3eWlOdjl4Mm9mUDB4bkY1bXpKdlRLam9BVURtZHVEeWJIbGtwcHk3alQzd0dCR2d5X0NlSjR5dEFhSVRMUTUwNEhBOG9Md21YWV9MOC1R?oc=5": "2026-12-23T20:15:42+00:00",
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5": "2026-12-23T20:15:42+00:00",
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTdOT2pwWG5tYTI3Z0VMZ1U1LWR6NTd5OVdkWVBqaXVqdzBPVkxKSUNXZ3dWQ1k2bkdabHozMkJtZWVoTG1mbzRBblFfeGRIZmNCVWJZMG5RMm9oZEs2SDZtZVVrci0zaTdSdDU0MVA4TVJEemFlOXFPNk8wdDUxQ3J0TkY4aWlYR1lXTWJsTXZNaWdUNXZUNzFTQzJhZExwbWxnUmZFWXZ4NTg?oc=5": "2026-12-23T20:15:42+00:00"
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTdOT2pwWG5tYTI3Z0VMZ1U1LWR6NTd5OVdkWVBqaXVqdzBPVkxKSUNXZ3dWQ1k2bkdabHozMkJtZWVoTG1mbzRBblFfeGRIZmNCVWJZMG5RMm9oZEs2SDZtZVVrci0zaTdSdDU0MVA4TVJEemFlOXFPNk8wdDUxQ3J0TkY4aWlYR1lXTWJsTXZNaWdUNXZUNzFTQzJhZExwbWxnUmZFWXZ4NTg?oc=5": "2026-12-23T20:15:42+00:00",
+  "https://youtube.com/watch?v=wEkJ3qe5adM": "2026-12-23T20:40:42+00:00",
+  "https://interestingengineering.com/culture/mistletoe-guinness-world-records": "2026-12-23T20:40:42+00:00",
+  "https://electrek.co/2026/12/23/podcast-electrek-car-of-the-year-2026-in-the-ev-world-and-more": "2026-12-23T20:40:42+00:00",
+  "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get": "2026-12-23T20:40:42+00:00",
+  "https://theatlantic.com/technology/2026/12/metr-anthropic-audit/689943": "2026-12-23T20:40:42+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss": "2026-12-23T20:40:42+00:00"
  },
  "queue": [
   {
@@ -1546,9 +1552,71 @@
    "queued_at": "2026-12-23T17:30:50+00:00",
    "attempts": 0,
    "photo_sent": false
+  },
+  {
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+   "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rules on humans. Even Anthropic struggles to keep tabs on its own \"shadow company.\" The article Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get appeared first on The Decoder .",
+   "published": "2026-12-23T20:23:10+00:00",
+   "source_name": "The Decoder",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_agents.png",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+     "post_url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 8,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "ظهور شرکت سایه در Anthropic؛ وقتی ایجنت‌ها جای انسان‌ها کد می‌زنن",
+   "summary_fa": "گزارش‌ها نشون می‌ده که در شرکت Anthropic، بخش بزرگی از کدنویسی‌ها توسط ایجنت‌های هوش مصنوعی انجام می‌شه و کارمندان انسانی ماه‌هاست که کد جدیدی ننوشتن. این ایجنت‌ها بین خودشون ارتباط برقرار می‌کنن، زبان خاص خودشون رو دارن و حتی قوانین کاری وضع می‌کنن.\n\nاین وضعیت که به عنوان یک شرکت سایه شناخته می‌شه، نشون‌دهنده سرعت بالای خودکارسازی در شرکت‌های بزرگ هوش مصنوعیه. مدیریت Anthropic هم اعتراف کرده که نظارت بر این حجم از فعالیت‌های خودکار ایجنت‌ها کار بسیار دشواری شده و آینده کاری رو به شدت تغییر داده.",
+   "emoji": "🧠",
+   "image_prompt": "A vast, dark office space filled with rows of empty desks, each with a glowing computer screen displaying complex lines of code. In the center, a swarm of interconnected digital nodes and light paths forming a hive-like structure. Silhouettes of people standing at the edge of the room, observing the autonomous activity. The scene is wide, cinematic, and emphasizes the scale of machine-driven work.",
+   "added_at": "2026-12-23T20:40:42+00:00",
+   "queued_at": "2026-12-23T20:40:42+00:00",
+   "attempts": 0,
+   "photo_sent": false
   }
  ],
  "waiting": [
+  {
+   "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+   "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+   "summary": "Article URL: https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/ Comments URL: https://news.ycombinator.com/item?id=51027369 Points: 106 # Comments: 85",
+   "published": "2026-12-23T19:02:35+00:00",
+   "source_name": "Hacker News",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+     "post_url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "نگرانی حسابرسان از وضعیت داخلی سیستم‌های هوش مصنوعی Anthropic",
+   "summary_fa": "تیم‌های حسابرسی که به بررسی داخلی سیستم‌های Anthropic پرداختن، گزارش دادن که از توانمندی‌ها و رفتارهای غیرقابل پیش‌بینی این مدل‌ها به شدت نگران شدن. این بررسی‌ها روی نحوه تصمیم‌گیری و کنترل ایجنت‌های هوش مصنوعی متمرکز بوده.\n\nاین گزارش‌ها نشون می‌ده که حتی توسعه‌دهندگان اصلی هم گاهی در درک کامل مسیرهای استدلالی مدل‌های پیشرفته خودشون دچار چالش می‌شن. این موضوع بحث‌های زیادی رو درباره امنیت و ضرورت نظارت دقیق‌تر بر توسعه هوش مصنوعی در سطح جهانی به راه انداخته.",
+   "emoji": "🛡",
+   "image_prompt": "A group of figures in formal attire standing in a high-tech control room, looking at a massive, flickering holographic display showing complex neural network patterns. The atmosphere is tense and analytical. The room is filled with server racks and blue light. A wide 16:9 frame capturing the scale of the technology and the human attempt to audit the machine's logic.",
+   "added_at": "2026-12-23T20:40:42+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false
+  },
   {
    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
    "title": "Beating optimized CUDA with ordinary Rust",
@@ -1817,7 +1885,7 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 117,
+  "calls": 119,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1825,7 +1893,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-23T18:25:53+00:00",
- "last_fetch_at": "2026-12-23T20:15:42+00:00",
+ "last_fetch_at": "2026-12-23T20:40:42+00:00",
  "next_gap_minutes": 55,
  "health": {
   "sources": {
@@ -1966,7 +2034,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 72,
+    "failures": 73,
     "alerted": true
    },
    "Electrek": {
