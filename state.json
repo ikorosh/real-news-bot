@@ -618,68 +618,6 @@
  },
  "queue": [
   {
-   "url": "https://interestingengineering.com/ai-robotics/china-ai-chip-diamond-cooling-hygon",
-   "title": "Chinese firm unveils 3,000W AI chip with diamond cooling, draws 2x Nvidia B300 power",
-   "summary": "Chinese firm Hygon has unveiled a 3,000-watt AI processor that uses diamond to spread its...",
-   "published": "2026-12-22T17:49:27+00:00",
-   "source_name": "Interesting Engineering",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/07/Untitled-design227.jpg",
-   "sources": [
-    {
-     "name": "Interesting Engineering",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://interestingengineering.com/ai-robotics/china-ai-chip-diamond-cooling-hygon",
-     "post_url": "https://interestingengineering.com/ai-robotics/china-ai-chip-diamond-cooling-hygon"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "رونمایی از تراشه هوش مصنوعی ۳۰۰۰ واتی با خنک‌کننده الماسی",
-   "summary_fa": "شرکت چینی Hygon یک پردازنده هوش مصنوعی جدید معرفی کرده که با توان مصرفی ۳۰۰۰ وات کار می‌کند و برای دفع حرارت از فناوری خنک‌کننده الماسی بهره می‌برد. این تراشه که مصرف انرژی بسیار بالایی دارد، نشان‌دهنده تلاش چین برای رقابت در حوزه سخت‌افزارهای قدرتمند هوش مصنوعی است.",
-   "emoji": "🧠",
-   "image_prompt": "",
-   "added_at": "2026-12-22T18:01:03+00:00",
-   "queued_at": "2026-12-22T18:01:03+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://electrek.co/2026/12/22/geely-e5-canada-1000-shipment-price/",
-   "title": "Geely is shipping 1,000 E5 electric SUVs to Canada without a price",
-   "summary": "Geely’s first electric SUVs have landed in Canada, and the Chinese automaker says more than 1,000 of them will be in the country before the end of the year. That’s a serious number for a brand that still won’t say what the E5 costs, and that’s the only thing that will decide if it sells. more…",
-   "published": "2026-12-22T17:35:47+00:00",
-   "source_name": "Electrek",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/geely-e5-canada-1000-shipment.jpg?quality=82&#038;strip=all&#038;w=1600",
-   "sources": [
-    {
-     "name": "Electrek",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://electrek.co/2026/12/22/geely-e5-canada-1000-shipment-price/",
-     "post_url": "https://electrek.co/2026/12/22/geely-e5-canada-1000-shipment-price/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 6,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "ورود ۱۰۰۰ دستگاه خودروی برقی Geely E5 به کانادا",
-   "summary_fa": "شرکت خودروسازی چینی Geely محموله‌ای شامل ۱۰۰۰ دستگاه خودروی برقی E5 را به کانادا ارسال کرده است. با وجود ورود این خودروها، قیمت نهایی آن‌ها هنوز اعلام نشده که این موضوع ابهامی بزرگ برای موفقیت این محصول در بازار کانادا محسوب می‌شود.",
-   "emoji": "🚗",
-   "image_prompt": "",
-   "added_at": "2026-12-22T18:01:03+00:00",
-   "queued_at": "2026-12-22T18:01:03+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
    "title": "Create live music videos with Skydive",
    "summary": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
