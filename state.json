@@ -828,7 +828,12 @@
   "https://aljazeera.com/sports/2026/12/23/cooper-flagg-leads-mavericks-past-warriors-as-stephen-curry-misses-out?traffic_source=rss": "2026-12-23T14:10:46+00:00",
   "https://aljazeera.com/sports/2026/12/23/japans-akira-santillan-given-record-seven-year-tennis-doping-ban?traffic_source=rss": "2026-12-23T14:10:46+00:00",
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNDRESDd5eUV0R2doUlJ1Wm15aHRFSUtyanFJNzJhWG1wLXNBSXc5a0o0b2JpOHlVOTZVbURIbVlTdm12bldXdWdqckFZNVM1TmhfV09YcFNDYlhhM0pIOEZrdXNEQlkyY0l6RHFtdmlQcmp3OHppWm8zRDBwOGMtU3E2X01rQy15WkdCN1dPXy0wNmV4NUhjMmVxck1YQmpDY2wzUS1VRGdGZw?oc=5": "2026-12-23T14:10:46+00:00",
-  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSERBY2xSbmNXRVJncklqVFVtRXl2M0dEUzNSVkpFUFFYa2YwSHAwMkllSTk1d0kyVmo3dGtMNkJJLTFPVWl3RE5LMVdDY2JxQkd5YWZqWTAwQ1NPMHRsUEp5SFhycU5qSnFjeThTSXZfNE5aNGFtVy1ETjUwVnN5RmYwZjNpOXRrVktWcXpybFg4R2FkMU9ER2tQeGJiei1PLW5yYUI0WUE0ZF81WXpEODRrOA?oc=5": "2026-12-23T14:10:46+00:00"
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSERBY2xSbmNXRVJncklqVFVtRXl2M0dEUzNSVkpFUFFYa2YwSHAwMkllSTk1d0kyVmo3dGtMNkJJLTFPVWl3RE5LMVdDY2JxQkd5YWZqWTAwQ1NPMHRsUEp5SFhycU5qSnFjeThTSXZfNE5aNGFtVy1ETjUwVnN5RmYwZjNpOXRrVktWcXpybFg4R2FkMU9ER2tQeGJiei1PLW5yYUI0WUE0ZF81WXpEODRrOA?oc=5": "2026-12-23T14:10:46+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13661": "2026-12-23T14:40:44+00:00",
+  "https://interestingengineering.com/science/chinas-super-microscope-goes-live": "2026-12-23T14:40:44+00:00",
+  "https://tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too": "2026-12-23T14:40:44+00:00",
+  "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber": "2026-12-23T14:40:44+00:00",
+  "https://interestingengineering.com/science/quantum-waves-move-faster-across-qubits": "2026-12-23T14:40:44+00:00"
  },
  "queue": [
   {
@@ -1351,15 +1356,15 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 66,
-  "consecutive_failures": 0
+  "calls": 68,
+  "consecutive_failures": 1
  },
  "ai_images": {
   "date": "2026-12-23",
   "count": 7
  },
  "last_post_at": "2026-12-23T14:05:37+00:00",
- "last_fetch_at": "2026-12-23T14:10:46+00:00",
+ "last_fetch_at": "2026-12-23T14:40:44+00:00",
  "next_gap_minutes": 63,
  "health": {
   "sources": {
@@ -1484,7 +1489,7 @@
     "alerted": false
    },
    "Engadget": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "Tom's Hardware": {
@@ -1492,7 +1497,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -1500,7 +1505,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 59,
+    "failures": 60,
     "alerted": true
    },
    "Electrek": {
@@ -1508,7 +1513,7 @@
     "alerted": false
    },
    "InsideEVs": {
-    "failures": 47,
+    "failures": 48,
     "alerted": true
    },
    "Interesting Engineering": {
@@ -1520,7 +1525,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
