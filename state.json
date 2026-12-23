@@ -1068,40 +1068,18 @@
   "https://righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html": "2026-12-23T23:01:06+00:00",
   "https://quin.fyi/posts/skymall.html": "2026-12-23T23:01:06+00:00",
   "https://aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss": "2026-12-23T23:01:06+00:00",
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1hERGVPaTBhQVByaUVrMGt4NlpPMjZqQ2FrQnpMMGFhRHdLYWE3MERjMzA4S3hWdXFZNHRteGZVbnJsVUpRbEYzVk0zaTBaZG9OM3BpblUxS0xYeUF5dW12dHJaSkRXNWJEcGloa1ZsdW1yNXA4NkhITnNfck10blExazZCbkhIS1Ezc1hyaXBLcTdxVENEckZFcGVLY1VRQms4VWZQbXM2T3J1cVE?oc=5": "2026-12-23T23:01:06+00:00"
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1hERGVPaTBhQVByaUVrMGt4NlpPMjZqQ2FrQnpMMGFhRHdLYWE3MERjMzA4S3hWdXFZNHRteGZVbnJsVUpRbEYzVk0zaTBaZG9OM3BpblUxS0xYeUF5dW12dHJaSkRXNWJEcGloa1ZsdW1yNXA4NkhITnNfck10blExazZCbkhIS1Ezc1hyaXBLcTdxVENEckZFcGVLY1VRQms4VWZQbXM2T3J1cVE?oc=5": "2026-12-23T23:01:06+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13676": "2026-12-23T23:30:53+00:00",
+  "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood": "2026-12-23T23:30:53+00:00",
+  "https://insideevs.com/news/819973/tesla-cybercab-delivery-charging-supercharging": "2026-12-23T23:30:53+00:00",
+  "https://theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331": "2026-12-23T23:30:53+00:00",
+  "https://news.ycombinator.com/item?id=51028704": "2026-12-23T23:30:53+00:00",
+  "https://bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss": "2026-12-23T23:30:53+00:00",
+  "https://bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss": "2026-12-23T23:30:53+00:00",
+  "https://bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss": "2026-12-23T23:30:53+00:00",
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYmxqd2QzTFBZX2p2MWh3Qzhod3U5cUhLR0htcEdHSXFkYWVZTGJVNS1SMmF3U2pXZmgxMEhjeFVVQ1FNVS14bWp1bGNIMVh2MlozVGxtaFNsLUVsRndVVVloZUVyQmI5Z3Jpcnc2cFhhYl9SeEY5emo3UXRHRUotZ2N3X0NhbHZFbEdZM2lIdXZSTFoxMlI0Q3BhOUlVLXc3bkE?oc=5": "2026-12-23T23:30:53+00:00"
  },
  "queue": [
-  {
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence",
-   "title": "ChatGPT Astra decodes handwriting from audio recording of a person writing — model builds its own audio decoder and nails an unfamiliar writer's sentence",
-   "summary": "While 65% might sound low, it's still a feat to guess what someone wrote just by listening to their pen strokes.",
-   "published": "2026-12-23T11:00:00+00:00",
-   "source_name": "Tom's Hardware",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.mos.cms.futurecdn.net/eoGFTAfRVSB6eiHzu5mQr8-1920-80.png",
-   "sources": [
-    {
-     "name": "Tom's Hardware",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence",
-     "post_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "توانایی جالب ChatGPT Astra در تشخیص دست‌خط از روی صدای قلم",
-   "summary_fa": "قابلیت جدیدی در مدل ChatGPT Astra دیده شده که می‌تونه با گوش دادن به صدای کشیده شدن قلم روی کاغذ، تشخیص بده فرد چه چیزی نوشته. این مدل با تحلیل الگوهای صوتی، یک رمزگشای صوتی برای خودش می‌سازه و سعی می‌کنه جملات نوشته شده رو حدس بزنه.\n\nاگرچه دقت این سیستم در حال حاضر حدود ۶۵ درصد گزارش شده، اما همین که هوش مصنوعی می‌تونه از روی صدای اصطکاک قلم، دست‌خط یک فرد ناآشنا رو بازسازی کنه، دستاورد جالبی در حوزه پردازش سیگنال و مدل‌های چندوجهی محسوب می‌شه.\n\nالبته دقت ۶۵ درصدی هنوز برای کاربردهای عملی و دقیق کافی نیست و بیشتر یک نمایش قدرت تکنولوژیک محسوب می‌شه.",
-   "emoji": "🤖",
-   "image_prompt": "A close-up of a hand holding a pen writing on a piece of paper, with sound waves visualized as glowing lines emanating from the pen tip. The background is a dark, minimalist workspace. The image captures the intersection of physical writing and digital AI analysis, with a focus on the precision of the movement.",
-   "added_at": "2026-12-23T11:30:52+00:00",
-   "queued_at": "2026-12-23T11:30:52+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
   {
    "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
    "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
@@ -1869,7 +1847,7 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 125,
+  "calls": 126,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1877,7 +1855,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-23T18:25:53+00:00",
- "last_fetch_at": "2026-12-23T23:01:06+00:00",
+ "last_fetch_at": "2026-12-23T23:30:53+00:00",
  "next_gap_minutes": 55,
  "health": {
   "sources": {
@@ -2018,7 +1996,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 78,
+    "failures": 79,
     "alerted": true
    },
    "Electrek": {
@@ -2102,7 +2080,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
