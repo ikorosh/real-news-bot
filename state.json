@@ -807,37 +807,6 @@
  },
  "queue": [
   {
-   "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-   "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , ",
-   "published": "2026-12-22T23:58:27+00:00",
-   "source_name": "Simon Willison",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://img.youtube.com/vi/37mhB09h6E4/maxresdefault.jpg",
-   "sources": [
-    {
-     "name": "Simon Willison",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-     "post_url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "بهینه‌سازی کوئری‌های کند SQL با استفاده از OpenTelemetry در Datasette",
-   "summary_fa": "الکس گارسیا در ویدیوی جدید خود نشان داده که چطور می‌توان با استفاده از ابزار OpenTelemetry در Datasette، کوئری‌های کند دیتابیس را شناسایی و اصلاح کرد. این روش برای توسعه‌دهندگانی که با حجم عظیمی از داده‌ها سر و کار دارند، بسیار کاربردی است.\n\nدر این دمو، او با بررسی یک دیتابیس شامل ۷ میلیون رکورد پرواز، با استفاده از پلاگین datasette-otel-viewer نقاط گلوگاه را پیدا کرده و با اعمال ایندکس‌گذاری، سرعت اجرای کوئری‌ها را به شکل چشمگیری افزایش می‌دهد. این ابزارها برای کسانی که از Datasette برای تحلیل داده استفاده می‌کنند، یک راهکار عالی برای دیباگ کردن است.\n\nالبته این ابزارها برای استفاده نیاز به دانش فنی در زمینه SQL و مدیریت دیتابیس دارند.",
-   "emoji": "💻",
-   "image_prompt": "A digital workspace showing a computer screen with complex database code and performance graphs. A glowing, abstract network of data lines connects different nodes on the screen, representing query optimization. A silhouette of a developer's hands is visible on a keyboard in the foreground. The scene is set in a dark, modern office environment with soft blue ambient light reflecting off the screen.",
-   "added_at": "2026-12-23T02:45:43+00:00",
-   "queued_at": "2026-12-23T02:45:43+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE14b1FSdlVDZ21OVkV6QWdvN1QyREF1UEx2SG9ROGdyYTlwQVJxQVJkNUltSXZScjN1amxlQXB2MGxadw?oc=5",
    "title": "Databricks Fast Mode hits 1,000+ tokens per second for DeepSeek V4.1 Flash 1017, Yuchenj_UW says",
    "summary": "Databricks Fast Mode hits 1,000+ tokens per second for DeepSeek V4.1 Flash 1017, Yuchenj_UW says Digg",
@@ -1266,13 +1235,18 @@
    "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
    "title_fa": "گزارش جدید از رفتارهای عجیب و غیرقابل پیش‌بینی ایجنت‌های هوش مصنوعی Anthropic",
    "at": "2026-12-23T13:00:58+00:00"
+  },
+  {
+   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "title_fa": "بهینه‌سازی کوئری‌های کند SQL با استفاده از OpenTelemetry در Datasette",
+   "at": "2026-12-23T14:05:37+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-23",
-  "total": 8,
+  "total": 9,
   "topics": {
-   "ai_tech": 8
+   "ai_tech": 9
   },
   "edu": 0
  },
@@ -1290,9 +1264,9 @@
   "date": "2026-12-23",
   "count": 7
  },
- "last_post_at": "2026-12-23T13:00:58+00:00",
+ "last_post_at": "2026-12-23T14:05:37+00:00",
  "last_fetch_at": "2026-12-23T13:40:45+00:00",
- "next_gap_minutes": 61,
+ "next_gap_minutes": 63,
  "health": {
   "sources": {
    "Apple ML": {
@@ -1530,6 +1504,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
