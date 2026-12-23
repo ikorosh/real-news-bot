@@ -858,37 +858,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE14b1FSdlVDZ21OVkV6QWdvN1QyREF1UEx2SG9ROGdyYTlwQVJxQVJkNUltSXZScjN1amxlQXB2MGxadw?oc=5",
-   "title": "Databricks Fast Mode hits 1,000+ tokens per second for DeepSeek V4.1 Flash 1017, Yuchenj_UW says",
-   "summary": "Databricks Fast Mode hits 1,000+ tokens per second for DeepSeek V4.1 Flash 1017, Yuchenj_UW says Digg",
-   "published": "2026-12-23T01:35:49+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE14b1FSdlVDZ21OVkV6QWdvN1QyREF1UEx2SG9ROGdyYTlwQVJxQVJkNUltSXZScjN1amxlQXB2MGxadw?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE14b1FSdlVDZ21OVkV6QWdvN1QyREF1UEx2SG9ROGdyYTlwQVJxQVJkNUltSXZScjN1amxlQXB2MGxadw?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "دستیابی به سرعت خیره‌کننده ۱۰۰۰ توکن در ثانیه برای مدل DeepSeek V4.1 Flash",
-   "summary_fa": "دیتا‌بریکس (Databricks) با معرفی قابلیت Fast Mode، سرعت پردازش مدل DeepSeek V4.1 Flash رو به بیش از ۱۰۰۰ توکن در ثانیه رسونده. این جهش بزرگ در سرعت، باعث می‌شه تعامل با مدل‌های زبانی بسیار سریع‌تر و روان‌تر از قبل بشه و تاخیر در پاسخ‌دهی به حداقل برسه.\n\nاین سرعت بالا برای کاربردهایی که نیاز به پاسخ‌های آنی دارن، مثل چت‌بات‌های زنده یا پردازش حجم عظیمی از داده‌ها در لحظه، فوق‌العاده کاربردیه. این قابلیت فعلاً برای مدل‌های خاصی از سری DeepSeek بهینه‌سازی شده و می‌تونه استاندارد جدیدی برای سرعت استنتاج در مدل‌های هوش مصنوعی تعریف کنه.\n\nالبته این اعداد در شرایط بهینه آزمایشگاهی ثبت شدن و ممکنه در استفاده‌های واقعی و شلوغی شبکه کمی متفاوت باشن.",
-   "emoji": "🤖",
-   "image_prompt": "A high-speed digital stream of glowing data particles flowing through a sleek, minimalist server rack in a dark room. In the foreground, a silhouette of a person sitting at a desk with a holographic interface showing a rapid progress bar hitting a peak. The scene emphasizes motion and speed, with light trails stretching across the wide 16:9 frame, representing the massive throughput of tokens per second in a modern data center environment.",
-   "added_at": "2026-12-23T03:10:43+00:00",
-   "queued_at": "2026-12-23T03:10:43+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://www.zoomit.ir/robotics-smart-machines/473659-figure-loop-robot-training-center/",
    "title": "اینجا «لوپ» است؛ جایی که ۴۰۰ ربات انسان‌نما شبانه‌روز ظرف می‌شویند!",
    "summary": "شرکت فیگور مرکز تحقیقاتی عجیبی راه‌اندازی کرده است که در آن ۴۰۰ ربات انسان‌نما شبانه‌روز ظرف می‌شویند و از اشتباهات یکدیگر درس می‌گیرند.",
@@ -1132,37 +1101,6 @@
    "queued_at": "2026-12-23T14:10:46+00:00",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
-   "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US — ARTEX pentesting tool exploits poor security policies to gain access at a range of institutions",
-   "summary": "Identity and access management firm Okta has detected a new pattern of agentic AI-driven attacks against semiconductor companies and U.S. government institutions from a group that it believes is aligned with Chinese state interests.",
-   "published": "2026-12-23T13:30:00+00:00",
-   "source_name": "Tom's Hardware",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.mos.cms.futurecdn.net/iiBPT3tVuXkSdD4xCKSR9m-1920-80.png",
-   "sources": [
-    {
-     "name": "Tom's Hardware",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
-     "post_url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "حملات هوش مصنوعی علیه شرکت‌های تراشه‌سازی و نهادهای دولتی آمریکا",
-   "summary_fa": "شرکت امنیتی Okta گزارش داده که یک گروه هکری وابسته به چین، از حملات مبتنی بر هوش مصنوعی برای نفوذ به شرکت‌های نیمه‌هادی و نهادهای دولتی آمریکا استفاده می‌کنه. این گروه از ابزاری به نام ARTEX برای شناسایی و بهره‌برداری از ضعف‌های امنیتی استفاده می‌کنه.\n\nاین حملات نشون‌دهنده سطح جدیدی از تهدیدات سایبری هست که در اون هوش مصنوعی برای خودکارسازی و هوشمندتر کردن حملات به کار گرفته می‌شه. تمرکز اصلی این حملات روی سرقت اطلاعات حساس در حوزه فناوری‌های پیشرفته است.\n\nالبته این گزارش‌ها بر اساس تحلیل‌های امنیتی Okta هست و هنوز جزئیات کامل ابعاد این حملات منتشر نشده.",
-   "emoji": "🛡",
-   "image_prompt": "A digital map of the world with glowing red lines connecting various points, representing cyber attacks. In the center, a stylized, abstract representation of a computer chip is being targeted by digital arrows. The scene is set in a wide 16:9 frame, with a dark, tense atmosphere reflecting a high-stakes cyber security conflict.",
-   "added_at": "2026-12-23T14:10:46+00:00",
-   "queued_at": "2026-12-23T14:10:46+00:00",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "waiting": [
@@ -1350,13 +1288,18 @@
    "title": "ساخت یک شهر سه‌بعدی کامل در ۱۰ ساعت با کمک هوش مصنوعی",
    "title_fa": "ساخت یک شهر سه‌بعدی کامل در ۱۰ ساعت با کمک هوش مصنوعی",
    "at": "2026-12-23T15:01:01+00:00"
+  },
+  {
+   "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US — ARTEX pentesting tool exploits poor security policies to gain access at a range of institutions",
+   "title_fa": "حملات هوش مصنوعی علیه شرکت‌های تراشه‌سازی و نهادهای دولتی آمریکا",
+   "at": "2026-12-23T15:10:47+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-23",
-  "total": 9,
+  "total": 10,
   "topics": {
-   "ai_tech": 9
+   "ai_tech": 10
   },
   "edu": 0
  },
@@ -1378,9 +1321,9 @@
   "date": "2026-12-23",
   "count": 7
  },
- "last_post_at": "2026-12-23T14:05:37+00:00",
+ "last_post_at": "2026-12-23T15:10:47+00:00",
  "last_fetch_at": "2026-12-23T15:06:00+00:00",
- "next_gap_minutes": 63,
+ "next_gap_minutes": 47,
  "health": {
   "sources": {
    "Apple ML": {
@@ -1618,6 +1561,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
