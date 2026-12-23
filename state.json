@@ -1195,37 +1195,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://mistral.ai/pricing/",
-   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-   "summary": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 114 # Comments: 29",
-   "published": "2026-12-22T22:02:33+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://mistral.ai/pricing/",
-     "post_url": "https://mistral.ai/pricing/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "میسترال از مدل جدید و قدرتمند Max-Tier با قیمت ۱۸۰۰ دلار رونمایی کرد",
-   "summary_fa": "شرکت Mistral مدل جدیدی به اسم Max-Tier رو معرفی کرده که برای کاربردهای سنگین و حرفه‌ای طراحی شده. این مدل با قیمت ۱۸۰۰ دلار در پلتفرم Vibe در دسترس قرار گرفته و هدفش ارائه قدرت پردازشی بالاتر برای توسعه‌دهندگانیه که نیاز به مدل‌های زبانی پیشرفته‌تر دارن.\n\nاین مدل جدید احتمالا برای کارهای پیچیده مثل تحلیل داده‌های حجیم یا توسعه نرم‌افزارهای هوشمند بهینه شده. میسترال با این کار سعی داره سهم بیشتری از بازار مدل‌های تجاری و سازمانی رو در رقابت با شرکت‌های بزرگ‌تر به دست بیاره.\n\nالبته جزئیات فنی دقیق و بنچمارک‌های مقایسه‌ای این مدل هنوز به طور کامل منتشر نشده است.",
-   "emoji": "🤖",
-   "image_prompt": "A sleek, minimalist server room with glowing blue light strips running along the floor and ceiling. In the center, a large, abstract geometric sculpture made of polished metal represents the AI model. A digital interface floats in the air nearby, showing complex data streams and neural network nodes. The scene is professional and high-tech, captured in a wide 16:9 frame, focusing on the concept of advanced computing power and enterprise-grade artificial intelligence infrastructure.",
-   "added_at": "2026-12-23T00:55:38+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
