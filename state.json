@@ -959,7 +959,21 @@
   "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbVRpUzFFd1I0cDh2QjFpOGVHWFgtTkdPalRUekl5YmdDQnduZE5VdEU4YnQ5SXZaUTZaWUR2OUdGQTQxMW1jUXctZC1xOWVjWmFnaGlnaTJFaDAtbGlBcmlHMnpaTFNHdUxkTDkxLUNpZDVYQkc3R21ZTWpLeGl1Vk9qWTFBNmxNWG5Xc2tfUk5GTzkz?oc=5": "2026-12-23T18:25:53+00:00",
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wM1IwX2tnZWtKTEhGRHVROFFUbFNLV2RMeFBiSEVSc1Nua1c3bmJ6eFlmNVhSS1pKRlZ1ZUczS2wyQVFLeEJTb3hDcDJ4OVNfRU13dmdBWGRmU1FwbnZmYUNsM0RYXzl3SS1fNkV3WldUSHJrWU5ZS1hWaw?oc=5": "2026-12-23T18:25:53+00:00",
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV2ZqaEZDRkdVLVhEZF9waktZdnVnR211ZG1uNWg2T2paQXR5bjRJZHFJWUd6cEpXYncwOHJEVzBabXprd2R4ZlpCTkZYQlE5X0dNeXVBT19ma0NOTVZUM05lU01lOUhXTzUwcFJXMXQ2Mll1UjRKb2RySVdfZFFEZ0FPMjhaV3BoandKQ1hvSzkxSTVXRXhobXVDU1ZTc25DRVFB?oc=5": "2026-12-23T18:25:53+00:00",
-  "https://news.google.com/rss/articles/CBMioAFBVV95cUxON2FQYVRiZVk1ME80YTMwUk5EbDVYY2w2YWMtSmNBdUNHVDJHY3hKcWRuZUc4UlE0Smt0OGZPSGxYOHRxOEpaM2lwV3lHS3d0S25HTG1QeG1wM0NSczJsZWhGbXdyUk1KRFpqYUpWRGtCbTc3UnBuX1I2bTFCMEVTeGpWbnJOSjdRMWthVWZsUWlkeldURFYyOGdoNTB6c21k?oc=5": "2026-12-23T18:25:53+00:00"
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxON2FQYVRiZVk1ME80YTMwUk5EbDVYY2w2YWMtSmNBdUNHVDJHY3hKcWRuZUc4UlE0Smt0OGZPSGxYOHRxOEpaM2lwV3lHS3d0S25HTG1QeG1wM0NSczJsZWhGbXdyUk1KRFpqYUpWRGtCbTc3UnBuX1I2bTFCMEVTeGpWbnJOSjdRMWthVWZsUWlkeldURFYyOGdoNTB6c21k?oc=5": "2026-12-23T18:25:53+00:00",
+  "https://theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale": "2026-12-23T18:51:00+00:00",
+  "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt": "2026-12-23T18:51:00+00:00",
+  "https://interestingengineering.com/military/us-ghostwake-unmanned-boats-63-mph": "2026-12-23T18:51:00+00:00",
+  "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts": "2026-12-23T18:51:00+00:00",
+  "https://engadget.com/2355619/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem": "2026-12-23T18:51:00+00:00",
+  "https://digiato.com/artificial-intelligence/openai-ai-claims-fact-check": "2026-12-23T18:51:00+00:00",
+  "https://zoomit.ir/health-medical/473405-cheese-heart-health-food-matrix": "2026-12-23T18:51:00+00:00",
+  "https://zoomit.ir/mobile/473619-violet-phone-violetos-launch": "2026-12-23T18:51:00+00:00",
+  "https://zoomit.ir/fundamental-science/473486-direct-measurement-weak-electric-force-liquids": "2026-12-23T18:51:00+00:00",
+  "https://digiato.com/techdrive/techdrive-episode-04": "2026-12-23T18:51:00+00:00",
+  "https://t.me/hiaimediaen/3035": "2026-12-23T18:51:00+00:00",
+  "https://kriyatx.com/news/kriya-announces-worlds-first-participant-dosed-with-in-vivo-gene-therapy-for-type-1-diabetes": "2026-12-23T18:51:00+00:00",
+  "https://news.ycombinator.com/item?id=51025030": "2026-12-23T18:51:00+00:00",
+  "https://aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss": "2026-12-23T18:51:00+00:00"
  },
  "queue": [
   {
@@ -1734,7 +1748,7 @@
  },
  "gemini": {
   "date": "2026-12-23",
-  "calls": 106,
+  "calls": 108,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1742,7 +1756,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-23T18:25:53+00:00",
- "last_fetch_at": "2026-12-23T18:25:53+00:00",
+ "last_fetch_at": "2026-12-23T18:51:00+00:00",
  "next_gap_minutes": 55,
  "health": {
   "sources": {
@@ -1875,7 +1889,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -1883,7 +1897,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 68,
+    "failures": 69,
     "alerted": true
    },
    "Electrek": {
@@ -1903,7 +1917,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "MarkTechPost": {
@@ -1971,7 +1985,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
@@ -1981,6 +1995,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
