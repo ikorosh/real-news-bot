@@ -11,7 +11,7 @@ from datetime import timedelta
 
 import requests
 
-from .gemini_client import clean_paragraphs, clean_text
+from .gemini_client import clean_paragraphs, clean_text, drop_caveats
 from .models import Item
 from .utils import from_iso, is_telegram_link, is_web_url, log, to_iso
 
@@ -28,7 +28,8 @@ Return ONLY JSON with keys:
 - ok: false only if there is no news or content at all in the text, else true.
 - title_fa: a Persian headline that tells the news itself in one line, at most about 90 characters.
 - summary_fa: 2 or 3 short Persian paragraphs separated by a blank line, about 300 to 700 characters in
-  total: what happened, then the concrete details; when relevant one honest caveat line starting with "البته".
+  total: what happened, then the concrete details. ONLY when the product or feature has NOT been released or is not available to the public yet, end with
+  one last line starting with "البته" that says so; in every other case do not add any "البته" line.
 - category: one of politics, war, economy, technology, ai, science, health, world.
 - image_prompt: in ENGLISH, 50 to 100 words, one concrete symbolic scene that explains this news, without
   logos, text, words, numbers or realistic human faces, and without describing style or colors.
@@ -199,7 +200,7 @@ def _draft(message, state, cfg, gemini, api, chat_id, now, extra_media=()):
         return
     data = gemini.ask(REWRITE_PROMPT + text[:6000])
     title = clean_text(data.get("title_fa"), 140) if isinstance(data, dict) else ""
-    summary = clean_paragraphs(data.get("summary_fa"), 1500) if isinstance(data, dict) else ""
+    summary = drop_caveats(clean_paragraphs(data.get("summary_fa"), 1500)) if isinstance(data, dict) else ""
     if not (isinstance(data, dict) and data.get("ok") is not False and title and summary):
         api.call("sendMessage", {"chat_id": chat_id, "text": "نتوانستم این خبر را بنویسم (Gemini جواب نداد). دوباره بفرست."})
         return

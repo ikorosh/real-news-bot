@@ -12,7 +12,7 @@ from datetime import timedelta
 
 import feedparser
 
-from .gemini_client import clean_text
+from .gemini_client import clean_text, drop_caveats
 from .models import Item
 from .utils import download, from_iso, log, strip_html, to_iso
 
@@ -46,7 +46,8 @@ Return ONLY JSON with keys:
   1) what it is and who it is for (2 or 3 sentences);
   2) how to use it: 3 to 5 short numbered steps, one per line ("۱. ..."), with the real install or run
      command from the README in Latin letters when there is one;
-  3) one honest line starting with "البته" (requirements, limits, needs a GPU or an API key, early stage).
+  3) if it needs something special (a GPU, an API key, a paid plan), say it in one plain sentence.
+  Never write a line starting with "البته".
 - image_prompt: in ENGLISH, 50 to 100 words, one concrete symbolic scene that shows what this tool does,
   without logos, text, words or realistic human faces, and without describing style or colors.
 
@@ -65,8 +66,8 @@ Return ONLY JSON with keys:
 - tip_key: a short English name for the tip (for avoiding repeats).
 - title_fa: one Persian line, at most about 90 characters, that states the tip.
 - summary_fa: Persian, 500 to 850 characters, parts separated by a blank line: why it matters; how to do
-  it, with one short before/after example prompt when useful (prompts may stay in English); one line
-  starting with "البته" about when it does not help.
+  it, with one short before/after example prompt when useful (prompts may stay in English). Never write
+  a line starting with "البته".
 - image_prompt: in ENGLISH, 50 to 100 words, one concrete symbolic scene for this tip, without logos,
   text, words or realistic human faces, and without describing style or colors.
 
@@ -96,7 +97,7 @@ def _make_item(data, url, name, kind):
     if not isinstance(data, dict) or data.get("ok") is False:
         return None
     title = clean_text(data.get("title_fa"), 140)
-    summary = _post_text(data.get("summary_fa"), 1600)
+    summary = drop_caveats(_post_text(data.get("summary_fa"), 1600), keep_unreleased=False)
     if not title or len(summary) < 250:
         return None
     item = Item(url=url, title="[edu %s] %s" % (kind, name), source_name=name, tier="official",

@@ -80,7 +80,8 @@ def footer(item, cfg):
 
 def build_post(item, cfg):
     """The complete post in Telegram HTML."""
-    summary = item.summary_fa
+    from .gemini_client import drop_caveats
+    summary = drop_caveats(item.summary_fa, keep_unreleased=item.topic != "edu")   # also cleans queued posts
     while True:
         parts = ["<b>%s</b>" % _escape(item.title_fa), _escape(summary)]
         parts.append(footer(item, cfg))

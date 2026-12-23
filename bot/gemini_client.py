@@ -40,9 +40,8 @@ For items with importance above 0 and topic other than "other", also write:
   your own words, like "OpenAI مدل GPT-Ada رو معرفی کرد؛ با کد ویدئو و بازی می‌سازه".
 - summary_fa: 2 or 3 short Persian paragraphs separated by a blank line ("\n\n"), about 350 to 700
   characters in total. First paragraph: what exactly happened. Next: the concrete details that matter
-  (numbers, prices, benchmark scores, availability, who can use it). When relevant, end with one honest
-  caveat line starting with "البته" (for example the benchmark is the company's own, it is not public
-  yet, price not announced). Explain technical terms in simple words when needed.
+  (numbers, prices, benchmark scores, availability, who can use it). ONLY when the product or feature has NOT been released or is not available to the public yet, end with
+  one last line starting with "البته" that says so; in every other case do not add any "البته" line. Explain technical terms in simple words when needed.
 - emoji: exactly ONE emoji that fits (country flag for country-specific news, 🤖 AI, 💻 tech, 🚀 space,
   🔬 science, ⚔️ war, 🌍 world, 🛡 security, ⚡ energy, 🦠 health, 🚗 cars, 🦾 robotics, 🧠 research).
 - image_prompt: in ENGLISH, 50 to 100 words: one concrete, detailed visual scene that explains this
@@ -105,6 +104,23 @@ def clean_paragraphs(value, limit):
     return "\n\n".join(part for part in parts if part)[:limit].strip()
 
 
+CAVEAT = re.compile(r"^\s*البته")
+UNRELEASED = re.compile(r"منتشر نشده|عرضه نشده|ارائه نشده|در دسترس (?:عموم )?نیست|در دسترس قرار نگرفته|هنوز (?:منتشر|عرضه|ارائه|در دسترس|رسمی|برای عموم)|به‌زودی|بزودی")
+
+
+def drop_caveats(text, keep_unreleased=True):
+    """Remove "البته ..." paragraphs, except a last one about the product not being released yet."""
+    parts = [p for p in text.split("\n\n") if p.strip()]
+    kept = []
+    for index, part in enumerate(parts):
+        if CAVEAT.match(part):
+            last = index == len(parts) - 1
+            if not (keep_unreleased and last and UNRELEASED.search(part)):
+                continue
+        kept.append(part)
+    return "\n\n".join(kept)
+
+
 def apply_analysis(batch, data, fallback_emoji):
     """Copy the model's answers into the items. Returns the items that got a valid answer."""
     if isinstance(data, dict):
@@ -130,7 +146,7 @@ def apply_analysis(batch, data, fallback_emoji):
         category = str(row.get("category", "")).strip().lower()
         category = category if category in CATEGORIES else "technology"
         title_fa = clean_text(row.get("title_fa"), 140)
-        summary_fa = clean_paragraphs(row.get("summary_fa"), 1500)
+        summary_fa = drop_caveats(clean_paragraphs(row.get("summary_fa"), 1500))
         if topic == "other":
             importance = 0
         elif importance > 0 and not (title_fa and summary_fa):
