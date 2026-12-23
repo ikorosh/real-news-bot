@@ -2379,37 +2379,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-   "title": "Claude Opus 5.6 requires data retention by default",
-   "summary": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 151 # Comments: 73",
-   "published": "2026-12-22T17:21:32+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-     "post_url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "تغییر سیاست حفظ داده‌ها در مدل Claude Opus 5.6",
-   "summary_fa": "مدل Claude Opus 5.6 اکنون به صورت پیش‌فرض داده‌های کاربران را برای بازه‌های زمانی مشخصی ذخیره می‌کند. این تغییر به معنای کاهش حریم خصوصی در استفاده از این مدل است و کاربران باید پیش از ارسال اطلاعات حساس به آن، تنظیمات مربوطه را بررسی کنند.",
-   "emoji": "🤖",
-   "image_prompt": "",
-   "added_at": "2026-12-22T18:01:03+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
