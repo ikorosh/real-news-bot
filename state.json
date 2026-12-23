@@ -1309,6 +1309,11 @@
    "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
    "title_fa": "بهینه‌سازی کوئری‌های کند SQL با استفاده از OpenTelemetry در Datasette",
    "at": "2026-12-23T14:05:37+00:00"
+  },
+  {
+   "title": "معرفی ابزار ترجمه آنلاین Proton Translate با تمرکز بر حفظ حریم خصوصی",
+   "title_fa": "معرفی ابزار ترجمه آنلاین Proton Translate با تمرکز بر حفظ حریم خصوصی",
+   "at": "2026-12-23T14:45:47+00:00"
   }
  ],
  "posted": {
@@ -1320,34 +1325,8 @@
   "edu": 0
  },
  "inbox": {
-  "offset": 946222540,
-  "drafts": {
-   "4": {
-    "url": "admin:4",
-    "title": "معرفی ابزار ترجمه آنلاین Proton Translate با تمرکز بر حفظ حریم خصوصی",
-    "summary": "",
-    "published": "",
-    "source_name": "",
-    "tier": "media",
-    "topic_hint": "",
-    "image_url": "",
-    "sources": [],
-    "alias_urls": [],
-    "importance": 8,
-    "topic": "admin",
-    "category": "technology",
-    "title_fa": "معرفی ابزار ترجمه آنلاین Proton Translate با تمرکز بر حفظ حریم خصوصی",
-    "summary_fa": "شرکت Proton از ابزار جدیدی به نام Proton Translate رونمایی کرده که امکان ترجمه متن، تصاویر و فایل‌هایی با فرمت‌های PDF، Word و PowerPoint را بین ۷۵ زبان فراهم می‌کند. این سرویس در حال حاضر تنها از طریق وب در دسترس است و برای استفاده از آن نیازی به ساخت حساب کاربری نیست.\n\nکاربران بدون حساب کاربری می‌توانند در هر بار استفاده تا ۲ هزار کاراکتر و با داشتن حساب کاربری تا ۵ هزار کاراکتر را ترجمه کنند. این ابزار دو حالت ترجمه سریع و حالت دقیق‌تر با نام Careful دارد. طبق ادعای Proton، درخواست‌های کاربران ذخیره نمی‌شود و داده‌ها برای آموزش هوش مصنوعی مورد استفاده قرار نمی‌گیرند.\n\nالبته این سرویس در حال حاضر تنها به صورت تحت وب ارائه شده است.",
-    "emoji": "",
-    "image_prompt": "A minimalist conceptual representation of language translation, featuring two abstract geometric shapes exchanging glowing lines of light between them. The scene is clean and professional, symbolizing digital communication and data privacy. The background is neutral and uncluttered, focusing on the flow of information between different linguistic structures without any human figures, text, or specific brand logos.",
-    "added_at": "",
-    "queued_at": "",
-    "attempts": 0,
-    "photo_sent": false,
-    "photo_id": "AgACAgQAAxkBAAMEayvbUWHoF5Fq3HFwoz-a9nLaV7UAAtcQaxtZOlRRVJfBL5ouQbQBAAMCAAN5AAM9BA",
-    "created": "2026-12-23T14:35:36+00:00"
-   }
-  }
+  "offset": 946222541,
+  "drafts": {}
  },
  "edu": {
   "used": [],
