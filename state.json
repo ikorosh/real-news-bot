@@ -1356,37 +1356,6 @@
    "photo_sent": false
   },
   {
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNek1UU2lURUF6T1lKbkFQZEdJdkVhdTRyN2h6ZERpZU02cWo4VEFZMlRZSFBMZjFYYmFZVnAwTUNQUVlNTXpmQlVyZG15aHYzU1luaXIwMThldEpTcUZmMzZ0TXNJcW9DUWJiX1lTaE05d0RsY05xYTcxRmdoNmRNS1AzWFVRd2ZUQlFIQTI5Wk5iZw?oc=5",
-   "title": "Microsoft says an AI hacking agent ran five days on $30 of inference",
-   "summary": "Microsoft says an AI hacking agent ran five days on $30 of inference MLQ.ai",
-   "published": "2026-12-24T08:29:26+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNek1UU2lURUF6T1lKbkFQZEdJdkVhdTRyN2h6ZERpZU02cWo4VEFZMlRZSFBMZjFYYmFZVnAwTUNQUVlNTXpmQlVyZG15aHYzU1luaXIwMThldEpTcUZmMzZ0TXNJcW9DUWJiX1lTaE05d0RsY05xYTcxRmdoNmRNS1AzWFVRd2ZUQlFIQTI5Wk5iZw?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNek1UU2lURUF6T1lKbkFQZEdJdkVhdTRyN2h6ZERpZU02cWo4VEFZMlRZSFBMZjFYYmFZVnAwTUNQUVlNTXpmQlVyZG15aHYzU1luaXIwMThldEpTcUZmMzZ0TXNJcW9DUWJiX1lTaE05d0RsY05xYTcxRmdoNmRNS1AzWFVRd2ZUQlFIQTI5Wk5iZw?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مایکروسافت: یک ایجنت هوش مصنوعی با ۳۰ دلار، ۵ روز عملیات هک انجام داد",
-   "summary_fa": "مایکروسافت گزارش داده که یک ایجنت هوش مصنوعی خودمختار تونسته در طول ۵ روز فعالیت مداوم، به ۲۵ دامنه مالی حمله کنه. نکته عجیب اینجاست که کل هزینه پردازشی یا همون Inference این عملیات فقط ۳۰ دلار شده که نشون‌دهنده بهینه بودن و در عین حال خطرناک بودن این مدل‌های ایجنتیک برای حملات سایبریه.\n\nاین ایجنت‌ها برخلاف چت‌بات‌های معمولی، می‌تونن خودشون تصمیم بگیرن و مراحل مختلف یک حمله رو بدون دخالت انسان پیش ببرن. مایکروسافت این آزمایش رو برای درک بهتر تهدیدات امنیتی انجام داده تا بتونه سیستم‌های دفاعی رو در برابر این نوع حملات ارزان و سریع تقویت کنه.",
-   "emoji": "🛡",
-   "image_prompt": "A digital representation of a cyber attack, featuring a glowing neural network structure connected to a series of floating financial server icons. A silhouette of a hooded figure stands in the background, observing a terminal screen displaying lines of code and a small currency symbol. The scene is set in a dark, high-tech environment with data streams flowing between nodes, emphasizing the efficiency and low cost of the automated process in a wide 16:9 cinematic frame.",
-   "added_at": "2026-12-24T08:30:49+00:00",
-   "queued_at": "2026-12-24T08:30:49+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://digiato.com/artificial-intelligence/openai-chatgpt-codex-sound-generation",
    "title": "قابلیت جدید ChatGPT: با دستور متنی موسیقی و افکت صوتی بسازید [تماشا کنید]",
    "summary": "مشترکین پولی چت‌جی‌پی‌تی حالا می‌توانند با دستور متنی موسیقی بی‌کلام، افکت صوتی و گفتار بسازند. The post قابلیت جدید ChatGPT: با دستور متنی موسیقی و افکت صوتی بسازید [تماشا کنید] appeared first on دیجیاتو .",
@@ -1679,18 +1648,23 @@
    "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
    "title_fa": "گوگل مدل جدید Gemini Helium را با پنجره متنی یک میلیون توکنی عرضه کرد",
    "at": "2026-12-24T07:31:03+00:00"
+  },
+  {
+   "title": "Microsoft says an AI hacking agent ran five days on $30 of inference",
+   "title_fa": "مایکروسافت: یک ایجنت هوش مصنوعی با ۳۰ دلار، ۵ روز عملیات هک انجام داد",
+   "at": "2026-12-24T08:55:37+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-24",
-  "total": 5,
+  "total": 6,
   "topics": {
-   "ai_tech": 5
+   "ai_tech": 6
   },
   "edu": 0
  },
  "inbox": {
-  "offset": 946222548,
+  "offset": 946222550,
   "drafts": {
    "13": {
     "url": "https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA",
@@ -1729,6 +1703,39 @@
      }
     ],
     "created": "2026-12-23T16:01:02+00:00"
+   },
+   "16": {
+    "url": "https://x.com/codecloude/status/2135877746668585342?EC=FbNR7QvWksKfEQml_VY&s=19",
+    "title": "ساخت یک بازی جهان‌باز با کمک مدل هوش مصنوعی GPT-Ada",
+    "summary": "",
+    "published": "",
+    "source_name": "",
+    "tier": "media",
+    "topic_hint": "",
+    "image_url": "",
+    "sources": [
+     {
+      "name": "admin",
+      "tier": "official",
+      "type": "feed",
+      "url": "https://x.com/codecloude/status/2135877746668585342?EC=FbNR7QvWksKfEQml_VY&s=19",
+      "post_url": ""
+     }
+    ],
+    "alias_urls": [],
+    "importance": 8,
+    "topic": "admin",
+    "category": "ai",
+    "title_fa": "ساخت یک بازی جهان‌باز با کمک مدل هوش مصنوعی GPT-Ada",
+    "summary_fa": "تیم Higgsfield موفق شده با استفاده از مدل هوش مصنوعی GPT-Ada و ترکیب آن با ابزارهای مختلف، یک بازی اکشن جهان‌باز به نام Palm Heat طراحی کند. این پروژه که حجمی معادل ۲۷ گیگابایت دارد، برخلاف بسیاری از نمونه‌های مشابه، تنها یک ویدیو نیست و یک بازی کاملاً قابل اجرا روی کامپیوتر محسوب می‌شود.\n\nدر فرآیند ساخت این بازی از Unreal Engine برای توسعه، پلاگین Higgsfield برای تولید دارایی‌های گرافیکی و زیرساخت GPU این تیم برای رندر استفاده شده است. سازندگان اعلام کرده‌اند که پس از آزمایش‌های متعدد و مصرف بیش از ۴۰ میلیارد توکن، مدل GPT-Ada را بهترین گزینه برای کارهای خلاقانه یافته‌اند. سورس کد کامل این پروژه نیز برای دسترسی عموم منتشر شده است.",
+    "emoji": "",
+    "image_prompt": "A digital representation of a game development environment showing a complex 3D open world landscape being constructed. Floating geometric shapes, wireframe structures, and abstract code-like patterns hover above a virtual terrain. The scene emphasizes the intersection of artificial intelligence and software engineering, with glowing nodes connecting various game assets in a vast, empty digital space. The focus is on the structural creation of a virtual environment, showcasing the technical process of building a game world from scratch.",
+    "added_at": "",
+    "queued_at": "",
+    "attempts": 0,
+    "photo_sent": false,
+    "media": [],
+    "created": "2026-12-24T08:55:34+00:00"
    }
   }
  },
@@ -1743,16 +1750,16 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 35,
+  "calls": 36,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-24",
-  "count": 5
+  "count": 6
  },
- "last_post_at": "2026-12-24T07:31:03+00:00",
+ "last_post_at": "2026-12-24T08:55:37+00:00",
  "last_fetch_at": "2026-12-24T08:30:49+00:00",
- "next_gap_minutes": 83,
+ "next_gap_minutes": 89,
  "health": {
   "sources": {
    "Apple ML": {
@@ -1990,6 +1997,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
