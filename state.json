@@ -1207,7 +1207,18 @@
   "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZXzZudnBmYVRWWFF0YU5DZDlhM1owMC1xM3plSU11UmVKaWN2NjhZYXZsdTJrc05reHRtTEhEcnpCNDJhbHlkYWRfWndmV0tOTl9sNjBHdkdUQ1IwUUlhRWR6SFR6WjFEbEZFS0hveHZQM3hSTVE?oc=5": "2026-12-24T08:00:55+00:00",
   "https://digiato.com/security/cloudflare-3000-percent-jump-ai-cyberattacks": "2026-12-24T08:00:55+00:00",
   "https://zoomit.ir/mobile/473703-why-apple-scaled-back-iphone-redesign": "2026-12-24T08:00:55+00:00",
-  "https://fermionresearch.com/research/neutrino-2": "2026-12-24T08:00:55+00:00"
+  "https://fermionresearch.com/research/neutrino-2": "2026-12-24T08:00:55+00:00",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxNek1UU2lURUF6T1lKbkFQZEdJdkVhdTRyN2h6ZERpZU02cWo4VEFZMlRZSFBMZjFYYmFZVnAwTUNQUVlNTXpmQlVyZG15aHYzU1luaXIwMThldEpTcUZmMzZ0TXNJcW9DUWJiX1lTaE05d0RsY05xYTcxRmdoNmRNS1AzWFVRd2ZUQlFIQTI5Wk5iZw?oc=5": "2026-12-24T08:30:49+00:00",
+  "https://interestingengineering.com/energy/us-air-force-installs-70-kw-solar-system": "2026-12-24T08:30:49+00:00",
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kOVl2U05wNG5UeG9BM3hlTFJUSG82Z1VHYzc4R3QzN3BhMC1wUXlTV2tEeWR1X19fMHN3T012em05VmZlTllpY285TG5BNGlPY0RQRWFnN2F1NWRydW92ZmtlcU1qR21lWkUxbklKOGFqYmRRWVE?oc=5": "2026-12-24T08:30:49+00:00",
+  "https://tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026": "2026-12-24T08:30:49+00:00",
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWENkUkFDR0toOEwtWDZydER2aGpGZ09JSVpidUk3VTZFalRhakh0eUttRkFmT2NzUmpUMUlRY2RPaXE1dmpxMVNNSUM0ZTRfbF9vWGItOEtyX0JoQ0JqMkxHeTNKSG5rcHVjbEpzeE9NUUhQcXRWQkVwbDdkV21hZ1dsTEdObHhadnY4?oc=5": "2026-12-24T08:30:49+00:00",
+  "https://engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use": "2026-12-24T08:30:49+00:00",
+  "https://zoomit.ir/mobile/473677-xiaomi-18t-pro-max-details": "2026-12-24T08:30:49+00:00",
+  "https://digiato.com/artificial-intelligence/openai-chatgpt-codex-sound-generation": "2026-12-24T08:30:49+00:00",
+  "https://producthunt.com/products/skylight-5": "2026-12-24T08:30:49+00:00",
+  "https://aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss": "2026-12-24T08:30:49+00:00",
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFlxRDlZMjlOSjdmR05KaGtfVnFBdE50bFl3dWZmNlhsVlE3elhLOTBzRUhjazZkS3lNemREOWllTzhBeFdSWFU3d24xWUdsMHNqaWVhMkJqa3FEeGJaUGxyRVRLY3NVTml1Q0RYQjc1TUJMRHJkcWFsNW5hckdsbTRrNFh3bl9sRk1JbjY3ay1YOTMzU3FOMG03eTlEYmM?oc=5": "2026-12-24T08:30:49+00:00"
  },
  "queue": [
   {
@@ -1343,9 +1354,102 @@
    "queued_at": "2026-12-24T07:31:03+00:00",
    "attempts": 0,
    "photo_sent": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNek1UU2lURUF6T1lKbkFQZEdJdkVhdTRyN2h6ZERpZU02cWo4VEFZMlRZSFBMZjFYYmFZVnAwTUNQUVlNTXpmQlVyZG15aHYzU1luaXIwMThldEpTcUZmMzZ0TXNJcW9DUWJiX1lTaE05d0RsY05xYTcxRmdoNmRNS1AzWFVRd2ZUQlFIQTI5Wk5iZw?oc=5",
+   "title": "Microsoft says an AI hacking agent ran five days on $30 of inference",
+   "summary": "Microsoft says an AI hacking agent ran five days on $30 of inference MLQ.ai",
+   "published": "2026-12-24T08:29:26+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNek1UU2lURUF6T1lKbkFQZEdJdkVhdTRyN2h6ZERpZU02cWo4VEFZMlRZSFBMZjFYYmFZVnAwTUNQUVlNTXpmQlVyZG15aHYzU1luaXIwMThldEpTcUZmMzZ0TXNJcW9DUWJiX1lTaE05d0RsY05xYTcxRmdoNmRNS1AzWFVRd2ZUQlFIQTI5Wk5iZw?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNek1UU2lURUF6T1lKbkFQZEdJdkVhdTRyN2h6ZERpZU02cWo4VEFZMlRZSFBMZjFYYmFZVnAwTUNQUVlNTXpmQlVyZG15aHYzU1luaXIwMThldEpTcUZmMzZ0TXNJcW9DUWJiX1lTaE05d0RsY05xYTcxRmdoNmRNS1AzWFVRd2ZUQlFIQTI5Wk5iZw?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 8,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "مایکروسافت: یک ایجنت هوش مصنوعی با ۳۰ دلار، ۵ روز عملیات هک انجام داد",
+   "summary_fa": "مایکروسافت گزارش داده که یک ایجنت هوش مصنوعی خودمختار تونسته در طول ۵ روز فعالیت مداوم، به ۲۵ دامنه مالی حمله کنه. نکته عجیب اینجاست که کل هزینه پردازشی یا همون Inference این عملیات فقط ۳۰ دلار شده که نشون‌دهنده بهینه بودن و در عین حال خطرناک بودن این مدل‌های ایجنتیک برای حملات سایبریه.\n\nاین ایجنت‌ها برخلاف چت‌بات‌های معمولی، می‌تونن خودشون تصمیم بگیرن و مراحل مختلف یک حمله رو بدون دخالت انسان پیش ببرن. مایکروسافت این آزمایش رو برای درک بهتر تهدیدات امنیتی انجام داده تا بتونه سیستم‌های دفاعی رو در برابر این نوع حملات ارزان و سریع تقویت کنه.",
+   "emoji": "🛡",
+   "image_prompt": "A digital representation of a cyber attack, featuring a glowing neural network structure connected to a series of floating financial server icons. A silhouette of a hooded figure stands in the background, observing a terminal screen displaying lines of code and a small currency symbol. The scene is set in a dark, high-tech environment with data streams flowing between nodes, emphasizing the efficiency and low cost of the automated process in a wide 16:9 cinematic frame.",
+   "added_at": "2026-12-24T08:30:49+00:00",
+   "queued_at": "2026-12-24T08:30:49+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://digiato.com/artificial-intelligence/openai-chatgpt-codex-sound-generation",
+   "title": "قابلیت جدید ChatGPT: با دستور متنی موسیقی و افکت صوتی بسازید [تماشا کنید]",
+   "summary": "مشترکین پولی چت‌جی‌پی‌تی حالا می‌توانند با دستور متنی موسیقی بی‌کلام، افکت صوتی و گفتار بسازند. The post قابلیت جدید ChatGPT: با دستور متنی موسیقی و افکت صوتی بسازید [تماشا کنید] appeared first on دیجیاتو .",
+   "published": "2026-12-24T07:58:52+00:00",
+   "source_name": "Digiato",
+   "tier": "persian",
+   "topic_hint": "iran_internet",
+   "image_url": "https://static.digiato.com/digiato/2026/12/1798085929_openai_sound_generation_story.webp",
+   "sources": [
+    {
+     "name": "Digiato",
+     "tier": "persian",
+     "type": "feed",
+     "url": "https://digiato.com/artificial-intelligence/openai-chatgpt-codex-sound-generation",
+     "post_url": "https://digiato.com/artificial-intelligence/openai-chatgpt-codex-sound-generation"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "قابلیت جدید ChatGPT: ساخت موسیقی و افکت صوتی با دستور متنی",
+   "summary_fa": "کاربران اشتراکی ChatGPT حالا می‌تونن با نوشتن دستورات متنی، موسیقی بی‌کلام، افکت‌های صوتی و حتی گفتار تولید کنن. این قابلیت که از مدل‌های صوتی پیشرفته استفاده می‌کنه، به کاربر اجازه می‌ده بدون دانش فنی، محتوای صوتی اختصاصی بسازه.\n\nبرای استفاده از این ویژگی، کافیه توی محیط چت، توصیف دقیقی از صدای مورد نظرتون رو بنویسید. این ابزار برای تولیدکنندگان محتوا و کسانی که به دنبال ساخت سریع صدا برای پروژه‌هاشون هستن، بسیار کاربردیه و کیفیت خروجی‌ها هم در سطح قابل قبولی قرار داره.",
+   "emoji": "🤖",
+   "image_prompt": "A conceptual image showing a musical staff floating in the air, with notes transforming into digital sound waves. A pair of hands is seen interacting with a glowing interface that displays audio waveforms. In the background, a silhouette of a person wearing headphones is visible, surrounded by abstract musical symbols. The scene is vibrant and creative, capturing the essence of AI-generated audio in a wide 16:9 frame.",
+   "added_at": "2026-12-24T08:30:49+00:00",
+   "queued_at": "2026-12-24T08:30:49+00:00",
+   "attempts": 0,
+   "photo_sent": false
   }
  ],
  "waiting": [
+  {
+   "url": "https://www.producthunt.com/products/skylight-5",
+   "title": "Skylight",
+   "summary": "An open source island for Windows, Mac and Linux Discussion | Link",
+   "published": "2026-12-24T03:10:34+00:00",
+   "source_name": "Product Hunt",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Product Hunt",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://www.producthunt.com/products/skylight-5",
+     "post_url": "https://www.producthunt.com/products/skylight-5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "معرفی Skylight؛ ابزار متن‌باز برای مدیریت پنجره‌ها در ویندوز، مک و لینوکس",
+   "summary_fa": "ابزار Skylight به عنوان یک پروژه متن‌باز جدید منتشر شده که هدفش مدیریت بهتر پنجره‌ها در سیستم‌عامل‌های ویندوز، مک و لینوکسه. این ابزار به کاربر اجازه می‌ده محیط کاری خودش رو با نظم بیشتری مدیریت کنه و بهره‌وری رو بالا ببره.\n\nاین پروژه برای کسانی که با تعداد زیادی پنجره باز در طول روز سر و کار دارن، خیلی مفیده. می‌تونید این ابزار رو از گیت‌هاب دریافت کنید و روی سیستم خودتون نصب کنید. Skylight با رابط کاربری ساده و سبک، جایگزین خوبی برای ابزارهای مدیریت پنجره پیش‌فرض سیستم‌عامل‌هاست.",
+   "emoji": "💻",
+   "image_prompt": "A clean, minimalist desktop workspace shown on a computer screen, with multiple windows neatly arranged in a grid layout. A glowing light source illuminates the center of the screen, highlighting the organized interface. In the background, a silhouette of a person is working at a desk, with a classical statue bust placed on the side. The image conveys productivity and digital organization in a wide 16:9 frame.",
+   "added_at": "2026-12-24T08:30:49+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false
+  },
   {
    "url": "https://www.fermionresearch.com/research/neutrino-2/",
    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
@@ -1639,7 +1743,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 31,
+  "calls": 35,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1647,7 +1751,7 @@
   "count": 5
  },
  "last_post_at": "2026-12-24T07:31:03+00:00",
- "last_fetch_at": "2026-12-24T08:00:55+00:00",
+ "last_fetch_at": "2026-12-24T08:30:49+00:00",
  "next_gap_minutes": 83,
  "health": {
   "sources": {
@@ -1680,7 +1784,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -1788,7 +1892,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 96,
+    "failures": 97,
     "alerted": true
    },
    "Electrek": {
@@ -1872,7 +1976,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
