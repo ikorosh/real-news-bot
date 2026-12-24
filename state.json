@@ -1945,55 +1945,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-   "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-   "summary": "Article URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct Comments URL: https://news.ycombinator.com/item?id=51036197 Points: 453 # Comments: 192",
-   "published": "2026-12-24T11:35:41+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-     "post_url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
-    },
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-     "post_url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
-    },
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-     "post_url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602"
-    }
-   ],
-   "alias_urls": [
-    "https://reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24",
-    "https://thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-    "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "دادگاه هلند فروش عینک‌های هوشمند Meta رو ممنوع کرد",
-   "summary_fa": "دادگاهی در هلند حکم داده که فروش عینک‌های هوشمند Meta به دلیل مسائل مربوط به حریم خصوصی و نقض قوانین، باید فوراً متوقف بشه. این حکم ضربه بزرگی به برنامه‌های سخت‌افزاری Meta در بازار اروپا محسوب می‌شه.\n\nاین عینک‌ها که قابلیت ضبط ویدئو و تعامل با هوش مصنوعی رو دارن، به دلیل نگرانی‌های امنیتی و نحوه جمع‌آوری داده‌ها از محیط اطراف، زیر ذره‌بین نهادهای نظارتی قرار گرفتن. حالا Meta باید فروش این محصولات رو در هلند متوقف کنه تا تکلیف پرونده‌های حقوقی مشخص بشه.",
-   "emoji": "🛡",
-   "image_prompt": "A wide 16:9 composition featuring a pair of modern smart glasses resting on a wooden table, partially obscured by a red digital 'stop' symbol overlay. In the background, a blurred courtroom interior with a judge's gavel resting on a desk. The lighting is moody and serious, emphasizing the conflict between consumer technology and legal regulations. The focus is on the glasses, highlighting their camera lens and sleek frame design.",
-   "added_at": "2026-12-24T13:01:03+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
