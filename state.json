@@ -1116,7 +1116,13 @@
   "https://aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss": "2026-12-24T02:01:02+00:00",
   "https://bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss": "2026-12-24T02:01:02+00:00",
   "https://interestingengineering.com/energy/chinese-team-recover-silver-old-solar-cells": "2026-12-24T02:31:05+00:00",
-  "https://aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss": "2026-12-24T02:31:05+00:00"
+  "https://aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss": "2026-12-24T02:31:05+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13681": "2026-12-24T03:01:00+00:00",
+  "https://newatlas.com/medical-devices/noodles-tapeworms-shrink-medical-implants": "2026-12-24T03:01:00+00:00",
+  "https://zoomit.ir/accessories/473671-xiaomi-power-bank-10000-55w-global": "2026-12-24T03:01:00+00:00",
+  "https://devin.ai/blog/neon-vs-opus": "2026-12-24T03:01:00+00:00",
+  "https://lithowar.com/stand-with-asml": "2026-12-24T03:01:00+00:00",
+  "https://aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss": "2026-12-24T03:01:00+00:00"
  },
  "queue": [
   {
@@ -1666,7 +1672,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 10,
+  "calls": 11,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1674,7 +1680,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-23T18:25:53+00:00",
- "last_fetch_at": "2026-12-24T02:31:05+00:00",
+ "last_fetch_at": "2026-12-24T03:01:00+00:00",
  "next_gap_minutes": 55,
  "health": {
   "sources": {
@@ -1743,7 +1749,7 @@
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "NVIDIA YouTube": {
@@ -1751,11 +1757,11 @@
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "The Verge": {
@@ -1807,7 +1813,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -1815,7 +1821,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 85,
+    "failures": 86,
     "alerted": true
    },
    "Electrek": {
@@ -1847,7 +1853,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Simon Willison": {
@@ -1867,7 +1873,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Product Hunt": {
@@ -1899,11 +1905,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
