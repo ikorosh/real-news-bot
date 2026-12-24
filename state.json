@@ -1089,37 +1089,6 @@
  },
  "queue": [
   {
-   "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-   "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
-   "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to use products from subsidized businesses. The article Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses appeared first on The Decoder .",
-   "published": "2026-12-23T12:10:16+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/07/china_flag_visual-2.png",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-     "post_url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "شانگهای به کسب‌وکارهای کوچک برای استفاده از هوش مصنوعی یارانه می‌دهد",
-   "summary_fa": "شهر شانگهای طرح جدیدی رو برای حمایت از کسب‌وکارهای خرد راه انداخته که در اون ماهانه تا ۵۰۰۰ یوان اعتبار برای استفاده از توکن‌های هوش مصنوعی به اون‌ها اختصاص داده می‌شه. این اعتبارها از طریق یک پلتفرم ابری مرکزی و بدون نیاز به ثبت‌نام پیچیده در اختیار شرکت‌ها قرار می‌گیره.\n\nهدف از این کار، تشویق شرکت‌های کوچک به استفاده از ابزارهای هوش مصنوعی و همچنین ایجاد یک کتابخانه از ایجنت‌های هوشمند برای استفاده در بخش‌های دولتیه. این اقدام بخشی از تلاش گسترده برای توسعه زیرساخت‌های هوش مصنوعی در این شهره.\n\nالبته این یارانه فقط برای استفاده از پلتفرم‌های ابری خاصی که دولت تایید کرده قابل استفاده‌ست.",
-   "emoji": "🤖",
-   "image_prompt": "A futuristic cityscape of Shanghai with digital data streams flowing between modern office buildings. In the foreground, a small business storefront is illuminated by a glowing holographic interface showing AI token credits being added to a digital wallet. Abstract representations of AI agents as glowing nodes are connecting to the cloud. The scene is vibrant and tech-focused, capturing the integration of government support and advanced technology, wide 16:9 frame.",
-   "added_at": "2026-12-23T12:25:34+00:00",
-   "queued_at": "2026-12-23T12:25:34+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
    "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 — stricter US government rules against remote AI GPU access from China squeeze cloud service provider revenues, tightening spending plans",
    "summary": "Semiconductor analyst firm TrendForce says that the U.S. Bureau of Industry and Security's crackdown on Chinese AI labs remotely accessing American accelerators will lead to lower server demand, potentially reducing DRAM and NAND pricing in 2027.",
