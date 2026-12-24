@@ -1800,15 +1800,15 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 3,
-  "consecutive_failures": 0
+  "calls": 4,
+  "consecutive_failures": 1
  },
  "ai_images": {
   "date": "2026-12-23",
   "count": 7
  },
  "last_post_at": "2026-12-23T18:25:53+00:00",
- "last_fetch_at": "2026-12-24T00:30:53+00:00",
+ "last_fetch_at": "2026-12-24T01:00:56+00:00",
  "next_gap_minutes": 55,
  "health": {
   "sources": {
@@ -1949,7 +1949,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 81,
+    "failures": 82,
     "alerted": true
    },
    "Electrek": {
@@ -2037,7 +2037,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
