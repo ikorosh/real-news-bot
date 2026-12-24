@@ -2181,7 +2181,7 @@
   "edu": 1
  },
  "inbox": {
-  "offset": 946222559,
+  "offset": 946222560,
   "drafts": {
    "13": {
     "url": "https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA",
@@ -2296,6 +2296,44 @@
      }
     ],
     "created": "2026-12-24T14:40:40+00:00"
+   },
+   "28": {
+    "url": "https://github.com/PostHog/tastelab/releases/latest",
+    "title": "معرفی ابزار TasteLab برای پیش‌نمایش طرح‌های رابط کاربری پیش از کدنویسی توسط ایجنت‌ها",
+    "summary": "",
+    "published": "",
+    "source_name": "",
+    "tier": "media",
+    "topic_hint": "",
+    "image_url": "",
+    "sources": [
+     {
+      "name": "admin",
+      "tier": "official",
+      "type": "feed",
+      "url": "https://github.com/PostHog/tastelab/releases/latest",
+      "post_url": ""
+     }
+    ],
+    "alias_urls": [],
+    "importance": 8,
+    "topic": "admin",
+    "category": "technology",
+    "title_fa": "معرفی ابزار TasteLab برای پیش‌نمایش طرح‌های رابط کاربری پیش از کدنویسی توسط ایجنت‌ها",
+    "summary_fa": "تیم PostHog ابزاری به نام TasteLab را منتشر کرده که به کاربران اجازه می‌دهد پیش از آنکه ایجنت‌های هوش مصنوعی کد رابط کاربری را بنویسند، طرح‌های پیشنهادی را در مرورگر مشاهده و ویرایش کنند. این کار باعث می‌شود کاربر قبل از نهایی شدن کد، طرح مورد نظر خود را انتخاب یا اصلاح کند.\n\nاین ابزار به صورت یک MCP Server محلی روی سیستم‌عامل‌های مک، ویندوز و لینوکس اجرا می‌شود و از ابزارهایی مانند Claude Code، Cursor، Codex، OpenCode و Pi پشتیبانی می‌کند. کاربران می‌توانند در محیط این ابزار متن دکمه‌ها را تغییر دهند یا طرح‌های ذهنی خود را ترسیم کنند تا ایجنت بر اساس آن کدنویسی را انجام دهد. استفاده از خود TasteLab رایگان است، اما هزینه مدل هوش مصنوعی مورد استفاده جداگانه محاسبه می‌شود.",
+    "emoji": "",
+    "image_prompt": "A minimalist digital workspace showing multiple abstract interface layout variations displayed side by side on a browser screen. A cursor is hovering over one of the designs, suggesting a selection process. The background is clean and neutral, emphasizing the concept of prototyping and design iteration before the final implementation phase. No text or specific branding is visible, focusing purely on the workflow of choosing between different software UI concepts.",
+    "added_at": "",
+    "queued_at": "",
+    "attempts": 0,
+    "photo_sent": false,
+    "media": [
+     {
+      "type": "photo",
+      "id": "AgACAgQAAxkBAAMVay0tcJzDiksfUJhq3HF1xzP2xVsAAkQ1axvRX3BROv3ycpI0AXkBAAMCAAN5AAM9BA"
+     }
+    ],
+    "created": "2026-12-24T17:55:35+00:00"
    }
   }
  },
@@ -2311,7 +2349,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 92,
+  "calls": 93,
   "consecutive_failures": 0
  },
  "ai_images": {
