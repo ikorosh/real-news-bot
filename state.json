@@ -1077,7 +1077,15 @@
   "https://bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss": "2026-12-23T23:30:53+00:00",
   "https://bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss": "2026-12-23T23:30:53+00:00",
   "https://bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss": "2026-12-23T23:30:53+00:00",
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYmxqd2QzTFBZX2p2MWh3Qzhod3U5cUhLR0htcEdHSXFkYWVZTGJVNS1SMmF3U2pXZmgxMEhjeFVVQ1FNVS14bWp1bGNIMVh2MlozVGxtaFNsLUVsRndVVVloZUVyQmI5Z3Jpcnc2cFhhYl9SeEY5emo3UXRHRUotZ2N3X0NhbHZFbEdZM2lIdXZSTFoxMlI0Q3BhOUlVLXc3bkE?oc=5": "2026-12-23T23:30:53+00:00"
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYmxqd2QzTFBZX2p2MWh3Qzhod3U5cUhLR0htcEdHSXFkYWVZTGJVNS1SMmF3U2pXZmgxMEhjeFVVQ1FNVS14bWp1bGNIMVh2MlozVGxtaFNsLUVsRndVVVloZUVyQmI5Z3Jpcnc2cFhhYl9SeEY5emo3UXRHRUotZ2N3X0NhbHZFbEdZM2lIdXZSTFoxMlI0Q3BhOUlVLXc3bkE?oc=5": "2026-12-23T23:30:53+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13678": "2026-12-24T00:01:03+00:00",
+  "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0": "2026-12-24T00:01:03+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13677": "2026-12-24T00:01:03+00:00",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV2hrWWt4ZGtsWlprSzBkMTRpRks0aFhFNXNseFBGUm53SmVpN3QyWGl5SFlYT0lvRFNwMGtCaVNhU1Vid0tXbGxLamUyV05MWWpiZlFMaDJXX2JNb0xCY0hfOElQenRKYVlCaGRjR2tFaDBteUU4T3NycEk2OHg2enJfVFNSc3VqbkJlaS0tRFlITGtWdWMxcHlzMFlmbDc0b2Voag?oc=5": "2026-12-24T00:01:03+00:00",
+  "https://pagedout.institute/download/PagedOut_010.pdf": "2026-12-24T00:01:03+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss": "2026-12-24T00:01:03+00:00",
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5": "2026-12-24T00:01:03+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss": "2026-12-24T00:01:03+00:00"
  },
  "queue": [
   {
@@ -1640,37 +1648,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://eieio.games/shellvetica/",
-   "title": "Shellvetica",
-   "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 117 # Comments: 21",
-   "published": "2026-12-23T17:13:48+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://eieio.games/shellvetica/",
-     "post_url": "https://eieio.games/shellvetica/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "معرفی Shellvetica؛ فونتی که ترمینال شما را به سبک کلاسیک در می‌آورد",
-   "summary_fa": "پروژه Shellvetica یک فونت متن‌باز و جذاب برای کسانی هست که با محیط ترمینال و خط فرمان زیاد کار می‌کنن. این فونت با الهام از تایپوگرافی کلاسیک طراحی شده و هدفش اینه که محیط ترمینال رو خواناتر و در عین حال زیباتر کنه تا خستگی چشم در زمان کدنویسی طولانی کمتر بشه.\n\nاین فونت برای توسعه‌دهندگان و کاربران لینوکس و مک که به شخصی‌سازی محیط کاریشون اهمیت می‌دن، عالیه. می‌تونید این پروژه رو از گیت‌هاب دریافت کنید و به راحتی روی سیستم‌عامل خودتون نصبش کنید تا ظاهر محیط کدنویسی‌تون تغییر کنه.",
-   "emoji": "💻",
-   "image_prompt": "A close-up view of a computer screen showing a terminal window filled with lines of code. The text uses a distinct, elegant, and retro-inspired font style. The background of the terminal is a deep, dark charcoal color, and the code syntax is highlighted in soft, readable colors. The focus is sharp on the characters, with a slight blur on the surrounding desk environment in a 16:9 frame.",
-   "added_at": "2026-12-23T17:55:52+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
@@ -1786,12 +1763,10 @@
   }
  ],
  "posted": {
-  "date": "2026-12-23",
-  "total": 10,
-  "topics": {
-   "ai_tech": 10
-  },
-  "edu": 3
+  "date": "2026-12-24",
+  "total": 0,
+  "topics": {},
+  "edu": 0
  },
  "inbox": {
   "offset": 946222548,
@@ -1846,8 +1821,8 @@
   "last_try_at": "2026-12-23T18:25:53+00:00"
  },
  "gemini": {
-  "date": "2026-12-23",
-  "calls": 126,
+  "date": "2026-12-24",
+  "calls": 1,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1855,7 +1830,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-23T18:25:53+00:00",
- "last_fetch_at": "2026-12-23T23:30:53+00:00",
+ "last_fetch_at": "2026-12-24T00:01:03+00:00",
  "next_gap_minutes": 55,
  "health": {
   "sources": {
@@ -1996,7 +1971,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 79,
+    "failures": 80,
     "alerted": true
    },
    "Electrek": {
@@ -2089,7 +2064,7 @@
    }
   },
   "alerts": {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "count": 0,
    "keys": []
   },
