@@ -1274,7 +1274,15 @@
   "https://aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss": "2026-12-24T11:00:58+00:00",
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUzlSVnVYRjFmU0NqeWU5TnBNcHBnRzJQWkM0X3dRWnVyUWNSYXZqbjVhdG1idzVTYTlwMDRnQkRJQWhNdHlSa3pRYVBZckw1aWtlSE9MVThQU3l6cF9pRzBDWHUxeXNIYzBaMS1rQzMwNTJqdlM3cEE5NHpYUkhVaV9SRVVEZ2ZoS1dKRzBTX0MwZ0lqSGJyYm5iYkM5NXZIQTVibzVuOFRseEgyM0tyMG9USGVMejNWdUtZYTVuamJKT2ZtTXJr?oc=5": "2026-12-24T11:00:58+00:00",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXlnT1NRN09yRTEtUk1KU041dlE2X0VEM29OOUhXaWl2QWM4azlKN3RfUGlCTGdCN1B2RHhTdzV1UTlHaURTSGJTLTBRTlkyN08tLWIyMUJZQWVYd2FsZXUwcmQxQTlhZHpXd253dnU3ZjFTYlJ1WnNiT1JadUNGYVB2dG9wMlc3ajdZZVA0cXN0ODFMSWdhOVI1OEJldw?oc=5": "2026-12-24T11:00:58+00:00",
-  "https://aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss": "2026-12-24T11:00:58+00:00"
+  "https://aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss": "2026-12-24T11:00:58+00:00",
+  "https://theverge.com/gadgets/1062644/fcc-dji-white-label-ban": "2026-12-24T11:30:51+00:00",
+  "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research": "2026-12-24T11:30:51+00:00",
+  "https://tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls": "2026-12-24T11:30:51+00:00",
+  "https://zoomit.ir/iran-news/473738-rightel-5g-network-expansion-iran-provinces": "2026-12-24T11:30:51+00:00",
+  "https://digiato.com/promoted/hoya-lens-buying-guide-choosing-the-right-lenses-for-your-needs": "2026-12-24T11:30:51+00:00",
+  "https://aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss": "2026-12-24T11:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQzIzQk1UNWc1MzRpNGZST2k3YVczR1dWRWhEVE1QVTFPZzR3WXhWVnV3ZmRuTTFJODBVZEhnNTMyM0FTNHl2aWdDTHRDek1ySDFyeUlrWHRpMUlpbkRvUmRCa1ZvLVJPWEw2eFFuNUtwYWJBWEVEYks1SUxJZlM4dDZva2ZQeTg3cHZfaU4xdzhXNG9TOUNQX09OVnVUc1ZHSWVMNjBvd0U2aGtScFNuSWk2amlMM3M2TmlDUTlMVE05SkJzU2FGX3lR?oc=5": "2026-12-24T11:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOHdFRW9kb3BTWnhJSlFyVmUtU3ZHVUljN0hsbU5RVm81bXI3dU1oOWdSSlJBeGgzNDhBWGNOQWM4SXNXbzlUVUhBc0syT0NhQVJmVEV4UV9CNjNSQlJKMUV4d3hMY0lUT2VSQkxkVFN2SVNvSTNYTEpZSVN4M2ZmVDEwY2hySkQxWHZXam5jbjBKcm9FZEEzMzN6WVNERUM1UzJTVms3VmJlSFRFTUJDRVBQVU9GT3RzOEZOVk5B?oc=5": "2026-12-24T11:30:51+00:00"
  },
  "queue": [
   {
@@ -1912,7 +1920,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 49,
+  "calls": 51,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1920,7 +1928,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-24T11:00:58+00:00",
- "last_fetch_at": "2026-12-24T11:00:58+00:00",
+ "last_fetch_at": "2026-12-24T11:30:51+00:00",
  "next_gap_minutes": 76,
  "health": {
   "sources": {
@@ -2061,7 +2069,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 102,
+    "failures": 103,
     "alerted": true
    },
    "Electrek": {
@@ -2093,7 +2101,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -2149,7 +2157,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
@@ -2159,6 +2167,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
