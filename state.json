@@ -1832,6 +1832,11 @@
    "title": "Ukraine and European allies call for 48-hour truce to be extended",
    "title_fa": "درخواست اوکراین و متحدانش برای تمدید آتش‌بس ۴۸ ساعته",
    "at": "2026-12-24T11:00:58+00:00"
+  },
+  {
+   "title": "[edu tool] Deep-Live-Cam",
+   "title_fa": "معرفی Deep-Live-Cam؛ ابزاری برای تعویض چهره و دیپ‌فیک به صورت زنده",
+   "at": "2026-12-24T12:20:45+00:00"
   }
  ],
  "posted": {
@@ -1841,7 +1846,7 @@
    "ai_tech": 7,
    "world_major": 1
   },
-  "edu": 0
+  "edu": 1
  },
  "inbox": {
   "offset": 946222553,
@@ -1928,23 +1933,24 @@
   "used": [
    "https://github.com/fastrepl/anarlog",
    "tip:state-tracking-with-git",
-   "tip:calibrating-agentic-eagerness"
+   "tip:calibrating-agentic-eagerness",
+   "https://github.com/hacksider/Deep-Live-Cam"
   ],
-  "last_kind": "tip",
-  "last_try_at": "2026-12-23T18:25:53+00:00"
+  "last_kind": "tool",
+  "last_try_at": "2026-12-24T12:20:45+00:00"
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 55,
+  "calls": 57,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-24",
   "count": 7
  },
- "last_post_at": "2026-12-24T11:00:58+00:00",
+ "last_post_at": "2026-12-24T12:20:45+00:00",
  "last_fetch_at": "2026-12-24T12:01:00+00:00",
- "next_gap_minutes": 76,
+ "next_gap_minutes": 48,
  "health": {
   "sources": {
    "Apple ML": {
@@ -2182,6 +2188,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
