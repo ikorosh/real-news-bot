@@ -1896,39 +1896,7 @@
    "photo_sent": false
   }
  ],
- "waiting": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-   "title": "Two Indian crew missing after tankers struck off Oman coast",
-   "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
-   "published": "2026-12-24T16:04:11+00:00",
-   "source_name": "Al Jazeera",
-   "tier": "world",
-   "topic_hint": "world_major",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "tier": "world",
-     "type": "feed",
-     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-     "post_url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 9,
-   "topic": "world_major",
-   "category": "war",
-   "title_fa": "وقوع حادثه برای نفت‌کش‌ها در تنگه هرمز و مفقود شدن خدمه",
-   "summary_fa": "گزارش‌ها حاکی از اینه که حداقل سه نفت‌کش در تنگه هرمز با مین‌های دریایی برخورد کردن. این حادثه باعث شده تا عملیات امداد و نجات برای خدمه مفقود شده، از جمله دو تبعه هندی، آغاز بشه.\n\nتنگه هرمز یکی از حیاتی‌ترین مسیرهای انتقال انرژی در جهانه و هرگونه ناامنی در این منطقه می‌تونه تاثیرات گسترده‌ای روی قیمت جهانی نفت و امنیت کشتیرانی داشته باشه. مقامات نظامی در حال بررسی ابعاد این حادثه هستن و وضعیت در منطقه همچنان حساس گزارش می‌شه.",
-   "emoji": "🌍",
-   "image_prompt": "A wide 16:9 shot of a calm, dark sea at dawn with silhouettes of large oil tankers in the distance. In the foreground, a small, weathered buoy floats on the water, symbolizing the maritime route. The atmosphere is tense and quiet, with a hazy horizon. The scene is symbolic, focusing on the scale of the tankers and the vastness of the ocean, without showing any specific flags or political symbols.",
-   "added_at": "2026-12-24T16:31:10+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
-  }
- ],
+ "waiting": [],
  "recent_published": [
   {
    "title": "Anthropic says AI agents now handle roughly half of its AI research work",
