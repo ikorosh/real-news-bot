@@ -1472,47 +1472,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xRzVyV19yaGdFLTVMdFlnS3dRSlN4ZTYtQXNHa1ROV2ZCOGpJR0YzWDg5MVFNNzh3ZEptZU9VSXBQOG5jcGdjWGZSclpVaUpqeVNVYWF2cjVYcjZ6Q2xkV0lkQ2RBcldrSllNTnBDdXV5eWFJUTNBTU9R0gGOAUFVX3lxTE0xam1KQ1pXc1N0VWNOZEJBRzhCdkxMZzQ2VTc1YlJhV3N2ZXItWHVJbVZvMUwzVkstbjhtTDQ3Z3VobDc3RzFRLUFOWFBfSXVrdVQ0RFFsR1hyWGdJeXVoTlp6THZHQlJ6aEw1NGhETGNNSVlFTnd0d1NhcnktN0w2OFRVVkFqMlk4cTRtR1E?oc=5",
-   "title": "Hackers increasingly exploit Chinese open-weight AI models for cyberattacks",
-   "summary": "Hackers increasingly exploit Chinese open-weight AI models for cyberattacks Chosunbiz",
-   "published": "2026-12-24T04:49:00+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xRzVyV19yaGdFLTVMdFlnS3dRSlN4ZTYtQXNHa1ROV2ZCOGpJR0YzWDg5MVFNNzh3ZEptZU9VSXBQOG5jcGdjWGZSclpVaUpqeVNVYWF2cjVYcjZ6Q2xkV0lkQ2RBcldrSllNTnBDdXV5eWFJUTNBTU9R0gGOAUFVX3lxTE0xam1KQ1pXc1N0VWNOZEJBRzhCdkxMZzQ2VTc1YlJhV3N2ZXItWHVJbVZvMUwzVkstbjhtTDQ3Z3VobDc3RzFRLUFOWFBfSXVrdVQ0RFFsR1hyWGdJeXVoTlp6THZHQlJ6aEw1NGhETGNNSVlFTnd0d1NhcnktN0w2OFRVVkFqMlk4cTRtR1E?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xRzVyV19yaGdFLTVMdFlnS3dRSlN4ZTYtQXNHa1ROV2ZCOGpJR0YzWDg5MVFNNzh3ZEptZU9VSXBQOG5jcGdjWGZSclpVaUpqeVNVYWF2cjVYcjZ6Q2xkV0lkQ2RBcldrSllNTnBDdXV5eWFJUTNBTU9R0gGOAUFVX3lxTE0xam1KQ1pXc1N0VWNOZEJBRzhCdkxMZzQ2VTc1YlJhV3N2ZXItWHVJbVZvMUwzVkstbjhtTDQ3Z3VobDc3RzFRLUFOWFBfSXVrdVQ0RFFsR1hyWGdJeXVoTlp6THZHQlJ6aEw1NGhETGNNSVlFTnd0d1NhcnktN0w2OFRVVkFqMlk4cTRtR1E?oc=5"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZXzZudnBmYVRWWFF0YU5DZDlhM1owMC1xM3plSU11UmVKaWN2NjhZYXZsdTJrc05reHRtTEhEcnpCNDJhbHlkYWRfWndmV0tOTl9sNjBHdkdUQ1IwUUlhRWR6SFR6WjFEbEZFS0hveHZQM3hSTVE?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZXzZudnBmYVRWWFF0YU5DZDlhM1owMC1xM3plSU11UmVKaWN2NjhZYXZsdTJrc05reHRtTEhEcnpCNDJhbHlkYWRfWndmV0tOTl9sNjBHdkdUQ1IwUUlhRWR6SFR6WjFEbEZFS0hveHZQM3hSTVE?oc=5"
-    }
-   ],
-   "alias_urls": [
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZXzZudnBmYVRWWFF0YU5DZDlhM1owMC1xM3plSU11UmVKaWN2NjhZYXZsdTJrc05reHRtTEhEcnpCNDJhbHlkYWRfWndmV0tOTl9sNjBHdkdUQ1IwUUlhRWR6SFR6WjFEbEZFS0hveHZQM3hSTVE?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xRzVyV19yaGdFLTVMdFlnS3dRSlN4ZTYtQXNHa1ROV2ZCOGpJR0YzWDg5MVFNNzh3ZEptZU9VSXBQOG5jcGdjWGZSclpVaUpqeVNVYWF2cjVYcjZ6Q2xkV0lkQ2RBcldrSllNTnBDdXV5eWFJUTNBTU9R0gGOAUFVX3lxTE0xam1KQ1pXc1N0VWNOZEJBRzhCdkxMZzQ2VTc1YlJhV3N2ZXItWHVJbVZvMUwzVkstbjhtTDQ3Z3VobDc3RzFRLUFOWFBfSXVrdVQ0RFFsR1hyWGdJeXVoTlp6THZHQlJ6aEw1NGhETGNNSVlFTnd0d1NhcnktN0w2OFRVVkFqMlk4cTRtR1E?oc=5"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "سوءاستفاده هکرها از مدل‌های هوش مصنوعی متن‌باز چینی",
-   "summary_fa": "گزارش‌ها نشون می‌ده که هکرها دارن به شکل گسترده‌ای از مدل‌های هوش مصنوعی متن‌باز (Open-weight) چینی برای انجام حملات سایبری استفاده می‌کنن. این مدل‌ها که دسترسی بهشون آزاده، حالا تبدیل به ابزاری برای خودکارسازی حملات و دور زدن سیستم‌های امنیتی شدن.\n\nاین موضوع نگرانی‌های زیادی رو درباره امنیت مدل‌های هوش مصنوعی ایجاد کرده. چون وقتی وزن‌های یک مدل هوش مصنوعی منتشر می‌شه، کنترل روی نحوه استفاده از اون بسیار سخت می‌شه و افراد با اهداف مخرب می‌تونن اون رو برای کارهای غیراخلاقی یا حملات پیچیده شخصی‌سازی کنن.",
-   "emoji": "🛡",
-   "image_prompt": "A wide 16:9 frame showing a digital landscape of glowing neural network nodes being manipulated by shadowy, hooded figures. In the center, a large, complex geometric structure representing an AI model is being dismantled by digital tendrils. The background features a dark, abstract server room with flickering lights. The scene conveys a sense of cyber-espionage and the vulnerability of open-source technology, with silhouettes of classical figures watching the chaos from the shadows.",
-   "added_at": "2026-12-24T06:01:04+00:00",
-   "queued_at": "2026-12-24T06:01:04+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nUFZ1MjdYNWlYQUV2VjhpT0I1cWFxek14WHE4TXRMOEhzQUpWNUE5cEVWSFZsZThxSlFMbHVldndUbHZCVm9uR1FUOVprZ1dtOEQydVhuSG1STFJwVThEYk1yWHdqd2JiRlVnRGR6NGw3WjBkUWVWMGlLQQ?oc=5",
    "title": "Muse Video 2 Launches on Higgsfield, Enabling Simultaneous Audio and Music Generation",
    "summary": "Muse Video 2 Launches on Higgsfield, Enabling Simultaneous Audio and Music Generation VOCO News",
