@@ -1185,7 +1185,15 @@
   "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkZSN0pOaEVDelN3endpWGZRVjV3WlVneGg2N0REaUJzVDVsZDlrbFJxNE9rVGIwUC1SZno2VWM0RF9sNnk5RURqbTNlanQ2d0hTWVNpQWgxV0h5U0xOU19CLXZaS0g2WUlrRWhCREFIZnlnRDZ2VHlxdFoxM0VmUERVVDQ2b0FsRi1YSHg1dDJSb3NNZlQ0Wi1Gbw?oc=5": "2026-12-24T06:30:48+00:00",
   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYS1aNjZTampkSXlkQURTbm9nOXhwN3p3dzBmSE5wM2ZFQXVIRWZ2aS15dEpDNDlCX1pHaEl6alhwNDlQZ3RLYlloQWJHalM5ZWctSTctdTBUMUVFc2pFamszeVBBZVU5cVgwYUZMZy03OTA5WVV3ajZycGRXTkJ4N3FqTVY3bGNpZWlxRGhrX1I?oc=5": "2026-12-24T06:30:48+00:00",
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5": "2026-12-24T06:30:48+00:00",
-  "https://bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss": "2026-12-24T06:30:48+00:00"
+  "https://bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss": "2026-12-24T06:30:48+00:00",
+  "https://marktechpost.com/2026/12/23/google-gemini-helium-release": "2026-12-24T07:01:00+00:00",
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01YzFlWDRQd09Va1lTOEhMZElQNDRVcTFEZHVUZC1qQV9nMHRyMUp6SFg2WTJZMWg4OXdOSGlkMmpHb1FlakJoWmhZMTFxUEx5enc?oc=5": "2026-12-24T07:01:00+00:00",
+  "https://zoomit.ir/ai-articles/473720-openai-federal-agency-proposal": "2026-12-24T07:01:00+00:00",
+  "https://zoomit.ir/energy-environment/473227-lake-titicaca-water-level-crisis": "2026-12-24T07:01:00+00:00",
+  "https://digiato.com/iran-technology-news/ecotrust-shooting-team-launch": "2026-12-24T07:01:00+00:00",
+  "https://news.ycombinator.com/item?id=51031812": "2026-12-24T07:01:00+00:00",
+  "https://aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss": "2026-12-24T07:01:00+00:00",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQnoyWkdGelp4RU9hQ1lHYlI4Wk41blQxZHI3R3hsVUl2OGxLUFFmQWVWeHVSMU14T0RHX1VjTHRhMndmelRUSGJ6bTVzRzVvR1dkT29BV0JKNG1kVVBqdG1SZFF5d0FqMlluTU1aTllZOFI2NEN0UWt2RFY0eHEybjRwcVlFWUtrM3NJRFg3WFBQYkh2eElWRmM5VVk?oc=5": "2026-12-24T07:01:00+00:00"
  },
  "queue": [
   {
@@ -1278,6 +1286,37 @@
    "image_prompt": "A creative studio setup in a wide 16:9 frame, featuring a floating holographic interface displaying a timeline of video frames, audio waveforms, and musical notes merging into one. A silhouette of a person stands in front of the interface, interacting with the digital elements. The background is a soft-focus, modern creative space with abstract geometric shapes representing the fusion of different media types. The lighting is vibrant and focused on the central holographic display.",
    "added_at": "2026-12-24T06:30:48+00:00",
    "queued_at": "2026-12-24T06:30:48+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+   "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+   "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost .",
+   "published": "2026-12-24T06:45:15+00:00",
+   "source_name": "MarkTechPost",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-2-1-scaled.png",
+   "sources": [
+    {
+     "name": "MarkTechPost",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+     "post_url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 8,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "گوگل مدل جدید Gemini Helium را با پنجره متنی یک میلیون توکنی عرضه کرد",
+   "summary_fa": "گوگل مدل جدیدی به اسم Gemini Helium رو معرفی کرده که تمرکز اصلیش روی کدنویسی و استفاده در ایجنت‌های هوشمند هست. این مدل از پنجره متنی یک میلیون توکنی پشتیبانی می‌کنه که اجازه می‌ده حجم خیلی زیادی از اطلاعات رو یک‌جا پردازش کنه.\n\nاین مدل در شاخص تحلیل هوش مصنوعی امتیاز ۵۵ رو گرفته و با قیمت ۱.۵ دلار برای ورودی و ۷.۵ دلار برای خروجی به ازای هر میلیون توکن عرضه شده. البته گوگل اشاره کرده که در حالت تفکر عمیق، خروجی‌های این مدل ممکنه کمی طولانی و پرحرف باشه.",
+   "emoji": "🤖",
+   "image_prompt": "A high-tech digital workspace featuring a glowing abstract brain structure made of interconnected nodes and lines of code. In the center, a sleek, minimalist server rack icon sits on a clean desk. Surrounding the scene are floating data streams representing massive context windows. The background is a soft, neutral gradient. A silhouette of a person sitting at a desk is visible in the foreground, looking at a holographic display of complex data patterns, 16:9 aspect ratio.",
+   "added_at": "2026-12-24T07:01:00+00:00",
+   "queued_at": "2026-12-24T07:01:00+00:00",
    "attempts": 0,
    "photo_sent": false
   }
@@ -1540,7 +1579,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 25,
+  "calls": 27,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1548,7 +1587,7 @@
   "count": 4
  },
  "last_post_at": "2026-12-24T06:55:35+00:00",
- "last_fetch_at": "2026-12-24T06:30:48+00:00",
+ "last_fetch_at": "2026-12-24T07:01:00+00:00",
  "next_gap_minutes": 31,
  "health": {
   "sources": {
@@ -1581,7 +1620,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -1613,23 +1652,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 1,
-    "alerted": false
-   },
-   "DeepMind YouTube": {
-    "failures": 1,
-    "alerted": false
-   },
-   "NVIDIA YouTube": {
     "failures": 2,
     "alerted": false
    },
+   "DeepMind YouTube": {
+    "failures": 2,
+    "alerted": false
+   },
+   "NVIDIA YouTube": {
+    "failures": 3,
+    "alerted": false
+   },
    "Tesla YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "The Verge": {
@@ -1689,7 +1728,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 93,
+    "failures": 94,
     "alerted": true
    },
    "Electrek": {
@@ -1741,7 +1780,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Product Hunt": {
@@ -1787,6 +1826,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
