@@ -1094,7 +1094,10 @@
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM19oX1dmX09sMGFhQnczeEhsNHpIVFlQTUd4MWtLSzAwcjVwMDdjekh4NDg0Rk8yZExmQjhkcHZYcDFpOF9tNHJwOTFsNXJvUDlNRHhiNlNnMUVFRXRJNDJ6VzBaUFNqZGd1YVNDTklILW10Vy1zeUR4dzBrSldHSm8wcUxyVjlBcUltb0Y0cVA1Y0t5c04wT3FpMFhKTER5Yi1MVktaVjV4MVFvQXluLWJkZS1Odw?oc=5": "2026-12-24T00:30:53+00:00",
   "https://aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss": "2026-12-24T00:30:53+00:00",
   "https://aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss": "2026-12-24T00:30:53+00:00",
-  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaGtndEhpSjdkNnFtWHZlb2J5MVk3a3ZBWmtoemVsUjVFbFdxV0JWY1d3dGtvTWtUeEN2Qm9YU1llTGU5ZmlOMmNULWZMODFWTlBaSW8wT09YU3VLTXBCUWM1LVlXcDVkbHlKRVRtU3J5YUhHZmVLOUVYMkozRW1IVHNib2Utd2Q2V0p2RQ?oc=5": "2026-12-24T00:30:53+00:00"
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaGtndEhpSjdkNnFtWHZlb2J5MVk3a3ZBWmtoemVsUjVFbFdxV0JWY1d3dGtvTWtUeEN2Qm9YU1llTGU5ZmlOMmNULWZMODFWTlBaSW8wT09YU3VLTXBCUWM1LVlXcDVkbHlKRVRtU3J5YUhHZmVLOUVYMkozRW1IVHNib2Utd2Q2V0p2RQ?oc=5": "2026-12-24T00:30:53+00:00",
+  "https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss": "2026-12-24T01:30:50+00:00",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb2NUWTRFYTNiNWliUkZjOHBqazhaVTNDU2x2UkdKRmlwelhCTWRscUgwTGVocllxc2ZXQXBVQ05faHZBQ2Mxb09LWUloX1JJSWluWWl2NVNUcVRwWlY1d0YzMjFucVVpOG1jdng3S3ZzSTc1VEhKbUJ5akxyQTBmT0hETUlBTGFR?oc=5": "2026-12-24T01:30:50+00:00",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVRLcUFtWThGcm5GMkVWbkZoeWY5TGxWVnpFa1pac1UyU2F2RHc5a1g0SWdUR3hnN3hpQlpUQkVUSU9jNFNESllJQUZTc3doVXZuY090ZkZ1dnlIWHRGR1poaHhxUGhUM3dYMWQxU1hBZGRFaFBPLV9TVnBmTHhjdkRkMmtXVHV0WTh2U0diZDVoNHJVZFhoYm5oTzVQRFVtREljWU94R2FTWXpy?oc=5": "2026-12-24T01:30:50+00:00"
  },
  "queue": [
   {
@@ -1694,15 +1697,15 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 4,
-  "consecutive_failures": 1
+  "calls": 6,
+  "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-23",
   "count": 7
  },
  "last_post_at": "2026-12-23T18:25:53+00:00",
- "last_fetch_at": "2026-12-24T01:00:56+00:00",
+ "last_fetch_at": "2026-12-24T01:30:50+00:00",
  "next_gap_minutes": 55,
  "health": {
   "sources": {
@@ -1843,7 +1846,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 82,
+    "failures": 83,
     "alerted": true
    },
    "Electrek": {
@@ -1927,11 +1930,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
