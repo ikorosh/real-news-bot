@@ -2003,7 +2003,7 @@
   "edu": 1
  },
  "inbox": {
-  "offset": 946222555,
+  "offset": 946222556,
   "drafts": {
    "13": {
     "url": "https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA",
@@ -2080,6 +2080,44 @@
      }
     ],
     "created": "2026-12-24T09:00:58+00:00"
+   },
+   "23": {
+    "url": "https://github.com/PostHog/tastelab/releases/latest",
+    "title": "معرفی ابزار TasteLab برای پیش‌نمایش طرح‌های رابط کاربری پیش از کدنویسی توسط ایجنت‌ها",
+    "summary": "",
+    "published": "",
+    "source_name": "",
+    "tier": "media",
+    "topic_hint": "",
+    "image_url": "",
+    "sources": [
+     {
+      "name": "admin",
+      "tier": "official",
+      "type": "feed",
+      "url": "https://github.com/PostHog/tastelab/releases/latest",
+      "post_url": ""
+     }
+    ],
+    "alias_urls": [],
+    "importance": 8,
+    "topic": "admin",
+    "category": "ai",
+    "title_fa": "معرفی ابزار TasteLab برای پیش‌نمایش طرح‌های رابط کاربری پیش از کدنویسی توسط ایجنت‌ها",
+    "summary_fa": "تیم PostHog ابزاری به نام TasteLab را منتشر کرده که به کاربران اجازه می‌دهد پیش از آنکه ایجنت‌های هوش مصنوعی کد رابط کاربری را بنویسند، طرح‌های پیشنهادی را در مرورگر مشاهده و ویرایش کنند. این کار باعث می‌شود کاربر قبل از نهایی شدن کد، خروجی بصری را بررسی کرده و تغییرات لازم را اعمال کند.\n\nاین ابزار به صورت یک MCP Server محلی روی سیستم‌عامل‌های مک، ویندوز و لینوکس اجرا می‌شود و از ابزارهایی مانند Claude Code، Cursor، Codex، OpenCode و Pi پشتیبانی می‌کند. کاربران می‌توانند طرح‌های مختلف را کنار هم ببینند، متن دکمه‌ها را تغییر دهند یا طرح ذهنی خود را ترسیم کنند تا ایجنت بر اساس آن کدنویسی را انجام دهد. استفاده از خود TasteLab رایگان است، اما هزینه مدل‌های هوش مصنوعی مورد استفاده همچنان برقرار است.",
+    "emoji": "",
+    "image_prompt": "A minimalist workspace scene featuring a digital interface design process. Multiple abstract wireframe layouts are displayed on a screen, with a glowing cursor hovering over different design variations. A clean, modern desk setup with a computer monitor showing UI components being arranged and modified. The focus is on the concept of prototyping and visual planning before the final construction of software elements, with a clean and organized aesthetic.",
+    "added_at": "",
+    "queued_at": "",
+    "attempts": 0,
+    "photo_sent": false,
+    "media": [
+     {
+      "type": "photo",
+      "id": "AgACAgQAAxkBAAMVay0tcJzDiksfUJhq3HF1xzP2xVsAAkQ1axvRX3BROv3ycpI0AXkBAAMCAAN5AAM9BA"
+     }
+    ],
+    "created": "2026-12-24T14:40:40+00:00"
    }
   }
  },
@@ -2095,8 +2133,8 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 74,
-  "consecutive_failures": 1
+  "calls": 75,
+  "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-24",
