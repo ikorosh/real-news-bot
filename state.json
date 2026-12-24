@@ -1118,55 +1118,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQel9pY3dyTm9Pc2ZCR1JfNDZZd1djc3VnV0JmZmp5Z2s1Zm96bnJOTDJXSURpZ0QzTDB0SjQtelVSbmRyX0VvM3E3eTBBUmVnUWViS0h3WndENXZxYndXTmlGNG9FcFk1Q0lQSWF6SUZZc0FyblVDOERpd0V1MTN6bDV5Q01YelJwajNPVDVlY0hiMm1YblcyajVzX0oxbXJhNzlEQ2VNTFpIQ0RNSC1EWXE1d2l2bHNBN1NlcmpBbw?oc=5",
-   "title": "Higgsfield Launches Kling 4.5 Preview, Kuaishou's New AI Video Model",
-   "summary": "Higgsfield Launches Kling 4.5 Preview, Kuaishou's New AI Video Model PR Newswire",
-   "published": "2026-12-23T14:00:00+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQel9pY3dyTm9Pc2ZCR1JfNDZZd1djc3VnV0JmZmp5Z2s1Zm96bnJOTDJXSURpZ0QzTDB0SjQtelVSbmRyX0VvM3E3eTBBUmVnUWViS0h3WndENXZxYndXTmlGNG9FcFk1Q0lQSWF6SUZZc0FyblVDOERpd0V1MTN6bDV5Q01YelJwajNPVDVlY0hiMm1YblcyajVzX0oxbXJhNzlEQ2VNTFpIQ0RNSC1EWXE1d2l2bHNBN1NlcmpBbw?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQel9pY3dyTm9Pc2ZCR1JfNDZZd1djc3VnV0JmZmp5Z2s1Zm96bnJOTDJXSURpZ0QzTDB0SjQtelVSbmRyX0VvM3E3eTBBUmVnUWViS0h3WndENXZxYndXTmlGNG9FcFk1Q0lQSWF6SUZZc0FyblVDOERpd0V1MTN6bDV5Q01YelJwajNPVDVlY0hiMm1YblcyajVzX0oxbXJhNzlEQ2VNTFpIQ0RNSC1EWXE1d2l2bHNBN1NlcmpBbw?oc=5"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGYwbG1hTThQTHBOVHFBX25qTUxIMlNKMXpfMXc3OWFVbGNIQ0pVSjdBODBhaFotV2t5OXl2MDBoRGhaaWpCN0h3bkxyOHhxdG9ZMXZ5WHBodm82RWo2aDV2NkxJNHU3Y2UycnFhZmZjZGkzaUVvLVplRlZjd3h2QUVJQnU?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGYwbG1hTThQTHBOVHFBX25qTUxIMlNKMXpfMXc3OWFVbGNIQ0pVSjdBODBhaFotV2t5OXl2MDBoRGhaaWpCN0h3bkxyOHhxdG9ZMXZ5WHBodm82RWo2aDV2NkxJNHU3Y2UycnFhZmZjZGkzaUVvLVplRlZjd3h2QUVJQnU?oc=5"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13S19Ca1ZSUWkyNFdNTEVkdDhNMEMzNVlsbFQ4OXB6amt5aktZOUZDOUZURjdCS3lobGJhVFFhdjJ2X05YNTJBeXYwOFhrTzJtRVF3NGlocXZxb2Q3VGhxbVpEWm10SjRjTUFjbEwxcWVPZjg?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13S19Ca1ZSUWkyNFdNTEVkdDhNMEMzNVlsbFQ4OXB6amt5aktZOUZDOUZURjdCS3lobGJhVFFhdjJ2X05YNTJBeXYwOFhrTzJtRVF3NGlocXZxb2Q3VGhxbVpEWm10SjRjTUFjbEwxcWVPZjg?oc=5"
-    }
-   ],
-   "alias_urls": [
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE13S19Ca1ZSUWkyNFdNTEVkdDhNMEMzNVlsbFQ4OXB6amt5aktZOUZDOUZURjdCS3lobGJhVFFhdjJ2X05YNTJBeXYwOFhrTzJtRVF3NGlocXZxb2Q3VGhxbVpEWm10SjRjTUFjbEwxcWVPZjg?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGYwbG1hTThQTHBOVHFBX25qTUxIMlNKMXpfMXc3OWFVbGNIQ0pVSjdBODBhaFotV2t5OXl2MDBoRGhaaWpCN0h3bkxyOHhxdG9ZMXZ5WHBodm82RWo2aDV2NkxJNHU3Y2UycnFhZmZjZGkzaUVvLVplRlZjd3h2QUVJQnU?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQel9pY3dyTm9Pc2ZCR1JfNDZZd1djc3VnV0JmZmp5Z2s1Zm96bnJOTDJXSURpZ0QzTDB0SjQtelVSbmRyX0VvM3E3eTBBUmVnUWViS0h3WndENXZxYndXTmlGNG9FcFk1Q0lQSWF6SUZZc0FyblVDOERpd0V1MTN6bDV5Q01YelJwajNPVDVlY0hiMm1YblcyajVzX0oxbXJhNzlEQ2VNTFpIQ0RNSC1EWXE1d2l2bHNBN1NlcmpBbw?oc=5"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "انتشار نسخه پیش‌نمایش مدل ویدئویی Kling 4.5 توسط Higgsfield",
-   "summary_fa": "شرکت Higgsfield نسخه پیش‌نمایش مدل جدید Kling 4.5 رو که توسط Kuaishou توسعه داده شده، منتشر کرد. این مدل یکی از رقبای جدی در حوزه تولید ویدئو با هوش مصنوعی محسوب می‌شه که کیفیت و جزئیات حرکتی رو در ویدئوهای تولید شده بهبود داده.\n\nاین مدل جدید با تمرکز بر واقع‌گرایی بیشتر و کنترل بهتر روی حرکات سوژه‌ها در ویدئو عرضه شده. کاربران می‌تونن با استفاده از این ابزار، ویدئوهای باکیفیتی رو از طریق متن یا تصاویر مرجع تولید کنن.\n\nالبته این نسخه فعلاً در حالت پیش‌نمایش هست و ممکنه در دسترسی عمومی محدودیت‌هایی داشته باشه.",
-   "emoji": "🤖",
-   "image_prompt": "A cinematic scene showing a digital canvas where a realistic video of a forest is being generated from thin air. Fragments of light and pixels are coalescing into trees and flowing water. The scene is captured in a wide 16:9 frame, with a classical statue hand reaching out to touch the emerging digital reality.",
-   "added_at": "2026-12-23T14:10:46+00:00",
-   "queued_at": "2026-12-23T14:10:46+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
    "title": "Claude is refusing to do a ton of math now",
    "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
