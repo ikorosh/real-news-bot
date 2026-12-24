@@ -1487,7 +1487,14 @@
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13698": "2026-12-24T19:00:58+00:00",
   "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin": "2026-12-24T19:00:58+00:00",
   "https://aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss": "2026-12-24T19:00:58+00:00",
-  "https://bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss": "2026-12-24T19:00:58+00:00"
+  "https://bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss": "2026-12-24T19:00:58+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13701": "2026-12-24T19:31:01+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13700": "2026-12-24T19:31:01+00:00",
+  "https://interestingengineering.com/innovation/chinese-team-develops-ultrastrong-hydrogel": "2026-12-24T19:31:01+00:00",
+  "https://zoomit.ir/wearables/473710-friend-ai-necklace-price-increase": "2026-12-24T19:31:01+00:00",
+  "https://digiato.com/interdisciplinary/wearable-device-vagus-nerve-appetite": "2026-12-24T19:31:01+00:00",
+  "https://digiato.com/articles/oon-side-episode-27": "2026-12-24T19:31:01+00:00",
+  "https://aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss": "2026-12-24T19:31:01+00:00"
  },
  "queue": [
   {
@@ -2252,7 +2259,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 99,
+  "calls": 101,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2260,7 +2267,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-24T12:20:45+00:00",
- "last_fetch_at": "2026-12-24T19:00:58+00:00",
+ "last_fetch_at": "2026-12-24T19:31:01+00:00",
  "next_gap_minutes": 48,
  "health": {
   "sources": {
@@ -2293,7 +2300,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -2393,7 +2400,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -2401,7 +2408,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 118,
+    "failures": 119,
     "alerted": true
    },
    "Electrek": {
@@ -2421,7 +2428,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
@@ -2433,7 +2440,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Simon Willison": {
@@ -2453,7 +2460,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Product Hunt": {
@@ -2485,11 +2492,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
