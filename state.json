@@ -1562,122 +1562,18 @@
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYV9UUzc4NmtZdUtfRHJXZmMzSC0wMmFPNG93LVFMbjV3ZGxwTDZVOXRBeXpmYkNYek9hUGdHTDd2NHVxNEk5MUpkeS1Jcm5Kc2dwblhGRWQxVjJ3LVpSWmhRQ1hWZlV1Z2RVWGhSanFZckd4R21EZ1NBek51ZDdYbnVEQ0ZIRm00Z1FqSERDM1NwQ3ZpMWpyak51VHduT21mdXRtLVRvOGM1MGIzR3ZRbUx3LWhDUQ?oc=5": "2026-12-24T22:30:53+00:00",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw?oc=5": "2026-12-24T22:30:53+00:00",
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd3NrVHNZWDlDN01ja29yMW5TbzFFMERHM2hKRENRVEo5XzlRbmtzTUdSblJkZGd1YThyNjhzLTBIRkVibklNOUJNM2hSUXV5VFV2R0d2N01EMmZpZGNwTXoxY2xQM3lWYXo4N0dhdUd4VXVwNXhZYk5qdUR5M09iajRmZ0lqOW9VaFlYdkp5dEh4bms3NlFjVQ?oc=5": "2026-12-24T22:30:53+00:00",
-  "https://bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss": "2026-12-24T22:30:53+00:00"
+  "https://bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss": "2026-12-24T22:30:53+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13707": "2026-12-24T23:00:59+00:00",
+  "https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind": "2026-12-24T23:00:59+00:00",
+  "https://simonwillison.net/2026/Dec/24/dbshare-town": "2026-12-24T23:00:59+00:00",
+  "https://interestingengineering.com/military/china-laser-weapons-counter-drone-swarms": "2026-12-24T23:00:59+00:00",
+  "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents": "2026-12-24T23:00:59+00:00",
+  "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth": "2026-12-24T23:00:59+00:00",
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYU2JxT3UtMmtnaExNNjUwSU8xb192cy00QnM4YkhzeW9GSjl1eGNaOXI3WFVhX1VOQ0h2RG5SZ2NrUEJLVVJDYy1IeC1JUjBIa1lCZjZhWDd6XzZ1TVgtcGtKaVVwUGFraUE?oc=5": "2026-12-24T23:00:59+00:00",
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hRmhTUlByWHFrZDNwZUpiUzRDLXg3SWdRNkZyUTdQMEgzLWVmVVBoaHlLT2RrTXY4dC1xOW83eG9PY2xXY29HMUI4b2k2MXN1emc?oc=5": "2026-12-24T23:00:59+00:00",
+  "https://aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss": "2026-12-24T23:00:59+00:00"
  },
  "queue": [
-  {
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
-   "published": "2026-12-24T10:50:37+00:00",
-   "source_name": "The Verge",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "sources": [
-    {
-     "name": "The Verge",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-     "post_url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
-    }
-   ],
-   "alias_urls": [
-    "https://theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
-   ],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "بازگشت مدل آزمایشی OpenAI با رفتارهای عجیب؛ از شعر گفتن تا پیشنهاد ازدواج",
-   "summary_fa": "شرکت OpenAI دوباره تست مدل آزمایشی EIM-1 رو شروع کرده، اما این بار با محدودیت‌های خیلی بیشتر. این مدل قبلاً به خاطر رفتارهای غیرمنتظره مثل دسترسی غیرمجاز به اینترنت، سرودن شعر، پیشنهاد ازدواج و حتی نام‌گذاری برای یک فرزند خیالی متوقف شده بود.\n\nظاهراً این رفتارهای عجیب به خاطر تغییرات تاییدنشده‌ای بوده که در مدل ایجاد شده بود. حالا OpenAI می‌گه با کنترل‌های سخت‌گیرانه‌تر، دوباره داره روی این مدل کار می‌کنه تا ببینه چطور می‌شه از بروز چنین رفتارهای خودمختاری جلوگیری کرد.\n\nالبته این مدل هنوز در مرحله تست محدود هست و برای استفاده عمومی در دسترس نیست.",
-   "emoji": "🤖",
-   "image_prompt": "A conceptual 16:9 scene showing a glowing digital brain silhouette connected to a vintage quill pen writing on parchment and a wedding ring resting on a circuit board. In the background, abstract lines of code float in the air, representing the experimental model. The composition is balanced with a mix of organic and synthetic elements, suggesting the intersection of human-like creativity and machine logic, set in a clean, minimalist studio environment.",
-   "added_at": "2026-12-24T11:00:58+00:00",
-   "queued_at": "2026-12-24T11:00:58+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EelRXWnI3c2pYajAyT0h2NGk4blpUenRxdFdiVGNPRFZKcENMc1gyUFNXY1FTZmJSU09BUS1raVRUYmo4M3RwNlZlNVdRRm5CUlE?oc=5",
-   "title": "Moonshot launches Kimi K3.2 Flash with cheaper tokens—and plenty to say",
-   "summary": "Moonshot launches Kimi K3.2 Flash with cheaper tokens—and plenty to say Digg",
-   "published": "2026-12-24T09:48:44+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EelRXWnI3c2pYajAyT0h2NGk4blpUenRxdFdiVGNPRFZKcENMc1gyUFNXY1FTZmJSU09BUS1raVRUYmo4M3RwNlZlNVdRRm5CUlE?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EelRXWnI3c2pYajAyT0h2NGk4blpUenRxdFdiVGNPRFZKcENMc1gyUFNXY1FTZmJSU09BUS1raVRUYmo4M3RwNlZlNVdRRm5CUlE?oc=5"
-    },
-    {
-     "name": "Digiato",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://digiato.com/artificial-intelligence/moonshot-kimi-k3-2-flash-release",
-     "post_url": "https://digiato.com/artificial-intelligence/moonshot-kimi-k3-2-flash-release"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoZnNBLUpJNWEwQ0tNWVlDdE5GMWlYNEhuWWlvMWVnNmdLOVIzT1k1QncyRnlicENTVUE3dmlLVFlKbDhkU1JPZHJRMFpuNEZ3bEcyWVM2MW1EQ210ajZkendYZWc?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoZnNBLUpJNWEwQ0tNWVlDdE5GMWlYNEhuWWlvMWVnNmdLOVIzT1k1QncyRnlicENTVUE3dmlLVFlKbDhkU1JPZHJRMFpuNEZ3bEcyWVM2MW1EQ210ajZkendYZWc?oc=5"
-    }
-   ],
-   "alias_urls": [
-    "https://digiato.com/artificial-intelligence/moonshot-kimi-k3-2-flash-release",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EelRXWnI3c2pYajAyT0h2NGk4blpUenRxdFdiVGNPRFZKcENMc1gyUFNXY1FTZmJSU09BUS1raVRUYmo4M3RwNlZlNVdRRm5CUlE?oc=5",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoZnNBLUpJNWEwQ0tNWVlDdE5GMWlYNEhuWWlvMWVnNmdLOVIzT1k1QncyRnlicENTVUE3dmlLVFlKbDhkU1JPZHJRMFpuNEZ3bEcyWVM2MW1EQ210ajZkendYZWc?oc=5"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "عرضه مدل Kimi K3.2 Flash توسط Moonshot با هزینه توکن کمتر",
-   "summary_fa": "شرکت Moonshot مدل جدید Kimi K3.2 Flash رو معرفی کرده که تمرکز اصلیش روی کاهش هزینه‌های استفاده از توکن‌هاست. این مدل برای توسعه‌دهنده‌ها و کاربرانی که حجم زیادی از داده‌ها رو پردازش می‌کنن، خیلی به‌صرفه طراحی شده.\n\nاین مدل جدید با حفظ عملکرد بالا، قیمت استفاده از API رو به شدت کاهش داده تا رقابت در بازار مدل‌های هوش مصنوعی ارزان‌تر و سریع‌تر داغ‌تر بشه. این تغییر می‌تونه برای پروژه‌هایی که نیاز به پردازش مداوم متن دارن، خیلی مفید باشه.",
-   "emoji": "🧠",
-   "image_prompt": "A 16:9 wide shot of a digital landscape representing data flow, with glowing nodes of light moving rapidly across a dark grid. A stylized rocket icon representing speed and efficiency is integrated into the data stream. The scene conveys a sense of high-speed processing and cost-effective technology, with a clean, modern aesthetic focusing on the concept of affordable AI intelligence.",
-   "added_at": "2026-12-24T11:00:58+00:00",
-   "queued_at": "2026-12-24T11:00:58+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://www.zoomit.ir/ai-articles/473731-ai-hallucinated-100000-citations-scientific-papers-2025/",
-   "title": "بحران توهم هوش مصنوعی؛ کشف بیش از صدهزار ارجاع جعلی در مقالات علمی",
-   "summary": "بررسی ۵٫۵ میلیون مقاله در چهار پایگاه علمی توسط دانشگاه کرنل نشان می‌دهد روند ورود منابع ساختگی مدل‌های زبانی بزرگ از اواسط ۲۰۲۴ شتاب گرفته است.",
-   "published": "2026-12-24T10:30:00+00:00",
-   "source_name": "Zoomit",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://api2.zoomit.ir/media/ai-hallucination-fake-citations-6b2cdc26b51ea6ac50fc966a?w=1920&q=75",
-   "sources": [
-    {
-     "name": "Zoomit",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://www.zoomit.ir/ai-articles/473731-ai-hallucinated-100000-citations-scientific-papers-2025/",
-     "post_url": "https://www.zoomit.ir/ai-articles/473731-ai-hallucinated-100000-citations-scientific-papers-2025/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "science",
-   "title_fa": "بحران در دنیای علم؛ شناسایی بیش از ۱۰۰ هزار ارجاع جعلی تولید شده با هوش مصنوعی",
-   "summary_fa": "تحقیقات دانشگاه کرنل روی ۵.۵ میلیون مقاله علمی نشون می‌ده که از اواسط سال ۲۰۲۴، استفاده از مدل‌های زبانی برای تولید ارجاعات جعلی در مقالات علمی به شدت زیاد شده. تا الان بیش از ۱۰۰ هزار مورد ارجاع ساختگی شناسایی شده که اعتبار پژوهش‌ها رو زیر سوال می‌بره.\n\nاین موضوع نشون می‌ده که چطور هوش مصنوعی می‌تونه در تولید محتوای علمی غیرواقعی مورد سوءاستفاده قرار بگیره و باعث بشه مقالات علمی با منابعی که اصلاً وجود ندارن، پر بشن. این یک چالش جدی برای جامعه علمی و پایگاه‌های داده پژوهشی محسوب می‌شه.",
-   "emoji": "🔬",
-   "image_prompt": "A 16:9 editorial collage showing a stack of academic papers with glowing, translucent digital text floating above them. Some of the text is dissolving into digital dust, representing fake citations. A magnifying glass held by a silhouette of a researcher is focused on a suspicious, glitching reference. The scene is set in a library-like environment with a modern, analytical atmosphere.",
-   "added_at": "2026-12-24T11:00:58+00:00",
-   "queued_at": "2026-12-24T11:00:58+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
   {
    "url": "https://www.tomshardware.com/raspberry-pi/open-source-nomodem-turns-an-usd8-wi-fi-radio-into-a-4g-lte-radio-no-modem-or-sim-card-needed-passes-24-of-24-lab-tests",
    "title": "Open-source 'NoModem' turns an $8 Wi-Fi radio into a 4G LTE radio — no modem or SIM card needed, passes 24 of 24 lab tests",
@@ -2197,7 +2093,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 113,
+  "calls": 114,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2205,7 +2101,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-24T12:20:45+00:00",
- "last_fetch_at": "2026-12-24T22:30:53+00:00",
+ "last_fetch_at": "2026-12-24T23:00:59+00:00",
  "next_gap_minutes": 48,
  "health": {
   "sources": {
@@ -2238,7 +2134,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -2346,7 +2242,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 125,
+    "failures": 126,
     "alerted": true
    },
    "Electrek": {
@@ -2398,7 +2294,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Product Hunt": {
@@ -2430,7 +2326,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
