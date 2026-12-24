@@ -1853,11 +1853,6 @@
  ],
  "recent_published": [
   {
-   "title": "Around 9,100 malicious skills trick AI agents into installing malware",
-   "title_fa": "نفوذ بدافزارها به ۹۱۰۰ افزونه در پلتفرم عامل‌های هوش مصنوعی",
-   "at": "2026-12-22T14:30:57+00:00"
-  },
-  {
    "title": "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers — up to 960 MW project is Amazon's third nuclear deal toward its 5 GW goal",
    "title_fa": "سرمایه‌گذاری آمازون بر انرژی هسته‌ای برای دیتاسنترهای هوش مصنوعی",
    "at": "2026-12-22T16:01:01+00:00"
@@ -2008,7 +2003,7 @@
   "edu": 1
  },
  "inbox": {
-  "offset": 946222553,
+  "offset": 946222555,
   "drafts": {
    "13": {
     "url": "https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA",
@@ -2100,8 +2095,8 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 73,
-  "consecutive_failures": 0
+  "calls": 74,
+  "consecutive_failures": 1
  },
  "ai_images": {
   "date": "2026-12-24",
