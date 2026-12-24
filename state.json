@@ -1685,37 +1685,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://arxiv.org/abs/2612.37838",
-   "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-   "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks focus mostly on incident response, where the agent changes production directly rather than through ",
-   "published": "2026-12-24T05:00:00+00:00",
-   "source_name": "arXiv AI",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "arXiv AI",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://arxiv.org/abs/2612.37838",
-     "post_url": "https://arxiv.org/abs/2612.37838"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "معرفی بنچمارک جدید برای ارزیابی ایجنت‌های هوش مصنوعی در محیط واقعی",
-   "summary_fa": "محققان بنچمارک جدیدی به اسم PEB معرفی کردن که هدفش سنجش عملکرد ایجنت‌های هوش مصنوعی در سیستم‌های مهندسی واقعی و در حال اجراست. تا الان، اکثر بنچمارک‌ها ایجنت‌ها رو در محیط‌های ایزوله و ثابت تست می‌کردن، اما این بنچمارک جدید، توانایی ایجنت در تغییر سیستم‌های زنده رو می‌سنجه.\n\nاین ابزار به توسعه‌دهنده‌ها کمک می‌کنه تا بفهمن آیا ایجنت‌های هوش مصنوعی واقعاً می‌تونن در محیط‌های کاری پیچیده و حساس، بدون ایجاد اختلال در سرویس‌دهی به کاربران، تغییرات لازم رو اعمال کنن یا نه.",
-   "emoji": "💻",
-   "image_prompt": "A 16:9 wide shot of a complex, interconnected digital infrastructure represented by glowing lines and nodes. A robotic arm is carefully adjusting a single, glowing node within the network, symbolizing precise engineering. The background is a dark, high-tech control center with multiple screens showing real-time data flow. The scene emphasizes the transition from theoretical AI testing to practical, real-world system management.",
-   "added_at": "2026-12-24T06:01:04+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
