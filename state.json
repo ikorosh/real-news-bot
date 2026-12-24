@@ -1430,7 +1430,15 @@
   "https://zoomit.ir/zoomplus/473726-goiania-radioactive-cesium-disaster": "2026-12-24T16:31:10+00:00",
   "https://aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss": "2026-12-24T16:31:10+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss": "2026-12-24T16:31:10+00:00",
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMDlhbWVnTG9yUzdEbVdkOEx3aHBMZmQ5TDhpMTZReE95N2VVWktKREw4b2FjMHlxd29fQ055OEE5RHZBX1RQWGNuSThTZXZabEhpb2NHaDlMME9hdk9YSVFyWllSQlRMR0Zta3dJVmR1aUlWNksyVEpNaUZUbEtHX2lwXzJQaEpUUnl5LTl0bjZqR0oySi1FSVZjRXZTMXZZUGVVVVpONE52SVROeU81eA?oc=5": "2026-12-24T16:31:10+00:00"
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMDlhbWVnTG9yUzdEbVdkOEx3aHBMZmQ5TDhpMTZReE95N2VVWktKREw4b2FjMHlxd29fQ055OEE5RHZBX1RQWGNuSThTZXZabEhpb2NHaDlMME9hdk9YSVFyWllSQlRMR0Zta3dJVmR1aUlWNksyVEpNaUZUbEtHX2lwXzJQaEpUUnl5LTl0bjZqR0oySi1FSVZjRXZTMXZZUGVVVVpONE52SVROeU81eA?oc=5": "2026-12-24T16:31:10+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13693": "2026-12-24T17:01:04+00:00",
+  "https://tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders": "2026-12-24T17:01:04+00:00",
+  "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai": "2026-12-24T17:01:04+00:00",
+  "https://zoomit.ir/desktop/473691-chuwi-unibox-ai495-pro-launch": "2026-12-24T17:01:04+00:00",
+  "https://cell.com/matter-light/fulltext/S3117-5848(26)00169-9": "2026-12-24T17:01:04+00:00",
+  "https://t.me/hiaimediaen/3037": "2026-12-24T17:01:04+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss": "2026-12-24T17:01:04+00:00",
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRXdMSXhnczRnZ2d3NXBUUFJGa1hXQUtnbkVSWDhKVHpqenlPekJiandjbkpzQXJ6UEY2WTJqaFI5SVFPUk13Q3BXX3ZIaUVOQTF0VkFJdi14U3E3T3N1MlZWcFlxaVRlelh2ZzV3SmZ0eTFpeDFkUEdNeFdaN1JTaVVsVHJTejc2UjltUTdhUDdTc1lZYW5VbHg3SHJmaDZ2eG5v?oc=5": "2026-12-24T17:01:04+00:00"
  },
  "queue": [
   {
@@ -2280,7 +2288,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 87,
+  "calls": 89,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2288,7 +2296,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-24T12:20:45+00:00",
- "last_fetch_at": "2026-12-24T16:31:10+00:00",
+ "last_fetch_at": "2026-12-24T17:01:04+00:00",
  "next_gap_minutes": 48,
  "health": {
   "sources": {
@@ -2321,7 +2329,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -2421,7 +2429,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -2429,7 +2437,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 113,
+    "failures": 114,
     "alerted": true
    },
    "Electrek": {
@@ -2449,7 +2457,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
@@ -2461,7 +2469,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
