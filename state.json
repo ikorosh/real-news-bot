@@ -1248,7 +1248,17 @@
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYjJTQzYxUVhXNVlwMmkweGRFdVRPVDNiV2JGbU9vUnpUZVpheE9nRTlwQUNJNEtZdFg5a0VHa0N4NjJTVWFKQ0tNSm53TU5xTVFzNGQzM3NlX3NOUjdMc28yZUpVanJnLU52VVVDZEVhRk15VkZJX1NUUkJ5TElpQ09CRDFTVHFmc2Y3RklrbUpjenc?oc=5": "2026-12-24T10:00:59+00:00",
   "https://engadget.com/2356143/tesla-first-cybercab-delivery-external-customer": "2026-12-24T10:00:59+00:00",
   "https://t.me/hiaimediaen/3036": "2026-12-24T10:00:59+00:00",
-  "https://linkedin.com/posts/cybercrimeermittlungen-ma%C3%9Fnahmen-gegen-share-7540703186450526209-lznT": "2026-12-24T10:00:59+00:00"
+  "https://linkedin.com/posts/cybercrimeermittlungen-ma%C3%9Fnahmen-gegen-share-7540703186450526209-lznT": "2026-12-24T10:00:59+00:00",
+  "https://theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675": "2026-12-24T10:30:52+00:00",
+  "https://interestingengineering.com/ai-robotics/michigan-robot-skin-sticky-note-strawberries": "2026-12-24T10:30:52+00:00",
+  "https://theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844": "2026-12-24T10:30:52+00:00",
+  "https://wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth": "2026-12-24T10:30:52+00:00",
+  "https://technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock": "2026-12-24T10:30:52+00:00",
+  "https://engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games": "2026-12-24T10:30:52+00:00",
+  "https://digiato.com/iran-technology-news/rightel-5g-launch-four-new-provinces-iran": "2026-12-24T10:30:52+00:00",
+  "https://digiato.com/astronomy/curiosity-mars-rover-mission-record": "2026-12-24T10:30:52+00:00",
+  "https://zoomit.ir/mobile/473679-google-pixel-11-shipment-thefts": "2026-12-24T10:30:52+00:00",
+  "https://digiato.com/iran-technology-news/modern-investment-analysis-and-asset-management-platforms": "2026-12-24T10:30:52+00:00"
  },
  "queue": [
   {
@@ -1821,15 +1831,15 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 44,
-  "consecutive_failures": 0
+  "calls": 46,
+  "consecutive_failures": 1
  },
  "ai_images": {
   "date": "2026-12-24",
   "count": 7
  },
  "last_post_at": "2026-12-24T10:25:35+00:00",
- "last_fetch_at": "2026-12-24T10:00:59+00:00",
+ "last_fetch_at": "2026-12-24T10:30:52+00:00",
  "next_gap_minutes": 75,
  "health": {
   "sources": {
@@ -1970,7 +1980,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 100,
+    "failures": 101,
     "alerted": true
    },
    "Electrek": {
@@ -2054,7 +2064,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
@@ -2068,6 +2078,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
