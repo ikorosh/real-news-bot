@@ -1241,7 +1241,14 @@
   "https://aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss": "2026-12-24T09:30:50+00:00",
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamNQSnBaWWNERHNEWXRoNGZzYUo2ek1rWENVSFRLYzE1T1BfczRvbkNRcjdIenUxM2Z5SzRTVHQwMEdSZ0Z4aWRzZnFwenlDaTZQamdXb2lYUTZfbWItZ25uWUNPMzM5ODNFRUdfVTFKaXAtNEhXOTZjdXFubVdPZmdJQ0xGZmdpeG53MlJVdW1CVWFGajJYM1pR?oc=5": "2026-12-24T09:30:50+00:00",
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUW9YVzdGNGVrYkowVmdKZGZXSEpLNExGUzIxLXQtRGJodjdJV2JZTE41T1c1b1dpU1FvT3l6RENnazkzXzVTREtSUWRCSkZWY25yaGpvV0Y1VGlkWjFidUJRTzNPb2R3UkRTRDVidVdxVTBNYlpaajQyNHA2S1VmdnA5bDVPOEd4ZE9jMlhnb0FtVi1VM25rWURUSEIxc0laYjRQS0lzVk5xTmR1WXMzdXlTdw?oc=5": "2026-12-24T09:30:50+00:00",
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZUppdmVxaG5iNV9TTmpPTFlZV3MtWC16cWZUb2I0Yjc5R3NIYVV3QVhkT0JBUEJ3T3BQdUY2QlVVZk5uNTFWcnFJZTJpSlZBdEVKWmF4QVc0RlZlX252R1Buako4azliV1ZVTzRCeHBkQTByQjRWeDlfMWM1ZloweHRmUWZPR3lNUXB4ajRDRng2WjdieGVOQmtnVVBjZ1lQeFowQXBkSEdVOS1YcHc?oc=5": "2026-12-24T09:30:50+00:00"
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZUppdmVxaG5iNV9TTmpPTFlZV3MtWC16cWZUb2I0Yjc5R3NIYVV3QVhkT0JBUEJ3T3BQdUY2QlVVZk5uNTFWcnFJZTJpSlZBdEVKWmF4QVc0RlZlX252R1Buako4azliV1ZVTzRCeHBkQTByQjRWeDlfMWM1ZloweHRmUWZPR3lNUXB4ajRDRng2WjdieGVOQmtnVVBjZ1lQeFowQXBkSEdVOS1YcHc?oc=5": "2026-12-24T09:30:50+00:00",
+  "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai": "2026-12-24T10:00:59+00:00",
+  "https://interestingengineering.com/military/us-marine-corps-narco-sub-cargo": "2026-12-24T10:00:59+00:00",
+  "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop": "2026-12-24T10:00:59+00:00",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYjJTQzYxUVhXNVlwMmkweGRFdVRPVDNiV2JGbU9vUnpUZVpheE9nRTlwQUNJNEtZdFg5a0VHa0N4NjJTVWFKQ0tNSm53TU5xTVFzNGQzM3NlX3NOUjdMc28yZUpVanJnLU52VVVDZEVhRk15VkZJX1NUUkJ5TElpQ09CRDFTVHFmc2Y3RklrbUpjenc?oc=5": "2026-12-24T10:00:59+00:00",
+  "https://engadget.com/2356143/tesla-first-cybercab-delivery-external-customer": "2026-12-24T10:00:59+00:00",
+  "https://t.me/hiaimediaen/3036": "2026-12-24T10:00:59+00:00",
+  "https://linkedin.com/posts/cybercrimeermittlungen-ma%C3%9Fnahmen-gegen-share-7540703186450526209-lznT": "2026-12-24T10:00:59+00:00"
  },
  "queue": [
   {
@@ -1437,6 +1444,37 @@
    "image_prompt": "A professional audio mixing console with many sliders and knobs, glowing with soft light. Above the console, a holographic waveform visualization floats in the air, representing layered stereo sound. A pair of high-quality studio headphones rests on the desk. The background is a dark, creative studio environment. The image is a wide 16:9 shot, capturing the essence of sound engineering and modern AI-assisted audio creation.",
    "added_at": "2026-12-24T09:30:50+00:00",
    "queued_at": "2026-12-24T09:30:50+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYjJTQzYxUVhXNVlwMmkweGRFdVRPVDNiV2JGbU9vUnpUZVpheE9nRTlwQUNJNEtZdFg5a0VHa0N4NjJTVWFKQ0tNSm53TU5xTVFzNGQzM3NlX3NOUjdMc28yZUpVanJnLU52VVVDZEVhRk15VkZJX1NUUkJ5TElpQ09CRDFTVHFmc2Y3RklrbUpjenc?oc=5",
+   "title": "Loyal AI's ternary 27B model fits in 6.16 GB and tops 386,000 downloads",
+   "summary": "Loyal AI's ternary 27B model fits in 6.16 GB and tops 386,000 downloads MLQ.ai",
+   "published": "2026-12-24T09:35:05+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYjJTQzYxUVhXNVlwMmkweGRFdVRPVDNiV2JGbU9vUnpUZVpheE9nRTlwQUNJNEtZdFg5a0VHa0N4NjJTVWFKQ0tNSm53TU5xTVFzNGQzM3NlX3NOUjdMc28yZUpVanJnLU52VVVDZEVhRk15VkZJX1NUUkJ5TElpQ09CRDFTVHFmc2Y3RklrbUpjenc?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYjJTQzYxUVhXNVlwMmkweGRFdVRPVDNiV2JGbU9vUnpUZVpheE9nRTlwQUNJNEtZdFg5a0VHa0N4NjJTVWFKQ0tNSm53TU5xTVFzNGQzM3NlX3NOUjdMc28yZUpVanJnLU52VVVDZEVhRk15VkZJX1NUUkJ5TElpQ09CRDFTVHFmc2Y3RklrbUpjenc?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "مدل هوش مصنوعی ۲۷ میلیاردی Loyal AI با حجم بسیار کم منتشر شد",
+   "summary_fa": "مدل جدید Loyal AI با ۲۷ میلیارد پارامتر، توجه زیادی رو به خودش جلب کرده چون تونسته با تکنیک‌های فشرده‌سازی، حجم خودش رو به ۶.۱۶ گیگابایت برسونه. این یعنی کاربران می‌تونن یک مدل بسیار قدرتمند رو روی سخت‌افزارهای معمولی‌تر اجرا کنن که پیش از این نیاز به کارت‌های گرافیک بسیار گران‌قیمت داشت.\n\nاین مدل تا الان بیش از ۳۸۶ هزار بار دانلود شده که نشون می‌ده توسعه‌دهنده‌ها چقدر به دنبال مدل‌های بهینه و سبک هستن. این دستاورد نشون می‌ده که چطور با استفاده از روش‌های جدید مثل Ternary (سه‌تایی کردن وزن‌ها)، می‌شه بدون افت کیفیت زیاد، مدل‌های بزرگ رو برای استفاده‌های عمومی‌تر در دسترس قرار داد.",
+   "emoji": "🤖",
+   "image_prompt": "A digital representation of a massive neural network being compressed into a small, glowing crystal cube. The cube sits on a clean, modern workspace. Surrounding the cube are floating data nodes and binary code streams that are converging into the center. The image conveys the concept of high-density information and efficiency. The style is clean and futuristic, with a wide 16:9 frame focusing on the central object.",
+   "added_at": "2026-12-24T10:00:59+00:00",
+   "queued_at": "2026-12-24T10:00:59+00:00",
    "attempts": 0,
    "photo_sent": false
   }
@@ -1809,7 +1847,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 42,
+  "calls": 44,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1817,7 +1855,7 @@
   "count": 6
  },
  "last_post_at": "2026-12-24T08:55:37+00:00",
- "last_fetch_at": "2026-12-24T09:30:50+00:00",
+ "last_fetch_at": "2026-12-24T10:00:59+00:00",
  "next_gap_minutes": 89,
  "health": {
   "sources": {
@@ -1958,7 +1996,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 99,
+    "failures": 100,
     "alerted": true
    },
    "Electrek": {
@@ -2042,7 +2080,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
