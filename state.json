@@ -1193,7 +1193,17 @@
   "https://digiato.com/iran-technology-news/ecotrust-shooting-team-launch": "2026-12-24T07:01:00+00:00",
   "https://news.ycombinator.com/item?id=51031812": "2026-12-24T07:01:00+00:00",
   "https://aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss": "2026-12-24T07:01:00+00:00",
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQnoyWkdGelp4RU9hQ1lHYlI4Wk41blQxZHI3R3hsVUl2OGxLUFFmQWVWeHVSMU14T0RHX1VjTHRhMndmelRUSGJ6bTVzRzVvR1dkT29BV0JKNG1kVVBqdG1SZFF5d0FqMlluTU1aTllZOFI2NEN0UWt2RFY0eHEybjRwcVlFWUtrM3NJRFg3WFBQYkh2eElWRmM5VVk?oc=5": "2026-12-24T07:01:00+00:00"
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQnoyWkdGelp4RU9hQ1lHYlI4Wk41blQxZHI3R3hsVUl2OGxLUFFmQWVWeHVSMU14T0RHX1VjTHRhMndmelRUSGJ6bTVzRzVvR1dkT29BV0JKNG1kVVBqdG1SZFF5d0FqMlluTU1aTllZOFI2NEN0UWt2RFY0eHEybjRwcVlFWUtrM3NJRFg3WFBQYkh2eElWRmM5VVk?oc=5": "2026-12-24T07:01:00+00:00",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU1ppWDlMWnlsdWQ1VzlBT1pKWmp6RW9PaHJlOWF5MTlsNmJsTzJWVUYwTDZCRDlqR0l1QnBGQUVrU3p5d3lhZ2laX1NpbHlxOXZOR1JiTmRfRURua0J3ZjRGMDdKRFF6bHloQjZfNS1ZVVZJM3c5S2VzMlJzRzdJRVZEV2FSNVVF?oc=5": "2026-12-24T07:31:03+00:00",
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OQ0wxTkJuMzZjN2toSklxNXFNVmJGVjZWUGxRc2NpWUU5U3FTaUhpNmhhT0o0Ujk3WEVxdGRnWDJ5QVNjaGRIVlM0OHNPbWlJOUJ5MW02dw?oc=5": "2026-12-24T07:31:03+00:00",
+  "https://digiato.com/artificial-intelligence/xerox-stock-surges-ai-cyberattacks": "2026-12-24T07:31:03+00:00",
+  "https://zoomit.ir/tv/473676-redmi-tv-a-pro-2027-launch": "2026-12-24T07:31:03+00:00",
+  "https://digiato.com/mobile/iphone-duo-2-redesigned-camera-island": "2026-12-24T07:31:03+00:00",
+  "https://zoomit.ir/security/473702-whatsapp-hybrid-post-quantum-encryption": "2026-12-24T07:31:03+00:00",
+  "https://digiato.com/artificial-intelligence/anthropic-claude-opus-5-6-refusing-math-problems": "2026-12-24T07:31:03+00:00",
+  "https://aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss": "2026-12-24T07:31:03+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss": "2026-12-24T07:31:03+00:00",
+  "https://aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss": "2026-12-24T07:31:03+00:00"
  },
  "queue": [
   {
@@ -1290,33 +1300,33 @@
    "photo_sent": false
   },
   {
-   "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
-   "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
-   "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost .",
-   "published": "2026-12-24T06:45:15+00:00",
-   "source_name": "MarkTechPost",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-2-1-scaled.png",
+   "url": "https://digiato.com/artificial-intelligence/anthropic-claude-opus-5-6-refusing-math-problems",
+   "title": "آنتروپیک برای محافظت از رمزنگاری اینترنت، توانایی ریاضی Claude را محدود کرد",
+   "summary": "محدودیت‌های جدید آنتروپیک در مدل Opus 5.6 با هدف حفظ امنیت رمزنگاری اینترنت اعمال شده، اما نیمی از مسائل ریاضی پژوهشگران را مسدود کرده است. The post آنتروپیک برای محافظت از رمزنگاری اینترنت، توانایی ریاضی Claude را محدود کرد appeared first on دیجیاتو .",
+   "published": "2026-12-24T06:39:42+00:00",
+   "source_name": "Digiato",
+   "tier": "persian",
+   "topic_hint": "iran_internet",
+   "image_url": "https://static.digiato.com/digiato/2026/12/Claude-Opus-5.6_-Restricted-Access.webp",
    "sources": [
     {
-     "name": "MarkTechPost",
-     "tier": "media",
+     "name": "Digiato",
+     "tier": "persian",
      "type": "feed",
-     "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
-     "post_url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/"
+     "url": "https://digiato.com/artificial-intelligence/anthropic-claude-opus-5-6-refusing-math-problems",
+     "post_url": "https://digiato.com/artificial-intelligence/anthropic-claude-opus-5-6-refusing-math-problems"
     }
    ],
    "alias_urls": [],
-   "importance": 8,
+   "importance": 7,
    "topic": "ai_tech",
    "category": "ai",
-   "title_fa": "گوگل مدل جدید Gemini Helium را با پنجره متنی یک میلیون توکنی عرضه کرد",
-   "summary_fa": "گوگل مدل جدیدی به اسم Gemini Helium رو معرفی کرده که تمرکز اصلیش روی کدنویسی و استفاده در ایجنت‌های هوشمند هست. این مدل از پنجره متنی یک میلیون توکنی پشتیبانی می‌کنه که اجازه می‌ده حجم خیلی زیادی از اطلاعات رو یک‌جا پردازش کنه.\n\nاین مدل در شاخص تحلیل هوش مصنوعی امتیاز ۵۵ رو گرفته و با قیمت ۱.۵ دلار برای ورودی و ۷.۵ دلار برای خروجی به ازای هر میلیون توکن عرضه شده. البته گوگل اشاره کرده که در حالت تفکر عمیق، خروجی‌های این مدل ممکنه کمی طولانی و پرحرف باشه.",
-   "emoji": "🤖",
-   "image_prompt": "A high-tech digital workspace featuring a glowing abstract brain structure made of interconnected nodes and lines of code. In the center, a sleek, minimalist server rack icon sits on a clean desk. Surrounding the scene are floating data streams representing massive context windows. The background is a soft, neutral gradient. A silhouette of a person sitting at a desk is visible in the foreground, looking at a holographic display of complex data patterns, 16:9 aspect ratio.",
-   "added_at": "2026-12-24T07:01:00+00:00",
-   "queued_at": "2026-12-24T07:01:00+00:00",
+   "title_fa": "محدودیت توانایی ریاضی Claude برای حفظ امنیت رمزنگاری اینترنت",
+   "summary_fa": "شرکت آنتروپیک در مدل Opus 5.6 محدودیت‌هایی رو اعمال کرده که باعث شده توانایی حل مسائل ریاضی این مدل کاهش پیدا کنه. دلیل این کار، جلوگیری از استفاده‌های مخرب احتمالی از هوش مصنوعی برای شکستن پروتکل‌های رمزنگاری اینترنت اعلام شده.\n\nاین تصمیم باعث شده حدود نیمی از مسائل ریاضی که پژوهشگران قبلاً با این مدل حل می‌کردن، حالا با محدودیت مواجه بشه. آنتروپیک می‌گه این کار برای حفظ امنیت زیرساخت‌های دیجیتال ضروری بوده، هرچند که باعث اعتراض برخی از کاربران و محققان شده.",
+   "emoji": "🧠",
+   "image_prompt": "A wide 16:9 shot of a large, glowing digital brain structure with some parts dimmed or blocked by a translucent shield. In the foreground, a classical statue is observing the brain, while complex mathematical formulas float in the air, partially obscured by digital noise. The scene represents the balance between AI capability and security constraints.",
+   "added_at": "2026-12-24T07:31:03+00:00",
+   "queued_at": "2026-12-24T07:31:03+00:00",
    "attempts": 0,
    "photo_sent": false
   }
@@ -1515,13 +1525,18 @@
    "title": "Datasette Edit (Datasette Advent Day 23)",
    "title_fa": "ابزار Datasette Edit برای مدیریت و ویرایش فایل‌های دیتابیس SQLite در مرورگر",
    "at": "2026-12-24T06:55:35+00:00"
+  },
+  {
+   "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+   "title_fa": "گوگل مدل جدید Gemini Helium را با پنجره متنی یک میلیون توکنی عرضه کرد",
+   "at": "2026-12-24T07:31:03+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-24",
-  "total": 4,
+  "total": 5,
   "topics": {
-   "ai_tech": 4
+   "ai_tech": 5
   },
   "edu": 0
  },
@@ -1579,16 +1594,16 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 27,
+  "calls": 29,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-24",
-  "count": 4
+  "count": 5
  },
- "last_post_at": "2026-12-24T06:55:35+00:00",
- "last_fetch_at": "2026-12-24T07:01:00+00:00",
- "next_gap_minutes": 31,
+ "last_post_at": "2026-12-24T07:31:03+00:00",
+ "last_fetch_at": "2026-12-24T07:31:03+00:00",
+ "next_gap_minutes": 83,
  "health": {
   "sources": {
    "Apple ML": {
@@ -1620,7 +1635,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -1652,23 +1667,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 2,
-    "alerted": false
-   },
-   "DeepMind YouTube": {
-    "failures": 2,
-    "alerted": false
-   },
-   "NVIDIA YouTube": {
     "failures": 3,
     "alerted": false
    },
+   "DeepMind YouTube": {
+    "failures": 3,
+    "alerted": false
+   },
+   "NVIDIA YouTube": {
+    "failures": 4,
+    "alerted": false
+   },
    "Tesla YouTube": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "The Verge": {
@@ -1704,7 +1719,7 @@
     "alerted": false
    },
    "MIT Technology Review": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Ars Technica": {
@@ -1728,7 +1743,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 94,
+    "failures": 95,
     "alerted": true
    },
    "Electrek": {
@@ -1780,7 +1795,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Product Hunt": {
@@ -1812,11 +1827,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
@@ -1826,6 +1841,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
