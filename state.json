@@ -1458,7 +1458,17 @@
   "https://aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss": "2026-12-24T17:30:53+00:00",
   "https://bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss": "2026-12-24T17:30:53+00:00",
   "https://aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss": "2026-12-24T17:30:53+00:00",
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2ZrQlJ2d3F2LTRFV2NWdlBsQklKM04tbHFYc2dMY0ZnZjBhMTROV0xIMjFhM2lvMFBoeGVNZG45ek50VUxWSlZZa2lzTFVmT291ZWVXY3B0Q3hrdXY2aWFCaDVkVVhLT0lIUVVWeXhUNDU0ZUVKVS12N055YVZGNVEyclliU0ptMmctRnBLZUpIV00xQVFaT1JSS2phX1lCT1hYSVdUQV9VOXNqNXJobA?oc=5": "2026-12-24T17:30:53+00:00"
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2ZrQlJ2d3F2LTRFV2NWdlBsQklKM04tbHFYc2dMY0ZnZjBhMTROV0xIMjFhM2lvMFBoeGVNZG45ek50VUxWSlZZa2lzTFVmT291ZWVXY3B0Q3hrdXY2aWFCaDVkVVhLT0lIUVVWeXhUNDU0ZUVKVS12N055YVZGNVEyclliU0ptMmctRnBLZUpIV00xQVFaT1JSS2phX1lCT1hYSVdUQV9VOXNqNXJobA?oc=5": "2026-12-24T17:30:53+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13696": "2026-12-24T18:00:59+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13695": "2026-12-24T18:00:59+00:00",
+  "https://engadget.com/2349952/downsides-of-using-solar-thermal-energy": "2026-12-24T18:00:59+00:00",
+  "https://zoomit.ir/mobile/473709-galaxy-s27-ocean-mode-video": "2026-12-24T18:00:59+00:00",
+  "https://news.ycombinator.com/item?id=51039205": "2026-12-24T18:00:59+00:00",
+  "https://jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu": "2026-12-24T18:00:59+00:00",
+  "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0": "2026-12-24T18:00:59+00:00",
+  "https://loyal.ai/puli1.5": "2026-12-24T18:00:59+00:00",
+  "https://aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss": "2026-12-24T18:00:59+00:00",
+  "https://bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss": "2026-12-24T18:00:59+00:00"
  },
  "queue": [
   {
@@ -2349,7 +2359,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 93,
+  "calls": 94,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2357,7 +2367,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-24T12:20:45+00:00",
- "last_fetch_at": "2026-12-24T17:30:53+00:00",
+ "last_fetch_at": "2026-12-24T18:00:59+00:00",
  "next_gap_minutes": 48,
  "health": {
   "sources": {
@@ -2498,7 +2508,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 115,
+    "failures": 116,
     "alerted": true
    },
    "Electrek": {
@@ -2530,7 +2540,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -2550,7 +2560,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Product Hunt": {
@@ -2582,11 +2592,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
