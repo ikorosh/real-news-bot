@@ -1252,37 +1252,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBIcUhUX0JTbG9QVmMwUlUycjVfdEc4cjhhbml1d0txY01JZFc0ZUJCb2NRbXJnbVVNMnRxWUdFdEd5UQ?oc=5",
-   "title": "Higgsfield says Seedance 2.5 gets a year of unlimited 480p drafts at zero credits",
-   "summary": "Higgsfield says Seedance 2.5 gets a year of unlimited 480p drafts at zero credits Digg",
-   "published": "2026-12-23T23:31:35+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBIcUhUX0JTbG9QVmMwUlUycjVfdEc4cjhhbml1d0txY01JZFc0ZUJCb2NRbXJnbVVNMnRxWUdFdEd5UQ?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBIcUhUX0JTbG9QVmMwUlUycjVfdEc4cjhhbml1d0txY01JZFc0ZUJCb2NRbXJnbVVNMnRxWUdFdEd5UQ?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "دسترسی رایگان به ابزار ویدئوساز Seedance 2.5 برای یک سال",
-   "summary_fa": "شرکت Higgsfield اعلام کرده که کاربران می‌تونن به مدت یک سال از نسخه 2.5 ابزار Seedance برای ساخت ویدئو با کیفیت 480p بدون محدودیت و بدون نیاز به خرید اعتبار استفاده کنن.\n\nاین ابزار برای کسانی که می‌خوان با هوش مصنوعی ویدئوهای کوتاه بسازن یا ایده‌های بصری‌شون رو تست کنن، گزینه خیلی خوبیه. برای استفاده از این طرح، کافیه به وب‌سایت Higgsfield سر بزنید و اکانت خودتون رو بسازید. البته این دسترسی رایگان فقط برای کیفیت 480p فعال شده و برای کیفیت‌های بالاتر احتمالا باید هزینه پرداخت کنید.",
-   "emoji": "🤖",
-   "image_prompt": "A creative studio workspace with a digital canvas showing a surreal, morphing video scene. A silhouette of a person interacting with a holographic interface. The scene is vibrant and artistic, representing AI-generated video creation, wide 16:9 frame.",
-   "added_at": "2026-12-24T02:01:02+00:00",
-   "queued_at": "2026-12-24T02:01:02+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xRzVyV19yaGdFLTVMdFlnS3dRSlN4ZTYtQXNHa1ROV2ZCOGpJR0YzWDg5MVFNNzh3ZEptZU9VSXBQOG5jcGdjWGZSclpVaUpqeVNVYWF2cjVYcjZ6Q2xkV0lkQ2RBcldrSllNTnBDdXV5eWFJUTNBTU9R0gGOAUFVX3lxTE0xam1KQ1pXc1N0VWNOZEJBRzhCdkxMZzQ2VTc1YlJhV3N2ZXItWHVJbVZvMUwzVkstbjhtTDQ3Z3VobDc3RzFRLUFOWFBfSXVrdVQ0RFFsR1hyWGdJeXVoTlp6THZHQlJ6aEw1NGhETGNNSVlFTnd0d1NhcnktN0w2OFRVVkFqMlk4cTRtR1E?oc=5",
    "title": "Hackers increasingly exploit Chinese open-weight AI models for cyberattacks",
    "summary": "Hackers increasingly exploit Chinese open-weight AI models for cyberattacks Chosunbiz",
@@ -1745,13 +1714,18 @@
    "title": "Microsoft says an AI hacking agent ran five days on $30 of inference",
    "title_fa": "مایکروسافت: یک ایجنت هوش مصنوعی با ۳۰ دلار، ۵ روز عملیات هک انجام داد",
    "at": "2026-12-24T08:55:37+00:00"
+  },
+  {
+   "title": "Higgsfield says Seedance 2.5 gets a year of unlimited 480p drafts at zero credits",
+   "title_fa": "دسترسی رایگان به ابزار ویدئوساز Seedance 2.5 برای یک سال",
+   "at": "2026-12-24T10:25:35+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-24",
-  "total": 6,
+  "total": 7,
   "topics": {
-   "ai_tech": 6
+   "ai_tech": 7
   },
   "edu": 0
  },
@@ -1852,11 +1826,11 @@
  },
  "ai_images": {
   "date": "2026-12-24",
-  "count": 6
+  "count": 7
  },
- "last_post_at": "2026-12-24T08:55:37+00:00",
+ "last_post_at": "2026-12-24T10:25:35+00:00",
  "last_fetch_at": "2026-12-24T10:00:59+00:00",
- "next_gap_minutes": 89,
+ "next_gap_minutes": 75,
  "health": {
   "sources": {
    "Apple ML": {
@@ -2094,6 +2068,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
