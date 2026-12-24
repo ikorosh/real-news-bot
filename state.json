@@ -1571,7 +1571,9 @@
   "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth": "2026-12-24T23:00:59+00:00",
   "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYU2JxT3UtMmtnaExNNjUwSU8xb192cy00QnM4YkhzeW9GSjl1eGNaOXI3WFVhX1VOQ0h2RG5SZ2NrUEJLVVJDYy1IeC1JUjBIa1lCZjZhWDd6XzZ1TVgtcGtKaVVwUGFraUE?oc=5": "2026-12-24T23:00:59+00:00",
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hRmhTUlByWHFrZDNwZUpiUzRDLXg3SWdRNkZyUTdQMEgzLWVmVVBoaHlLT2RrTXY4dC1xOW83eG9PY2xXY29HMUI4b2k2MXN1emc?oc=5": "2026-12-24T23:00:59+00:00",
-  "https://aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss": "2026-12-24T23:00:59+00:00"
+  "https://aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss": "2026-12-24T23:00:59+00:00",
+  "https://openwall.com/lists/oss-security/2026/12/24/12": "2026-12-24T23:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDdJRV93VUh6NExzNzJwYUppTUVSbEEyak1KYWM0OXRIQUJxWnVJUmxub2hRT0V5WHA1OFc4dU0zdWNoSnpzUzhMSDViQ214MVhTUDhONkY2YXhnOHlRS0FXaXdGQ2lULUF2dFZPeWticDRNa2VMS1NhLXhXQU1oNXpocWJrVC0xSUt3N3dTZDQ1ZVdZeDg4dw?oc=5": "2026-12-24T23:30:51+00:00"
  },
  "queue": [
   {
@@ -1788,6 +1790,37 @@
    "image_prompt": "A futuristic digital interface displaying glowing performance graphs and ranking charts on a dark background. A central, abstract glowing orb represents the AI model, with data particles flowing into it. The scene is clean and professional, symbolizing high-tech innovation and data analysis. The 16:9 frame is filled with a sense of speed and technological advancement, using a minimalist aesthetic.",
    "added_at": "2026-12-24T20:31:07+00:00",
    "queued_at": "2026-12-24T20:31:07+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "title": "Backdoor in upstream anacron since Dec 2025",
+   "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 184 # Comments: 32",
+   "published": "2026-12-24T19:48:05+00:00",
+   "source_name": "Hacker News",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+     "post_url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 8,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "کشف یک حفره امنیتی خطرناک در ابزار anacron",
+   "summary_fa": "یک حفره امنیتی یا اصطلاحاً بک‌دور در ابزار anacron کشف شده که از دسامبر ۲۰۲۵ در نسخه‌های اصلی این نرم‌افزار وجود داشته. این ابزار که برای اجرای وظایف زمان‌بندی شده در سیستم‌عامل‌های لینوکسی استفاده می‌شه، حالا به یک تهدید امنیتی برای سرورها و سیستم‌های متکی به اون تبدیل شده.\n\nاین آسیب‌پذیری به مهاجمان اجازه می‌ده تا کنترل بخش‌هایی از سیستم رو به دست بگیرن. اگر از توزیع‌های لینوکسی استفاده می‌کنید، حتماً لیست‌های امنیتی رو چک کنید و در صورت انتشار وصله امنیتی، سیستم خودتون رو سریعاً آپدیت کنید تا از نفوذهای احتمالی جلوگیری بشه.",
+   "emoji": "🛡",
+   "image_prompt": "A close-up of a complex digital server rack inside a dark room, with a glowing red digital lock icon floating in front of the hardware. A silhouette of a person standing in the background, looking at a terminal screen filled with scrolling code. The scene emphasizes cybersecurity and system vulnerability, with abstract data streams flowing around the server components, captured in a wide 16:9 cinematic frame.",
+   "added_at": "2026-12-24T23:30:51+00:00",
+   "queued_at": "2026-12-24T23:30:51+00:00",
    "attempts": 0,
    "photo_sent": false
   }
@@ -2093,7 +2126,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 114,
+  "calls": 116,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2101,7 +2134,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-24T12:20:45+00:00",
- "last_fetch_at": "2026-12-24T23:00:59+00:00",
+ "last_fetch_at": "2026-12-24T23:30:51+00:00",
  "next_gap_minutes": 48,
  "health": {
   "sources": {
@@ -2134,7 +2167,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -2242,7 +2275,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 126,
+    "failures": 127,
     "alerted": true
    },
    "Electrek": {
@@ -2294,7 +2327,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "Product Hunt": {
@@ -2326,7 +2359,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
