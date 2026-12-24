@@ -1189,37 +1189,6 @@
  },
  "queue": [
   {
-   "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-   "title": "Datasette Edit (Datasette Advent Day 23)",
-   "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , yout",
-   "published": "2026-12-23T23:55:15+00:00",
-   "source_name": "Simon Willison",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Simon Willison",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-     "post_url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "ابزار Datasette Edit برای مدیریت و ویرایش فایل‌های دیتابیس SQLite در مرورگر",
-   "summary_fa": "ابزار جدید Datasette Edit به شما اجازه می‌ده فایل‌های دیتابیس SQLite رو مستقیماً توی مرورگر خودتون باز، ویرایش و تمیز کنید. این ابزار که بر پایه تکنولوژی WebAssembly و Pyodide ساخته شده، تمام پردازش‌ها رو به صورت محلی و بدون نیاز به آپلود فایل به سرور انجام می‌ده که باعث می‌شه امنیت داده‌های شخصی‌تون کاملاً حفظ بشه.\n\nاین ابزار برای کسانی که با دیتابیس‌ها سر و کار دارن و می‌خوان بدون نصب نرم‌افزارهای پیچیده، تغییرات سریع روی فایل‌های دیتابیس‌شون اعمال کنن، خیلی کاربردیه. می‌تونید همین الان از طریق وب‌سایت edit.datasette.io بهش دسترسی داشته باشید و فایل‌های خودتون رو مدیریت کنید.",
-   "emoji": "💻",
-   "image_prompt": "A clean, minimalist workspace scene featuring a web browser window open on a laptop screen displaying a complex database table grid. Beside the laptop, a small, stylized digital file icon is being manipulated by a pair of robotic hands. The background is a soft-focus office environment with a classical marble bust statue placed on a desk, symbolizing the intersection of data management and modern technology. The lighting is bright and neutral, highlighting the interface elements on the screen.",
-   "added_at": "2026-12-24T00:30:53+00:00",
-   "queued_at": "2026-12-24T00:30:53+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBIcUhUX0JTbG9QVmMwUlUycjVfdEc4cjhhbml1d0txY01JZFc0ZUJCb2NRbXJnbVVNMnRxWUdFdEd5UQ?oc=5",
    "title": "Higgsfield says Seedance 2.5 gets a year of unlimited 480p drafts at zero credits",
    "summary": "Higgsfield says Seedance 2.5 gets a year of unlimited 480p drafts at zero credits Digg",
@@ -1502,13 +1471,18 @@
    "title": "سم آلتمن هشدار داد: هوش مصنوعی حالا در برخی جنبه‌های مهم از انسان باهوش‌تر است",
    "title_fa": "هشدار سم آلتمن درباره هوش مصنوعی و ضرورت نظارت ملی",
    "at": "2026-12-24T06:01:04+00:00"
+  },
+  {
+   "title": "Datasette Edit (Datasette Advent Day 23)",
+   "title_fa": "ابزار Datasette Edit برای مدیریت و ویرایش فایل‌های دیتابیس SQLite در مرورگر",
+   "at": "2026-12-24T06:55:35+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-24",
-  "total": 3,
+  "total": 4,
   "topics": {
-   "ai_tech": 3
+   "ai_tech": 4
   },
   "edu": 0
  },
@@ -1571,11 +1545,11 @@
  },
  "ai_images": {
   "date": "2026-12-24",
-  "count": 3
+  "count": 4
  },
- "last_post_at": "2026-12-24T06:01:04+00:00",
+ "last_post_at": "2026-12-24T06:55:35+00:00",
  "last_fetch_at": "2026-12-24T06:30:48+00:00",
- "next_gap_minutes": 52,
+ "next_gap_minutes": 31,
  "health": {
   "sources": {
    "Apple ML": {
@@ -1813,6 +1787,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
