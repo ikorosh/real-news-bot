@@ -1145,112 +1145,13 @@
   "https://zoomit.ir/business/473673-grammarly-settles-ai-expert-lawsuit": "2026-12-24T04:30:53+00:00",
   "https://aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss": "2026-12-24T04:30:53+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss": "2026-12-24T04:30:53+00:00",
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3dIcFAyanRpb0J5Z3c0ZHl3WGRxRC1KMC1WTS1zZ19zMHJXSDJSZ2tzT3JsaTFkc3RkNTU5WEdyX3BaQWdyTENmNGpydndEeWdQc2l0V05LblVvWVFtU2xiYUotX1ItaVA2MUZCSGo3d3VqSkZQeWl0ZW1sOHlIY005NWdiUV8tMHh4c1I3eEc3YWZVOG8wWDVDOUxWaWthSDBrbE5B?oc=5": "2026-12-24T04:30:53+00:00"
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3dIcFAyanRpb0J5Z3c0ZHl3WGRxRC1KMC1WTS1zZ19zMHJXSDJSZ2tzT3JsaTFkc3RkNTU5WEdyX3BaQWdyTENmNGpydndEeWdQc2l0V05LblVvWVFtU2xiYUotX1ItaVA2MUZCSGo3d3VqSkZQeWl0ZW1sOHlIY005NWdiUV8tMHh4c1I3eEc3YWZVOG8wWDVDOUxWaWthSDBrbE5B?oc=5": "2026-12-24T04:30:53+00:00",
+  "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1": "2026-12-24T05:01:17+00:00",
+  "https://zoomit.ir/internet-network/473699-spacex-starlink-ukraine-speed-restrictions-": "2026-12-24T05:01:17+00:00",
+  "https://zoomit.ir/car/473700-tesla-delivers-first-cybercab-buyer": "2026-12-24T05:01:17+00:00",
+  "https://aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss": "2026-12-24T05:01:17+00:00"
  },
  "queue": [
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ3RBTURSWWVEOGVkTHltTHJDaEw2V21kQmRIaXFobWxfRjJLcGdxYmZFN21uSHFBaXp0dm1OQkt0YXI0U25jZFhJaURBRFZHTEVsNmhVZV95eU9XZ05YVkZTTmp2T2I3bV81eURpR2RVTHhPdXJaVndYTmZKby03M1JfMUZ2d3U5dUhJNHZadWhQd3liMk5ycTRUSGVEcUhld3VWdE9JLVhUV0R2bTRXQnliTEZ2WS0tRHpQTHBPVUfSAcYBQVVfeXFMUGlNdjlMWklrVHBqV1J6cE1BNXF6Q2FMbTJWc29QVDhwa2pYZkUxck01U0dNVnRrUjFlbjlYeGV1ckxlbnRwNGlrdGw5cEhyVXR4YjJWd2VKcVRUUUFua25iTlotWXEyUkdFcktmVUlKWlU2dHlUV2l4OFNaX21VbXl5c085WG9aU1RaUmxlVkdSbXRxT2x3WGZRbGpJYzAzOTVYc1kwcy02VGk3SlV3V2pnRDBVT29iVWFqTENZTm9rTjl0VDlB?oc=5",
-   "title": "China’s New Qwen-Based 4B AI Model Can Play Games Without Generating Text, Will Run on 8 GB Gaming GPUs",
-   "summary": "China’s New Qwen-Based 4B AI Model Can Play Games Without Generating Text, Will Run on 8 GB Gaming GPUs Wccftech",
-   "published": "2026-12-23T16:42:49+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ3RBTURSWWVEOGVkTHltTHJDaEw2V21kQmRIaXFobWxfRjJLcGdxYmZFN21uSHFBaXp0dm1OQkt0YXI0U25jZFhJaURBRFZHTEVsNmhVZV95eU9XZ05YVkZTTmp2T2I3bV81eURpR2RVTHhPdXJaVndYTmZKby03M1JfMUZ2d3U5dUhJNHZadWhQd3liMk5ycTRUSGVEcUhld3VWdE9JLVhUV0R2bTRXQnliTEZ2WS0tRHpQTHBPVUfSAcYBQVVfeXFMUGlNdjlMWklrVHBqV1J6cE1BNXF6Q2FMbTJWc29QVDhwa2pYZkUxck01U0dNVnRrUjFlbjlYeGV1ckxlbnRwNGlrdGw5cEhyVXR4YjJWd2VKcVRUUUFua25iTlotWXEyUkdFcktmVUlKWlU2dHlUV2l4OFNaX21VbXl5c085WG9aU1RaUmxlVkdSbXRxT2x3WGZRbGpJYzAzOTVYc1kwcy02VGk3SlV3V2pnRDBVT29iVWFqTENZTm9rTjl0VDlB?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ3RBTURSWWVEOGVkTHltTHJDaEw2V21kQmRIaXFobWxfRjJLcGdxYmZFN21uSHFBaXp0dm1OQkt0YXI0U25jZFhJaURBRFZHTEVsNmhVZV95eU9XZ05YVkZTTmp2T2I3bV81eURpR2RVTHhPdXJaVndYTmZKby03M1JfMUZ2d3U5dUhJNHZadWhQd3liMk5ycTRUSGVEcUhld3VWdE9JLVhUV0R2bTRXQnliTEZ2WS0tRHpQTHBPVUfSAcYBQVVfeXFMUGlNdjlMWklrVHBqV1J6cE1BNXF6Q2FMbTJWc29QVDhwa2pYZkUxck01U0dNVnRrUjFlbjlYeGV1ckxlbnRwNGlrdGw5cEhyVXR4YjJWd2VKcVRUUUFua25iTlotWXEyUkdFcktmVUlKWlU2dHlUV2l4OFNaX21VbXl5c085WG9aU1RaUmxlVkdSbXRxT2x3WGZRbGpJYzAzOTVYc1kwcy02VGk3SlV3V2pnRDBVT29iVWFqTENZTm9rTjl0VDlB?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل هوش مصنوعی جدید ۴ میلیاردی برای اجرای بازی بدون تولید متن",
-   "summary_fa": "یک مدل هوش مصنوعی جدید بر پایه Qwen با ۴ میلیارد پارامتر معرفی شده که برخلاف مدل‌های زبانی معمول، برای بازی کردن طراحی شده و نیازی به تولید متن نداره.\n\nاین مدل به شکلی بهینه شده که می‌تونه روی کارت‌های گرافیک گیمینگ با ۸ گیگابایت حافظه اجرا بشه. این یعنی کاربران می‌تونن بدون نیاز به سخت‌افزارهای فوق‌سنگین، از یک هوش مصنوعی برای کنترل یا تعامل در محیط‌های بازی استفاده کنن. این مدل یک گام مهم برای اجرای هوش مصنوعی در محیط‌های گیمینگ شخصی است.",
-   "emoji": "🤖",
-   "image_prompt": "A gaming setup with a monitor displaying a complex game interface, with a glowing AI brain icon integrated into the screen. A game controller rests on a desk next to a high-end graphics card. The scene is vibrant and tech-focused, representing the integration of lightweight AI models into personal gaming hardware.",
-   "added_at": "2026-12-23T17:01:00+00:00",
-   "queued_at": "2026-12-23T17:01:00+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdU0tQWhYaEMyNi0wR0FTcG9qR1pqekRQcFlZMVRHWG9uTWYwNjJtSjlfY3A3N2owVlhNeWw1Q1poSlV4eE9MVkV1dXRQRU1YQ3BqazFmLW1pSkhoeXF4bWZkUWpFZVlKWmtpZW42Y19yUUNLZmM5bU5idkVhY2RlU0ZadUkyMVNXOUpv?oc=5",
-   "title": "Nested-MoE cuts DeepSeek-V4.1 memory 134.5 GiB with 98.4% accuracy",
-   "summary": "Nested-MoE cuts DeepSeek-V4.1 memory 134.5 GiB with 98.4% accuracy MLQ.ai",
-   "published": "2026-12-23T16:32:56+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdU0tQWhYaEMyNi0wR0FTcG9qR1pqekRQcFlZMVRHWG9uTWYwNjJtSjlfY3A3N2owVlhNeWw1Q1poSlV4eE9MVkV1dXRQRU1YQ3BqazFmLW1pSkhoeXF4bWZkUWpFZVlKWmtpZW42Y19yUUNLZmM5bU5idkVhY2RlU0ZadUkyMVNXOUpv?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdU0tQWhYaEMyNi0wR0FTcG9qR1pqekRQcFlZMVRHWG9uTWYwNjJtSjlfY3A3N2owVlhNeWw1Q1poSlV4eE9MVkV1dXRQRU1YQ3BqazFmLW1pSkhoeXF4bWZkUWpFZVlKWmtpZW42Y19yUUNLZmM5bU5idkVhY2RlU0ZadUkyMVNXOUpv?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "کاهش چشمگیر حافظه مورد نیاز DeepSeek-V4.1 با تکنیک Nested-MoE",
-   "summary_fa": "تکنیک جدیدی به نام Nested-MoE معرفی شده که تونسته حافظه مورد نیاز برای اجرای مدل DeepSeek-V4.1 رو حدود ۱۳۴.۵ گیگابایت کاهش بده، بدون اینکه دقت مدل افت زیادی داشته باشه.\n\nاین روش با حفظ ۹۸.۴ درصد از دقت اصلی مدل، امکان اجرای اون رو روی سخت‌افزارهای ضعیف‌تر فراهم می‌کنه. این دستاورد برای کسانی که به دنبال اجرای مدل‌های بسیار بزرگ روی سرورهای با حافظه محدود هستند، یک پیشرفت فنی بسیار مهم محسوب می‌شه.",
-   "emoji": "🧠",
-   "image_prompt": "A conceptual visualization of a massive neural network being compressed into a smaller, more efficient structure. Glowing nodes and connections are being pulled together into a compact, dense core. The background is a clean, dark space, emphasizing the efficiency and technical precision of the model optimization process.",
-   "added_at": "2026-12-23T17:01:00+00:00",
-   "queued_at": "2026-12-23T17:01:00+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbExORFprNEVfSlVPcU5tNkx5Yl82U3B3Qkx4M2RxNUZqWnBUbUNKTDc4V0JzNWx1dW5ndlVyUncyaXBQY2FLX1JTYlZPWTNXSlRFd0FWR2lPMXVXSkRlRGtpX01XZXFMQnI2RWo0b25feG00Uy1YYzdHb1YwY19fY2hyYUJHZGtKQXFfN0FLMWpuc0xVcnVvS0x4c0JjNWdPRUIzT25SQmM2X0l4TlB3YVhMdnVjTUtYNmNDcU4wOA?oc=5",
-   "title": "AI models such as DeepSeek can hack some web applications in under five minutes, research finds",
-   "summary": "AI models such as DeepSeek can hack some web applications in under five minutes, research finds TechCentral.ie",
-   "published": "2026-12-23T16:03:20+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbExORFprNEVfSlVPcU5tNkx5Yl82U3B3Qkx4M2RxNUZqWnBUbUNKTDc4V0JzNWx1dW5ndlVyUncyaXBQY2FLX1JTYlZPWTNXSlRFd0FWR2lPMXVXSkRlRGtpX01XZXFMQnI2RWo0b25feG00Uy1YYzdHb1YwY19fY2hyYUJHZGtKQXFfN0FLMWpuc0xVcnVvS0x4c0JjNWdPRUIzT25SQmM2X0l4TlB3YVhMdnVjTUtYNmNDcU4wOA?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbExORFprNEVfSlVPcU5tNkx5Yl82U3B3Qkx4M2RxNUZqWnBUbUNKTDc4V0JzNWx1dW5ndlVyUncyaXBQY2FLX1JTYlZPWTNXSlRFd0FWR2lPMXVXSkRlRGtpX01XZXFMQnI2RWo0b25feG00Uy1YYzdHb1YwY19fY2hyYUJHZGtKQXFfN0FLMWpuc0xVcnVvS0x4c0JjNWdPRUIzT25SQmM2X0l4TlB3YVhMdnVjTUtYNmNDcU4wOA?oc=5"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdHVsTWNma1BqUk1JaDlRZWdlMXd1WFNDemdwb2dWY2k5ZGxxa2k4SElWYmJjMlVrRnB6OFpjb1VPRnU1TW1mMU9RZjRJbDFkNktKNVF0czBxWUg0YXRpbmxiLWNqaTFZOUZjdno0aVJabU1KNTN0ZmdIdFVjdV9CN3AyQW1tSUxhaHQyWnVUeS15YWgyT0toSE5SUnNXaTNEUkhLaEVpYWdsRDZlc0g4Nk5pRzJhZw?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdHVsTWNma1BqUk1JaDlRZWdlMXd1WFNDemdwb2dWY2k5ZGxxa2k4SElWYmJjMlVrRnB6OFpjb1VPRnU1TW1mMU9RZjRJbDFkNktKNVF0czBxWUg0YXRpbmxiLWNqaTFZOUZjdno0aVJabU1KNTN0ZmdIdFVjdV9CN3AyQW1tSUxhaHQyWnVUeS15YWgyT0toSE5SUnNXaTNEUkhLaEVpYWdsRDZlc0g4Nk5pRzJhZw?oc=5"
-    }
-   ],
-   "alias_urls": [
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdHVsTWNma1BqUk1JaDlRZWdlMXd1WFNDemdwb2dWY2k5ZGxxa2k4SElWYmJjMlVrRnB6OFpjb1VPRnU1TW1mMU9RZjRJbDFkNktKNVF0czBxWUg0YXRpbmxiLWNqaTFZOUZjdno0aVJabU1KNTN0ZmdIdFVjdV9CN3AyQW1tSUxhaHQyWnVUeS15YWgyT0toSE5SUnNXaTNEUkhLaEVpYWdsRDZlc0g4Nk5pRzJhZw?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbExORFprNEVfSlVPcU5tNkx5Yl82U3B3Qkx4M2RxNUZqWnBUbUNKTDc4V0JzNWx1dW5ndlVyUncyaXBQY2FLX1JTYlZPWTNXSlRFd0FWR2lPMXVXSkRlRGtpX01XZXFMQnI2RWo0b25feG00Uy1YYzdHb1YwY19fY2hyYUJHZGtKQXFfN0FLMWpuc0xVcnVvS0x4c0JjNWdPRUIzT25SQmM2X0l4TlB3YVhMdnVjTUtYNmNDcU4wOA?oc=5"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "توانایی مدل DeepSeek در نفوذ به برنامه‌های وب در کمتر از ۵ دقیقه",
-   "summary_fa": "تحقیقات جدید نشون می‌ده که مدل هوش مصنوعی DeepSeek می‌تونه در کمتر از پنج دقیقه به برخی از برنامه‌های تحت وب نفوذ کنه. این توانایی نشون‌دهنده قدرت بالای این مدل در تحلیل کدها و پیدا کردن حفره‌های امنیتیه که می‌تونه هم برای امنیت سایبری مفید باشه و هم تهدیدی جدی محسوب بشه.\n\nاین یافته‌ها زنگ خطری برای توسعه‌دهندگان وب هست تا امنیت برنامه‌هاشون رو در برابر حملات خودکار هوش مصنوعی تقویت کنن. سرعت بالای این مدل در شناسایی و بهره‌برداری از آسیب‌پذیری‌ها، سطح جدیدی از چالش‌ها رو در دنیای امنیت سایبری ایجاد کرده.",
-   "emoji": "🛡",
-   "image_prompt": "A glowing computer screen displaying lines of code being rapidly rewritten and bypassed by a stream of digital particles. A symbolic representation of a digital lock being picked by a glowing AI neural network structure. The background is a dark, abstract cyberspace environment with data streams flowing in the air. Wide 16:9 frame, focusing on the speed and precision of the digital intrusion.",
-   "added_at": "2026-12-23T17:01:00+00:00",
-   "queued_at": "2026-12-23T17:01:00+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
   {
    "url": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/",
    "title": "Tesla Just Delivered Its First Cybercab To A Customer",
@@ -1540,7 +1441,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 15,
+  "calls": 16,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1548,7 +1449,7 @@
   "count": 2
  },
  "last_post_at": "2026-12-24T04:55:48+00:00",
- "last_fetch_at": "2026-12-24T04:30:53+00:00",
+ "last_fetch_at": "2026-12-24T05:01:17+00:00",
  "next_gap_minutes": 61,
  "health": {
   "sources": {
@@ -1581,7 +1482,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -1613,23 +1514,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 2,
-    "alerted": false
-   },
-   "DeepMind YouTube": {
-    "failures": 1,
-    "alerted": false
-   },
-   "NVIDIA YouTube": {
     "failures": 3,
     "alerted": false
    },
+   "DeepMind YouTube": {
+    "failures": 2,
+    "alerted": false
+   },
+   "NVIDIA YouTube": {
+    "failures": 4,
+    "alerted": false
+   },
    "Tesla YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 5,
+    "failures": 6,
     "alerted": false
    },
    "The Verge": {
@@ -1689,7 +1590,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 89,
+    "failures": 90,
     "alerted": true
    },
    "Electrek": {
@@ -1773,7 +1674,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
@@ -1787,6 +1688,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
