@@ -1400,7 +1400,25 @@
   "https://zoomit.ir/tech/473707-apple-california-teen-account-rules": "2026-12-24T15:30:45+00:00",
   "https://reddit.com/r/codex/s/Tgrc4tzo4a": "2026-12-24T15:30:45+00:00",
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5": "2026-12-24T15:30:45+00:00",
-  "https://aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss": "2026-12-24T15:30:45+00:00"
+  "https://aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss": "2026-12-24T15:30:45+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13691": "2026-12-24T16:01:05+00:00",
+  "https://tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges": "2026-12-24T16:01:05+00:00",
+  "https://engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first": "2026-12-24T16:01:05+00:00",
+  "https://theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410": "2026-12-24T16:01:05+00:00",
+  "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit": "2026-12-24T16:01:05+00:00",
+  "https://theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale": "2026-12-24T16:01:05+00:00",
+  "https://interestingengineering.com/energy/400-mwh-battery-storage-plant": "2026-12-24T16:01:05+00:00",
+  "https://electrek.co/2026/12/24/juiced-scrambler-mini-review-this-is-the-e-bike-id-actually-recommend-for-your-teenager": "2026-12-24T16:01:05+00:00",
+  "https://tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver": "2026-12-24T16:01:05+00:00",
+  "https://newatlas.com/consumer-tech/jolla-smartpad-privacy-focused-tablet-ereader": "2026-12-24T16:01:05+00:00",
+  "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool": "2026-12-24T16:01:05+00:00",
+  "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets": "2026-12-24T16:01:05+00:00",
+  "https://tomshardware.com/pc-components/motherboards/asrock-z890m-riptide-motherboard-review": "2026-12-24T16:01:05+00:00",
+  "https://zoomit.ir/tv/473708-tcl-c12m-sqd-mini-led-tv": "2026-12-24T16:01:05+00:00",
+  "https://digiato.com/interdisciplinary/edible-noodle-battery-medical-implants": "2026-12-24T16:01:05+00:00",
+  "https://bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss": "2026-12-24T16:01:05+00:00",
+  "https://bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss": "2026-12-24T16:01:05+00:00",
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEJIalBXdkdSVjNiZXY5US1rUUpKSVVmdFl6RGZqTHN1QVFUZC1CV196UW5FX2dyOUJfYnBQaF9hYjhQVE9ZS1lxcjFGZGxrS3dpeWZoODRnSG9NNUxSSGxqY1hkdU9hM0pPTkVfVzJxNmxIT1BWVVJ0dFpwbHpyZFIxR2tmZ01raVJ6d1FuYTl4aHhrd2pCaVQ5SGpwUC1YQVVkakpJQnJwOUZCdDRzSWd3?oc=5": "2026-12-24T16:01:05+00:00"
  },
  "queue": [
   {
@@ -1858,6 +1876,37 @@
    "queued_at": "2026-12-24T15:00:53+00:00",
    "attempts": 0,
    "photo_sent": false
+  },
+  {
+   "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+   "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+   "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. The article How Claude Code's creator Boris Cherny changed the way he works with his own tool appeared first on The Decoder .",
+   "published": "2026-12-24T15:01:33+00:00",
+   "source_name": "The Decoder",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/claude_code_dog.png",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+     "post_url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "ابزار Claude Code؛ تحولی در نحوه کدنویسی و مدیریت پروژه‌ها",
+   "summary_fa": "بوریس چرنی، خالق ابزار Claude Code، می‌گه که الان ۹۵ درصد کارهاش رو توی فضای ابری انجام می‌ده. این ابزار به جای اینکه قدم‌به‌قدم راهنمایی بشه، کل بخش‌های پروژه رو به صورت خودکار تحویل می‌گیره و انجام می‌ده. در شرکت Anthropic، حالا Claude مسئولیت بخش بزرگی از بازبینی کدها و حتی تایید درخواست‌های ادغام کد (Pull Requests) رو بر عهده داره.\n\nاین ابزار برای توسعه‌دهنده‌هایی که می‌خوان سرعت کارشون رو بالا ببرن و کارهای تکراری رو به هوش مصنوعی بسپارن خیلی کاربردیه. با استفاده از این قابلیت، هوش مصنوعی می‌تونه به طور مستقل روی پروژه‌ها کار کنه و چرخه توسعه نرم‌افزار رو به شدت کوتاه کنه.",
+   "emoji": "🤖",
+   "image_prompt": "A wide 16:9 frame showing a digital workspace with a glowing abstract code interface floating in the air. A silhouette of a person sits at a desk, hands resting, while multiple autonomous digital agents represented by geometric light nodes are actively writing and organizing lines of code on a holographic screen. The background is a clean, modern office environment with soft ambient lighting, emphasizing a seamless human-AI collaboration in software development.",
+   "added_at": "2026-12-24T16:01:05+00:00",
+   "queued_at": "2026-12-24T16:01:05+00:00",
+   "attempts": 0,
+   "photo_sent": false
   }
  ],
  "waiting": [
@@ -1912,11 +1961,6 @@
   }
  ],
  "recent_published": [
-  {
-   "title": "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers — up to 960 MW project is Amazon's third nuclear deal toward its 5 GW goal",
-   "title_fa": "سرمایه‌گذاری آمازون بر انرژی هسته‌ای برای دیتاسنترهای هوش مصنوعی",
-   "at": "2026-12-22T16:01:01+00:00"
-  },
   {
    "title": "شگفتی در دنیای هوش مصنوعی؛ مدل ۵۵۲ میلیارد پارامتری دیپ‌سیک روی ۳۲ گیگابایت رم اجرا شد",
    "title_fa": "اجرای مدل هوش مصنوعی ۵۵۲ میلیارد پارامتری روی ۳۲ گیگابایت رم",
@@ -2193,7 +2237,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 81,
+  "calls": 84,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2201,7 +2245,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-24T12:20:45+00:00",
- "last_fetch_at": "2026-12-24T15:30:45+00:00",
+ "last_fetch_at": "2026-12-24T16:01:05+00:00",
  "next_gap_minutes": 48,
  "health": {
   "sources": {
@@ -2342,7 +2386,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 111,
+    "failures": 112,
     "alerted": true
    },
    "Electrek": {
@@ -2374,7 +2418,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -2426,7 +2470,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
