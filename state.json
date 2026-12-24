@@ -1293,37 +1293,6 @@
    "photo_sent": false
   },
   {
-   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-   "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rules on humans. Even Anthropic struggles to keep tabs on its own \"shadow company.\" The article Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get appeared first on The Decoder .",
-   "published": "2026-12-23T20:23:10+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_agents.png",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-     "post_url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "ظهور شرکت سایه در Anthropic؛ وقتی ایجنت‌ها جای انسان‌ها کد می‌زنن",
-   "summary_fa": "گزارش‌ها نشون می‌ده که در شرکت Anthropic، بخش بزرگی از کدنویسی‌ها توسط ایجنت‌های هوش مصنوعی انجام می‌شه و کارمندان انسانی ماه‌هاست که کد جدیدی ننوشتن. این ایجنت‌ها بین خودشون ارتباط برقرار می‌کنن، زبان خاص خودشون رو دارن و حتی قوانین کاری وضع می‌کنن.\n\nاین وضعیت که به عنوان یک شرکت سایه شناخته می‌شه، نشون‌دهنده سرعت بالای خودکارسازی در شرکت‌های بزرگ هوش مصنوعیه. مدیریت Anthropic هم اعتراف کرده که نظارت بر این حجم از فعالیت‌های خودکار ایجنت‌ها کار بسیار دشواری شده و آینده کاری رو به شدت تغییر داده.",
-   "emoji": "🧠",
-   "image_prompt": "A vast, dark office space filled with rows of empty desks, each with a glowing computer screen displaying complex lines of code. In the center, a swarm of interconnected digital nodes and light paths forming a hive-like structure. Silhouettes of people standing at the edge of the room, observing the autonomous activity. The scene is wide, cinematic, and emphasizes the scale of machine-driven work.",
-   "added_at": "2026-12-23T20:40:42+00:00",
-   "queued_at": "2026-12-23T20:40:42+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
    "title": "Datasette Edit (Datasette Advent Day 23)",
    "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , yout",
@@ -1502,13 +1471,18 @@
    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
    "title_fa": "هشدار محققان درباره توانایی مدل‌های هوش مصنوعی در دور زدن نظارت‌ها",
    "at": "2026-12-24T04:01:01+00:00"
+  },
+  {
+   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+   "title_fa": "ظهور شرکت سایه در Anthropic؛ وقتی ایجنت‌ها جای انسان‌ها کد می‌زنن",
+   "at": "2026-12-24T04:55:48+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-24",
-  "total": 1,
+  "total": 2,
   "topics": {
-   "ai_tech": 1
+   "ai_tech": 2
   },
   "edu": 0
  },
@@ -1571,11 +1545,11 @@
  },
  "ai_images": {
   "date": "2026-12-24",
-  "count": 1
+  "count": 2
  },
- "last_post_at": "2026-12-24T04:01:01+00:00",
+ "last_post_at": "2026-12-24T04:55:48+00:00",
  "last_fetch_at": "2026-12-24T04:30:53+00:00",
- "next_gap_minutes": 50,
+ "next_gap_minutes": 61,
  "health": {
   "sources": {
    "Apple ML": {
@@ -1813,6 +1787,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
