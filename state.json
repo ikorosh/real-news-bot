@@ -1085,7 +1085,16 @@
   "https://pagedout.institute/download/PagedOut_010.pdf": "2026-12-24T00:01:03+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss": "2026-12-24T00:01:03+00:00",
   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5": "2026-12-24T00:01:03+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss": "2026-12-24T00:01:03+00:00"
+  "https://aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss": "2026-12-24T00:01:03+00:00",
+  "https://simonwillison.net/2026/Dec/23/datasette-edit": "2026-12-24T00:30:53+00:00",
+  "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": "2026-12-24T00:30:53+00:00",
+  "https://aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss": "2026-12-24T00:30:53+00:00",
+  "https://aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss": "2026-12-24T00:30:53+00:00",
+  "https://bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss": "2026-12-24T00:30:53+00:00",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM19oX1dmX09sMGFhQnczeEhsNHpIVFlQTUd4MWtLSzAwcjVwMDdjekh4NDg0Rk8yZExmQjhkcHZYcDFpOF9tNHJwOTFsNXJvUDlNRHhiNlNnMUVFRXRJNDJ6VzBaUFNqZGd1YVNDTklILW10Vy1zeUR4dzBrSldHSm8wcUxyVjlBcUltb0Y0cVA1Y0t5c04wT3FpMFhKTER5Yi1MVktaVjV4MVFvQXluLWJkZS1Odw?oc=5": "2026-12-24T00:30:53+00:00",
+  "https://aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss": "2026-12-24T00:30:53+00:00",
+  "https://aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss": "2026-12-24T00:30:53+00:00",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaGtndEhpSjdkNnFtWHZlb2J5MVk3a3ZBWmtoemVsUjVFbFdxV0JWY1d3dGtvTWtUeEN2Qm9YU1llTGU5ZmlOMmNULWZMODFWTlBaSW8wT09YU3VLTXBCUWM1LVlXcDVkbHlKRVRtU3J5YUhHZmVLOUVYMkozRW1IVHNib2Utd2Q2V0p2RQ?oc=5": "2026-12-24T00:30:53+00:00"
  },
  "queue": [
   {
@@ -1553,6 +1562,37 @@
    "queued_at": "2026-12-23T20:40:42+00:00",
    "attempts": 0,
    "photo_sent": false
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+   "title": "Datasette Edit (Datasette Advent Day 23)",
+   "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , yout",
+   "published": "2026-12-23T23:55:15+00:00",
+   "source_name": "Simon Willison",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+     "post_url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "ابزار Datasette Edit برای مدیریت و ویرایش فایل‌های دیتابیس SQLite در مرورگر",
+   "summary_fa": "ابزار جدید Datasette Edit به شما اجازه می‌ده فایل‌های دیتابیس SQLite رو مستقیماً توی مرورگر خودتون باز، ویرایش و تمیز کنید. این ابزار که بر پایه تکنولوژی WebAssembly و Pyodide ساخته شده، تمام پردازش‌ها رو به صورت محلی و بدون نیاز به آپلود فایل به سرور انجام می‌ده که باعث می‌شه امنیت داده‌های شخصی‌تون کاملاً حفظ بشه.\n\nاین ابزار برای کسانی که با دیتابیس‌ها سر و کار دارن و می‌خوان بدون نصب نرم‌افزارهای پیچیده، تغییرات سریع روی فایل‌های دیتابیس‌شون اعمال کنن، خیلی کاربردیه. می‌تونید همین الان از طریق وب‌سایت edit.datasette.io بهش دسترسی داشته باشید و فایل‌های خودتون رو مدیریت کنید.",
+   "emoji": "💻",
+   "image_prompt": "A clean, minimalist workspace scene featuring a web browser window open on a laptop screen displaying a complex database table grid. Beside the laptop, a small, stylized digital file icon is being manipulated by a pair of robotic hands. The background is a soft-focus office environment with a classical marble bust statue placed on a desk, symbolizing the intersection of data management and modern technology. The lighting is bright and neutral, highlighting the interface elements on the screen.",
+   "added_at": "2026-12-24T00:30:53+00:00",
+   "queued_at": "2026-12-24T00:30:53+00:00",
+   "attempts": 0,
+   "photo_sent": false
   }
  ],
  "waiting": [
@@ -1583,37 +1623,6 @@
    "emoji": "🛡",
    "image_prompt": "A group of figures in formal attire standing in a high-tech control room, looking at a massive, flickering holographic display showing complex neural network patterns. The atmosphere is tense and analytical. The room is filled with server racks and blue light. A wide 16:9 frame capturing the scale of the technology and the human attempt to audit the machine's logic.",
    "added_at": "2026-12-23T20:40:42+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-   "title": "Beating optimized CUDA with ordinary Rust",
-   "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 109 # Comments: 39",
-   "published": "2026-12-23T16:29:20+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-     "post_url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "شکست دادن CUDA با استفاده از زبان برنامه‌نویسی Rust",
-   "summary_fa": "یک مقاله فنی جدید نشون داده که چطور می‌شه با استفاده از زبان برنامه‌نویسی Rust، عملکردی بهتر از کتابخانه‌های بهینه‌شده CUDA در پردازش‌های سنگین به دست آورد. این موضوع برای توسعه‌دهندگانی که با پردازش‌های موازی و کارت‌های گرافیک سر و کار دارن، بسیار جالبه.\n\nدر این آزمایش، با نوشتن کدهای بهینه در Rust، سرعت اجرای محاسبات در برخی سناریوها از کدهای استاندارد NVIDIA CUDA پیشی گرفته. این یعنی برنامه‌نویس‌ها می‌تونن بدون وابستگی کامل به ابزارهای انحصاری، به کارایی بسیار بالایی در پردازش‌های سنگین دست پیدا کنن.",
-   "emoji": "💻",
-   "image_prompt": "A close-up of a computer screen showing lines of code in a dark editor theme. On one side, a glowing chip icon is being analyzed by a magnifying glass. The scene is surrounded by abstract geometric patterns representing data flow and parallel processing. The aesthetic is clean and technical, focusing on the power of programming languages to optimize hardware performance.",
-   "added_at": "2026-12-23T18:25:53+00:00",
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
@@ -1791,7 +1800,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 1,
+  "calls": 3,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1799,7 +1808,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-23T18:25:53+00:00",
- "last_fetch_at": "2026-12-24T00:01:03+00:00",
+ "last_fetch_at": "2026-12-24T00:30:53+00:00",
  "next_gap_minutes": 55,
  "health": {
   "sources": {
@@ -1940,7 +1949,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 80,
+    "failures": 81,
     "alerted": true
    },
    "Electrek": {
