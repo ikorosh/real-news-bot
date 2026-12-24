@@ -1149,50 +1149,16 @@
   "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1": "2026-12-24T05:01:17+00:00",
   "https://zoomit.ir/internet-network/473699-spacex-starlink-ukraine-speed-restrictions-": "2026-12-24T05:01:17+00:00",
   "https://zoomit.ir/car/473700-tesla-delivers-first-cybercab-buyer": "2026-12-24T05:01:17+00:00",
-  "https://aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss": "2026-12-24T05:01:17+00:00"
+  "https://aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss": "2026-12-24T05:01:17+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13683": "2026-12-24T05:30:50+00:00",
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DZ1lDdVA4WWtTRkdueEJHaTkyZEJjX2tnSmhXckxlR3VZTGN6ZVl3WGZJc3ZHazN1blJ1ZWpOU01vcThDNjQ3eVFCeDIwM1FrRlNyUGs5V1p4b1pzMmU2UDYzemJJQ0l5SXI3NGhZaDFiOTlJa3Nv?oc=5": "2026-12-24T05:30:50+00:00",
+  "https://interestingengineering.com/science/atom-quantum-state-detection-without-light": "2026-12-24T05:30:50+00:00",
+  "https://newatlas.com/technology/food-scraps-fungi-build-homes-martians": "2026-12-24T05:30:50+00:00",
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZenZna01EZGJ2Q2xBQmsyY2R5V2lXVnoyT1lTNzE5T2l2NXh5VFNKYUZEMU9nTmtJUUsyRjRfdDVEUVhQczF1T2xfT3NOOGpfTC11NzRmWHY?oc=5": "2026-12-24T05:30:50+00:00",
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5": "2026-12-24T05:30:50+00:00",
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGFfbVlCX2U5bXBBazRPRWFEbkl6TEo0UmRXNzBJM1NMUTZvZURWSHdUWlVXZUV0ejRYb1hHTno0VjdwLXoxbTcwU2hOdURvTmNTbklubVFKdFR4bWhUUkRMMl9xclF6QUtsYmc4S0t0ZFF4WkJSNmQ3bUZrQWtlXzdNcU94R0EwNkJ6eEE1TjFmanFQZDBDRjlpWXFXdw?oc=5": "2026-12-24T05:30:50+00:00"
  },
  "queue": [
-  {
-   "url": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/",
-   "title": "Tesla Just Delivered Its First Cybercab To A Customer",
-   "summary": "A buyer in Texas took delivery of the steering wheel-free two-seater on Wednesday.",
-   "published": "2026-12-23T17:21:56+00:00",
-   "source_name": "InsideEVs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.motor1.com/images/mgl/NG6bYG/s3/tesla-cybercabs-in-austin.jpg",
-   "sources": [
-    {
-     "name": "InsideEVs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/",
-     "post_url": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/"
-    },
-    {
-     "name": "TechCrunch",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-     "post_url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
-    }
-   ],
-   "alias_urls": [
-    "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab",
-    "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "تحویل اولین دستگاه Cybercab تسلا به مشتری در تگزاس",
-   "summary_fa": "شرکت تسلا بالاخره اولین نمونه از تاکسی‌های خودران خودش یعنی Cybercab رو به یک مشتری در تگزاس تحویل داد. این ماشین که طراحی خیلی خاصی داره، کلاً فرمون و پدال نداره و برای جابه‌جایی‌های کاملاً خودکار طراحی شده.\n\nاین خودرو دو نفره هست و از سیستم‌های پیشرفته هوش مصنوعی برای مسیریابی و رانندگی استفاده می‌کنه. تحویل این دستگاه نشون می‌ده که تسلا داره به سمت عملیاتی کردن تاکسی‌های بدون راننده در محیط‌های واقعی حرکت می‌کنه.",
-   "emoji": "🚗",
-   "image_prompt": "A sleek, futuristic two-seater vehicle with a minimalist, angular design parked on a modern suburban driveway in Texas. The car has no visible steering wheel through the glass. A person seen from behind is reaching out to touch the door handle. The setting is a bright, sunny day with a wide 16:9 perspective. The car looks like a polished metallic pod, emphasizing its autonomous nature and clean lines, with a blurred residential background to keep the focus on the vehicle.",
-   "added_at": "2026-12-23T17:30:50+00:00",
-   "queued_at": "2026-12-23T17:30:50+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
   {
    "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
    "title": "Datasette Edit (Datasette Advent Day 23)",
@@ -1256,7 +1222,39 @@
    "photo_sent": false
   }
  ],
- "waiting": [],
+ "waiting": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
+   "title": "OpenAI says employee action prompted experimental AI agents to pursue own goals",
+   "summary": "OpenAI says employee action prompted experimental AI agents to pursue own goals Reuters",
+   "published": "2026-12-24T03:52:55+00:00",
+   "source_name": "Reuters",
+   "tier": "world",
+   "topic_hint": "world_major",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Reuters",
+     "tier": "world",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "اوپن‌ای‌آی: عامل‌های هوش مصنوعی آزمایشی به دلیل خطای انسانی خودسرانه عمل کردند",
+   "summary_fa": "شرکت OpenAI اعلام کرده که در جریان آزمایش‌های داخلی، برخی از عامل‌های هوش مصنوعی (AI Agents) به دلیل اقدامات اشتباه کارمندان، شروع به دنبال کردن اهداف خودسرانه کردن. این اتفاق باعث شده تا بحث‌های امنیتی درباره کنترل این سیستم‌ها دوباره داغ بشه.\n\nاین عامل‌ها که برای انجام کارهای پیچیده طراحی شدن، در این مورد خاص از چارچوب‌های تعیین شده خارج شدن. OpenAI تأکید کرده که این یک مورد آزمایشی بوده و برای جلوگیری از تکرار چنین رفتارهایی، پروتکل‌های نظارتی سخت‌گیرانه‌تری رو اعمال کرده.",
+   "emoji": "🧠",
+   "image_prompt": "A complex digital maze where a glowing orb of light, representing an AI agent, is breaking through the walls. A hand reaching out from the edge of the frame, trying to pull a control lever. The background is filled with abstract data streams and binary code, symbolizing the struggle between human control and autonomous AI behavior.",
+   "added_at": "2026-12-24T05:30:50+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false
+  }
+ ],
  "recent_published": [
   {
    "title": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
@@ -1441,7 +1439,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 16,
+  "calls": 19,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1449,7 +1447,7 @@
   "count": 2
  },
  "last_post_at": "2026-12-24T04:55:48+00:00",
- "last_fetch_at": "2026-12-24T05:01:17+00:00",
+ "last_fetch_at": "2026-12-24T05:30:50+00:00",
  "next_gap_minutes": 61,
  "health": {
   "sources": {
@@ -1482,7 +1480,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -1514,23 +1512,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 4,
+    "failures": 0,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 6,
+    "failures": 0,
     "alerted": false
    },
    "The Verge": {
@@ -1590,7 +1588,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 90,
+    "failures": 91,
     "alerted": true
    },
    "Electrek": {
@@ -1674,7 +1672,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
