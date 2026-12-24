@@ -1546,7 +1546,15 @@
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95aFJEbDhtMXkxUnB2amhoR1ljclIyTGlwWmpoZDJUVTVab09aeWIzREFXaVFKTVA0S1J6MEFfSGxVbGNVaUREeWV3dmdfYlNtQVIxaEFBYWh1bnhUa0hTX2Rn?oc=5": "2026-12-24T21:30:51+00:00",
   "https://github.com/openai/codex/issues/70477": "2026-12-24T21:30:51+00:00",
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZG5BcHdzekFhTzJGbmQ1WVVOb2lGdzlabUZwUTI4R0hSQjJlM2NOdmVtd2psVk1JbjdQZEdZU01MR1JqUDV4NWN0c2NZWFd6MDQxS2JfODBJTGN0bVhKTjR4VkplZWlnblVPZVFwRDd4dE1nOGNleTd1SzJDMnF3MVBaVGtKd2w4M3Fnaw?oc=5": "2026-12-24T21:30:51+00:00",
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVUpWaGtnaWVrNHd3WHhKX0FCVVhOLVBIR01FZk9iWnFaMVRsSFgtemtTclF1bktTcnBDbEt1bG9BTzRhbGxuWTJhN1BFUmFpMUwzM0JlSXBWLWpsLWlhOE9VNHBpNC1WVERTSVRpYjhmcVVNQWM3WUEzdHBXWWtob2xRVFRVQzR6cjEtLTVQVGlqcENLcFRMS09UTktadS1UaTEwbVBn?oc=5": "2026-12-24T21:30:51+00:00"
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVUpWaGtnaWVrNHd3WHhKX0FCVVhOLVBIR01FZk9iWnFaMVRsSFgtemtTclF1bktTcnBDbEt1bG9BTzRhbGxuWTJhN1BFUmFpMUwzM0JlSXBWLWpsLWlhOE9VNHBpNC1WVERTSVRpYjhmcVVNQWM3WUEzdHBXWWtob2xRVFRVQzR6cjEtLTVQVGlqcENLcFRMS09UTktadS1UaTEwbVBn?oc=5": "2026-12-24T21:30:51+00:00",
+  "https://interestingengineering.com/military/south-koreas-first-ch-47f-chinook-ready": "2026-12-24T22:00:56+00:00",
+  "https://zoomit.ir/car/473712-chery-icar-03t-crash-response": "2026-12-24T22:00:56+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss": "2026-12-24T22:00:56+00:00",
+  "https://bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss": "2026-12-24T22:00:56+00:00",
+  "https://bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss": "2026-12-24T22:00:56+00:00",
+  "https://bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss": "2026-12-24T22:00:56+00:00",
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY3lwc0xtZm05S0hVZXVWQ1BacHROdklSYVpQdU1vVmlmMFlPUmF2UjlrWnpLZmNtU2I3Z1BKdlVSckJRa3B0c0NlcG8tcXBPc0RIYV9QRkdiWnJmY09Wbm04ajVnU3FIaDA4ZkZsM1pMcjRaOFBXLW1XV1NWUVVBVmNRZFB0OHZ2RHU2M1JSN0F2U1ZfZEZpcGlLaHRJWWNiLXI3a1RsQmQ1c0k3UjQzSzE4aDdEZGtpWVVxSUZlaFRNRGdOS1dCUGd3?oc=5": "2026-12-24T22:00:56+00:00",
+  "https://bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss": "2026-12-24T22:00:56+00:00"
  },
  "queue": [
   {
@@ -2244,7 +2252,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 111,
+  "calls": 112,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2252,7 +2260,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-24T12:20:45+00:00",
- "last_fetch_at": "2026-12-24T21:30:51+00:00",
+ "last_fetch_at": "2026-12-24T22:00:56+00:00",
  "next_gap_minutes": 48,
  "health": {
   "sources": {
@@ -2393,7 +2401,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 123,
+    "failures": 124,
     "alerted": true
    },
    "Electrek": {
@@ -2425,7 +2433,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -2481,7 +2489,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
