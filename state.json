@@ -1177,7 +1177,15 @@
   "https://aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss": "2026-12-24T06:01:04+00:00",
   "https://bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss": "2026-12-24T06:01:04+00:00",
   "https://aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss": "2026-12-24T06:01:04+00:00",
-  "https://news.google.com/rss/articles/CBMivgFBVV95cUxON3RlM3UtOXIxbEFUUlFtTzkzVVZ0YWZ3Sms0T1l4M09HUmdfR19NTy1PVDBXaWhXN0FrLUVwWTZhZUpsNkVlY1NuVHJvb2FfbVhaSUFTY29pX19GcmtNQk12MTVpVWIzUVZhdlIxU3c5WTdtNXdoSjZtb1VGWmNkaGNRZlZDX1h6VGthTDJIcFQ0bWNFa3V4MUtIZHFLOTlaQUUzUjJJSEp6U1VqdXREZlVnUXlnNGE4ZEFVX2pn?oc=5": "2026-12-24T06:01:04+00:00"
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxON3RlM3UtOXIxbEFUUlFtTzkzVVZ0YWZ3Sms0T1l4M09HUmdfR19NTy1PVDBXaWhXN0FrLUVwWTZhZUpsNkVlY1NuVHJvb2FfbVhaSUFTY29pX19GcmtNQk12MTVpVWIzUVZhdlIxU3c5WTdtNXdoSjZtb1VGWmNkaGNRZlZDX1h6VGthTDJIcFQ0bWNFa3V4MUtIZHFLOTlaQUUzUjJJSEp6U1VqdXREZlVnUXlnNGE4ZEFVX2pn?oc=5": "2026-12-24T06:01:04+00:00",
+  "https://marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release": "2026-12-24T06:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nUFZ1MjdYNWlYQUV2VjhpT0I1cWFxek14WHE4TXRMOEhzQUpWNUE5cEVWSFZsZThxSlFMbHVldndUbHZCVm9uR1FUOVprZ1dtOEQydVhuSG1STFJwVThEYk1yWHdqd2JiRlVnRGR6NGw3WjBkUWVWMGlLQQ?oc=5": "2026-12-24T06:30:48+00:00",
+  "https://zoomit.ir/mobile/473701-galaxy-s27-geekbench-exynos-2700": "2026-12-24T06:30:48+00:00",
+  "https://zoomit.ir/ai-articles/473675-intel-ai-chips-china-nvidia": "2026-12-24T06:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkZSN0pOaEVDelN3endpWGZRVjV3WlVneGg2N0REaUJzVDVsZDlrbFJxNE9rVGIwUC1SZno2VWM0RF9sNnk5RURqbTNlanQ2d0hTWVNpQWgxV0h5U0xOU19CLXZaS0g2WUlrRWhCREFIZnlnRDZ2VHlxdFoxM0VmUERVVDQ2b0FsRi1YSHg1dDJSb3NNZlQ0Wi1Gbw?oc=5": "2026-12-24T06:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYS1aNjZTampkSXlkQURTbm9nOXhwN3p3dzBmSE5wM2ZFQXVIRWZ2aS15dEpDNDlCX1pHaEl6alhwNDlQZ3RLYlloQWJHalM5ZWctSTctdTBUMUVFc2pFamszeVBBZVU5cVgwYUZMZy03OTA5WVV3ajZycGRXTkJ4N3FqTVY3bGNpZWlxRGhrX1I?oc=5": "2026-12-24T06:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5": "2026-12-24T06:30:48+00:00",
+  "https://bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss": "2026-12-24T06:30:48+00:00"
  },
  "queue": [
   {
@@ -1270,6 +1278,37 @@
    "image_prompt": "A wide 16:9 frame showing a digital landscape of glowing neural network nodes being manipulated by shadowy, hooded figures. In the center, a large, complex geometric structure representing an AI model is being dismantled by digital tendrils. The background features a dark, abstract server room with flickering lights. The scene conveys a sense of cyber-espionage and the vulnerability of open-source technology, with silhouettes of classical figures watching the chaos from the shadows.",
    "added_at": "2026-12-24T06:01:04+00:00",
    "queued_at": "2026-12-24T06:01:04+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nUFZ1MjdYNWlYQUV2VjhpT0I1cWFxek14WHE4TXRMOEhzQUpWNUE5cEVWSFZsZThxSlFMbHVldndUbHZCVm9uR1FUOVprZ1dtOEQydVhuSG1STFJwVThEYk1yWHdqd2JiRlVnRGR6NGw3WjBkUWVWMGlLQQ?oc=5",
+   "title": "Muse Video 2 Launches on Higgsfield, Enabling Simultaneous Audio and Music Generation",
+   "summary": "Muse Video 2 Launches on Higgsfield, Enabling Simultaneous Audio and Music Generation VOCO News",
+   "published": "2026-12-24T04:35:53+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nUFZ1MjdYNWlYQUV2VjhpT0I1cWFxek14WHE4TXRMOEhzQUpWNUE5cEVWSFZsZThxSlFMbHVldndUbHZCVm9uR1FUOVprZ1dtOEQydVhuSG1STFJwVThEYk1yWHdqd2JiRlVnRGR6NGw3WjBkUWVWMGlLQQ?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nUFZ1MjdYNWlYQUV2VjhpT0I1cWFxek14WHE4TXRMOEhzQUpWNUE5cEVWSFZsZThxSlFMbHVldndUbHZCVm9uR1FUOVprZ1dtOEQydVhuSG1STFJwVThEYk1yWHdqd2JiRlVnRGR6NGw3WjBkUWVWMGlLQQ?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "انتشار Muse Video 2؛ تولید همزمان ویدیو، صدا و موسیقی",
+   "summary_fa": "پلتفرم Higgsfield از مدل جدید Muse Video 2 رونمایی کرده که قابلیت‌های جالبی برای تولید محتوا داره. این مدل می‌تونه به صورت همزمان ویدیو، صدا و موسیقی رو تولید کنه که باعث می‌شه هماهنگی بین تصویر و صوت خیلی بهتر از قبل بشه.\n\nاین ابزار برای کسانی که در حوزه‌ی تولید محتوای ویدیویی فعالیت می‌کنن، می‌تونه خیلی کاربردی باشه و فرآیند ساخت کلیپ‌های خلاقانه رو سریع‌تر کنه.",
+   "emoji": "🤖",
+   "image_prompt": "A creative studio setup in a wide 16:9 frame, featuring a floating holographic interface displaying a timeline of video frames, audio waveforms, and musical notes merging into one. A silhouette of a person stands in front of the interface, interacting with the digital elements. The background is a soft-focus, modern creative space with abstract geometric shapes representing the fusion of different media types. The lighting is vibrant and focused on the central holographic display.",
+   "added_at": "2026-12-24T06:30:48+00:00",
+   "queued_at": "2026-12-24T06:30:48+00:00",
    "attempts": 0,
    "photo_sent": false
   }
@@ -1527,7 +1566,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 23,
+  "calls": 25,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1535,7 +1574,7 @@
   "count": 3
  },
  "last_post_at": "2026-12-24T06:01:04+00:00",
- "last_fetch_at": "2026-12-24T06:01:04+00:00",
+ "last_fetch_at": "2026-12-24T06:30:48+00:00",
  "next_gap_minutes": 52,
  "health": {
   "sources": {
@@ -1600,23 +1639,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 0,
-    "alerted": false
-   },
-   "DeepMind YouTube": {
-    "failures": 0,
-    "alerted": false
-   },
-   "NVIDIA YouTube": {
     "failures": 1,
     "alerted": false
    },
+   "DeepMind YouTube": {
+    "failures": 1,
+    "alerted": false
+   },
+   "NVIDIA YouTube": {
+    "failures": 2,
+    "alerted": false
+   },
    "Tesla YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "The Verge": {
@@ -1668,7 +1707,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -1676,7 +1715,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 92,
+    "failures": 93,
     "alerted": true
    },
    "Electrek": {
@@ -1696,7 +1735,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
@@ -1728,7 +1767,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Product Hunt": {
@@ -1764,7 +1803,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
@@ -1774,6 +1813,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
