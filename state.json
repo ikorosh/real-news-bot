@@ -1122,7 +1122,14 @@
   "https://zoomit.ir/accessories/473671-xiaomi-power-bank-10000-55w-global": "2026-12-24T03:01:00+00:00",
   "https://devin.ai/blog/neon-vs-opus": "2026-12-24T03:01:00+00:00",
   "https://lithowar.com/stand-with-asml": "2026-12-24T03:01:00+00:00",
-  "https://aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss": "2026-12-24T03:01:00+00:00"
+  "https://aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss": "2026-12-24T03:01:00+00:00",
+  "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0": "2026-12-24T03:30:53+00:00",
+  "https://interestingengineering.com/space/nasa-moonfall-lunar-drones-moon-south-pole": "2026-12-24T03:30:53+00:00",
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPQkJrY0lRYU4xMFpMV3NtQWZqQVpLWVlQbTZ4aVF2OHJ2WjlzX3VXRmI1UGZNaWl4WXJ3SThBOEE4SVR6Uk1lbmRNZ3FCckhHMmhQUGNWV2ZPZHo4TVJaRWUyNnljb1lwQkFLcEpn?oc=5": "2026-12-24T03:30:53+00:00",
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Vb1Q2SEFlMW9nUlhZM0twNUUtb0t0ZTA5UngteGJWdWVKd2VHQ250YVliWUVGU1Z5VHhyUkdfQ3pNbkFIWWdUNnh6ZXozaEd4VHI5RE10NjRGUlppd0VKcm1ZMkc4aUtQeUNDWmhiTmZRMF9xeEE?oc=5": "2026-12-24T03:30:53+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss": "2026-12-24T03:30:53+00:00",
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZE1rek9NcnJkQWRES3hvamhIN0NHUUNhSW4zZkN0N2N5TXBtb1AySHlTNXUyUVNJSzE0WFdjeEtObDZ5bkFNYjBiLU1VeW5xWVhqNEZHVlE0UnRBZjg0aWctSWNyeE84WGlpa21Md0dCbFpISkozZXhaTHJsbUdzc3FDUEVKaVIzNERBM24yUGsyQnd4MUVRYUNRT0doOTY2MldqcUhLVmlhV1lVM3BUWXJUX3hpWmNfNUgxaWtPc1dlZFk?oc=5": "2026-12-24T03:30:53+00:00",
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ?oc=5": "2026-12-24T03:30:53+00:00"
  },
  "queue": [
   {
@@ -1672,7 +1679,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 11,
+  "calls": 12,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1680,7 +1687,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-23T18:25:53+00:00",
- "last_fetch_at": "2026-12-24T03:01:00+00:00",
+ "last_fetch_at": "2026-12-24T03:30:53+00:00",
  "next_gap_minutes": 55,
  "health": {
   "sources": {
@@ -1749,19 +1756,19 @@
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 0,
-    "alerted": false
-   },
-   "Tesla YouTube": {
     "failures": 1,
     "alerted": false
    },
-   "Boston Dynamics YouTube": {
+   "Tesla YouTube": {
     "failures": 2,
+    "alerted": false
+   },
+   "Boston Dynamics YouTube": {
+    "failures": 3,
     "alerted": false
    },
    "The Verge": {
@@ -1821,7 +1828,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 86,
+    "failures": 87,
     "alerted": true
    },
    "Electrek": {
@@ -1853,7 +1860,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
@@ -1905,7 +1912,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
