@@ -1367,7 +1367,11 @@
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5": "2026-12-24T14:01:05+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss": "2026-12-24T14:01:05+00:00",
   "https://bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss": "2026-12-24T14:01:05+00:00",
-  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0FMajJrcndGNTZTX0dEWVowWTlaNGEtcWxEWEROZGY0amFoaHJ0MGZHOFBZM25OdjNscG1JVVdHMWdaaF81czRkdnZOajRVNXJleWpzTlRVSDFTTXlSREFiT0RDcDdxdVpIV2Z0TGI0Sml2YVVmNW13UjFETFQxWnRIVFlZNHc0X0k2Y3BQOGIxeDRLUXdsb25DRkYtX3ZWdnhzTlppSjJKNVcxV0x1S05Kdw?oc=5": "2026-12-24T14:01:05+00:00"
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0FMajJrcndGNTZTX0dEWVowWTlaNGEtcWxEWEROZGY0amFoaHJ0MGZHOFBZM25OdjNscG1JVVdHMWdaaF81czRkdnZOajRVNXJleWpzTlRVSDFTTXlSREFiT0RDcDdxdVpIV2Z0TGI0Sml2YVVmNW13UjFETFQxWnRIVFlZNHc0X0k2Y3BQOGIxeDRLUXdsb25DRkYtX3ZWdnhzTlppSjJKNVcxV0x1S05Kdw?oc=5": "2026-12-24T14:01:05+00:00",
+  "https://digiato.com/mobile/oppo-a7-ultra-12000mah-battery-launch": "2026-12-24T14:30:50+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss": "2026-12-24T14:30:50+00:00",
+  "https://aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss": "2026-12-24T14:30:50+00:00",
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5": "2026-12-24T14:30:50+00:00"
  },
  "queue": [
   {
@@ -1845,37 +1849,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://www.producthunt.com/products/skylight-5",
-   "title": "Skylight",
-   "summary": "An open source island for Windows, Mac and Linux Discussion | Link",
-   "published": "2026-12-24T03:10:34+00:00",
-   "source_name": "Product Hunt",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Product Hunt",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://www.producthunt.com/products/skylight-5",
-     "post_url": "https://www.producthunt.com/products/skylight-5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "معرفی Skylight؛ ابزار متن‌باز برای مدیریت پنجره‌ها در ویندوز، مک و لینوکس",
-   "summary_fa": "ابزار Skylight به عنوان یک پروژه متن‌باز جدید منتشر شده که هدفش مدیریت بهتر پنجره‌ها در سیستم‌عامل‌های ویندوز، مک و لینوکسه. این ابزار به کاربر اجازه می‌ده محیط کاری خودش رو با نظم بیشتری مدیریت کنه و بهره‌وری رو بالا ببره.\n\nاین پروژه برای کسانی که با تعداد زیادی پنجره باز در طول روز سر و کار دارن، خیلی مفیده. می‌تونید این ابزار رو از گیت‌هاب دریافت کنید و روی سیستم خودتون نصب کنید. Skylight با رابط کاربری ساده و سبک، جایگزین خوبی برای ابزارهای مدیریت پنجره پیش‌فرض سیستم‌عامل‌هاست.",
-   "emoji": "💻",
-   "image_prompt": "A clean, minimalist desktop workspace shown on a computer screen, with multiple windows neatly arranged in a grid layout. A glowing light source illuminates the center of the screen, highlighting the organized interface. In the background, a silhouette of a person is working at a desk, with a classical statue bust placed on the side. The image conveys productivity and digital organization in a wide 16:9 frame.",
-   "added_at": "2026-12-24T08:30:49+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
@@ -2127,7 +2100,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 71,
+  "calls": 73,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2135,7 +2108,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-24T12:20:45+00:00",
- "last_fetch_at": "2026-12-24T14:01:05+00:00",
+ "last_fetch_at": "2026-12-24T14:30:50+00:00",
  "next_gap_minutes": 48,
  "health": {
   "sources": {
@@ -2276,7 +2249,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 108,
+    "failures": 109,
     "alerted": true
    },
    "Electrek": {
@@ -2328,7 +2301,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Product Hunt": {
@@ -2364,7 +2337,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
