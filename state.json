@@ -1394,7 +1394,13 @@
   "https://aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss": "2026-12-24T15:00:53+00:00",
   "https://aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss": "2026-12-24T15:00:53+00:00",
   "https://aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss": "2026-12-24T15:00:53+00:00",
-  "https://bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss": "2026-12-24T15:00:53+00:00"
+  "https://bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss": "2026-12-24T15:00:53+00:00",
+  "https://theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389": "2026-12-24T15:30:45+00:00",
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE14VnZlT1hQaXNEdThMTDBFWlFNekQxazNxQ21KU0ZFV1BxdUw4TEZNOVBCbGhJT3d3eGMwUHJ3VXVOaVVXV3o2NkFCajk5b2xvS01fWU5sTzZvVXJKZ0hmUTB4LXI0ZzByZkoxNWFFN1lFdjM4QWc?oc=5": "2026-12-24T15:30:45+00:00",
+  "https://zoomit.ir/tech/473707-apple-california-teen-account-rules": "2026-12-24T15:30:45+00:00",
+  "https://reddit.com/r/codex/s/Tgrc4tzo4a": "2026-12-24T15:30:45+00:00",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5": "2026-12-24T15:30:45+00:00",
+  "https://aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss": "2026-12-24T15:30:45+00:00"
  },
  "queue": [
   {
@@ -2187,7 +2193,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 79,
+  "calls": 81,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2195,7 +2201,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-24T12:20:45+00:00",
- "last_fetch_at": "2026-12-24T15:00:53+00:00",
+ "last_fetch_at": "2026-12-24T15:30:45+00:00",
  "next_gap_minutes": 48,
  "health": {
   "sources": {
@@ -2336,7 +2342,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 110,
+    "failures": 111,
     "alerted": true
    },
    "Electrek": {
