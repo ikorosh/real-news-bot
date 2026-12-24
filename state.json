@@ -1139,40 +1139,15 @@
   "https://bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss": "2026-12-24T04:01:01+00:00",
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU1lVX0owRU91U1dwZDVOZ0RnTXg5anZDdnZGVjdrVTQxTXNiUExOaE5GNTQwZzhpUmZMbDhqMi00dmxnZU92dFg1OXJOMms5N2N2VXk1ZGRFaGFOVW1fQVhGS0RpSm1iWmZNN1V3VEc4NjZVZDJMWjJBSGZlTVBRRjlaYUhiNDI0OXBseENPSm1ISjd4Sld4aXRaRE41LU5fR09FR3FiYnhNZENheVNmdDFuSQ?oc=5": "2026-12-24T04:01:01+00:00",
   "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTlpCYm52RVJpb3hrOXNic3BJLUxPOVRvWFVNa2h1M2VZOGgxQnF4QV8zS2hEVF9mUmNEbkJoNzRhTERYYjNhZjR4eWFtWUg0SC1nRE1mS3JJa3ZVeGg3YlprdHFfX28wZ2pmWkNSMHJULXJNVFpJY2pNYjVBcmlOdXc2a283dFBTcEo1T25vcExlNGhlcFViU04tYXBKdngwOVFNalE4eW5qbVFBU2FpQnNjZW9yeUtVYmczV1VJbGF6SjBrQkE?oc=5": "2026-12-24T04:01:01+00:00",
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGMzUDJCVE1zWjRlRkE0RTlGRG5hNmlSeFVaNDRSSVdDeVMyTnFZTzJlYjI1NXpHc2NEd0FkTzdnZ205TzFOSE5DdG5LVFNYcFd0bHNxbUtfQVJ3ZWt3ZDU0cW1NZ3NDeXJYQWstY1E2el9wQlYwSjRPUkFIdUlpcERWN1ZUUTRhQXhqZklCSjdyVDY1VlpoZWtoNmRyRHpRWVR2WE9CZU1uU0NPb1VNTTBRS0pCdw?oc=5": "2026-12-24T04:01:01+00:00"
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGMzUDJCVE1zWjRlRkE0RTlGRG5hNmlSeFVaNDRSSVdDeVMyTnFZTzJlYjI1NXpHc2NEd0FkTzdnZ205TzFOSE5DdG5LVFNYcFd0bHNxbUtfQVJ3ZWt3ZDU0cW1NZ3NDeXJYQWstY1E2el9wQlYwSjRPUkFIdUlpcERWN1ZUUTRhQXhqZklCSjdyVDY1VlpoZWtoNmRyRHpRWVR2WE9CZU1uU0NPb1VNTTBRS0pCdw?oc=5": "2026-12-24T04:01:01+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13682": "2026-12-24T04:30:53+00:00",
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdHB2dTF5YjZrdFM5YjE2T01tY1gwUjg1N3U4WFBYM1dta2w4Q25JVFQzSkJBWFU5SjJSNGZheXRaX3lHYlc0VEdvZlpheWMyVTc3MUY5V1Q2YWljLUVGODBzTm1HdUlIZ09fbHhQWWpvdk1hRlBRQ3FaRW8?oc=5": "2026-12-24T04:30:53+00:00",
+  "https://zoomit.ir/business/473673-grammarly-settles-ai-expert-lawsuit": "2026-12-24T04:30:53+00:00",
+  "https://aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss": "2026-12-24T04:30:53+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss": "2026-12-24T04:30:53+00:00",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3dIcFAyanRpb0J5Z3c0ZHl3WGRxRC1KMC1WTS1zZ19zMHJXSDJSZ2tzT3JsaTFkc3RkNTU5WEdyX3BaQWdyTENmNGpydndEeWdQc2l0V05LblVvWVFtU2xiYUotX1ItaVA2MUZCSGo3d3VqSkZQeWl0ZW1sOHlIY005NWdiUV8tMHh4c1I3eEc3YWZVOG8wWDVDOUxWaWthSDBrbE5B?oc=5": "2026-12-24T04:30:53+00:00"
  },
  "queue": [
-  {
-   "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
-   "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-   "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps like a digital music teacher or an interactive jazz trio. GemJam isn't an official Google product. The article Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio appeared first on The Decoder .",
-   "published": "2026-12-23T15:45:06+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/google_music_tools.jpg",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
-     "post_url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "انتشار ابزارهای متن‌باز گوگل برای آموزش تئوری موسیقی به هوش مصنوعی",
-   "summary_fa": "گوگل در پروژه جدیدی به نام GemJam، هشت مهارت مختلف را به صورت متن‌باز در گیت‌هاب منتشر کرده که به مدل‌های هوش مصنوعی کمک می‌کند مفاهیم موسیقی را درک کنند. این ابزارها شامل مواردی مثل تئوری موسیقی، نت‌نویسی و کنترل MIDI هستند.\n\nتوسعه‌دهندگان می‌توانند از این قابلیت‌ها برای ساخت برنامه‌های خلاقانه مثل معلم موسیقی دیجیتال یا گروه‌های موسیقی تعاملی استفاده کنند. این پروژه یک ابزار رسمی از گوگل نیست، اما برای کسانی که در حوزه ترکیب هوش مصنوعی و هنر فعالیت می‌کنند، منبع بسیار کاربردی و جذابی محسوب می‌شود.",
-   "emoji": "🤖",
-   "image_prompt": "A symbolic representation of a musical AI agent, featuring a classical marble bust wearing modern headphones. Floating around the bust are glowing musical notes, staff lines, and digital MIDI piano roll patterns. The background is a clean, minimalist studio space with abstract geometric shapes representing sound waves. The scene is wide and balanced, emphasizing the intersection of classical music theory and modern machine learning technology.",
-   "added_at": "2026-12-23T16:30:52+00:00",
-   "queued_at": "2026-12-23T16:30:52+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
   {
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ3RBTURSWWVEOGVkTHltTHJDaEw2V21kQmRIaXFobWxfRjJLcGdxYmZFN21uSHFBaXp0dm1OQkt0YXI0U25jZFhJaURBRFZHTEVsNmhVZV95eU9XZ05YVkZTTmp2T2I3bV81eURpR2RVTHhPdXJaVndYTmZKby03M1JfMUZ2d3U5dUhJNHZadWhQd3liMk5ycTRUSGVEcUhld3VWdE9JLVhUV0R2bTRXQnliTEZ2WS0tRHpQTHBPVUfSAcYBQVVfeXFMUGlNdjlMWklrVHBqV1J6cE1BNXF6Q2FMbTJWc29QVDhwa2pYZkUxck01U0dNVnRrUjFlbjlYeGV1ckxlbnRwNGlrdGw5cEhyVXR4YjJWd2VKcVRUUUFua25iTlotWXEyUkdFcktmVUlKWlU2dHlUV2l4OFNaX21VbXl5c085WG9aU1RaUmxlVkdSbXRxT2x3WGZRbGpJYzAzOTVYc1kwcy02VGk3SlV3V2pnRDBVT29iVWFqTENZTm9rTjl0VDlB?oc=5",
    "title": "China’s New Qwen-Based 4B AI Model Can Play Games Without Generating Text, Will Run on 8 GB Gaming GPUs",
@@ -1591,7 +1566,7 @@
  },
  "gemini": {
   "date": "2026-12-24",
-  "calls": 14,
+  "calls": 15,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -1599,7 +1574,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-24T04:01:01+00:00",
- "last_fetch_at": "2026-12-24T04:01:01+00:00",
+ "last_fetch_at": "2026-12-24T04:30:53+00:00",
  "next_gap_minutes": 50,
  "health": {
   "sources": {
@@ -1664,23 +1639,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 1,
-    "alerted": false
-   },
-   "DeepMind YouTube": {
-    "failures": 0,
-    "alerted": false
-   },
-   "NVIDIA YouTube": {
     "failures": 2,
     "alerted": false
    },
+   "DeepMind YouTube": {
+    "failures": 1,
+    "alerted": false
+   },
+   "NVIDIA YouTube": {
+    "failures": 3,
+    "alerted": false
+   },
    "Tesla YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 4,
+    "failures": 5,
     "alerted": false
    },
    "The Verge": {
@@ -1740,7 +1715,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 88,
+    "failures": 89,
     "alerted": true
    },
    "Electrek": {
@@ -1772,7 +1747,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
@@ -1838,6 +1813,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
