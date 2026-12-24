@@ -1498,37 +1498,6 @@
  },
  "queue": [
   {
-   "url": "https://digiato.com/artificial-intelligence/anthropic-claude-opus-5-6-refusing-math-problems",
-   "title": "آنتروپیک برای محافظت از رمزنگاری اینترنت، توانایی ریاضی Claude را محدود کرد",
-   "summary": "محدودیت‌های جدید آنتروپیک در مدل Opus 5.6 با هدف حفظ امنیت رمزنگاری اینترنت اعمال شده، اما نیمی از مسائل ریاضی پژوهشگران را مسدود کرده است. The post آنتروپیک برای محافظت از رمزنگاری اینترنت، توانایی ریاضی Claude را محدود کرد appeared first on دیجیاتو .",
-   "published": "2026-12-24T06:39:42+00:00",
-   "source_name": "Digiato",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://static.digiato.com/digiato/2026/12/Claude-Opus-5.6_-Restricted-Access.webp",
-   "sources": [
-    {
-     "name": "Digiato",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://digiato.com/artificial-intelligence/anthropic-claude-opus-5-6-refusing-math-problems",
-     "post_url": "https://digiato.com/artificial-intelligence/anthropic-claude-opus-5-6-refusing-math-problems"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "محدودیت توانایی ریاضی Claude برای حفظ امنیت رمزنگاری اینترنت",
-   "summary_fa": "شرکت آنتروپیک در مدل Opus 5.6 محدودیت‌هایی رو اعمال کرده که باعث شده توانایی حل مسائل ریاضی این مدل کاهش پیدا کنه. دلیل این کار، جلوگیری از استفاده‌های مخرب احتمالی از هوش مصنوعی برای شکستن پروتکل‌های رمزنگاری اینترنت اعلام شده.\n\nاین تصمیم باعث شده حدود نیمی از مسائل ریاضی که پژوهشگران قبلاً با این مدل حل می‌کردن، حالا با محدودیت مواجه بشه. آنتروپیک می‌گه این کار برای حفظ امنیت زیرساخت‌های دیجیتال ضروری بوده، هرچند که باعث اعتراض برخی از کاربران و محققان شده.",
-   "emoji": "🧠",
-   "image_prompt": "A wide 16:9 shot of a large, glowing digital brain structure with some parts dimmed or blocked by a translucent shield. In the foreground, a classical statue is observing the brain, while complex mathematical formulas float in the air, partially obscured by digital noise. The scene represents the balance between AI capability and security constraints.",
-   "added_at": "2026-12-24T07:31:03+00:00",
-   "queued_at": "2026-12-24T07:31:03+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://digiato.com/artificial-intelligence/openai-chatgpt-codex-sound-generation",
    "title": "قابلیت جدید ChatGPT: با دستور متنی موسیقی و افکت صوتی بسازید [تماشا کنید]",
    "summary": "مشترکین پولی چت‌جی‌پی‌تی حالا می‌توانند با دستور متنی موسیقی بی‌کلام، افکت صوتی و گفتار بسازند. The post قابلیت جدید ChatGPT: با دستور متنی موسیقی و افکت صوتی بسازید [تماشا کنید] appeared first on دیجیاتو .",
