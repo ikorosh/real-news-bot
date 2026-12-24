@@ -1558,37 +1558,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYjJTQzYxUVhXNVlwMmkweGRFdVRPVDNiV2JGbU9vUnpUZVpheE9nRTlwQUNJNEtZdFg5a0VHa0N4NjJTVWFKQ0tNSm53TU5xTVFzNGQzM3NlX3NOUjdMc28yZUpVanJnLU52VVVDZEVhRk15VkZJX1NUUkJ5TElpQ09CRDFTVHFmc2Y3RklrbUpjenc?oc=5",
-   "title": "Loyal AI's ternary 27B model fits in 6.16 GB and tops 386,000 downloads",
-   "summary": "Loyal AI's ternary 27B model fits in 6.16 GB and tops 386,000 downloads MLQ.ai",
-   "published": "2026-12-24T09:35:05+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYjJTQzYxUVhXNVlwMmkweGRFdVRPVDNiV2JGbU9vUnpUZVpheE9nRTlwQUNJNEtZdFg5a0VHa0N4NjJTVWFKQ0tNSm53TU5xTVFzNGQzM3NlX3NOUjdMc28yZUpVanJnLU52VVVDZEVhRk15VkZJX1NUUkJ5TElpQ09CRDFTVHFmc2Y3RklrbUpjenc?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYjJTQzYxUVhXNVlwMmkweGRFdVRPVDNiV2JGbU9vUnpUZVpheE9nRTlwQUNJNEtZdFg5a0VHa0N4NjJTVWFKQ0tNSm53TU5xTVFzNGQzM3NlX3NOUjdMc28yZUpVanJnLU52VVVDZEVhRk15VkZJX1NUUkJ5TElpQ09CRDFTVHFmc2Y3RklrbUpjenc?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل هوش مصنوعی ۲۷ میلیاردی Loyal AI با حجم بسیار کم منتشر شد",
-   "summary_fa": "مدل جدید Loyal AI با ۲۷ میلیارد پارامتر، توجه زیادی رو به خودش جلب کرده چون تونسته با تکنیک‌های فشرده‌سازی، حجم خودش رو به ۶.۱۶ گیگابایت برسونه. این یعنی کاربران می‌تونن یک مدل بسیار قدرتمند رو روی سخت‌افزارهای معمولی‌تر اجرا کنن که پیش از این نیاز به کارت‌های گرافیک بسیار گران‌قیمت داشت.\n\nاین مدل تا الان بیش از ۳۸۶ هزار بار دانلود شده که نشون می‌ده توسعه‌دهنده‌ها چقدر به دنبال مدل‌های بهینه و سبک هستن. این دستاورد نشون می‌ده که چطور با استفاده از روش‌های جدید مثل Ternary (سه‌تایی کردن وزن‌ها)، می‌شه بدون افت کیفیت زیاد، مدل‌های بزرگ رو برای استفاده‌های عمومی‌تر در دسترس قرار داد.",
-   "emoji": "🤖",
-   "image_prompt": "A digital representation of a massive neural network being compressed into a small, glowing crystal cube. The cube sits on a clean, modern workspace. Surrounding the cube are floating data nodes and binary code streams that are converging into the center. The image conveys the concept of high-density information and efficiency. The style is clean and futuristic, with a wide 16:9 frame focusing on the central object.",
-   "added_at": "2026-12-24T10:00:59+00:00",
-   "queued_at": "2026-12-24T10:00:59+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
    "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
