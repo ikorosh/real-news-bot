@@ -1672,37 +1672,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02aTBWWWRET2d0QWhqdFF5eXNsYzBrbW96MFRSYWxQSTFGMk41Y05zdE45bjF3THV0RjlOUDJVdVZRWk9hcEJMZWtKcGtLQ0dPWV9QaFVUbmdzOWZLU2tlV0NmSTlneGRSMVVFcHZEbTBWWGl3OGs5OA?oc=5",
-   "title": "Kling 4.5 Preview Tops Both Artificial Analysis Boards",
-   "summary": "Kling 4.5 Preview Tops Both Artificial Analysis Boards OrcaRouter",
-   "published": "2026-12-24T18:49:01+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02aTBWWWRET2d0QWhqdFF5eXNsYzBrbW96MFRSYWxQSTFGMk41Y05zdE45bjF3THV0RjlOUDJVdVZRWk9hcEJMZWtKcGtLQ0dPWV9QaFVUbmdzOWZLU2tlV0NmSTlneGRSMVVFcHZEbTBWWGl3OGs5OA?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02aTBWWWRET2d0QWhqdFF5eXNsYzBrbW96MFRSYWxQSTFGMk41Y05zdE45bjF3THV0RjlOUDJVdVZRWk9hcEJMZWtKcGtLQ0dPWV9QaFVUbmdzOWZLU2tlV0NmSTlneGRSMVVFcHZEbTBWWGl3OGs5OA?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل Kling 4.5 در صدر بنچمارک‌های هوش مصنوعی قرار گرفت",
-   "summary_fa": "نسخه پیش‌نمایش مدل Kling 4.5 موفق شده در دو بنچمارک معتبر Artificial Analysis، رتبه اول رو کسب کنه و از رقبای قدرتمند خودش پیشی بگیره.\n\nاین مدل که در زمینه تولید محتوای هوش مصنوعی فعالیت می‌کنه، با بهبود کیفیت خروجی‌ها و سرعت پردازش، تونسته نظر کارشناس‌ها رو جلب کنه. این پیشرفت نشون‌دهنده رقابت شدید در حوزه مدل‌های مولد تصویر و ویدئو در آسیاست. البته این نسخه فعلاً در مرحله پیش‌نمایش قرار داره و دسترسی عمومی به اون محدودیت‌هایی داره.",
-   "emoji": "🤖",
-   "image_prompt": "A futuristic digital interface displaying glowing performance graphs and ranking charts on a dark background. A central, abstract glowing orb represents the AI model, with data particles flowing into it. The scene is clean and professional, symbolizing high-tech innovation and data analysis. The 16:9 frame is filled with a sense of speed and technological advancement, using a minimalist aesthetic.",
-   "added_at": "2026-12-24T20:31:07+00:00",
-   "queued_at": "2026-12-24T20:31:07+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMGhVbjN0V0pBa1l6RGdBaGp4SWRRNGNvTFJOQUYzdTY0Ty1EaURxTWxFbUxVcDFFQlZKZzdzaWg2dzZMdzFTcVNua2RnR0ZDS29VN09hUlRtSEVHaWdwMW94Nk9idkJGUV9EaUNLMVI3aFZpNVZZUWExc0c1eG41U0I0ajZ1NGlDR0FFRndNRmQ1UQ?oc=5",
    "title": "MiniMax says M4 helped design a 55nm AI chip with Chinese EDA tools",
    "summary": "MiniMax says M4 helped design a 55nm AI chip with Chinese EDA tools MLQ.ai",
@@ -1913,13 +1882,18 @@
    "title": "MiniMax MoRA-World Pairs 33B Video-Diffusion Neural Simulator With Physics, Lifts Real-Robot Success From 18% to 66%",
    "title_fa": "مدل جدید MiniMax برای شبیه‌سازی فیزیک و افزایش هوش ربات‌ها",
    "at": "2026-12-25T06:40:41+00:00"
+  },
+  {
+   "title": "Kling 4.5 Preview Tops Both Artificial Analysis Boards",
+   "title_fa": "مدل Kling 4.5 در صدر بنچمارک‌های هوش مصنوعی قرار گرفت",
+   "at": "2026-12-25T07:53:54+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-25",
-  "total": 3,
+  "total": 4,
   "topics": {
-   "ai_tech": 3
+   "ai_tech": 4
   },
   "edu": 0
  },
@@ -2097,11 +2071,11 @@
  },
  "ai_images": {
   "date": "2026-12-25",
-  "count": 3
+  "count": 4
  },
- "last_post_at": "2026-12-25T06:40:41+00:00",
+ "last_post_at": "2026-12-25T07:53:54+00:00",
  "last_fetch_at": "2026-12-25T07:30:52+00:00",
- "next_gap_minutes": 72,
+ "next_gap_minutes": 53,
  "health": {
   "sources": {
    "Apple ML": {
@@ -2339,6 +2313,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
