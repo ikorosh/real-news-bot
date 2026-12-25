@@ -1881,7 +1881,12 @@
   "https://zoomit.ir/economics/473766-ai-accelerates-quantum-banking-security": "2026-12-25T19:00:59+00:00",
   "https://zoomit.ir/biology/473747-white-tailed-deer-glow-uv-light": "2026-12-25T19:00:59+00:00",
   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HNWFCZThnaTc4THo1QWxCMGxMa0hENnEzanp3Y245ME43TGJoX21tTF9yaS0tcEUxLVV6OXlQQzRBY3ZkTzlONFlQQkpkQTZEYk9GSHBsUGVJakpSV0xPeXEyWjRTV1E?oc=5": "2026-12-25T19:00:59+00:00",
-  "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5": "2026-12-25T19:00:59+00:00"
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5": "2026-12-25T19:00:59+00:00",
+  "https://interestingengineering.com/space/hubble-discovers-star-pulling-gas": "2026-12-25T19:30:51+00:00",
+  "https://interestingengineering.com/science/rare-earths-extracted-from-aluminum-waste-red-mud": "2026-12-25T19:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5": "2026-12-25T19:30:51+00:00",
+  "https://aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss": "2026-12-25T19:30:51+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss": "2026-12-25T19:30:51+00:00"
  },
  "queue": [
   {
@@ -2367,7 +2372,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 73,
+  "calls": 74,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2375,7 +2380,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-25T13:50:39+00:00",
- "last_fetch_at": "2026-12-25T19:00:59+00:00",
+ "last_fetch_at": "2026-12-25T19:30:51+00:00",
  "next_gap_minutes": 78,
  "health": {
   "sources": {
@@ -2516,7 +2521,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 167,
+    "failures": 168,
     "alerted": true
    },
    "Electrek": {
