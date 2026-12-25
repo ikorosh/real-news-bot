@@ -1605,37 +1605,6 @@
  },
  "queue": [
   {
-   "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
-   "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
-   "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. The article How Claude Code's creator Boris Cherny changed the way he works with his own tool appeared first on The Decoder .",
-   "published": "2026-12-24T15:01:33+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/claude_code_dog.png",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
-     "post_url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "ابزار Claude Code؛ تحولی در نحوه کدنویسی و مدیریت پروژه‌ها",
-   "summary_fa": "بوریس چرنی، خالق ابزار Claude Code، می‌گه که الان ۹۵ درصد کارهاش رو توی فضای ابری انجام می‌ده. این ابزار به جای اینکه قدم‌به‌قدم راهنمایی بشه، کل بخش‌های پروژه رو به صورت خودکار تحویل می‌گیره و انجام می‌ده. در شرکت Anthropic، حالا Claude مسئولیت بخش بزرگی از بازبینی کدها و حتی تایید درخواست‌های ادغام کد (Pull Requests) رو بر عهده داره.\n\nاین ابزار برای توسعه‌دهنده‌هایی که می‌خوان سرعت کارشون رو بالا ببرن و کارهای تکراری رو به هوش مصنوعی بسپارن خیلی کاربردیه. با استفاده از این قابلیت، هوش مصنوعی می‌تونه به طور مستقل روی پروژه‌ها کار کنه و چرخه توسعه نرم‌افزار رو به شدت کوتاه کنه.",
-   "emoji": "🤖",
-   "image_prompt": "A wide 16:9 frame showing a digital workspace with a glowing abstract code interface floating in the air. A silhouette of a person sits at a desk, hands resting, while multiple autonomous digital agents represented by geometric light nodes are actively writing and organizing lines of code on a holographic screen. The background is a clean, modern office environment with soft ambient lighting, emphasizing a seamless human-AI collaboration in software development.",
-   "added_at": "2026-12-24T16:01:05+00:00",
-   "queued_at": "2026-12-24T16:01:05+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02aTBWWWRET2d0QWhqdFF5eXNsYzBrbW96MFRSYWxQSTFGMk41Y05zdE45bjF3THV0RjlOUDJVdVZRWk9hcEJMZWtKcGtLQ0dPWV9QaFVUbmdzOWZLU2tlV0NmSTlneGRSMVVFcHZEbTBWWGl3OGs5OA?oc=5",
    "title": "Kling 4.5 Preview Tops Both Artificial Analysis Boards",
    "summary": "Kling 4.5 Preview Tops Both Artificial Analysis Boards OrcaRouter",
