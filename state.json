@@ -1598,37 +1598,6 @@
  },
  "queue": [
   {
-   "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
-   "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
-   "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money. The post Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost appeared first on MarkTechPost .",
-   "published": "2026-12-24T13:59:18+00:00",
-   "source_name": "MarkTechPost",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-3-1-scaled.png",
-   "sources": [
-    {
-     "name": "MarkTechPost",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
-     "post_url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مایکروسافت Agensh 1.5 را منتشر کرد؛ همکاری ۱۶ ایجنت برای کدنویسی بهتر",
-   "summary_fa": "مایکروسافت نسخه جدید Agensh 1.5 رو به صورت متن‌باز منتشر کرده که یک سیستم چندعاملی (Multi-agent) برای کدنویسی است. در این مدل، به جای تکیه بر یک ایجنت هوشمند، ۱۶ ایجنت با هم همکاری می‌کنن تا وظایف پیچیده برنامه‌نویسی رو انجام بدن. این روش باعث شده دقت در بنچمارک ProgramBench به ۷۵.۷ درصد برسه که از عملکرد یک ایجنت تکی خیلی بهتره.\n\nنکته جالب اینه که با وجود استفاده از ایجنت‌های بیشتر، هزینه نهایی کمتر از روش‌های قبلی درآمده. این ابزار برای توسعه‌دهندگانی که می‌خوان فرآیند کدنویسی رو با هوش مصنوعی بهینه‌تر کنن، گزینه خیلی خوبیه و می‌تونن از طریق گیت‌هاب بهش دسترسی داشته باشن.",
-   "emoji": "🤖",
-   "image_prompt": "A wide 16:9 shot of a digital workspace showing multiple glowing nodes connected by light lines, representing a collaborative AI agent network. In the center, a stylized silhouette of a programmer sits at a desk, observing the nodes working in harmony. The background features abstract code snippets floating in the air, with a clean, modern aesthetic. The scene emphasizes teamwork and efficiency, with a focus on the interconnected nature of the software architecture.",
-   "added_at": "2026-12-24T14:01:05+00:00",
-   "queued_at": "2026-12-24T14:01:05+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
    "title": "Popular to-do app Things now works with ChatGPT and Claude",
    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
