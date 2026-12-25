@@ -1808,37 +1808,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-   "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-   "summary": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
-   "published": "2026-12-25T00:00:00+00:00",
-   "source_name": "Al Jazeera",
-   "tier": "world",
-   "topic_hint": "world_major",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "tier": "world",
-     "type": "feed",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-     "post_url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 9,
-   "topic": "world_major",
-   "category": "war",
-   "title_fa": "تنش در خلیج فارس؛ ادعای برخورد نفتکش‌ها با مین و تکذیب آمریکا",
-   "summary_fa": "گزارش‌های نگران‌کننده‌ای از برخورد ۱۴ نفتکش با مین در نزدیکی تنگه هرمز طی دو روز گذشته منتشر شده که وضعیت منطقه رو به شدت حساس کرده. این حادثه که در یکی از مهم‌ترین مسیرهای ترانزیت انرژی جهان رخ داده، باعث ایجاد ابهامات زیادی درباره امنیت کشتیرانی شده است.\n\nدر همین حال، مقامات آمریکایی این گزارش‌ها رو نادرست خوانده و ادعاهای مطرح شده درباره برخورد با مین رو تکذیب کرده‌اند. این تضاد در روایت‌ها، نگرانی‌ها از افزایش تنش‌های نظامی و امنیتی در منطقه رو دوچندان کرده و بازارهای جهانی انرژی رو تحت تاثیر قرار داده است.",
-   "emoji": "⚔️",
-   "image_prompt": "A wide 16:9 shot of a vast, dark ocean at twilight with silhouettes of large oil tankers scattered across the horizon. In the foreground, a classical marble statue of a figure looking through binoculars toward the sea. The water is calm but ominous, with faint ripples suggesting hidden dangers beneath the surface. A sense of geopolitical tension and uncertainty, with a dramatic sky reflecting the gravity of the situation.",
-   "added_at": "2026-12-25T00:30:55+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
