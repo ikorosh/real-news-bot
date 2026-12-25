@@ -1876,7 +1876,12 @@
   "https://aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss": "2026-12-25T18:31:08+00:00",
   "https://aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss": "2026-12-25T18:31:08+00:00",
   "https://aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss": "2026-12-25T18:31:08+00:00",
-  "https://aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss": "2026-12-25T18:31:08+00:00"
+  "https://aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss": "2026-12-25T18:31:08+00:00",
+  "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes": "2026-12-25T19:00:59+00:00",
+  "https://zoomit.ir/economics/473766-ai-accelerates-quantum-banking-security": "2026-12-25T19:00:59+00:00",
+  "https://zoomit.ir/biology/473747-white-tailed-deer-glow-uv-light": "2026-12-25T19:00:59+00:00",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HNWFCZThnaTc4THo1QWxCMGxMa0hENnEzanp3Y245ME43TGJoX21tTF9yaS0tcEUxLVV6OXlQQzRBY3ZkTzlONFlQQkpkQTZEYk9GSHBsUGVJakpSV0xPeXEyWjRTV1E?oc=5": "2026-12-25T19:00:59+00:00",
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5": "2026-12-25T19:00:59+00:00"
  },
  "queue": [
   {
@@ -2000,6 +2005,37 @@
    "image_prompt": "A pair of sleek, modern smart glasses resting on a wooden table, partially obscured by a digital privacy shield or a blurred glass effect. In the background, a courtroom silhouette with a judge's gavel resting on a desk. The scene is symbolic of the clash between wearable technology and personal privacy, with light reflecting off the lenses of the glasses in a 16:9 frame.",
    "added_at": "2026-12-25T14:45:37+00:00",
    "queued_at": "2026-12-25T14:45:37+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on The Decoder .",
+   "published": "2026-12-25T18:45:28+00:00",
+   "source_name": "The Decoder",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+     "post_url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "ابزار جدید انویدیا؛ تبدیل کد به صحنه‌های سه‌بعدی در بلندر",
+   "summary_fa": "تیم Nanolize انویدیا یک ایجنت متن‌باز به اسم nano-code2video منتشر کرده که می‌تونه کدها رو به صحنه‌های سه‌بعدی قابل ویرایش در نرم‌افزار Blender تبدیل کنه. این ابزار با استفاده از ایجنت‌های هوش مصنوعی، کدهای برنامه‌نویسی رو می‌خونه و اون‌ها رو به محیط‌های گرافیکی تبدیل می‌کنه.\n\nدر دموهای اولیه، ساخت یک صحنه مسابقه رالی با فیزیک لاستیک‌ها حدود ۳۳ ساعت زمان برده و ۵۱۵ ایجنت همزمان درگیرش بودن که هزینه‌ای حدود ۴۵۰۰ دلار داشته. حالا انویدیا با معرفی قابلیت جدیدی به اسم nano-skill سعی داره این هزینه‌ها رو به شدت کاهش بده و کارایی رو بالاتر ببره.",
+   "emoji": "🤖",
+   "image_prompt": "A wide 16:9 shot of a digital workspace where a glowing code script on a screen is transforming into a complex 3D wireframe of a racing car. Floating geometric shapes and abstract nodes connect the code to the 3D model. A classical statue hand reaches out to touch the holographic projection. The background is a dark, clean studio environment with soft ambient lighting, emphasizing the transition from raw text to a detailed 3D scene.",
+   "added_at": "2026-12-25T19:00:59+00:00",
+   "queued_at": "2026-12-25T19:00:59+00:00",
    "attempts": 0,
    "photo_sent": false
   }
@@ -2331,7 +2367,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 71,
+  "calls": 73,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2339,7 +2375,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-25T13:50:39+00:00",
- "last_fetch_at": "2026-12-25T18:31:08+00:00",
+ "last_fetch_at": "2026-12-25T19:00:59+00:00",
  "next_gap_minutes": 78,
  "health": {
   "sources": {
@@ -2372,7 +2408,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -2480,7 +2516,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 166,
+    "failures": 167,
     "alerted": true
    },
    "Electrek": {
@@ -2500,7 +2536,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
@@ -2564,11 +2600,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
