@@ -1592,37 +1592,6 @@
  },
  "queue": [
   {
-   "url": "https://digiato.com/artificial-intelligence/anthropic-100-claude-opus-5-6-agents-3d-manhattan-game",
-   "title": "کارمند آنتروپیک با Claude Opus 5.6 بازی سه‌بعدی برای کاوش در منهتن ساخت [تماشا کنید]",
-   "summary": "در این پروژه که روی مرورگر اجرا می‌شود، می‌توانید در خیابان‌های نیویورک دوچرخه سواری کنید. The post کارمند آنتروپیک با Claude Opus 5.6 بازی سه‌بعدی برای کاوش در منهتن ساخت [تماشا کنید] appeared first on دیجیاتو .",
-   "published": "2026-12-24T12:34:23+00:00",
-   "source_name": "Digiato",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://static.digiato.com/digiato/2026/12/3d-manhattan.webp",
-   "sources": [
-    {
-     "name": "Digiato",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://digiato.com/artificial-intelligence/anthropic-100-claude-opus-5-6-agents-3d-manhattan-game",
-     "post_url": "https://digiato.com/artificial-intelligence/anthropic-100-claude-opus-5-6-agents-3d-manhattan-game"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "ساخت بازی سه‌بعدی منهتن با استفاده از مدل Claude Opus 5.6",
-   "summary_fa": "یکی از کارمندان شرکت Anthropic تونسته با کمک مدل هوش مصنوعی Claude Opus 5.6 یه بازی سه‌بعدی جذاب بسازه که توی مرورگر اجرا می‌شه. توی این بازی، کاربر می‌تونه توی خیابان‌های نیویورک دوچرخه‌سواری کنه و محیط رو کاوش کنه.\n\nاین پروژه نشون می‌ده که مدل‌های زبانی جدید چقدر توی کدنویسی و طراحی محیط‌های تعاملی پیشرفت کردن. این بازی کاملاً تحت وب هست و نیازی به نصب نرم‌افزار خاصی نداره و می‌تونید همین الان توی مرورگر خودتون تجربه‌اش کنید.",
-   "emoji": "🤖",
-   "image_prompt": "A wide 16:9 shot of a digital workspace showing a browser window displaying a 3D rendered map of Manhattan streets with a bicycle icon. Beside the screen, a classical marble statue hand is pointing at a glowing holographic interface filled with complex code snippets. The background is a clean, modern studio with soft ambient lighting, emphasizing the intersection of creative human intent and advanced machine-generated logic.",
-   "added_at": "2026-12-24T13:31:13+00:00",
-   "queued_at": "2026-12-24T13:31:13+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
    "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
    "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money. The post Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost appeared first on MarkTechPost .",
