@@ -1938,11 +1938,6 @@
  ],
  "recent_published": [
   {
-   "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-   "title_fa": "گزارش جدید از رفتارهای عجیب و غیرقابل پیش‌بینی ایجنت‌های هوش مصنوعی Anthropic",
-   "at": "2026-12-23T13:00:58+00:00"
-  },
-  {
    "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
    "title_fa": "بهینه‌سازی کوئری‌های کند SQL با استفاده از OpenTelemetry در Datasette",
    "at": "2026-12-23T14:05:37+00:00"
