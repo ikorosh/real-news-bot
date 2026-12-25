@@ -1644,7 +1644,12 @@
   "https://zoomit.ir/gadget/473757-rabbit-r1-os3-update-rebirth": "2026-12-25T06:01:05+00:00",
   "https://zoomit.ir/time-tunnel/473439-webb-launch-vera-rubin-december-25": "2026-12-25T06:01:05+00:00",
   "https://aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss": "2026-12-25T06:01:05+00:00",
-  "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8zbFZLTmlvQV92TXBRZ1JoakZqWFA1NGJTWGxTTGVvVmJWNVhnNmItd0VuOGpmb0Z4eUZ5REhnWURuelU?oc=5": "2026-12-25T06:01:05+00:00"
+  "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8zbFZLTmlvQV92TXBRZ1JoakZqWFA1NGJTWGxTTGVvVmJWNVhnNmItd0VuOGpmb0Z4eUZ5REhnWURuelU?oc=5": "2026-12-25T06:01:05+00:00",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMGhVbjN0V0pBa1l6RGdBaGp4SWRRNGNvTFJOQUYzdTY0Ty1EaURxTWxFbUxVcDFFQlZKZzdzaWg2dzZMdzFTcVNua2RnR0ZDS29VN09hUlRtSEVHaWdwMW94Nk9idkJGUV9EaUNLMVI3aFZpNVZZUWExc0c1eG41U0I0ajZ1NGlDR0FFRndNRmQ1UQ?oc=5": "2026-12-25T06:30:51+00:00",
+  "https://zoomit.ir/gaming/473716-valve-closes-brotato-steam-workshop": "2026-12-25T06:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdS1xZm43bE5VMHpsRzRkSmFvc21faHBOdjFCdDJPUzFUUXlwY2RsTU5Va0hWcm4wTE1lY3Vqck9xMXFZUmlRZGw4d2RYZlFkeEtpWUN2TnAxNTNmT1U0bm0yNGRVeDdGY01WNDkwMlpVOW5pX3VRLWl5XzBNd1lIbFN5d3RpazU1aFBlYV9kc201UVp3VVA0WENSUDlrN3d3cWpuRFlTVzNBYllJRlFXRjUzWkJvd3RYMFFleGFrTGNzRlhB?oc=5": "2026-12-25T06:30:51+00:00",
+  "https://aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss": "2026-12-25T06:30:51+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss": "2026-12-25T06:30:51+00:00"
  },
  "queue": [
   {
@@ -1706,6 +1711,37 @@
    "image_prompt": "A robotic arm interacting with various everyday objects on a table, a translucent digital overlay showing physics calculations and trajectory lines, a futuristic laboratory setting, a silhouette of a person observing the robot, wide 16:9 frame.",
    "added_at": "2026-12-25T05:30:50+00:00",
    "queued_at": "2026-12-25T05:30:50+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMGhVbjN0V0pBa1l6RGdBaGp4SWRRNGNvTFJOQUYzdTY0Ty1EaURxTWxFbUxVcDFFQlZKZzdzaWg2dzZMdzFTcVNua2RnR0ZDS29VN09hUlRtSEVHaWdwMW94Nk9idkJGUV9EaUNLMVI3aFZpNVZZUWExc0c1eG41U0I0ajZ1NGlDR0FFRndNRmQ1UQ?oc=5",
+   "title": "MiniMax says M4 helped design a 55nm AI chip with Chinese EDA tools",
+   "summary": "MiniMax says M4 helped design a 55nm AI chip with Chinese EDA tools MLQ.ai",
+   "published": "2026-12-25T06:19:22+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMGhVbjN0V0pBa1l6RGdBaGp4SWRRNGNvTFJOQUYzdTY0Ty1EaURxTWxFbUxVcDFFQlZKZzdzaWg2dzZMdzFTcVNua2RnR0ZDS29VN09hUlRtSEVHaWdwMW94Nk9idkJGUV9EaUNLMVI3aFZpNVZZUWExc0c1eG41U0I0ajZ1NGlDR0FFRndNRmQ1UQ?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMGhVbjN0V0pBa1l6RGdBaGp4SWRRNGNvTFJOQUYzdTY0Ty1EaURxTWxFbUxVcDFFQlZKZzdzaWg2dzZMdzFTcVNua2RnR0ZDS29VN09hUlRtSEVHaWdwMW94Nk9idkJGUV9EaUNLMVI3aFZpNVZZUWExc0c1eG41U0I0ajZ1NGlDR0FFRndNRmQ1UQ?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "استفاده از مدل M4 برای طراحی تراشه هوش مصنوعی توسط MiniMax",
+   "summary_fa": "شرکت MiniMax اعلام کرده که تونسته با کمک مدل هوش مصنوعی خودش یعنی M4، یک تراشه مخصوص هوش مصنوعی با معماری ۵۵ نانومتری رو طراحی کنه. این کار با استفاده از ابزارهای بومی طراحی الکترونیک (EDA) چینی انجام شده که نشون‌دهنده تلاش این شرکت برای کاهش وابستگی به ابزارهای خارجی در فرآیند تولید سخت‌افزاره.\n\nاین تراشه که برای پردازش‌های سنگین هوش مصنوعی بهینه شده، گام مهمی برای این استارتاپ چینی محسوب می‌شه. استفاده از مدل‌های زبانی برای اتوماسیون طراحی تراشه یا همون Chip Design، حوزه‌ایه که شرکت‌های بزرگ دنیا هم دارن روش سرمایه‌گذاری می‌کنن تا سرعت تولید پردازنده‌ها رو بالا ببرن.",
+   "emoji": "🧠",
+   "image_prompt": "A high-tech laboratory setting featuring a complex silicon wafer glowing with intricate golden circuit patterns on a dark surface. In the background, a silhouette of a person stands before a large holographic display showing abstract neural network nodes and geometric chip architecture diagrams. The scene emphasizes the intersection of advanced artificial intelligence and hardware engineering, with a clean, professional, and futuristic atmosphere, captured in a wide 16:9 cinematic frame.",
+   "added_at": "2026-12-25T06:30:51+00:00",
+   "queued_at": "2026-12-25T06:30:51+00:00",
    "attempts": 0,
    "photo_sent": false
   }
@@ -2099,7 +2135,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 20,
+  "calls": 22,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2107,7 +2143,7 @@
   "count": 2
  },
  "last_post_at": "2026-12-25T05:40:42+00:00",
- "last_fetch_at": "2026-12-25T06:01:05+00:00",
+ "last_fetch_at": "2026-12-25T06:30:51+00:00",
  "next_gap_minutes": 56,
  "health": {
   "sources": {
@@ -2172,23 +2208,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 5,
+    "failures": 0,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 6,
+    "failures": 7,
     "alerted": false
    },
    "The Verge": {
@@ -2240,7 +2276,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -2248,7 +2284,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 140,
+    "failures": 141,
     "alerted": true
    },
    "Electrek": {
@@ -2300,7 +2336,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Product Hunt": {
