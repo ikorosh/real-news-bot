@@ -1594,7 +1594,8 @@
   "https://aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss": "2026-12-25T02:00:58+00:00",
   "https://aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss": "2026-12-25T02:00:58+00:00",
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1hGREVfa3dVTnhxZjBVYS1vbHEwTnA5OUVBWm1Ddy1jUHpoenU1c3V5UlZ0eDY1UXlYTmk4OXdReDBBTU9US19xcC05alFyQVlseUcwckdodXY0a01hOW1seHd4NUdLQUhLWlExNWJvSU95d2VUVFVueU0tZWJBbTFHQjdhdEN0bENoWHpORFJkWW5PODFTalMxS0tBd0U?oc=5": "2026-12-25T02:00:58+00:00",
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLW5tNVdzUkxKTy04eE5TZklGejc1emlVOEtESnNVcHZBcEFvcVZsNmRzcE1CeGNfX3lmSVk1UnlPM3BNRy1rY1FHbW5QakNLMXRoY0o1S0ZEcXl0aTVUUXNvcTI3ZDc5Rk81XzBSdDNwLWU4dFNiSGw1eVVGdGFsdXpPUkdHNkx3T1k1aUpJYjVWdjgtSlM1ZlFn?oc=5": "2026-12-25T02:00:58+00:00"
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLW5tNVdzUkxKTy04eE5TZklGejc1emlVOEtESnNVcHZBcEFvcVZsNmRzcE1CeGNfX3lmSVk1UnlPM3BNRy1rY1FHbW5QakNLMXRoY0o1S0ZEcXl0aTVUUXNvcTI3ZDc5Rk81XzBSdDNwLWU4dFNiSGw1eVVGdGFsdXpPUkdHNkx3T1k1aUpJYjVWdjgtSlM1ZlFn?oc=5": "2026-12-25T02:00:58+00:00",
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw?oc=5": "2026-12-25T02:30:51+00:00"
  },
  "queue": [
   {
@@ -2083,7 +2084,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 7,
+  "calls": 8,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2091,7 +2092,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-24T12:20:45+00:00",
- "last_fetch_at": "2026-12-25T02:00:58+00:00",
+ "last_fetch_at": "2026-12-25T02:30:51+00:00",
  "next_gap_minutes": 48,
  "health": {
   "sources": {
@@ -2172,7 +2173,7 @@
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "The Verge": {
@@ -2232,7 +2233,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 132,
+    "failures": 133,
     "alerted": true
    },
    "Electrek": {
