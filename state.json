@@ -1715,37 +1715,6 @@
    "queued_at": "2026-12-25T06:30:51+00:00",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-   "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds appeared first on The Decoder .",
-   "published": "2026-12-25T08:00:10+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/multiverse-benchmark-google-deepmind-virtual-work-gpt-image.jpg",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-     "post_url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "بنچمارک جدید گوگل دیپ‌مایند: ایجنت‌های هوش مصنوعی هنوز در ۳۰ درصد کارها شکست می‌خورند",
-   "summary_fa": "گوگل دیپ‌مایند بنچمارک جدیدی به اسم MultiVerse معرفی کرده که عملکرد ۱۲ مدل هوش مصنوعی رو در محیط‌های شبیه‌سازی شده مثل جیمیل و اسلک تست می‌کنه. نتیجه این تست‌ها نشون می‌ده که حتی مدل‌های پیشرفته‌ای مثل GPT-6 Astra هم در حدود ۳۰ درصد مواقع شکست می‌خورن.\n\nدلیل اصلی این شکست‌ها اینه که ایجنت‌ها در مواقعی که اطلاعات کافی ندارن، از کاربر سوال نمی‌پرسن و سعی می‌کنن حدس بزنن که منجر به خطا می‌شه. این بنچمارک نشون می‌ده که هوش مصنوعی برای انجام کارهای روزمره و اداری هنوز راه زیادی تا رسیدن به دقت کامل داره.",
-   "emoji": "🤖",
-   "image_prompt": "A digital workspace interface showing multiple open windows of email and messaging apps. A robotic hand is hovering over a keyboard, hesitating between keys. In the background, a large glowing neural network graph is partially fragmented, symbolizing the 30 percent failure rate. A classical statue head looking at the screen from the side, wide 16:9 frame.",
-   "added_at": "2026-12-25T08:30:52+00:00",
-   "queued_at": "2026-12-25T08:30:52+00:00",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "waiting": [
@@ -1958,13 +1927,18 @@
    "title": "Kling 4.5 Preview Tops Both Artificial Analysis Boards",
    "title_fa": "مدل Kling 4.5 در صدر بنچمارک‌های هوش مصنوعی قرار گرفت",
    "at": "2026-12-25T07:53:54+00:00"
+  },
+  {
+   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+   "title_fa": "بنچمارک جدید گوگل دیپ‌مایند: ایجنت‌های هوش مصنوعی هنوز در ۳۰ درصد کارها شکست می‌خورند",
+   "at": "2026-12-25T08:50:39+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-25",
-  "total": 4,
+  "total": 5,
   "topics": {
-   "ai_tech": 4
+   "ai_tech": 5
   },
   "edu": 0
  },
@@ -2142,11 +2116,11 @@
  },
  "ai_images": {
   "date": "2026-12-25",
-  "count": 4
+  "count": 5
  },
- "last_post_at": "2026-12-25T07:53:54+00:00",
+ "last_post_at": "2026-12-25T08:50:39+00:00",
  "last_fetch_at": "2026-12-25T08:30:52+00:00",
- "next_gap_minutes": 53,
+ "next_gap_minutes": 75,
  "health": {
   "sources": {
    "Apple ML": {
@@ -2384,6 +2358,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
