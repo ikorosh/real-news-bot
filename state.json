@@ -1845,7 +1845,17 @@
   "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793": "2026-12-25T16:10:54+00:00",
   "https://japan.kfc.co.jp/news_release/8208": "2026-12-25T16:10:54+00:00",
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWdSY29ZUzZ1MU1INTBMYkttc2tlUTFIcVJ1c1ZfUS1sa196TEk5bU10SXZqVGIxeHp5RU40djVLeEtnc2o0T3hndGRxeFhXRjd2OHF2UE1JLWR1bFRPUEx6VlQ5d0t5bUNIcjhlVDF2SzJIbU1EdkhGVVREMkJLV0JieTVUUmJDT0pfVG9rZGYza2JyelE?oc=5": "2026-12-25T16:10:54+00:00",
-  "https://aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss": "2026-12-25T16:10:54+00:00"
+  "https://aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss": "2026-12-25T16:10:54+00:00",
+  "https://interestingengineering.com/culture/5-lost-cities-of-the-world": "2026-12-25T16:40:45+00:00",
+  "https://zoomit.ir/zoomplus/473780-india-2012-largest-power-blackout": "2026-12-25T16:40:45+00:00",
+  "https://zoomit.ir/biology/473736-scientists-cannot-bring-back-extinct-animals-iucn-expert": "2026-12-25T16:40:45+00:00",
+  "https://zoomit.ir/car/473785-peugeot-207-elit-specs-design": "2026-12-25T16:40:45+00:00",
+  "https://t.me/hiaimediaen/3039": "2026-12-25T16:40:45+00:00",
+  "https://deadline.com/2026/12/lionsgate-ai-dubbing-michael-third-act-junked-1237255585": "2026-12-25T16:40:45+00:00",
+  "https://crypto.news/coinbase-confirms-corporate-funds-theft": "2026-12-25T16:40:45+00:00",
+  "https://aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss": "2026-12-25T16:40:45+00:00",
+  "https://bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss": "2026-12-25T16:40:45+00:00",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGplOC13WTlXRzV6RDM1WE14TlVSTUJvaHhHUFhadlZVbGVjMWhCX0xfV1gycWdLYV81cTRNLVhlZTAxLXNxNEF2Q2lDXzhBOVU3bnoycHE1aUhtU1BJMDJQaXI5MHFRTDFyLVhXWmhGWXpJWVV6YWlYWHNKUk51UGdFNGoxNWpxcHVLal9LaHA1UEt2TFBYQ2hrVGxYdW1Oems1Q196ZExWd1hrRG5UdkVwWlA?oc=5": "2026-12-25T16:40:45+00:00"
  },
  "queue": [
   {
@@ -2310,7 +2320,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 65,
+  "calls": 66,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2318,7 +2328,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-25T13:50:39+00:00",
- "last_fetch_at": "2026-12-25T16:10:54+00:00",
+ "last_fetch_at": "2026-12-25T16:40:45+00:00",
  "next_gap_minutes": 78,
  "health": {
   "sources": {
@@ -2451,7 +2461,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -2459,7 +2469,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 161,
+    "failures": 162,
     "alerted": true
    },
    "Electrek": {
@@ -2479,7 +2489,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
