@@ -1649,7 +1649,17 @@
   "https://zoomit.ir/gaming/473716-valve-closes-brotato-steam-workshop": "2026-12-25T06:30:51+00:00",
   "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdS1xZm43bE5VMHpsRzRkSmFvc21faHBOdjFCdDJPUzFUUXlwY2RsTU5Va0hWcm4wTE1lY3Vqck9xMXFZUmlRZGw4d2RYZlFkeEtpWUN2TnAxNTNmT1U0bm0yNGRVeDdGY01WNDkwMlpVOW5pX3VRLWl5XzBNd1lIbFN5d3RpazU1aFBlYV9kc201UVp3VVA0WENSUDlrN3d3cWpuRFlTVzNBYllJRlFXRjUzWkJvd3RYMFFleGFrTGNzRlhB?oc=5": "2026-12-25T06:30:51+00:00",
   "https://aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss": "2026-12-25T06:30:51+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss": "2026-12-25T06:30:51+00:00"
+  "https://aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss": "2026-12-25T06:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5": "2026-12-25T07:00:55+00:00",
+  "https://zoomit.ir/accessories/473717-keychron-g6-he-gaming-mouse": "2026-12-25T07:00:55+00:00",
+  "https://digiato.com/artificial-intelligence/ai-agents-cyberattacks-hackers-microsoft": "2026-12-25T07:00:55+00:00",
+  "https://digiato.com/app/whatsapp-is-rolling-out-post-quantum-encryption": "2026-12-25T07:00:55+00:00",
+  "https://twitter.com/wufang40615703/status/2136311263143874671": "2026-12-25T07:00:55+00:00",
+  "https://nithinbekal.com/posts/ruby-4-1": "2026-12-25T07:00:55+00:00",
+  "https://aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss": "2026-12-25T07:00:55+00:00",
+  "https://aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss": "2026-12-25T07:00:55+00:00",
+  "https://aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss": "2026-12-25T07:00:55+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss": "2026-12-25T07:00:55+00:00"
  },
  "queue": [
   {
@@ -2078,7 +2088,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 22,
+  "calls": 24,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2086,7 +2096,7 @@
   "count": 3
  },
  "last_post_at": "2026-12-25T06:40:41+00:00",
- "last_fetch_at": "2026-12-25T06:30:51+00:00",
+ "last_fetch_at": "2026-12-25T07:00:55+00:00",
  "next_gap_minutes": 72,
  "health": {
   "sources": {
@@ -2151,7 +2161,7 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "DeepMind YouTube": {
@@ -2159,15 +2169,15 @@
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 7,
+    "failures": 8,
     "alerted": false
    },
    "The Verge": {
@@ -2227,7 +2237,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 141,
+    "failures": 142,
     "alerted": true
    },
    "Electrek": {
@@ -2279,7 +2289,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "Product Hunt": {
@@ -2325,6 +2335,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
