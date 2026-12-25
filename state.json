@@ -1988,11 +1988,6 @@
  ],
  "recent_published": [
   {
-   "title": "[edu tool] anarlog",
-   "title_fa": "معرفی anarlog؛ ابزار متن‌باز و محلی برای یادداشت‌برداری هوشمند در جلسات",
-   "at": "2026-12-23T16:01:06+00:00"
-  },
-  {
    "title": "[edu tip] Claude prompting best practices",
    "title_fa": "استفاده از Git برای مدیریت وضعیت پروژه‌های طولانی با AI",
    "at": "2026-12-23T17:20:39+00:00"
@@ -2104,44 +2099,6 @@
  "inbox": {
   "offset": 946222560,
   "drafts": {
-   "13": {
-    "url": "https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA",
-    "title": "اجرای موتور بازی‌سازی در مرورگر با استفاده از WebGPU",
-    "summary": "",
-    "published": "",
-    "source_name": "",
-    "tier": "media",
-    "topic_hint": "",
-    "image_url": "",
-    "sources": [
-     {
-      "name": "admin",
-      "tier": "official",
-      "type": "feed",
-      "url": "https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA",
-      "post_url": ""
-     }
-    ],
-    "alias_urls": [],
-    "importance": 8,
-    "topic": "admin",
-    "category": "technology",
-    "title_fa": "اجرای موتور بازی‌سازی در مرورگر با استفاده از WebGPU",
-    "summary_fa": "مدل هوش مصنوعی Opus 5.6 توانسته است یک موتور بازی‌سازی را به صورت کامل با استفاده از WebGPU طراحی کند. این موتور بازی‌سازی به طور مستقیم در تب مرورگر اجرا می‌شود و نیازی به نصب نرم‌افزارهای جانبی ندارد.\n\nاین دستاورد نشان‌دهنده توانایی مدل‌های هوش مصنوعی در تولید کدهای پیچیده گرافیکی و اجرای آن‌ها در محیط‌های تحت وب است. این پروژه با بهره‌گیری از قابلیت‌های پردازشی مرورگرها برای رندر کردن محتوای سه‌بعدی ساخته شده است.",
-    "emoji": "",
-    "image_prompt": "A conceptual representation of a complex 3D game engine interface emerging from a web browser window. The scene features abstract geometric shapes, wireframe structures, and glowing nodes connected by lines, symbolizing the integration of high-performance graphics within a browser environment. The background is clean and minimalist, focusing on the interaction between code and visual rendering, without any human figures or text.",
-    "added_at": "",
-    "queued_at": "",
-    "attempts": 0,
-    "photo_sent": false,
-    "media": [
-     {
-      "type": "video",
-      "id": "BAACAgQAAxkBAAMLayvtbMcabo5MRWO-NbcXVTXb9xsAAvUfAAKGrWFRnhMYXVMLhfk9BA"
-     }
-    ],
-    "created": "2026-12-23T16:01:02+00:00"
-   },
    "18": {
     "url": "https://x.com/i/status/2135877746668585342?mx=2",
     "title": "ساخت یک بازی جهان‌باز با کمک مدل هوش مصنوعی GPT-Ada",
