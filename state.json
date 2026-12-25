@@ -2089,15 +2089,15 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 10,
-  "consecutive_failures": 1
+  "calls": 11,
+  "consecutive_failures": 2
  },
  "ai_images": {
   "date": "2026-12-24",
   "count": 7
  },
  "last_post_at": "2026-12-24T12:20:45+00:00",
- "last_fetch_at": "2026-12-25T03:01:16+00:00",
+ "last_fetch_at": "2026-12-25T03:30:54+00:00",
  "next_gap_minutes": 48,
  "health": {
   "sources": {
@@ -2130,7 +2130,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -2170,15 +2170,15 @@
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 0,
-    "alerted": false
-   },
-   "Tesla YouTube": {
     "failures": 1,
     "alerted": false
    },
+   "Tesla YouTube": {
+    "failures": 2,
+    "alerted": false
+   },
    "Boston Dynamics YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "The Verge": {
@@ -2230,7 +2230,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -2238,7 +2238,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 134,
+    "failures": 135,
     "alerted": true
    },
    "Electrek": {
@@ -2258,7 +2258,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "MarkTechPost": {
@@ -2270,7 +2270,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
@@ -2322,11 +2322,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
