@@ -1659,7 +1659,16 @@
   "https://aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss": "2026-12-25T07:00:55+00:00",
   "https://aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss": "2026-12-25T07:00:55+00:00",
   "https://aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss": "2026-12-25T07:00:55+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss": "2026-12-25T07:00:55+00:00"
+  "https://aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss": "2026-12-25T07:00:55+00:00",
+  "https://interestingengineering.com/transportation/tesla-cybercab-could-reach-200-mpge": "2026-12-25T07:30:52+00:00",
+  "https://digiato.com/articles/iphone-20-pro-leak-quad-curved-glass": "2026-12-25T07:30:52+00:00",
+  "https://zoomit.ir/human-science/473522-lucayan-turtle-pot-discovered-caribbean": "2026-12-25T07:30:52+00:00",
+  "https://zoomit.ir/movies-tv-shows/473759-apple-cancels-eight-tv-shows": "2026-12-25T07:30:52+00:00",
+  "https://digiato.com/app/openai-to-end-intel-mac-support-for-chatgpt-and-codex": "2026-12-25T07:30:52+00:00",
+  "https://aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss": "2026-12-25T07:30:52+00:00",
+  "https://aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss": "2026-12-25T07:30:52+00:00",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzdWclU2UFVaTkNYUHBBMDZTZ3k5N2hISlpTa19ib0tDMDFpVUxIUE95eFNONWJuZnk2NEFuZDdrZFpmdWFMek9xUGxucnUxckJ0R2swMnFyY0tSVjRWdUJvcERjelczMWt6NU5VbXNKUFJOYWFCaHg5VllRR3VYdVhLUFdIVlc0NnBaRFhseGdUWkp6NVdpcGNaSzQ2Q0tzbWVHOGtLQndVVm42bm03c3EwTkFQZ00?oc=5": "2026-12-25T07:30:52+00:00",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5": "2026-12-25T07:30:52+00:00"
  },
  "queue": [
   {
@@ -1727,6 +1736,37 @@
  ],
  "waiting": [
   {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+   "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+   "summary": "South Korea says suspected AI hack exposes data of 860,000 travellers Reuters",
+   "published": "2026-12-25T06:37:13+00:00",
+   "source_name": "Reuters",
+   "tier": "world",
+   "topic_hint": "world_major",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Reuters",
+     "tier": "world",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "نشت اطلاعات ۸۶۰ هزار مسافر در کره جنوبی بر اثر حمله سایبری با کمک هوش مصنوعی",
+   "summary_fa": "مقامات کره جنوبی اعلام کردن که یک حمله سایبری پیچیده که احتمالاً از ابزارهای هوش مصنوعی برای دور زدن سیستم‌های امنیتی استفاده کرده، منجر به نشت اطلاعات شخصی حدود ۸۶۰ هزار مسافر شده. این حمله به یکی از سیستم‌های حساس دولتی یا حمل‌ونقل نفوذ کرده و داده‌های هویتی رو هدف قرار داده.\n\nتحقیقات اولیه نشون می‌ده که مهاجمان با استفاده از الگوهای هوشمند، تونستن لایه‌های حفاظتی رو شناسایی و از اون‌ها عبور کنن. این اتفاق زنگ خطری برای استفاده از AI در حملات سایبری هست و نشون می‌ده که چطور تکنولوژی‌های جدید می‌تونن امنیت داده‌های کلان رو به چالش بکشن.",
+   "emoji": "🛡",
+   "image_prompt": "A digital representation of a data breach, showing glowing binary code streams leaking from a central server icon. A shadowy figure in the background, represented as a digital silhouette, is manipulating the data flow. In the foreground, a shield icon is cracked, symbolizing the failed security. The scene is set in a dark, high-tech environment with blue and red light accents, conveying a sense of urgency and cyber warfare.",
+   "added_at": "2026-12-25T07:30:52+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
    "url": "https://arxiv.org/abs/2612.39815",
    "title": "Safe Automated Research",
    "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capacity by orders of magnitude, transforming our ability to address harder alignment problems. Through ",
@@ -1753,37 +1793,6 @@
    "emoji": "🧠",
    "image_prompt": "A digital brain icon connected to multiple research papers and data streams, a clean workspace with a holographic interface, a silhouette of a researcher sitting at a desk, soft blue and white lighting, wide 16:9 frame.",
    "added_at": "2026-12-25T05:30:50+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://calif.io/research/airdrop",
-   "title": "A full 0-click AirDrop chain from a TLS bug",
-   "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 116 # Comments: 26",
-   "published": "2026-12-24T21:42:31+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://calif.io/research/airdrop",
-     "post_url": "https://calif.io/research/airdrop"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "کشف یک حفره امنیتی خطرناک در AirDrop که بدون تعامل کاربر عمل می‌کند",
-   "summary_fa": "محققان امنیتی موفق به کشف یک زنجیره حمله جدید در AirDrop شدند که از طریق یک باگ در پروتکل TLS رخ می‌دهد. این حفره به مهاجم اجازه می‌دهد بدون اینکه کاربر متوجه شود یا روی چیزی کلیک کند، به دستگاه نفوذ کند.\n\nاین نوع حملات که اصطلاحاً 0-click نامیده می‌شوند، بسیار خطرناک هستند چون هیچ راهی برای جلوگیری از آن‌ها توسط کاربر عادی وجود ندارد. این آسیب‌پذیری به دلیل نحوه مدیریت ارتباطات رمزنگاری شده در پروتکل انتقال فایل اپل ایجاد شده است و نشان می‌دهد که حتی سیستم‌های بسته هم ممکن است در لایه‌های زیرساختی خود باگ‌های جدی داشته باشند.",
-   "emoji": "🛡",
-   "image_prompt": "A conceptual 16:9 image representing digital security. A glowing smartphone silhouette is floating in the center, surrounded by invisible data streams and binary code fragments. A shadowy figure in the background is holding a digital key that is trying to unlock a shield protecting the phone. The atmosphere is dark and technical, emphasizing the invisible nature of a zero-click exploit. The focus is on the vulnerability of wireless communication protocols in a modern digital environment.",
-   "added_at": "2026-12-25T01:30:51+00:00",
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
@@ -2083,7 +2092,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 24,
+  "calls": 26,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2091,7 +2100,7 @@
   "count": 3
  },
  "last_post_at": "2026-12-25T06:40:41+00:00",
- "last_fetch_at": "2026-12-25T07:00:55+00:00",
+ "last_fetch_at": "2026-12-25T07:30:52+00:00",
  "next_gap_minutes": 72,
  "health": {
   "sources": {
@@ -2156,23 +2165,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 1,
-    "alerted": false
-   },
-   "DeepMind YouTube": {
     "failures": 0,
     "alerted": false
    },
+   "DeepMind YouTube": {
+    "failures": 1,
+    "alerted": false
+   },
    "NVIDIA YouTube": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 8,
+    "failures": 9,
     "alerted": false
    },
    "The Verge": {
@@ -2232,7 +2241,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 142,
+    "failures": 143,
     "alerted": true
    },
    "Electrek": {
