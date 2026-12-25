@@ -1674,47 +1674,6 @@
    "photo_sent": false
   },
   {
-   "url": "https://interestingengineering.com/ai-robotics/trump-us-chip-export-bill-china-retaliation",
-   "title": "China warns of resolute countermeasures as Trump prepares to sign US chip export bill",
-   "summary": "President Donald Trump plans to sign a bill that would make it harder for China...",
-   "published": "2026-12-25T02:52:40+00:00",
-   "source_name": "Interesting Engineering",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/us-trump-china-xi-jinping.jpg",
-   "sources": [
-    {
-     "name": "Interesting Engineering",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://interestingengineering.com/ai-robotics/trump-us-chip-export-bill-china-retaliation",
-     "post_url": "https://interestingengineering.com/ai-robotics/trump-us-chip-export-bill-china-retaliation"
-    },
-    {
-     "name": "Al Jazeera",
-     "tier": "world",
-     "type": "feed",
-     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
-     "post_url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss"
-    }
-   ],
-   "alias_urls": [
-    "https://aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
-    "https://interestingengineering.com/ai-robotics/trump-us-chip-export-bill-china-retaliation"
-   ],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "تشدید محدودیت‌های صادرات تراشه به چین توسط دولت جدید آمریکا",
-   "summary_fa": "دولت جدید آمریکا در حال آماده‌سازی لایحه‌ای است که صادرات تراشه‌های پیشرفته و تجهیزات تولید نیمه‌هادی به چین را با محدودیت‌های بسیار سخت‌گیرانه‌تری مواجه می‌کند. این اقدام در راستای کنترل دسترسی چین به فناوری‌های کلیدی هوش مصنوعی و پردازش‌های سنگین صورت می‌گیرد.\n\nاین لایحه شامل ممنوعیت‌های گسترده‌تری برای شرکت‌های آمریکایی جهت فروش تراشه‌های هوش مصنوعی به مشتریان چینی است. چین نیز در واکنش به این تصمیم، نسبت به اقدامات تلافی‌جویانه قاطعانه هشدار داده است که می‌تواند زنجیره تأمین جهانی قطعات الکترونیکی را با چالش‌های جدی روبرو کند.",
-   "emoji": "🛡",
-   "image_prompt": "A high-tech industrial landscape featuring a massive, glowing silicon wafer at the center, partially obscured by a heavy, metallic barrier wall. On one side, silhouettes of modern server racks and robotic arms, on the other, a vast, stylized map of a country with glowing circuit patterns. In the foreground, a pair of hands holding a complex microchip, with a blurred, abstract representation of a global trade network in the background, emphasizing the tension between technological advancement and geopolitical restrictions.",
-   "added_at": "2026-12-25T03:01:16+00:00",
-   "queued_at": "2026-12-25T03:01:16+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkRVcmt3LVdxUUdQLU5ESEdGRjVmWkx2NXFLaUMwY0pweXk3NWlHTHNHWTdLQkFQcXVXR2NnU1g2Q1JBN29ZVnV2R2s1SmtQV1JibDRuandTZjlBd2R6c1F5MVI4VC0ycGtBT09GTkF2b2hNaE44aTktVWpzZUtoQVpQdWJNQXUwR3dLMGlPQnZXSk1DazJhQ1NYUFN5SFNCQXpj?oc=5",
    "title": "MiniMax MoRA-World Pairs 33B Video-Diffusion Neural Simulator With Physics, Lifts Real-Robot Success From 18% to 66%",
    "summary": "MiniMax MoRA-World Pairs 33B Video-Diffusion Neural Simulator With Physics, Lifts Real-Robot Success From 18% to 66% AI Weekly",
@@ -1956,13 +1915,18 @@
    "title": "Backdoor in upstream anacron since Dec 2025",
    "title_fa": "کشف یک حفره امنیتی خطرناک در ابزار anacron",
    "at": "2026-12-25T04:00:58+00:00"
+  },
+  {
+   "title": "China warns of resolute countermeasures as Trump prepares to sign US chip export bill",
+   "title_fa": "تشدید محدودیت‌های صادرات تراشه به چین توسط دولت جدید آمریکا",
+   "at": "2026-12-25T05:40:42+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-25",
-  "total": 1,
+  "total": 2,
   "topics": {
-   "ai_tech": 1
+   "ai_tech": 2
   },
   "edu": 0
  },
@@ -2140,11 +2104,11 @@
  },
  "ai_images": {
   "date": "2026-12-25",
-  "count": 1
+  "count": 2
  },
- "last_post_at": "2026-12-25T04:00:58+00:00",
+ "last_post_at": "2026-12-25T05:40:42+00:00",
  "last_fetch_at": "2026-12-25T05:30:50+00:00",
- "next_gap_minutes": 97,
+ "next_gap_minutes": 56,
  "health": {
   "sources": {
    "Apple ML": {
@@ -2382,6 +2346,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
