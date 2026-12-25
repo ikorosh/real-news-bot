@@ -1672,7 +1672,17 @@
   "https://digiato.com/mobile/iphone-20-pro-leak-quad-curved-glass": "2026-12-25T08:00:58+00:00",
   "https://t.me/hiaimediaen/3038": "2026-12-25T08:00:58+00:00",
   "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeufmt8220933.shtml": "2026-12-25T08:00:58+00:00",
-  "https://aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss": "2026-12-25T08:00:58+00:00"
+  "https://aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss": "2026-12-25T08:00:58+00:00",
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaN0JldWZGWWRrTUhNVDNCNGU1V0hmbXZDNmNBcV91M1pweDZhX0NTTzJ0S0Q2R0NObVlxM0l5YVl2UkMtejg3ZTRZVW12cWFaSWFUeWdqX3JvQnZ6a3kxVUZDVFV0LTItZHRpX0pQdw?oc=5": "2026-12-25T08:30:52+00:00",
+  "https://newatlas.com/physics/worlds-smallest-christmas-tree-quantum-fairy-lights": "2026-12-25T08:30:52+00:00",
+  "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds": "2026-12-25T08:30:52+00:00",
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UXzJHQVhxM2R1ZEpWZGcwak9acFF4MVluTWQyWE9ZUmo2SVhlQTZvME9rODBISTlUaXZfa1JtekdoSVNSV3ZaenRDNnNCR0l6?oc=5": "2026-12-25T08:30:52+00:00",
+  "https://zoomit.ir/ai-articles/473718-uk-judge-ai-complaints-guidance": "2026-12-25T08:30:52+00:00",
+  "https://producthunt.com/products/neutrino-2": "2026-12-25T08:30:52+00:00",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5": "2026-12-25T08:30:52+00:00",
+  "https://aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss": "2026-12-25T08:30:52+00:00",
+  "https://aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss": "2026-12-25T08:30:52+00:00",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMVBTQjNaOHllbDVETWFJa1RDeDNTaFZiYTZ3ZV9HYXJtOGhUQVNXcTNiWFEyU1A1UlhPQXNlamFSalU1YWRNMHFmZXdNa2tjand0cVdPUnNpd0QtSWp6bkFIVTRyNENFZnhZQlZIdlN2QU5PS1RhY09QM19uNU5sQmJfdUlhNk4yck8yWm9ibjByMUcxRTlXeHRUUklIangyU3FoNWFMRjljMGliOHRGdF80d1c?oc=5": "2026-12-25T08:30:52+00:00"
  },
  "queue": [
   {
@@ -1705,9 +1715,71 @@
    "queued_at": "2026-12-25T06:30:51+00:00",
    "attempts": 0,
    "photo_sent": false
+  },
+  {
+   "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+   "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds appeared first on The Decoder .",
+   "published": "2026-12-25T08:00:10+00:00",
+   "source_name": "The Decoder",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/multiverse-benchmark-google-deepmind-virtual-work-gpt-image.jpg",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+     "post_url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 8,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "بنچمارک جدید گوگل دیپ‌مایند: ایجنت‌های هوش مصنوعی هنوز در ۳۰ درصد کارها شکست می‌خورند",
+   "summary_fa": "گوگل دیپ‌مایند بنچمارک جدیدی به اسم MultiVerse معرفی کرده که عملکرد ۱۲ مدل هوش مصنوعی رو در محیط‌های شبیه‌سازی شده مثل جیمیل و اسلک تست می‌کنه. نتیجه این تست‌ها نشون می‌ده که حتی مدل‌های پیشرفته‌ای مثل GPT-6 Astra هم در حدود ۳۰ درصد مواقع شکست می‌خورن.\n\nدلیل اصلی این شکست‌ها اینه که ایجنت‌ها در مواقعی که اطلاعات کافی ندارن، از کاربر سوال نمی‌پرسن و سعی می‌کنن حدس بزنن که منجر به خطا می‌شه. این بنچمارک نشون می‌ده که هوش مصنوعی برای انجام کارهای روزمره و اداری هنوز راه زیادی تا رسیدن به دقت کامل داره.",
+   "emoji": "🤖",
+   "image_prompt": "A digital workspace interface showing multiple open windows of email and messaging apps. A robotic hand is hovering over a keyboard, hesitating between keys. In the background, a large glowing neural network graph is partially fragmented, symbolizing the 30 percent failure rate. A classical statue head looking at the screen from the side, wide 16:9 frame.",
+   "added_at": "2026-12-25T08:30:52+00:00",
+   "queued_at": "2026-12-25T08:30:52+00:00",
+   "attempts": 0,
+   "photo_sent": false
   }
  ],
  "waiting": [
+  {
+   "url": "https://www.producthunt.com/products/neutrino-2",
+   "title": "Neutrino-2",
+   "summary": "Frontier 26B reasoning in 4.8GB Discussion | Link",
+   "published": "2026-12-25T03:25:06+00:00",
+   "source_name": "Product Hunt",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Product Hunt",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://www.producthunt.com/products/neutrino-2",
+     "post_url": "https://www.producthunt.com/products/neutrino-2"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "معرفی مدل Neutrino-2؛ قدرت استدلال بالا در حجمی کم",
+   "summary_fa": "مدل جدید Neutrino-2 با ۲۶ میلیارد پارامتر عرضه شده که تمرکز اصلی اون روی قدرت استدلال (Reasoning) هست. نکته جالب این مدل، حجم ۴.۸ گیگابایتی اون هست که باعث می‌شه روی سخت‌افزارهای معمولی‌تر هم قابل اجرا باشه.\n\nاین مدل برای کسایی که دنبال یک هوش مصنوعی با توانایی تحلیل بالا هستن اما نمی‌خوان درگیر مدل‌های غول‌آسا و سنگین بشن، گزینه مناسبیه. می‌تونید این مدل رو از پلتفرم‌های اشتراک‌گذاری مدل‌های هوش مصنوعی دریافت و روی سیستم خودتون تست کنید.",
+   "emoji": "💻",
+   "image_prompt": "A sleek, glowing circuit board chip floating in the center of a dark, minimalist room. Streams of binary code and light particles are flowing into the chip, representing data processing. A silhouette of a person sitting at a desk with a laptop in the background, wide 16:9 frame.",
+   "added_at": "2026-12-25T08:30:52+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
    "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
@@ -2070,7 +2142,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 27,
+  "calls": 29,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2078,7 +2150,7 @@
   "count": 4
  },
  "last_post_at": "2026-12-25T07:53:54+00:00",
- "last_fetch_at": "2026-12-25T08:00:58+00:00",
+ "last_fetch_at": "2026-12-25T08:30:52+00:00",
  "next_gap_minutes": 53,
  "health": {
   "sources": {
@@ -2219,7 +2291,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 144,
+    "failures": 145,
     "alerted": true
    },
    "Electrek": {
@@ -2251,7 +2323,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
@@ -2303,7 +2375,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
