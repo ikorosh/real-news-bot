@@ -1617,7 +1617,9 @@
   "https://aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss": "2026-12-25T04:30:54+00:00",
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5": "2026-12-25T04:30:54+00:00",
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5": "2026-12-25T04:30:54+00:00",
-  "https://bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss": "2026-12-25T04:30:54+00:00"
+  "https://bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss": "2026-12-25T04:30:54+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss": "2026-12-25T05:01:00+00:00",
+  "https://aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss": "2026-12-25T05:01:00+00:00"
  },
  "queue": [
   {
@@ -2046,7 +2048,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 15,
+  "calls": 16,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2054,7 +2056,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-25T04:00:58+00:00",
- "last_fetch_at": "2026-12-25T04:30:54+00:00",
+ "last_fetch_at": "2026-12-25T05:01:00+00:00",
  "next_gap_minutes": 97,
  "health": {
   "sources": {
@@ -2123,19 +2125,19 @@
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 0,
-    "alerted": false
-   },
-   "Tesla YouTube": {
     "failures": 1,
     "alerted": false
    },
+   "Tesla YouTube": {
+    "failures": 2,
+    "alerted": false
+   },
    "Boston Dynamics YouTube": {
-    "failures": 3,
+    "failures": 4,
     "alerted": false
    },
    "The Verge": {
@@ -2195,7 +2197,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 137,
+    "failures": 138,
     "alerted": true
    },
    "Electrek": {
@@ -2227,7 +2229,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -2279,11 +2281,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    }
   },
