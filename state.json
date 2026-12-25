@@ -1717,7 +1717,19 @@
   "https://zoomit.ir/mobile/473721-ultrasonic-liquid-lens-nanoparticles": "2026-12-25T10:30:52+00:00",
   "https://aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss": "2026-12-25T10:30:52+00:00",
   "https://aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss": "2026-12-25T10:30:52+00:00",
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5": "2026-12-25T10:30:52+00:00"
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5": "2026-12-25T10:30:52+00:00",
+  "https://interestingengineering.com/military/pentagon-backs-f-35-block-4-upgrade": "2026-12-25T11:01:01+00:00",
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSjNqVkpYaDBrVmdiUDQ4a0xjX0lEX25pb21lMVJZZHRjV2NIU1lXUXFLTktoMWRlUG5URGU1ZXlRZlNNMFExYnZyZE1RTUVHQjFFWEExVXAxTDk0X1J2NTItMVJ2d2U2b1FiN3pjTzZTaVIzNWJSNlc4Nl8yckQ0SkJBRVVFOTBiaUlhdjBHNjdCVDY2LUNlUTlEMk8wM3l1cDV1bWZsMFg?oc=5": "2026-12-25T11:01:01+00:00",
+  "https://wired.com/story/how-to-buy-the-right-laptop-for-you": "2026-12-25T11:01:01+00:00",
+  "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows": "2026-12-25T11:01:01+00:00",
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qQ3B3SnhFT2NZb3dWSUhTNlU0SjhxNG0tcWZ2bWtiV3EtY0htdkEyRGhhOWRqa0NsVXhfSy12WWk4bGpZcjNNVG9YTXgzdmc1QWRLUm5BT3dNTFEwMDJxMHJRQmJBUmNC?oc=5": "2026-12-25T11:01:01+00:00",
+  "https://zoomit.ir/iran-news/473791-tehran-schools-in-person-classes-air-pollution-restrictions": "2026-12-25T11:01:01+00:00",
+  "https://zoomit.ir/iran-news/473790-tehran-odd-even-traffic-restrictions": "2026-12-25T11:01:01+00:00",
+  "https://zoomit.ir/health-medical/473760-edible-batteries-power-medical-implants": "2026-12-25T11:01:01+00:00",
+  "https://digiato.com/finance-investment/dutch-court-bans-sales-of-meta-smart-glasses-over-privacy-concerns": "2026-12-25T11:01:01+00:00",
+  "https://aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss": "2026-12-25T11:01:01+00:00",
+  "https://aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss": "2026-12-25T11:01:01+00:00",
+  "https://aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss": "2026-12-25T11:01:01+00:00"
  },
  "queue": [],
  "waiting": [
@@ -2114,7 +2126,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 35,
+  "calls": 37,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2122,7 +2134,7 @@
   "count": 6
  },
  "last_post_at": "2026-12-25T10:10:42+00:00",
- "last_fetch_at": "2026-12-25T10:30:52+00:00",
+ "last_fetch_at": "2026-12-25T11:01:01+00:00",
  "next_gap_minutes": 91,
  "health": {
   "sources": {
@@ -2263,7 +2275,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 149,
+    "failures": 150,
     "alerted": true
    },
    "Electrek": {
@@ -2283,7 +2295,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
@@ -2347,11 +2359,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
