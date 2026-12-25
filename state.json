@@ -1797,7 +1797,15 @@
   "https://aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss": "2026-12-25T13:50:39+00:00",
   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVkxUXhQZl9xSlFhRHRuZk14TVo4MHRhTTdKVktENGxHOHpWV3BzTWVUa2RYdm1JSU1laUoyZ2JzOXA5d1l3Y0ZrRUxpbGduZ0ZUUFBwdFA3OC1xRzA5VThLaG1rZ3h6cG1ic2YxbHZDMHhrUnhHcldST1hvWE15bVJxQi1hQkJkMENWZ0l3?oc=5": "2026-12-25T13:50:39+00:00",
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5": "2026-12-25T13:50:39+00:00",
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxNODdDcXlqdjdmVVVzQUpZRWk1dEQyelM0d0JDNnJiem5CYkdoZ0NJUC1pSURSM19hVUY0Z2NPMGlCRTRiSEpKSjhKck1vLVkwaDBReEgwcVVPblQ5eGxGMUE5WTU3SmlHbE9teFhGMW13elozdFBSUDRhVkU4VnV1eFV0S0JtOThlSVVnUE5Fd28?oc=5": "2026-12-25T13:50:39+00:00"
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxNODdDcXlqdjdmVVVzQUpZRWk1dEQyelM0d0JDNnJiem5CYkdoZ0NJUC1pSURSM19hVUY0Z2NPMGlCRTRiSEpKSjhKck1vLVkwaDBReEgwcVVPblQ5eGxGMUE5WTU3SmlHbE9teFhGMW13elozdFBSUDRhVkU4VnV1eFV0S0JtOThlSVVnUE5Fd28?oc=5": "2026-12-25T13:50:39+00:00",
+  "https://interestingengineering.com/science/solar-powered-sponge-microplastics-lake-water": "2026-12-25T14:15:44+00:00",
+  "https://interestingengineering.com/energy/coal-dump-becomes-solar-farm": "2026-12-25T14:15:44+00:00",
+  "https://tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives": "2026-12-25T14:15:44+00:00",
+  "https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026": "2026-12-25T14:15:44+00:00",
+  "https://zoomit.ir/tablet/473761-hanvon-m10-max-eink-tablet": "2026-12-25T14:15:44+00:00",
+  "https://bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss": "2026-12-25T14:15:44+00:00",
+  "https://bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss": "2026-12-25T14:15:44+00:00",
+  "https://news.google.com/rss/articles/CBMiSkFVX3lxTE05b1dqSlZ2X2tIcTFyZ0NfdEQzaGpTQzBhWUV5Rk5tZkowNU95RWd5ZkJqQWRINDFkSGhCM19BazF6VndzclpBNHhB?oc=5": "2026-12-25T14:15:44+00:00"
  },
  "queue": [
   {
@@ -2258,7 +2266,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 55,
+  "calls": 56,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2266,7 +2274,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-25T13:50:39+00:00",
- "last_fetch_at": "2026-12-25T13:50:39+00:00",
+ "last_fetch_at": "2026-12-25T14:15:44+00:00",
  "next_gap_minutes": 78,
  "health": {
   "sources": {
@@ -2407,7 +2415,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 156,
+    "failures": 157,
     "alerted": true
    },
    "Electrek": {
@@ -2505,6 +2513,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
