@@ -1769,37 +1769,6 @@
  },
  "queue": [
   {
-   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-   "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
-   "published": "2026-12-25T11:31:54+00:00",
-   "source_name": "Simon Willison",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg",
-   "sources": [
-    {
-     "name": "Simon Willison",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-     "post_url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "آموزش ساخت پلاگین برای Datasette با کمک هوش مصنوعی",
-   "summary_fa": "سایمون ویلیسون در جدیدترین مطلبش، فرآیند ساخت و انتشار پلاگین برای Datasette رو توضیح داده. اون از ابزارهایی مثل Claude Code و قالب‌های آماده استفاده کرده تا پلاگین datasette-sparklines رو بسازه که داده‌های عددی رو به نمودارهای کوچک تبدیل می‌کنه.\n\nاین آموزش برای کسانی که با Datasette کار می‌کنن و می‌خوان ابزارهای شخصی‌سازی‌شده بسازن خیلی مفیده. شما می‌تونید این پلاگین رو از PyPI نصب کنید و ازش برای نمایش بصری داده‌ها در پروژه‌هاتون استفاده کنید. این یک نمونه عالی از کاربرد هوش مصنوعی در تسریع فرآیند توسعه نرم‌افزاره.",
-   "emoji": "🧠",
-   "image_prompt": "A developer's workspace with multiple monitors displaying lines of code and data charts. A robotic hand is typing on a keyboard, while a holographic interface shows a sparkline graph being generated. The scene is clean and organized, with a focus on the creative process of coding. The lighting is soft and professional, highlighting the collaboration between human creativity and AI-assisted tools in a modern software development environment.",
-   "added_at": "2026-12-25T12:00:56+00:00",
-   "queued_at": "2026-12-25T12:00:56+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiZlBSS1FUY1RxWTdzQk9WMXRoZW96NWU1Y1BRNHlfWnJjaUNad29hM3lwdUNESWR1X2RuQUk4cGZQWmp3bTBrUEUyakE?oc=5",
    "title": "Kimi K3.2 Flash: Price, Benchmarks and vs DeepSeek",
    "summary": "Kimi K3.2 Flash: Price, Benchmarks and vs DeepSeek Fello AI",
@@ -2077,13 +2046,18 @@
    "title": "اوپن‌ای‌آی آکادمی جدیدی برای آموزش هوش مصنوعی به سازمان‌ها راه‌اندازی می‌کند",
    "title_fa": "راه‌اندازی آکادمی جدید OpenAI برای آموزش هوش مصنوعی به سازمان‌ها",
    "at": "2026-12-25T11:45:39+00:00"
+  },
+  {
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "title_fa": "آموزش ساخت پلاگین برای Datasette با کمک هوش مصنوعی",
+   "at": "2026-12-25T12:50:45+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-25",
-  "total": 7,
+  "total": 8,
   "topics": {
-   "ai_tech": 7
+   "ai_tech": 8
   },
   "edu": 0
  },
@@ -2263,9 +2237,9 @@
   "date": "2026-12-25",
   "count": 7
  },
- "last_post_at": "2026-12-25T11:45:39+00:00",
+ "last_post_at": "2026-12-25T12:50:45+00:00",
  "last_fetch_at": "2026-12-25T12:30:51+00:00",
- "next_gap_minutes": 65,
+ "next_gap_minutes": 58,
  "health": {
   "sources": {
    "Apple ML": {
@@ -2503,6 +2477,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
