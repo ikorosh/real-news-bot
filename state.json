@@ -1903,7 +1903,15 @@
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wWWJVWVI5U2VOenhzcnQ3ejJEbUNxTGhTODJWT09jYlZxTm1lLU5WbGt3d3N5WDJ1Y3FBVUg1ZGZhWWtkTEgyNXFGN2lxdjVtaHJ1VmVXSGZlQkU?oc=5": "2026-12-25T21:01:04+00:00",
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYmZJVXV2ME80ZWtBSHdIWHVTQmdzT3FPaXFSX3gzZWNITWhZMElqR3d3bXI1dDR4ZUFJdS1YMDg5VXp6YVBuLXdHdkNRYzR2aFRMZnJpR0dTampPeEVkQkM1eGxIZzlnVk1LTEVWeFdTQWNRWWZUTHpNMDFHM1dQbGxsQ0xKU0t0RGthMg?oc=5": "2026-12-25T21:01:04+00:00",
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vSU9IT1JtRm8zaFhkZU1CYWl0X3RGZ2dqdzFud1VYb1JBRjJPZ3hxTjc4dEtJdmZHZ29sRURBa1p1TjkydmNXcmpoU1RNdm5vcDQ4eW55RkdWc2FlM0xFeFBsLUtMTzFidUl2YmZhZUV3MDFiZ2FOVWN5Zmc1dw?oc=5": "2026-12-25T21:01:04+00:00",
-  "https://news.ycombinator.com/item?id=51050983": "2026-12-25T21:01:04+00:00"
+  "https://news.ycombinator.com/item?id=51050983": "2026-12-25T21:01:04+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13714": "2026-12-25T21:31:06+00:00",
+  "https://engadget.com/2356418/why-set-power-tools-may-include-bluetooth": "2026-12-25T21:31:06+00:00",
+  "https://bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss": "2026-12-25T21:31:06+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss": "2026-12-25T21:31:06+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss": "2026-12-25T21:31:06+00:00",
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaG5Jcnl5UzBNQXJTdHNqeXlGMTExZHQ5WXZ4M19hT19XVXkzbFFxdU1EOHlpRzFoRUo3VWhuTXNWVmFFUUYySDBkZW9tYjJIZUJfRTBlX28xZXlSMjRESkFfOWtCZ3JRZEFSOThtUmdqQWNIdHRCakRIUkNIRGxiczVNci1ySGxoZlpHbktWYmZtY2EzT0ZmdXZ5N1hiY1BKS1JYQlczeGVrY0xSREQtQWln?oc=5": "2026-12-25T21:31:06+00:00",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWs0bjZtbW00TngtSUxLVVV0Zncxd3pMVWxMcTQyeHdOMzItR0x0V2ZCMmdmTVp3dUtHSkc3TUtLSWQ1cUIyVHlsODljZV82Y2RjZ0Zmd3FhaTZtNlg0WVUxNzlCS282Mks0dnQ0QXo2U1RzbEtNNGg0WnFFdjNid3QzM0pNVkFYMG5FcWYxNjRuS0VESVBIV1ZLZkhNMUVZOHh1VjZxMllZSUU?oc=5": "2026-12-25T21:31:06+00:00",
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODhRcEpDVjhrZU9CeFF5ampleDVpY2pTYzU0N19TMUktNnlKZVFUMWdPeUxKMzlkR0kxWW50UUQzRXRUZUVvTmRDczhLUmVzLXl2TmtHTnIzNVJlek94MjRQNGdRTUs3UVJIYU1pdlFYTGQyRGdleXZnTnJKZ1lvb1o0eUtaSUF2cVpqbU9ISktHblpsa29oNThDbVlUMVZiaWI0UFR2Wi0?oc=5": "2026-12-25T21:31:06+00:00"
  },
  "queue": [
   {
@@ -2513,7 +2521,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 80,
+  "calls": 81,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2521,7 +2529,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-25T13:50:39+00:00",
- "last_fetch_at": "2026-12-25T21:01:04+00:00",
+ "last_fetch_at": "2026-12-25T21:31:06+00:00",
  "next_gap_minutes": 78,
  "health": {
   "sources": {
@@ -2654,7 +2662,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -2662,7 +2670,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 171,
+    "failures": 172,
     "alerted": true
    },
    "Electrek": {
@@ -2682,7 +2690,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "MarkTechPost": {
@@ -2694,7 +2702,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -2714,7 +2722,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Product Hunt": {
@@ -2746,7 +2754,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
