@@ -1765,7 +1765,17 @@
   "https://aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss": "2026-12-25T12:30:51+00:00",
   "https://aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss": "2026-12-25T12:30:51+00:00",
   "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5": "2026-12-25T12:30:51+00:00",
-  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODRFUm9hanpQMnpFZEI3TzVNRVJCckx6VlRleUs1Tk4yT1cxdDVVNEZhcXB2cWVrVUszM05fUTljMW1ZZ3BzeXU2VkUyTElsUzJkVzgwclBFX2VTaGd0dTA2WC1wMDZfNUhUZlh5dUpIT0IwcWdEaS1FNE9hS2xtSWJhY1JLWFF1MDV1QTRISVFLMGlidmsw?oc=5": "2026-12-25T12:30:51+00:00"
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODRFUm9hanpQMnpFZEI3TzVNRVJCckx6VlRleUs1Tk4yT1cxdDVVNEZhcXB2cWVrVUszM05fUTljMW1ZZ3BzeXU2VkUyTElsUzJkVzgwclBFX2VTaGd0dTA2WC1wMDZfNUhUZlh5dUpIT0IwcWdEaS1FNE9hS2xtSWJhY1JLWFF1MDV1QTRISVFLMGlidmsw?oc=5": "2026-12-25T12:30:51+00:00",
+  "https://interestingengineering.com/science/submerged-ancient-forests-mozambique-marine-species": "2026-12-25T12:55:53+00:00",
+  "https://tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures": "2026-12-25T12:55:53+00:00",
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE84aDJNSnRGWUxGY2FGUVA2S1B3VmFOTWY5cnhlclFxTTVhTGpncnJJUnRaZlViaTRmRngyTlVJWmZ3Tmwzbm9UTXMtbDNfNGFaSVltdmlFSWV0MktuUHZrY0VxZWpHQjUzRFE?oc=5": "2026-12-25T12:55:53+00:00",
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BaXhrZDJLbklRdGlPTDVpUjlQQVAzQXF6R0FqRFR2YkdKZUlFSnptQkw1aU1Fa05rNzFoVVJlY1hRUUlwMzZTZ2NWRF9jNDdfOWQ0V0ZtcEhXRjJfM0Y1UTNxcjJoQQ?oc=5": "2026-12-25T12:55:53+00:00",
+  "https://tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus": "2026-12-25T12:55:53+00:00",
+  "https://zoomit.ir/health-medical/473660-capsaicin-gut-bacteria-weight-control": "2026-12-25T12:55:53+00:00",
+  "https://digiato.com/computers-hardware/how-nvidias-ai-chips-are-being-smuggled-into-china": "2026-12-25T12:55:53+00:00",
+  "https://yle.fi/a/74-20264001": "2026-12-25T12:55:53+00:00",
+  "https://aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss": "2026-12-25T12:55:53+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss": "2026-12-25T12:55:53+00:00"
  },
  "queue": [
   {
@@ -2230,7 +2240,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 46,
+  "calls": 49,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2238,7 +2248,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-25T12:50:45+00:00",
- "last_fetch_at": "2026-12-25T12:30:51+00:00",
+ "last_fetch_at": "2026-12-25T12:55:53+00:00",
  "next_gap_minutes": 58,
  "health": {
   "sources": {
@@ -2371,7 +2381,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -2379,7 +2389,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 153,
+    "failures": 154,
     "alerted": true
    },
    "Electrek": {
@@ -2399,7 +2409,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
@@ -2431,7 +2441,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Product Hunt": {
@@ -2477,6 +2487,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
