@@ -1821,7 +1821,11 @@
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5": "2026-12-25T15:10:44+00:00",
   "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOEpvVlZac2tPOHJlTjUxcU5RSk41Ukd6S2tuSEtpYlAzYTZnMVFvR2Rpd2RRQkxMVXlXd1JlLUVFQTRzLXpaVU9VZzViTjNhT1hCVmhESkdxbDYzZ3Z0a3lzbE1UakRmcVVrQ083WDNZbkdqYzJ6bzAwSGpzdVBPOElwZlFLVUdURlNmNDV2TEpwQkVWQy1NeEl6LXZDQTNKWVpGN2pYR3RKMl83YTZacHFQaEhmMnVfMkZsQ0NDLXI0MGZxM1lnSEJHSXhSMWxJUUREbVZqQmpMOEI0UW5MbjN3VU03aktK?oc=5": "2026-12-25T15:10:44+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss": "2026-12-25T15:10:44+00:00",
-  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5": "2026-12-25T15:10:44+00:00"
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5": "2026-12-25T15:10:44+00:00",
+  "https://aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss": "2026-12-25T15:40:43+00:00",
+  "https://aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss": "2026-12-25T15:40:43+00:00",
+  "https://bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss": "2026-12-25T15:40:43+00:00",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN2VDUjMzRWo0VEdvRWRaUlJITnA3OGlGVG1yM0lCQm9ibThtR3B5a0kwdHlrNlJlZ2dKVXJnZnN5YUJqOEp4RkdqdUNWM1RNV3JOaEE3cmNsd25qVlhQRk1uY3JTd3AwaGVndXRmNDFleEZ6TExNYlZsWVVHOTBsTnczWWlrNzdLQnJxbEM2aDE?oc=5": "2026-12-25T15:40:43+00:00"
  },
  "queue": [
   {
@@ -2267,7 +2271,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 60,
+  "calls": 62,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2275,7 +2279,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-25T13:50:39+00:00",
- "last_fetch_at": "2026-12-25T15:10:44+00:00",
+ "last_fetch_at": "2026-12-25T15:40:43+00:00",
  "next_gap_minutes": 78,
  "health": {
   "sources": {
@@ -2392,7 +2396,7 @@
     "alerted": false
    },
    "MIT Technology Review": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Ars Technica": {
@@ -2416,7 +2420,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 159,
+    "failures": 160,
     "alerted": true
    },
    "Electrek": {
