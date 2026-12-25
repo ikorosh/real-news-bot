@@ -1893,7 +1893,13 @@
   "https://freenet.org/about/news/freenet-1-0": "2026-12-25T20:00:56+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss": "2026-12-25T20:00:56+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss": "2026-12-25T20:00:56+00:00",
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5": "2026-12-25T20:00:56+00:00"
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5": "2026-12-25T20:00:56+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13713": "2026-12-25T20:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEF4WFhQeGdrVW82OXg2Qms3MkNnSC01Q0NGcWwwckJ1X3hHcF9RTnBKd01RbnJSMXlqcXZrQTd4NWFDVVBvMG1XcVVob2lfMjVVSDdEQU5RWkRwWFBCNVlWenJIWDI5UzFwdUJNeVN5SE0yU3IxY3JHaVRVYnktS2FJVlZLNGFtRjFRUVhLVzgwUTNmR0tmaU5rdE5qdw?oc=5": "2026-12-25T20:30:51+00:00",
+  "https://zoomit.ir/car/473725-rivian-r2-police-suv-hedfleet": "2026-12-25T20:30:51+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss": "2026-12-25T20:30:51+00:00",
+  "https://aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss": "2026-12-25T20:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5": "2026-12-25T20:30:51+00:00"
  },
  "queue": [
   {
@@ -2079,6 +2085,37 @@
    "image_prompt": "A digital workspace scene featuring a glowing computer monitor displaying a complex interface with multiple windows and code snippets. A robotic hand made of sleek, polished metal is reaching out to interact with the screen. In the foreground, a stylized representation of a neural network chip is visible. The background is a dark, high-tech laboratory setting with soft blue ambient lighting, captured in a wide 16:9 frame.",
    "added_at": "2026-12-25T20:00:56+00:00",
    "queued_at": "2026-12-25T20:00:56+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEF4WFhQeGdrVW82OXg2Qms3MkNnSC01Q0NGcWwwckJ1X3hHcF9RTnBKd01RbnJSMXlqcXZrQTd4NWFDVVBvMG1XcVVob2lfMjVVSDdEQU5RWkRwWFBCNVlWenJIWDI5UzFwdUJNeVN5SE0yU3IxY3JHaVRVYnktS2FJVlZLNGFtRjFRUVhLVzgwUTNmR0tmaU5rdE5qdw?oc=5",
+   "title": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens",
+   "summary": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens shattered.io",
+   "published": "2026-12-25T20:01:16+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEF4WFhQeGdrVW82OXg2Qms3MkNnSC01Q0NGcWwwckJ1X3hHcF9RTnBKd01RbnJSMXlqcXZrQTd4NWFDVVBvMG1XcVVob2lfMjVVSDdEQU5RWkRwWFBCNVlWenJIWDI5UzFwdUJNeVN5SE0yU3IxY3JHaVRVYnktS2FJVlZLNGFtRjFRUVhLVzgwUTNmR0tmaU5rdE5qdw?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEF4WFhQeGdrVW82OXg2Qms3MkNnSC01Q0NGcWwwckJ1X3hHcF9RTnBKd01RbnJSMXlqcXZrQTd4NWFDVVBvMG1XcVVob2lfMjVVSDdEQU5RWkRwWFBCNVlWenJIWDI5UzFwdUJNeVN5SE0yU3IxY3JHaVRVYnktS2FJVlZLNGFtRjFRUVhLVzgwUTNmR0tmaU5rdE5qdw?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "رقابت سنگین در قیمت‌گذاری مدل‌های هوش مصنوعی؛ Qwen در برابر DeepSeek",
+   "summary_fa": "رقابت بین مدل‌های هوش مصنوعی چینی حسابی داغ شده. در حالی که DeepSeek برای هر یک میلیون توکن ورودی حدود ۳۰ سنت هزینه می‌گیره، مدل Qwen با قیمت بسیار رقابتی ۶ سنت برای هر یک میلیون توکن، استانداردهای جدیدی رو در بازار تعیین کرده.\n\nاین کاهش قیمت‌ها باعث می‌شه توسعه‌دهنده‌ها بتونن با هزینه خیلی کمتری از مدل‌های قدرتمند در اپلیکیشن‌هاشون استفاده کنن. این موضوع نشون‌دهنده تلاش شرکت‌های بزرگ برای جذب بیشتر کاربران و تسلط بر بازار مدل‌های زبانی ارزان و سریع هست.",
+   "emoji": "🤖",
+   "image_prompt": "A conceptual balance scale made of polished metal sitting on a wooden table. On one side of the scale, a glowing blue digital cube representing AI intelligence, and on the other side, a stack of gold coins. The background is a clean, modern office environment with soft bokeh lighting, symbolizing the economic shift and competition in the AI industry.",
+   "added_at": "2026-12-25T20:30:51+00:00",
+   "queued_at": "2026-12-25T20:30:51+00:00",
    "attempts": 0,
    "photo_sent": false
   }
@@ -2441,7 +2478,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 76,
+  "calls": 78,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2449,7 +2486,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-25T13:50:39+00:00",
- "last_fetch_at": "2026-12-25T20:00:56+00:00",
+ "last_fetch_at": "2026-12-25T20:30:51+00:00",
  "next_gap_minutes": 78,
  "health": {
   "sources": {
@@ -2590,7 +2627,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 169,
+    "failures": 170,
     "alerted": true
    },
    "Electrek": {
@@ -2622,7 +2659,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
