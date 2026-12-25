@@ -1710,7 +1710,14 @@
   "https://digiato.com/health/fda-tests-the-first-psychedelic-drug-next-year": "2026-12-25T10:00:56+00:00",
   "https://zoomit.ir/car/473719-audi-level-4-autobahn-testing": "2026-12-25T10:00:56+00:00",
   "https://digiato.com/artificial-intelligence/six-ai-terms-you-will-likely-hear-more-about-in-2027": "2026-12-25T10:00:56+00:00",
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55MXM5MlpRTTFlUTBkcGw2VnpuTERsQWdubVBLNDBiNmNveU5WVE1VU2hFbXhpZWpDSlh5Ujllb0tnazQwRnAzc3BQWHBhcXRDanRJ?oc=5": "2026-12-25T10:00:56+00:00"
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55MXM5MlpRTTFlUTBkcGw2VnpuTERsQWdubVBLNDBiNmNveU5WVE1VU2hFbXhpZWpDSlh5Ujllb0tnazQwRnAzc3BQWHBhcXRDanRJ?oc=5": "2026-12-25T10:00:56+00:00",
+  "https://wired.com/story/this-is-what-a-quantum-guitar-sounds-like": "2026-12-25T10:30:52+00:00",
+  "https://technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects": "2026-12-25T10:30:52+00:00",
+  "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ES1NYbVcxVk95MHpMRWFINVo0UmRGRXczb2VValZZUm9TOUdhSjBEY21JUXVGTEpaTHN5TmVaMzA1OWZtZEVLdXBtclZXVFk?oc=5": "2026-12-25T10:30:52+00:00",
+  "https://zoomit.ir/mobile/473721-ultrasonic-liquid-lens-nanoparticles": "2026-12-25T10:30:52+00:00",
+  "https://aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss": "2026-12-25T10:30:52+00:00",
+  "https://aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss": "2026-12-25T10:30:52+00:00",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5": "2026-12-25T10:30:52+00:00"
  },
  "queue": [],
  "waiting": [
@@ -2107,7 +2114,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 34,
+  "calls": 35,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2115,7 +2122,7 @@
   "count": 6
  },
  "last_post_at": "2026-12-25T10:10:42+00:00",
- "last_fetch_at": "2026-12-25T10:00:56+00:00",
+ "last_fetch_at": "2026-12-25T10:30:52+00:00",
  "next_gap_minutes": 91,
  "health": {
   "sources": {
@@ -2148,7 +2155,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -2256,7 +2263,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 148,
+    "failures": 149,
     "alerted": true
    },
    "Electrek": {
@@ -2276,7 +2283,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
@@ -2340,7 +2347,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
@@ -2354,6 +2361,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
