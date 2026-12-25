@@ -1575,40 +1575,14 @@
   "https://openwall.com/lists/oss-security/2026/12/24/12": "2026-12-24T23:30:51+00:00",
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDdJRV93VUh6NExzNzJwYUppTUVSbEEyak1KYWM0OXRIQUJxWnVJUmxub2hRT0V5WHA1OFc4dU0zdWNoSnpzUzhMSDViQ214MVhTUDhONkY2YXhnOHlRS0FXaXdGQ2lULUF2dFZPeWticDRNa2VMS1NhLXhXQU1oNXpocWJrVC0xSUt3N3dTZDQ1ZVdZeDg4dw?oc=5": "2026-12-24T23:30:51+00:00",
   "https://aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss": "2026-12-25T00:01:15+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss": "2026-12-25T00:01:15+00:00"
+  "https://aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss": "2026-12-25T00:01:15+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13708": "2026-12-25T00:30:55+00:00",
+  "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiYXd1aUcxZzNvWkN5cTVRa1pUOVQ5SFUyRDdVQkNWSy01SWNFeHkwT1Z2Sl9iSnROZFRLMTE0aTBkWlg0MWxkTnFNbEk?oc=5": "2026-12-25T00:30:55+00:00",
+  "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html": "2026-12-25T00:30:55+00:00",
+  "https://aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss": "2026-12-25T00:30:55+00:00",
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5": "2026-12-25T00:30:55+00:00"
  },
  "queue": [
-  {
-   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 108 # Comments: 82",
-   "published": "2026-12-24T11:33:09+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-     "post_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "انویدیا رسماً وارد حوزه توسعه مدل‌های هوش مصنوعی پیشرو شد",
-   "summary_fa": "جنسن هوانگ، مدیرعامل انویدیا، اعلام کرده که این شرکت از این به بعد خودش رو به عنوان یک توسعه‌دهنده مدل‌های هوش مصنوعی پیشرو (Frontier AI) معرفی می‌کنه. این یعنی انویدیا دیگه فقط به ساخت سخت‌افزار و تراشه‌های پردازشی بسنده نمی‌کنه و می‌خواد مستقیماً در رقابت ساخت مدل‌های هوش مصنوعی قدرتمند با شرکت‌هایی مثل OpenAI و گوگل وارد بشه.\n\nانویدیا تا الان با تامین سخت‌افزار، زیرساخت اصلی دنیای هوش مصنوعی رو فراهم می‌کرد، اما حالا با این تغییر استراتژی، قصد داره مدل‌های اختصاصی خودش رو هم توسعه بده. این حرکت می‌تونه بازار هوش مصنوعی رو حسابی تکون بده، چون انویدیا به بهترین منابع پردازشی دنیا دسترسی داره و می‌تونه مدل‌هایی با مقیاس بسیار بزرگ آموزش بده.",
-   "emoji": "🤖",
-   "image_prompt": "A wide 16:9 shot of a futuristic data center server room with glowing blue light conduits. In the center, a stylized metallic brain structure is being assembled by robotic arms. Surrounding the brain are floating holographic geometric shapes representing neural networks. A classical marble statue of a thinker stands in the foreground, looking at the digital construction. The scene is clean, high-tech, and professional, emphasizing the transition from hardware manufacturing to artificial intelligence research.",
-   "added_at": "2026-12-24T12:30:52+00:00",
-   "queued_at": "2026-12-24T12:30:52+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
   {
    "url": "https://digiato.com/artificial-intelligence/anthropic-100-claude-opus-5-6-agents-3d-manhattan-game",
    "title": "کارمند آنتروپیک با Claude Opus 5.6 بازی سه‌بعدی برای کاوش در منهتن ساخت [تماشا کنید]",
@@ -1796,7 +1770,39 @@
    "photo_sent": false
   }
  ],
- "waiting": [],
+ "waiting": [
+  {
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+   "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+   "summary": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
+   "published": "2026-12-25T00:00:00+00:00",
+   "source_name": "Al Jazeera",
+   "tier": "world",
+   "topic_hint": "world_major",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "tier": "world",
+     "type": "feed",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+     "post_url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 9,
+   "topic": "world_major",
+   "category": "war",
+   "title_fa": "تنش در خلیج فارس؛ ادعای برخورد نفتکش‌ها با مین و تکذیب آمریکا",
+   "summary_fa": "گزارش‌های نگران‌کننده‌ای از برخورد ۱۴ نفتکش با مین در نزدیکی تنگه هرمز طی دو روز گذشته منتشر شده که وضعیت منطقه رو به شدت حساس کرده. این حادثه که در یکی از مهم‌ترین مسیرهای ترانزیت انرژی جهان رخ داده، باعث ایجاد ابهامات زیادی درباره امنیت کشتیرانی شده است.\n\nدر همین حال، مقامات آمریکایی این گزارش‌ها رو نادرست خوانده و ادعاهای مطرح شده درباره برخورد با مین رو تکذیب کرده‌اند. این تضاد در روایت‌ها، نگرانی‌ها از افزایش تنش‌های نظامی و امنیتی در منطقه رو دوچندان کرده و بازارهای جهانی انرژی رو تحت تاثیر قرار داده است.",
+   "emoji": "⚔️",
+   "image_prompt": "A wide 16:9 shot of a vast, dark ocean at twilight with silhouettes of large oil tankers scattered across the horizon. In the foreground, a classical marble statue of a figure looking through binoculars toward the sea. The water is calm but ominous, with faint ripples suggesting hidden dangers beneath the surface. A sense of geopolitical tension and uncertainty, with a dramatic sky reflecting the gravity of the situation.",
+   "added_at": "2026-12-25T00:30:55+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false
+  }
+ ],
  "recent_published": [
   {
    "title": "Anthropic says AI agents now handle roughly half of its AI research work",
@@ -2094,7 +2100,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 1,
+  "calls": 3,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2102,7 +2108,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-24T12:20:45+00:00",
- "last_fetch_at": "2026-12-25T00:01:15+00:00",
+ "last_fetch_at": "2026-12-25T00:30:55+00:00",
  "next_gap_minutes": 48,
  "health": {
   "sources": {
@@ -2135,7 +2141,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -2235,7 +2241,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -2243,7 +2249,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 128,
+    "failures": 129,
     "alerted": true
    },
    "Electrek": {
@@ -2275,7 +2281,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
@@ -2295,7 +2301,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Product Hunt": {
@@ -2327,11 +2333,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
