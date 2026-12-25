@@ -1868,7 +1868,15 @@
   "https://zoomit.ir/car/473724-toyota-production-target-2027": "2026-12-25T18:00:54+00:00",
   "https://news.ycombinator.com/item?id=51050528": "2026-12-25T18:00:54+00:00",
   "https://news.ycombinator.com/item?id=51048950": "2026-12-25T18:00:54+00:00",
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ09idXJwemc0WEYtc29Jc2RPZGN5M1JjSWdoZThpd0hobWtHdEUzZzZtTHZNZ0V2OHpXcVhkMG44b0JFTi1Qcld0c21oSEhNWWM0a0U4OXU3ODhLWDdEbUtXaWNqVUw2T2hqT05TMUp6SmtaLVVBckEtb3dMVUJORmwydzYyc0ZMZlBoMlI2bnJoVGZBX19COGdEWXZibFFGQzVZc0UtWlZxNlhfSjIw?oc=5": "2026-12-25T18:00:54+00:00"
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ09idXJwemc0WEYtc29Jc2RPZGN5M1JjSWdoZThpd0hobWtHdEUzZzZtTHZNZ0V2OHpXcVhkMG44b0JFTi1Qcld0c21oSEhNWWM0a0U4OXU3ODhLWDdEbUtXaWNqVUw2T2hqT05TMUp6SmtaLVVBckEtb3dMVUJORmwydzYyc0ZMZlBoMlI2bnJoVGZBX19COGdEWXZibFFGQzVZc0UtWlZxNlhfSjIw?oc=5": "2026-12-25T18:00:54+00:00",
+  "https://interestingengineering.com/military/brazil-almirante-karam-submarine-first-underwater-trial": "2026-12-25T18:31:08+00:00",
+  "https://digiato.com/health/depression-older-brain-biological-age": "2026-12-25T18:31:08+00:00",
+  "https://docs.inference.coop": "2026-12-25T18:31:08+00:00",
+  "https://hol.org/blog/france-antai-amendes-fine-payment-suspended": "2026-12-25T18:31:08+00:00",
+  "https://aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss": "2026-12-25T18:31:08+00:00",
+  "https://aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss": "2026-12-25T18:31:08+00:00",
+  "https://aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss": "2026-12-25T18:31:08+00:00",
+  "https://aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss": "2026-12-25T18:31:08+00:00"
  },
  "queue": [
   {
@@ -1998,6 +2006,37 @@
  ],
  "waiting": [
   {
+   "url": "https://docs.inference.coop/",
+   "title": "Inference Cooperative is AI under users' control",
+   "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 106 # Comments: 31",
+   "published": "2026-12-25T15:49:54+00:00",
+   "source_name": "Hacker News",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://docs.inference.coop/",
+     "post_url": "https://docs.inference.coop/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "معرفی Inference Cooperative؛ پلتفرمی برای اجرای هوش مصنوعی تحت کنترل کاربر",
+   "summary_fa": "پروژه Inference Cooperative با هدف تغییر نحوه تعامل ما با مدل‌های هوش مصنوعی معرفی شده. این پلتفرم به کاربرها اجازه می‌ده تا مدل‌های هوش مصنوعی رو به جای تکیه کامل بر سرورهای شرکت‌های بزرگ، تحت کنترل و مدیریت خودشون اجرا کنن.\n\nاین ابزار برای کسایی که به حریم خصوصی اهمیت می‌دن و می‌خوان بدون واسطه از قدرت مدل‌های زبانی استفاده کنن، خیلی کاربردیه. می‌تونید با مراجعه به مستندات این پروژه در وب‌سایتشون، نحوه راه‌اندازی و استفاده از اون رو یاد بگیرید و مدل‌های مختلف رو روی سیستم خودتون تست کنید.",
+   "emoji": "🤖",
+   "image_prompt": "A digital workspace featuring a glowing, interconnected network of nodes floating above a clean desk. A person's hands are seen adjusting a holographic interface that displays data streams and neural network diagrams. The scene emphasizes decentralization, with multiple small server units connected to a central hub. The lighting is cool and futuristic, highlighting the concept of user-controlled AI infrastructure in a modern, minimalist room.",
+   "added_at": "2026-12-25T18:31:08+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
    "url": "https://t.me/perplexity/1354",
    "title": "🤖 South Korea has unveiled a two-ton humanoid robot called Super Humanoid.",
    "summary": "🤖 South Korea has unveiled a two-ton humanoid robot called Super Humanoid. The nearly three-meter-tall giant is designed to lift loads of up to 600 kg — 300 kg with each arm. The robot is intended for use in shipbuilding, steelmaking, construction, and nuclear power plant decommissioning. ✅ Initially, the robot will be remotely operated. In the future, the developers plan to create a piloted mech version with a cockpit inside its torso and a fully autonomous AI-powered version.",
@@ -2061,11 +2100,6 @@
   }
  ],
  "recent_published": [
-  {
-   "title": "[edu tip] GPT-5 prompting guide",
-   "title_fa": "تنظیم میزان پیش‌دستی مدل در انجام وظایف با کنترل Agentic Eagerness",
-   "at": "2026-12-23T18:25:53+00:00"
-  },
   {
    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
    "title_fa": "هشدار محققان درباره توانایی مدل‌های هوش مصنوعی در دور زدن نظارت‌ها",
@@ -2297,7 +2331,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 69,
+  "calls": 71,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2305,7 +2339,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-25T13:50:39+00:00",
- "last_fetch_at": "2026-12-25T18:00:54+00:00",
+ "last_fetch_at": "2026-12-25T18:31:08+00:00",
  "next_gap_minutes": 78,
  "health": {
   "sources": {
@@ -2338,7 +2372,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -2446,7 +2480,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 165,
+    "failures": 166,
     "alerted": true
    },
    "Electrek": {
@@ -2466,7 +2500,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
@@ -2530,11 +2564,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
