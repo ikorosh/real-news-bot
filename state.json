@@ -1584,7 +1584,11 @@
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTjlHS1J4Yjc2N05kRzBOYkd3MmF0NVRDVTRsd3NjWHlCYnMzRm5UYkowLUFnSHB5NFlvV0JUTjlPeHZmOFNpRUFLRURxNjI0UzR6aGU3eFk0czdsRzNmaWJqQ3VJWlJmaUY4SmZlTnJpd0hPQUluY2w2X2ZlY04wUUJZaENLV1M4VXpSWGpiQllOZw?oc=5": "2026-12-25T01:01:01+00:00",
   "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit": "2026-12-25T01:01:01+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss": "2026-12-25T01:01:01+00:00",
-  "https://aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss": "2026-12-25T01:01:01+00:00"
+  "https://aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss": "2026-12-25T01:01:01+00:00",
+  "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk": "2026-12-25T01:30:51+00:00",
+  "https://calif.io/research/airdrop": "2026-12-25T01:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5": "2026-12-25T01:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2E2eE9CUGJ1aDdqV3VMeFc3WU9TaFlnRU9SZ1IzRThlT3MtZ3ZmbmRPcDhfNy1kTHh6WGRlUi1uWGxqRFB3bDhQS2lPMTRGX29ubHFDaXlmbjlVV2EzM2huM2VnOVNQSE03ZF9tMjdxdTl5Z20xbXNFNEp2MkRoanhRX3N0Y1JpWFhfdG02YzFMaEpzM0M0YWI0amhBLVplVnhmY2pQRWR0dVdLbXlaaG5ZMFZKUnZuSVI3bEViVTRPSnA0SzNtQXFDVENxdw?oc=5": "2026-12-25T01:30:51+00:00"
  },
  "queue": [
   {
@@ -1775,6 +1779,37 @@
   }
  ],
  "waiting": [
+  {
+   "url": "https://calif.io/research/airdrop",
+   "title": "A full 0-click AirDrop chain from a TLS bug",
+   "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 116 # Comments: 26",
+   "published": "2026-12-24T21:42:31+00:00",
+   "source_name": "Hacker News",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://calif.io/research/airdrop",
+     "post_url": "https://calif.io/research/airdrop"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "کشف یک حفره امنیتی خطرناک در AirDrop که بدون تعامل کاربر عمل می‌کند",
+   "summary_fa": "محققان امنیتی موفق به کشف یک زنجیره حمله جدید در AirDrop شدند که از طریق یک باگ در پروتکل TLS رخ می‌دهد. این حفره به مهاجم اجازه می‌دهد بدون اینکه کاربر متوجه شود یا روی چیزی کلیک کند، به دستگاه نفوذ کند.\n\nاین نوع حملات که اصطلاحاً 0-click نامیده می‌شوند، بسیار خطرناک هستند چون هیچ راهی برای جلوگیری از آن‌ها توسط کاربر عادی وجود ندارد. این آسیب‌پذیری به دلیل نحوه مدیریت ارتباطات رمزنگاری شده در پروتکل انتقال فایل اپل ایجاد شده است و نشان می‌دهد که حتی سیستم‌های بسته هم ممکن است در لایه‌های زیرساختی خود باگ‌های جدی داشته باشند.",
+   "emoji": "🛡",
+   "image_prompt": "A conceptual 16:9 image representing digital security. A glowing smartphone silhouette is floating in the center, surrounded by invisible data streams and binary code fragments. A shadowy figure in the background is holding a digital key that is trying to unlock a shield protecting the phone. The atmosphere is dark and technical, emphasizing the invisible nature of a zero-click exploit. The focus is on the vulnerability of wireless communication protocols in a modern digital environment.",
+   "added_at": "2026-12-25T01:30:51+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false
+  },
   {
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
    "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
@@ -2104,7 +2139,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 4,
+  "calls": 6,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2112,7 +2147,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-24T12:20:45+00:00",
- "last_fetch_at": "2026-12-25T01:01:01+00:00",
+ "last_fetch_at": "2026-12-25T01:30:51+00:00",
  "next_gap_minutes": 48,
  "health": {
   "sources": {
@@ -2253,7 +2288,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 130,
+    "failures": 131,
     "alerted": true
    },
    "Electrek": {
@@ -2337,11 +2372,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    }
   },
