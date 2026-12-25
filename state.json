@@ -1742,9 +1742,79 @@
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5": "2026-12-25T11:30:48+00:00",
   "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5": "2026-12-25T11:30:48+00:00",
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVNsSC02RkM4TllnaDBlRjBqRGhfN3NKamt1NEVEZDVReVNuNm5NOEdXR1hkbFByMklhTkJIRlBkWGRSYVN3UVN1bEZKR0hqNmc2WHVvM2Z6eXFVMVhRZlpnY3M5ZUlkR2NicUZPYUNiTjdDMjFHZG5ZVkl5bDBabTlIUzlZQ3Y5NjFFQm96WmJmX2NXMXllN2JFLVQ1TEk?oc=5": "2026-12-25T11:30:48+00:00",
-  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5": "2026-12-25T11:30:48+00:00"
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5": "2026-12-25T11:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1kYkVweHlaZERIRHJJbmZ4RXhxdi1Kb1hVV1pNaXBINmpLbmVJc0VDMU5qdDlDY3pZaE5yRjZSOEE1dw?oc=5": "2026-12-25T12:00:56+00:00",
+  "https://interestingengineering.com/energy/bechtel-mammoth-solar-farm-indiana-panels": "2026-12-25T12:00:56+00:00",
+  "https://tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added": "2026-12-25T12:00:56+00:00",
+  "https://interestingengineering.com/military/turkey-kaan-p1-stealth-fighter-first-flight": "2026-12-25T12:00:56+00:00",
+  "https://simonwillison.net/2026/Dec/25/building-datasette-plugins": "2026-12-25T12:00:56+00:00",
+  "https://tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free": "2026-12-25T12:00:56+00:00",
+  "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiZlBSS1FUY1RxWTdzQk9WMXRoZW96NWU1Y1BRNHlfWnJjaUNad29hM3lwdUNESWR1X2RuQUk4cGZQWmp3bTBrUEUyakE?oc=5": "2026-12-25T12:00:56+00:00"
  },
- "queue": [],
+ "queue": [
+  {
+   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+   "published": "2026-12-25T11:31:54+00:00",
+   "source_name": "Simon Willison",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+     "post_url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "آموزش ساخت پلاگین برای Datasette با کمک هوش مصنوعی",
+   "summary_fa": "سایمون ویلیسون در جدیدترین مطلبش، فرآیند ساخت و انتشار پلاگین برای Datasette رو توضیح داده. اون از ابزارهایی مثل Claude Code و قالب‌های آماده استفاده کرده تا پلاگین datasette-sparklines رو بسازه که داده‌های عددی رو به نمودارهای کوچک تبدیل می‌کنه.\n\nاین آموزش برای کسانی که با Datasette کار می‌کنن و می‌خوان ابزارهای شخصی‌سازی‌شده بسازن خیلی مفیده. شما می‌تونید این پلاگین رو از PyPI نصب کنید و ازش برای نمایش بصری داده‌ها در پروژه‌هاتون استفاده کنید. این یک نمونه عالی از کاربرد هوش مصنوعی در تسریع فرآیند توسعه نرم‌افزاره.",
+   "emoji": "🧠",
+   "image_prompt": "A developer's workspace with multiple monitors displaying lines of code and data charts. A robotic hand is typing on a keyboard, while a holographic interface shows a sparkline graph being generated. The scene is clean and organized, with a focus on the creative process of coding. The lighting is soft and professional, highlighting the collaboration between human creativity and AI-assisted tools in a modern software development environment.",
+   "added_at": "2026-12-25T12:00:56+00:00",
+   "queued_at": "2026-12-25T12:00:56+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiZlBSS1FUY1RxWTdzQk9WMXRoZW96NWU1Y1BRNHlfWnJjaUNad29hM3lwdUNESWR1X2RuQUk4cGZQWmp3bTBrUEUyakE?oc=5",
+   "title": "Kimi K3.2 Flash: Price, Benchmarks and vs DeepSeek",
+   "summary": "Kimi K3.2 Flash: Price, Benchmarks and vs DeepSeek Fello AI",
+   "published": "2026-12-25T10:16:09+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiZlBSS1FUY1RxWTdzQk9WMXRoZW96NWU1Y1BRNHlfWnJjaUNad29hM3lwdUNESWR1X2RuQUk4cGZQWmp3bTBrUEUyakE?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiZlBSS1FUY1RxWTdzQk9WMXRoZW96NWU1Y1BRNHlfWnJjaUNad29hM3lwdUNESWR1X2RuQUk4cGZQWmp3bTBrUEUyakE?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "بررسی مدل Kimi K3.2 Flash؛ رقیبی جدید برای DeepSeek",
+   "summary_fa": "مدل Kimi K3.2 Flash به تازگی معرفی شده و حالا بنچمارک‌ها و قیمت‌گذاری اون در مقایسه با DeepSeek مورد توجه قرار گرفته. این مدل با تمرکز بر سرعت بالا و هزینه‌ی پایین، سعی داره سهم بیشتری از بازار مدل‌های زبانی رو به خودش اختصاص بده.\n\nدر مقایسه‌های اولیه، Kimi K3.2 Flash در پردازش‌های متنی و کدنویسی عملکرد نزدیکی به مدل‌های مشابه داشته. این مدل برای توسعه‌دهندگانی که به دنبال جایگزین‌های مقرون‌به‌صرفه و سریع برای پروژه‌های خودشون هستن، گزینه جذابی به نظر می‌رسه. جزئیات دقیق بنچمارک‌ها در وب‌سایت رسمی اون قابل مشاهده‌ست.",
+   "emoji": "🤖",
+   "image_prompt": "Two abstract digital entities facing each other, representing the competition between two AI models. One side is glowing in cool blue tones, the other in warm orange, with streams of data flowing between them like a bridge. The background is a dark, infinite digital space filled with floating nodes and connections. The composition is wide and balanced, emphasizing the technological rivalry and the high-speed nature of modern AI research.",
+   "added_at": "2026-12-25T12:00:56+00:00",
+   "queued_at": "2026-12-25T12:00:56+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  }
+ ],
  "waiting": [
   {
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
@@ -2144,7 +2214,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 40,
+  "calls": 43,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2152,7 +2222,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-25T11:45:39+00:00",
- "last_fetch_at": "2026-12-25T11:30:48+00:00",
+ "last_fetch_at": "2026-12-25T12:00:56+00:00",
  "next_gap_minutes": 65,
  "health": {
   "sources": {
@@ -2293,7 +2363,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 151,
+    "failures": 152,
     "alerted": true
    },
    "Electrek": {
@@ -2391,6 +2461,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
