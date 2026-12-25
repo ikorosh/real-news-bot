@@ -1809,7 +1809,19 @@
   "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately": "2026-12-25T14:45:37+00:00",
   "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web": "2026-12-25T14:45:37+00:00",
   "https://tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others": "2026-12-25T14:45:37+00:00",
-  "https://interestingengineering.com/science/directed-connectome-shows-brain-information-flow": "2026-12-25T14:45:37+00:00"
+  "https://interestingengineering.com/science/directed-connectome-shows-brain-information-flow": "2026-12-25T14:45:37+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13711": "2026-12-25T15:10:44+00:00",
+  "https://tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review": "2026-12-25T15:10:44+00:00",
+  "https://tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals": "2026-12-25T15:10:44+00:00",
+  "https://interestingengineering.com/energy/manufacturing-tweak-improves-thermoelectric-performance": "2026-12-25T15:10:44+00:00",
+  "https://grugbrain.dev": "2026-12-25T15:10:44+00:00",
+  "https://ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released": "2026-12-25T15:10:44+00:00",
+  "https://aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss": "2026-12-25T15:10:44+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss": "2026-12-25T15:10:44+00:00",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5": "2026-12-25T15:10:44+00:00",
+  "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOEpvVlZac2tPOHJlTjUxcU5RSk41Ukd6S2tuSEtpYlAzYTZnMVFvR2Rpd2RRQkxMVXlXd1JlLUVFQTRzLXpaVU9VZzViTjNhT1hCVmhESkdxbDYzZ3Z0a3lzbE1UakRmcVVrQ083WDNZbkdqYzJ6bzAwSGpzdVBPOElwZlFLVUdURlNmNDV2TEpwQkVWQy1NeEl6LXZDQTNKWVpGN2pYR3RKMl83YTZacHFQaEhmMnVfMkZsQ0NDLXI0MGZxM1lnSEJHSXhSMWxJUUREbVZqQmpMOEI0UW5MbjN3VU03aktK?oc=5": "2026-12-25T15:10:44+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss": "2026-12-25T15:10:44+00:00",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5": "2026-12-25T15:10:44+00:00"
  },
  "queue": [
   {
@@ -2260,7 +2272,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 58,
+  "calls": 60,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2268,7 +2280,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-25T13:50:39+00:00",
- "last_fetch_at": "2026-12-25T14:45:37+00:00",
+ "last_fetch_at": "2026-12-25T15:10:44+00:00",
  "next_gap_minutes": 78,
  "health": {
   "sources": {
@@ -2409,7 +2421,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 158,
+    "failures": 159,
     "alerted": true
    },
    "Electrek": {
