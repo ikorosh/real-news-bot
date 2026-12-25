@@ -1580,7 +1580,11 @@
   "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiYXd1aUcxZzNvWkN5cTVRa1pUOVQ5SFUyRDdVQkNWSy01SWNFeHkwT1Z2Sl9iSnROZFRLMTE0aTBkWlg0MWxkTnFNbEk?oc=5": "2026-12-25T00:30:55+00:00",
   "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html": "2026-12-25T00:30:55+00:00",
   "https://aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss": "2026-12-25T00:30:55+00:00",
-  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5": "2026-12-25T00:30:55+00:00"
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5": "2026-12-25T00:30:55+00:00",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTjlHS1J4Yjc2N05kRzBOYkd3MmF0NVRDVTRsd3NjWHlCYnMzRm5UYkowLUFnSHB5NFlvV0JUTjlPeHZmOFNpRUFLRURxNjI0UzR6aGU3eFk0czdsRzNmaWJqQ3VJWlJmaUY4SmZlTnJpd0hPQUluY2w2X2ZlY04wUUJZaENLV1M4VXpSWGpiQllOZw?oc=5": "2026-12-25T01:01:01+00:00",
+  "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit": "2026-12-25T01:01:01+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss": "2026-12-25T01:01:01+00:00",
+  "https://aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss": "2026-12-25T01:01:01+00:00"
  },
  "queue": [
   {
@@ -2100,7 +2104,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 3,
+  "calls": 4,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2108,7 +2112,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-24T12:20:45+00:00",
- "last_fetch_at": "2026-12-25T00:30:55+00:00",
+ "last_fetch_at": "2026-12-25T01:01:01+00:00",
  "next_gap_minutes": 48,
  "health": {
   "sources": {
@@ -2249,7 +2253,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 129,
+    "failures": 130,
     "alerted": true
    },
    "Electrek": {
@@ -2333,11 +2337,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
