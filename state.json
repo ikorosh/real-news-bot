@@ -1933,37 +1933,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://www.producthunt.com/products/neutrino-2",
-   "title": "Neutrino-2",
-   "summary": "Frontier 26B reasoning in 4.8GB Discussion | Link",
-   "published": "2026-12-25T03:25:06+00:00",
-   "source_name": "Product Hunt",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Product Hunt",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://www.producthunt.com/products/neutrino-2",
-     "post_url": "https://www.producthunt.com/products/neutrino-2"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "معرفی مدل Neutrino-2؛ قدرت استدلال بالا در حجمی کم",
-   "summary_fa": "مدل جدید Neutrino-2 با ۲۶ میلیارد پارامتر عرضه شده که تمرکز اصلی اون روی قدرت استدلال (Reasoning) هست. نکته جالب این مدل، حجم ۴.۸ گیگابایتی اون هست که باعث می‌شه روی سخت‌افزارهای معمولی‌تر هم قابل اجرا باشه.\n\nاین مدل برای کسایی که دنبال یک هوش مصنوعی با توانایی تحلیل بالا هستن اما نمی‌خوان درگیر مدل‌های غول‌آسا و سنگین بشن، گزینه مناسبیه. می‌تونید این مدل رو از پلتفرم‌های اشتراک‌گذاری مدل‌های هوش مصنوعی دریافت و روی سیستم خودتون تست کنید.",
-   "emoji": "💻",
-   "image_prompt": "A sleek, glowing circuit board chip floating in the center of a dark, minimalist room. Streams of binary code and light particles are flowing into the chip, representing data processing. A silhouette of a person sitting at a desk with a laptop in the background, wide 16:9 frame.",
-   "added_at": "2026-12-25T08:30:52+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
