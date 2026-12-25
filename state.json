@@ -1668,7 +1668,11 @@
   "https://aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss": "2026-12-25T07:30:52+00:00",
   "https://aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss": "2026-12-25T07:30:52+00:00",
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzdWclU2UFVaTkNYUHBBMDZTZ3k5N2hISlpTa19ib0tDMDFpVUxIUE95eFNONWJuZnk2NEFuZDdrZFpmdWFMek9xUGxucnUxckJ0R2swMnFyY0tSVjRWdUJvcERjelczMWt6NU5VbXNKUFJOYWFCaHg5VllRR3VYdVhLUFdIVlc0NnBaRFhseGdUWkp6NVdpcGNaSzQ2Q0tzbWVHOGtLQndVVm42bm03c3EwTkFQZ00?oc=5": "2026-12-25T07:30:52+00:00",
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5": "2026-12-25T07:30:52+00:00"
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5": "2026-12-25T07:30:52+00:00",
+  "https://digiato.com/mobile/iphone-20-pro-leak-quad-curved-glass": "2026-12-25T08:00:58+00:00",
+  "https://t.me/hiaimediaen/3038": "2026-12-25T08:00:58+00:00",
+  "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeufmt8220933.shtml": "2026-12-25T08:00:58+00:00",
+  "https://aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss": "2026-12-25T08:00:58+00:00"
  },
  "queue": [
   {
@@ -2066,7 +2070,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 26,
+  "calls": 27,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2074,7 +2078,7 @@
   "count": 4
  },
  "last_post_at": "2026-12-25T07:53:54+00:00",
- "last_fetch_at": "2026-12-25T07:30:52+00:00",
+ "last_fetch_at": "2026-12-25T08:00:58+00:00",
  "next_gap_minutes": 53,
  "health": {
   "sources": {
@@ -2143,7 +2147,7 @@
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "NVIDIA YouTube": {
@@ -2151,11 +2155,11 @@
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 9,
+    "failures": 0,
     "alerted": false
    },
    "The Verge": {
@@ -2215,7 +2219,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 143,
+    "failures": 144,
     "alerted": true
    },
    "Electrek": {
@@ -2247,7 +2251,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -2299,7 +2303,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
@@ -2313,6 +2317,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
