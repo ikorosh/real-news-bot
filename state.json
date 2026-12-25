@@ -2048,37 +2048,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-   "title": "Finland's president says object shot down in Finland was a Russian cruise missile",
-   "summary": "Finland's president says object shot down in Finland was a Russian cruise missile Reuters",
-   "published": "2026-12-25T11:09:27+00:00",
-   "source_name": "Reuters",
-   "tier": "world",
-   "topic_hint": "world_major",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Reuters",
-     "tier": "world",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 9,
-   "topic": "world_major",
-   "category": "war",
-   "title_fa": "رئیس‌جمهور فنلاند: شیء ساقط‌شده در آسمان کشور، موشک کروز روسی بود",
-   "summary_fa": "رئیس‌جمهور فنلاند رسماً اعلام کرد که شیء پرنده‌ای که اخیراً توسط پدافند این کشور در آسمان رهگیری و ساقط شده، یک موشک کروز متعلق به روسیه بوده است. این اتفاق تنش‌های امنیتی در منطقه بالتیک را به شدت افزایش داده است.\n\nاین حادثه در حالی رخ می‌دهد که فنلاند به تازگی به ناتو پیوسته و مرزهای طولانی با روسیه دارد. مقامات نظامی فنلاند در حال بررسی دقیق بقایای این موشک هستند تا جزئیات بیشتری از مسیر پروازی و هدف احتمالی آن به دست آورند.",
-   "emoji": "⚔️",
-   "image_prompt": "A wide 16:9 cinematic shot of a cold, snowy forest landscape in Finland under a twilight sky. In the center, a trail of smoke rises from a distant impact site. In the foreground, a silhouette of a military radar station stands against the horizon. A classical marble statue head lies partially buried in the snow, looking toward the sky. The atmosphere is tense and somber, emphasizing the geopolitical friction between two nations, with a vast, empty, and frozen wilderness stretching into the distance.",
-   "added_at": "2026-12-25T11:30:48+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
