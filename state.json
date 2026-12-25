@@ -1573,40 +1573,11 @@
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hRmhTUlByWHFrZDNwZUpiUzRDLXg3SWdRNkZyUTdQMEgzLWVmVVBoaHlLT2RrTXY4dC1xOW83eG9PY2xXY29HMUI4b2k2MXN1emc?oc=5": "2026-12-24T23:00:59+00:00",
   "https://aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss": "2026-12-24T23:00:59+00:00",
   "https://openwall.com/lists/oss-security/2026/12/24/12": "2026-12-24T23:30:51+00:00",
-  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDdJRV93VUh6NExzNzJwYUppTUVSbEEyak1KYWM0OXRIQUJxWnVJUmxub2hRT0V5WHA1OFc4dU0zdWNoSnpzUzhMSDViQ214MVhTUDhONkY2YXhnOHlRS0FXaXdGQ2lULUF2dFZPeWticDRNa2VMS1NhLXhXQU1oNXpocWJrVC0xSUt3N3dTZDQ1ZVdZeDg4dw?oc=5": "2026-12-24T23:30:51+00:00"
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDdJRV93VUh6NExzNzJwYUppTUVSbEEyak1KYWM0OXRIQUJxWnVJUmxub2hRT0V5WHA1OFc4dU0zdWNoSnpzUzhMSDViQ214MVhTUDhONkY2YXhnOHlRS0FXaXdGQ2lULUF2dFZPeWticDRNa2VMS1NhLXhXQU1oNXpocWJrVC0xSUt3N3dTZDQ1ZVdZeDg4dw?oc=5": "2026-12-24T23:30:51+00:00",
+  "https://aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss": "2026-12-25T00:01:15+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss": "2026-12-25T00:01:15+00:00"
  },
  "queue": [
-  {
-   "url": "https://www.tomshardware.com/raspberry-pi/open-source-nomodem-turns-an-usd8-wi-fi-radio-into-a-4g-lte-radio-no-modem-or-sim-card-needed-passes-24-of-24-lab-tests",
-   "title": "Open-source 'NoModem' turns an $8 Wi-Fi radio into a 4G LTE radio — no modem or SIM card needed, passes 24 of 24 lab tests",
-   "summary": "NoModem repurposes an ESP32-S3's Wi-Fi radio as a software-defined 4G LTE radio with nothing more than a SoftSIM file. It successfully connected 24 of 24 times in tests, though the developer warns that transmitting on licensed spectrum outside a lab is illegal.",
-   "published": "2026-12-24T11:30:00+00:00",
-   "source_name": "Tom's Hardware",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.mos.cms.futurecdn.net/yxM2hLWZVaG3k8GQ5kSrpL-1920-80.jpg",
-   "sources": [
-    {
-     "name": "Tom's Hardware",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.tomshardware.com/raspberry-pi/open-source-nomodem-turns-an-usd8-wi-fi-radio-into-a-4g-lte-radio-no-modem-or-sim-card-needed-passes-24-of-24-lab-tests",
-     "post_url": "https://www.tomshardware.com/raspberry-pi/open-source-nomodem-turns-an-usd8-wi-fi-radio-into-a-4g-lte-radio-no-modem-or-sim-card-needed-passes-24-of-24-lab-tests"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "تبدیل وای‌فای به شبکه 4G با پروژه متن‌باز NoModem",
-   "summary_fa": "پروژه جدید NoModem به کاربران اجازه می‌دهد با استفاده از یک تراشه ارزان‌قیمت ۸ دلاری ESP32-S3، رادیوی وای‌فای را به یک فرستنده 4G LTE تبدیل کنند. این ابزار بدون نیاز به مودم یا سیم‌کارت فیزیکی و تنها با یک فایل نرم‌افزاری کار می‌کند.\n\nاین پروژه در تمامی تست‌های آزمایشگاهی موفق عمل کرده است. البته توسعه‌دهنده هشدار داده که استفاده از این ابزار برای ارسال سیگنال روی فرکانس‌های دارای مجوز خارج از محیط آزمایشگاهی غیرقانونی است.",
-   "emoji": "💻",
-   "image_prompt": "A small, bare electronic circuit board with an antenna attached, resting on a wooden desk. A glowing signal wave icon is emanating from the chip, transforming into a digital 4G symbol in the air. The background is slightly blurred, showing tools like a soldering iron and wires, emphasizing the DIY nature of the project. The shot is wide 16:9, focusing on the small hardware piece as the center of the technological innovation.",
-   "added_at": "2026-12-24T12:01:00+00:00",
-   "queued_at": "2026-12-24T12:01:00+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
   {
    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
@@ -1949,13 +1920,10 @@
   }
  ],
  "posted": {
-  "date": "2026-12-24",
-  "total": 8,
-  "topics": {
-   "ai_tech": 7,
-   "world_major": 1
-  },
-  "edu": 1
+  "date": "2026-12-25",
+  "total": 0,
+  "topics": {},
+  "edu": 0
  },
  "inbox": {
   "offset": 946222560,
@@ -2125,8 +2093,8 @@
   "last_try_at": "2026-12-24T12:20:45+00:00"
  },
  "gemini": {
-  "date": "2026-12-24",
-  "calls": 116,
+  "date": "2026-12-25",
+  "calls": 1,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2134,7 +2102,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-24T12:20:45+00:00",
- "last_fetch_at": "2026-12-24T23:30:51+00:00",
+ "last_fetch_at": "2026-12-25T00:01:15+00:00",
  "next_gap_minutes": 48,
  "health": {
   "sources": {
@@ -2167,7 +2135,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -2267,7 +2235,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -2275,7 +2243,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 127,
+    "failures": 128,
     "alerted": true
    },
    "Electrek": {
@@ -2307,7 +2275,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -2327,7 +2295,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Product Hunt": {
@@ -2359,16 +2327,16 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
   "alerts": {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "count": 0,
    "keys": []
   },
