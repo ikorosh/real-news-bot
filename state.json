@@ -1775,7 +1775,18 @@
   "https://digiato.com/computers-hardware/how-nvidias-ai-chips-are-being-smuggled-into-china": "2026-12-25T12:55:53+00:00",
   "https://yle.fi/a/74-20264001": "2026-12-25T12:55:53+00:00",
   "https://aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss": "2026-12-25T12:55:53+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss": "2026-12-25T12:55:53+00:00"
+  "https://aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss": "2026-12-25T12:55:53+00:00",
+  "https://interestingengineering.com/ai-robotics/can-ai-agents-launch-cyberattacks": "2026-12-25T13:25:39+00:00",
+  "https://interestingengineering.com/transportation/aion-ray-7-guinness-record-china": "2026-12-25T13:25:39+00:00",
+  "https://interestingengineering.com/science/carbon-electrical-sparks-dust-particles": "2026-12-25T13:25:39+00:00",
+  "https://theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni": "2026-12-25T13:25:39+00:00",
+  "https://tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download": "2026-12-25T13:25:39+00:00",
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUcmtUVW5Vc3lQa0p6VHlLN2lya0hYNEdJUzcwM2xFdDFZT0lhYUoxRFhETWZyYi01VHF0bGNiV2RPOHV6NWpEMTBvRkVha2NRd0pnc1czX2hXSTE1X0dsQ0NZZEhPZVNacHlqNThoanluc2JveUNN?oc=5": "2026-12-25T13:25:39+00:00",
+  "https://digiato.com/mobile/apple-iphone-air-2-sales-expectaions": "2026-12-25T13:25:39+00:00",
+  "https://zoomit.ir/mobile/473756-oppo-find-n7-specs-leak": "2026-12-25T13:25:39+00:00",
+  "https://digiato.com/interdisciplinary/chinese-aerogel-demonstrates-remarkable-resistance-to-extreme-temperatures": "2026-12-25T13:25:39+00:00",
+  "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1PRFY2SmRjOGtzcEdoNlUzaU5aR2c4MnhydnlTTm9ZR3lOaEFNbzVhZGd3Zmh2S0IySTVERXRBX3pfTjA?oc=5": "2026-12-25T13:25:39+00:00",
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5": "2026-12-25T13:25:39+00:00"
  },
  "queue": [
   {
@@ -1837,6 +1848,37 @@
    "image_prompt": "A conceptual digital space showing two glowing, abstract AI neural network nodes connecting and expanding. One node represents a warm, golden light, and the other a cool, blue light. Data streams flow between them, symbolizing increased capacity and processing power. The background is a dark, infinite digital grid, captured in a wide 16:9 frame.",
    "added_at": "2026-12-25T12:30:51+00:00",
    "queued_at": "2026-12-25T12:30:51+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
+   "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required",
+   "summary": "Ampixa Labs has fit its open-source sanoTTS text-to-speech model, all 8,979 parameters of it, into one 2,795-byte QR code.",
+   "published": "2026-12-25T13:00:00+00:00",
+   "source_name": "Tom's Hardware",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cdn.mos.cms.futurecdn.net/mqvfhvfjCPxMrnSopyQXVd-1920-80.jpg",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
+     "post_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "فشرده‌سازی باورنکردنی مدل هوش مصنوعی در یک کد QR",
+   "summary_fa": "تیم Ampixa Labs موفق شده یک مدل هوش مصنوعی تبدیل متن به گفتار (TTS) به نام sanoTTS رو به قدری فشرده کنه که کل مدل در یک کد QR با حجم تنها ۲۷۹۵ بایت جا بشه. این مدل شامل ۸۹۷۹ پارامتره.\n\nاین دستاورد نشون می‌ده که چطور می‌شه مدل‌های هوش مصنوعی رو برای اجرا در محیط‌های بسیار محدود و بدون نیاز به دانلودهای سنگین بهینه‌سازی کرد. این پروژه متن‌باز برای کسانی که روی سیستم‌های سبک و اینترنت‌های ضعیف کار می‌کنن، خیلی جذابه.",
+   "emoji": "🤖",
+   "image_prompt": "A close-up of a smartphone screen displaying a single, intricate QR code. The code is glowing with a soft light. In the background, a blurred laboratory setting with computer screens showing lines of code and data structures. The composition is a wide 16:9 shot, focusing on the contrast between the tiny QR code and the massive potential of the AI model it contains.",
+   "added_at": "2026-12-25T13:25:39+00:00",
+   "queued_at": "2026-12-25T13:25:39+00:00",
    "attempts": 0,
    "photo_sent": false
   }
@@ -2235,7 +2277,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 49,
+  "calls": 52,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2243,7 +2285,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-25T12:50:45+00:00",
- "last_fetch_at": "2026-12-25T12:55:53+00:00",
+ "last_fetch_at": "2026-12-25T13:25:39+00:00",
  "next_gap_minutes": 58,
  "health": {
   "sources": {
@@ -2376,7 +2418,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -2384,7 +2426,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 154,
+    "failures": 155,
     "alerted": true
    },
    "Electrek": {
@@ -2404,7 +2446,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
