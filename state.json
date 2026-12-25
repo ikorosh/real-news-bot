@@ -1744,39 +1744,7 @@
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVNsSC02RkM4TllnaDBlRjBqRGhfN3NKamt1NEVEZDVReVNuNm5NOEdXR1hkbFByMklhTkJIRlBkWGRSYVN3UVN1bEZKR0hqNmc2WHVvM2Z6eXFVMVhRZlpnY3M5ZUlkR2NicUZPYUNiTjdDMjFHZG5ZVkl5bDBabTlIUzlZQ3Y5NjFFQm96WmJmX2NXMXllN2JFLVQ1TEk?oc=5": "2026-12-25T11:30:48+00:00",
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5": "2026-12-25T11:30:48+00:00"
  },
- "queue": [
-  {
-   "url": "https://digiato.com/entrepreneurship/openai-is-building-an-ai-transformation-academy-for-business-leaders",
-   "title": "اوپن‌ای‌آی آکادمی جدیدی برای آموزش هوش مصنوعی به سازمان‌ها راه‌اندازی می‌کند",
-   "summary": "OpenAI با راه‌اندازی آکادمی تحول هوش مصنوعی به‌دنبال آموزش مدیران و سازمان‌ها است. The post اوپن‌ای‌آی آکادمی جدیدی برای آموزش هوش مصنوعی به سازمان‌ها راه‌اندازی می‌کند appeared first on دیجیاتو .",
-   "published": "2026-12-25T11:04:56+00:00",
-   "source_name": "Digiato",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://static.digiato.com/digiato/2026/12/AI-Innovation-Leadership-Workshop.jpg",
-   "sources": [
-    {
-     "name": "Digiato",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://digiato.com/entrepreneurship/openai-is-building-an-ai-transformation-academy-for-business-leaders",
-     "post_url": "https://digiato.com/entrepreneurship/openai-is-building-an-ai-transformation-academy-for-business-leaders"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "راه‌اندازی آکادمی جدید OpenAI برای آموزش هوش مصنوعی به سازمان‌ها",
-   "summary_fa": "شرکت OpenAI به تازگی آکادمی جدیدی را برای آموزش هوش مصنوعی به مدیران و سازمان‌ها راه‌اندازی کرده است. هدف این آکادمی این است که به کسب‌وکارها یاد بدهد چطور از ابزارهای هوش مصنوعی برای بهبود بهره‌وری و تحول در ساختار کاری خود استفاده کنند.\n\nاین برنامه آموزشی شامل دوره‌های تخصصی برای آشنایی با مدل‌های زبانی و نحوه پیاده‌سازی آن‌ها در محیط‌های سازمانی است. OpenAI قصد دارد با این کار، شکاف موجود بین تکنولوژی‌های پیشرفته و کاربرد عملی آن‌ها در دنیای تجارت را پر کند.",
-   "emoji": "🤖",
-   "image_prompt": "A wide 16:9 shot of a modern corporate boardroom with a large holographic interface in the center displaying neural network nodes. A group of silhouettes in business attire are gathered around, interacting with the data. The room is sleek and futuristic with glass walls. A classical statue of a thinker is placed in the corner, contrasting with the high-tech environment. The focus is on the integration of AI into professional workflows and organizational learning.",
-   "added_at": "2026-12-25T11:30:48+00:00",
-   "queued_at": "2026-12-25T11:30:48+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  }
- ],
+ "queue": [],
  "waiting": [
   {
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
@@ -1992,13 +1960,18 @@
    "title": "MiniMax says M4 helped design a 55nm AI chip with Chinese EDA tools",
    "title_fa": "استفاده از مدل M4 برای طراحی تراشه هوش مصنوعی توسط MiniMax",
    "at": "2026-12-25T10:10:42+00:00"
+  },
+  {
+   "title": "اوپن‌ای‌آی آکادمی جدیدی برای آموزش هوش مصنوعی به سازمان‌ها راه‌اندازی می‌کند",
+   "title_fa": "راه‌اندازی آکادمی جدید OpenAI برای آموزش هوش مصنوعی به سازمان‌ها",
+   "at": "2026-12-25T11:45:39+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-25",
-  "total": 6,
+  "total": 7,
   "topics": {
-   "ai_tech": 6
+   "ai_tech": 7
   },
   "edu": 0
  },
@@ -2176,11 +2149,11 @@
  },
  "ai_images": {
   "date": "2026-12-25",
-  "count": 6
+  "count": 7
  },
- "last_post_at": "2026-12-25T10:10:42+00:00",
+ "last_post_at": "2026-12-25T11:45:39+00:00",
  "last_fetch_at": "2026-12-25T11:30:48+00:00",
- "next_gap_minutes": 91,
+ "next_gap_minutes": 65,
  "health": {
   "sources": {
    "Apple ML": {
@@ -2418,6 +2391,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
