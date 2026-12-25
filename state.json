@@ -1862,7 +1862,13 @@
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWTg5LVBVRzR5Mm5TTkctQW5iel9DV0tVQU5jWGhHWFZlZUZPUy00YTltdjQ2cFVKSzNsMjlPcVJXYk0xT0d1QnplOC1ocFpHcXc4Y1BoVFgzV0J4QnBIVUNBQUE3cjI2a3RpaTZ6LWF5WklGNGw2c08wLXhtRndIVnJKS3F3MmV6V2Nfa1c2aXZiVWhGNnpzbkt5ZTU4b3ZmTXIzNENMaUFOcXNXY3B5Y9IBtgFBVV95cUxPaEl2elloN1pYZFZHZm5rdDM4aWh6dU5xSmRZNGZiX2REcnN6MDBfb0JlNExuNENmeEViUzhXbkd3OFljeDdqMU94M1JTRS1RelJwajhXZk80Ymk2TUFOdTJFSExVd3l1amZfcGo5WENOVXRLVUVGbmFjQWpxWi02azl4ckVaNk1YM2hFTFp1bTVSSlRtUGIzSDlyY0hpakJBc0t6c1RQei1ZaDc4R2ZMaEZTdUViZw?oc=5": "2026-12-25T17:35:47+00:00",
   "https://digiato.com/interdisciplinary/mistletoe-largest-sequenced-genome-guinness-world-record": "2026-12-25T17:35:47+00:00",
   "https://zoomit.ir/energy-environment/473723-2027-batteries-power-homes-grid-boom": "2026-12-25T17:35:47+00:00",
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5": "2026-12-25T17:35:47+00:00"
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5": "2026-12-25T17:35:47+00:00",
+  "https://interestingengineering.com/energy/chinas-pilot-yields-green-adipic-acid": "2026-12-25T18:00:54+00:00",
+  "https://engadget.com/2356416/how-much-applecare-cost-2020-vs-2026": "2026-12-25T18:00:54+00:00",
+  "https://zoomit.ir/car/473724-toyota-production-target-2027": "2026-12-25T18:00:54+00:00",
+  "https://news.ycombinator.com/item?id=51050528": "2026-12-25T18:00:54+00:00",
+  "https://news.ycombinator.com/item?id=51048950": "2026-12-25T18:00:54+00:00",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ09idXJwemc0WEYtc29Jc2RPZGN5M1JjSWdoZThpd0hobWtHdEUzZzZtTHZNZ0V2OHpXcVhkMG44b0JFTi1Qcld0c21oSEhNWWM0a0U4OXU3ODhLWDdEbUtXaWNqVUw2T2hqT05TMUp6SmtaLVVBckEtb3dMVUJORmwydzYyc0ZMZlBoMlI2bnJoVGZBX19COGdEWXZibFFGQzVZc0UtWlZxNlhfSjIw?oc=5": "2026-12-25T18:00:54+00:00"
  },
  "queue": [
   {
@@ -2291,7 +2297,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 68,
+  "calls": 69,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2299,7 +2305,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-25T13:50:39+00:00",
- "last_fetch_at": "2026-12-25T17:35:47+00:00",
+ "last_fetch_at": "2026-12-25T18:00:54+00:00",
  "next_gap_minutes": 78,
  "health": {
   "sources": {
@@ -2440,7 +2446,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 164,
+    "failures": 165,
     "alerted": true
    },
    "Electrek": {
@@ -2460,7 +2466,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
