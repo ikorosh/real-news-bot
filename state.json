@@ -1805,7 +1805,11 @@
   "https://zoomit.ir/tablet/473761-hanvon-m10-max-eink-tablet": "2026-12-25T14:15:44+00:00",
   "https://bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss": "2026-12-25T14:15:44+00:00",
   "https://bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss": "2026-12-25T14:15:44+00:00",
-  "https://news.google.com/rss/articles/CBMiSkFVX3lxTE05b1dqSlZ2X2tIcTFyZ0NfdEQzaGpTQzBhWUV5Rk5tZkowNU95RWd5ZkJqQWRINDFkSGhCM19BazF6VndzclpBNHhB?oc=5": "2026-12-25T14:15:44+00:00"
+  "https://news.google.com/rss/articles/CBMiSkFVX3lxTE05b1dqSlZ2X2tIcTFyZ0NfdEQzaGpTQzBhWUV5Rk5tZkowNU95RWd5ZkJqQWRINDFkSGhCM19BazF6VndzclpBNHhB?oc=5": "2026-12-25T14:15:44+00:00",
+  "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately": "2026-12-25T14:45:37+00:00",
+  "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web": "2026-12-25T14:45:37+00:00",
+  "https://tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others": "2026-12-25T14:45:37+00:00",
+  "https://interestingengineering.com/science/directed-connectome-shows-brain-information-flow": "2026-12-25T14:45:37+00:00"
  },
  "queue": [
   {
@@ -1898,6 +1902,37 @@
    "image_prompt": "A close-up of a smartphone screen displaying a single, intricate QR code. The code is glowing with a soft light. In the background, a blurred laboratory setting with computer screens showing lines of code and data structures. The composition is a wide 16:9 shot, focusing on the contrast between the tiny QR code and the massive potential of the AI model it contains.",
    "added_at": "2026-12-25T13:25:39+00:00",
    "queued_at": "2026-12-25T13:25:39+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+   "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+   "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR. Meta faces up to €10 million in penalties if it fails to comply. The article Dutch court orders Meta to stop selling its AI smart glasses immediately appeared first on The Decoder .",
+   "published": "2026-12-25T14:43:05+00:00",
+   "source_name": "The Decoder",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://the-decoder.com/wp-content/uploads/2026/04/Ray-Ban-Meta-Always-On-KI.png",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+     "post_url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "دادگاه هلندی فروش عینک‌های هوشمند Meta را به دلیل نقض حریم خصوصی ممنوع کرد",
+   "summary_fa": "یک دادگاه در هلند دستور داده که فروش عینک‌های هوشمند Meta به دلیل نگرانی‌های جدی درباره حریم خصوصی بلافاصله متوقف بشه. قاضی معتقده طراحی این عینک‌ها طوریه که افراد می‌تونن بدون اینکه بقیه متوجه بشن ازشون فیلم‌برداری کنن و این موضوع با قوانین سخت‌گیرانه GDPR در اروپا همخوانی نداره.\n\nعلاوه بر توقف فروش، Meta اجازه نداره از ویدئوهای ضبط شده توسط این عینک‌ها برای آموزش مدل‌های هوش مصنوعی خودش استفاده کنه. در صورتی که این شرکت از دستور دادگاه سرپیچی کنه، ممکنه با جریمه‌ای تا سقف ۱۰ میلیون یورو روبرو بشه.",
+   "emoji": "🛡",
+   "image_prompt": "A pair of sleek, modern smart glasses resting on a wooden table, partially obscured by a digital privacy shield or a blurred glass effect. In the background, a courtroom silhouette with a judge's gavel resting on a desk. The scene is symbolic of the clash between wearable technology and personal privacy, with light reflecting off the lenses of the glasses in a 16:9 frame.",
+   "added_at": "2026-12-25T14:45:37+00:00",
+   "queued_at": "2026-12-25T14:45:37+00:00",
    "attempts": 0,
    "photo_sent": false
   }
@@ -2235,7 +2270,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 56,
+  "calls": 58,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2243,7 +2278,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-25T13:50:39+00:00",
- "last_fetch_at": "2026-12-25T14:15:44+00:00",
+ "last_fetch_at": "2026-12-25T14:45:37+00:00",
  "next_gap_minutes": 78,
  "health": {
   "sources": {
@@ -2384,7 +2419,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 157,
+    "failures": 158,
     "alerted": true
    },
    "Electrek": {
