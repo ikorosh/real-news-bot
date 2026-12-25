@@ -1684,37 +1684,6 @@
    "photo_sent": false
   },
   {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkRVcmt3LVdxUUdQLU5ESEdGRjVmWkx2NXFLaUMwY0pweXk3NWlHTHNHWTdLQkFQcXVXR2NnU1g2Q1JBN29ZVnV2R2s1SmtQV1JibDRuandTZjlBd2R6c1F5MVI4VC0ycGtBT09GTkF2b2hNaE44aTktVWpzZUtoQVpQdWJNQXUwR3dLMGlPQnZXSk1DazJhQ1NYUFN5SFNCQXpj?oc=5",
-   "title": "MiniMax MoRA-World Pairs 33B Video-Diffusion Neural Simulator With Physics, Lifts Real-Robot Success From 18% to 66%",
-   "summary": "MiniMax MoRA-World Pairs 33B Video-Diffusion Neural Simulator With Physics, Lifts Real-Robot Success From 18% to 66% AI Weekly",
-   "published": "2026-12-25T04:56:49+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkRVcmt3LVdxUUdQLU5ESEdGRjVmWkx2NXFLaUMwY0pweXk3NWlHTHNHWTdLQkFQcXVXR2NnU1g2Q1JBN29ZVnV2R2s1SmtQV1JibDRuandTZjlBd2R6c1F5MVI4VC0ycGtBT09GTkF2b2hNaE44aTktVWpzZUtoQVpQdWJNQXUwR3dLMGlPQnZXSk1DazJhQ1NYUFN5SFNCQXpj?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkRVcmt3LVdxUUdQLU5ESEdGRjVmWkx2NXFLaUMwY0pweXk3NWlHTHNHWTdLQkFQcXVXR2NnU1g2Q1JBN29ZVnV2R2s1SmtQV1JibDRuandTZjlBd2R6c1F5MVI4VC0ycGtBT09GTkF2b2hNaE44aTktVWpzZUtoQVpQdWJNQXUwR3dLMGlPQnZXSk1DazJhQ1NYUFN5SFNCQXpj?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل جدید MiniMax برای شبیه‌سازی فیزیک و افزایش هوش ربات‌ها",
-   "summary_fa": "شرکت MiniMax مدل جدیدی به اسم MoRA-World معرفی کرده که یک شبیه‌ساز ویدئویی ۳۳ میلیاردی با درک فیزیکیه. این مدل به ربات‌ها کمک می‌کنه تا محیط اطرافشون رو بهتر درک کنن و تعاملات فیزیکی دقیق‌تری داشته باشن. در آزمایش‌های انجام شده، استفاده از این مدل باعث شده نرخ موفقیت ربات‌ها در انجام وظایف از ۱۸ درصد به ۶۶ درصد برسه.\n\nاین پیشرفت نشون می‌ده که چطور ترکیب مدل‌های ویدئویی با شبیه‌سازی‌های فیزیکی می‌تونه به ربات‌های واقعی کمک کنه تا در دنیای واقعی عملکرد بسیار بهتری داشته باشن و خطاهای کمتری در جابه‌جایی یا کار با اشیاء داشته باشن.",
-   "emoji": "🦾",
-   "image_prompt": "A robotic arm interacting with various everyday objects on a table, a translucent digital overlay showing physics calculations and trajectory lines, a futuristic laboratory setting, a silhouette of a person observing the robot, wide 16:9 frame.",
-   "added_at": "2026-12-25T05:30:50+00:00",
-   "queued_at": "2026-12-25T05:30:50+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMGhVbjN0V0pBa1l6RGdBaGp4SWRRNGNvTFJOQUYzdTY0Ty1EaURxTWxFbUxVcDFFQlZKZzdzaWg2dzZMdzFTcVNua2RnR0ZDS29VN09hUlRtSEVHaWdwMW94Nk9idkJGUV9EaUNLMVI3aFZpNVZZUWExc0c1eG41U0I0ajZ1NGlDR0FFRndNRmQ1UQ?oc=5",
    "title": "MiniMax says M4 helped design a 55nm AI chip with Chinese EDA tools",
    "summary": "MiniMax says M4 helped design a 55nm AI chip with Chinese EDA tools MLQ.ai",
@@ -1925,13 +1894,18 @@
    "title": "China warns of resolute countermeasures as Trump prepares to sign US chip export bill",
    "title_fa": "تشدید محدودیت‌های صادرات تراشه به چین توسط دولت جدید آمریکا",
    "at": "2026-12-25T05:40:42+00:00"
+  },
+  {
+   "title": "MiniMax MoRA-World Pairs 33B Video-Diffusion Neural Simulator With Physics, Lifts Real-Robot Success From 18% to 66%",
+   "title_fa": "مدل جدید MiniMax برای شبیه‌سازی فیزیک و افزایش هوش ربات‌ها",
+   "at": "2026-12-25T06:40:41+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-25",
-  "total": 2,
+  "total": 3,
   "topics": {
-   "ai_tech": 2
+   "ai_tech": 3
   },
   "edu": 0
  },
@@ -2109,11 +2083,11 @@
  },
  "ai_images": {
   "date": "2026-12-25",
-  "count": 2
+  "count": 3
  },
- "last_post_at": "2026-12-25T05:40:42+00:00",
+ "last_post_at": "2026-12-25T06:40:41+00:00",
  "last_fetch_at": "2026-12-25T06:30:51+00:00",
- "next_gap_minutes": 56,
+ "next_gap_minutes": 72,
  "health": {
   "sources": {
    "Apple ML": {
@@ -2351,6 +2325,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
