@@ -2231,68 +2231,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://t.me/perplexity/1354",
-   "title": "🤖 South Korea has unveiled a two-ton humanoid robot called Super Humanoid.",
-   "summary": "🤖 South Korea has unveiled a two-ton humanoid robot called Super Humanoid. The nearly three-meter-tall giant is designed to lift loads of up to 600 kg — 300 kg with each arm. The robot is intended for use in shipbuilding, steelmaking, construction, and nuclear power plant decommissioning. ✅ Initially, the robot will be remotely operated. In the future, the developers plan to create a piloted mech version with a cockpit inside its torso and a fully autonomous AI-powered version.",
-   "published": "2026-12-25T15:13:55+00:00",
-   "source_name": "Telegram perplexity",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Telegram perplexity",
-     "tier": "signal",
-     "type": "telegram",
-     "url": "https://en.edaily.co.kr/news/eda202612235211/",
-     "post_url": "https://t.me/perplexity/1354"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "رونمایی کره جنوبی از ربات انسان‌نمای غول‌پیکر با توان حمل ۶۰۰ کیلوگرم",
-   "summary_fa": "کره جنوبی از یک ربات انسان‌نمای عظیم‌الجثه به نام Super Humanoid رونمایی کرده که حدود دو تن وزن و سه متر ارتفاع داره. این ربات برای کارهای سنگین صنعتی مثل کشتی‌سازی، فولاد و حتی فعالیت در نیروگاه‌های هسته‌ای طراحی شده و می‌تونه در مجموع ۶۰۰ کیلوگرم بار رو جابه‌جا کنه.\n\nاین ربات فعلاً به صورت کنترل از راه دور کار می‌کنه، اما سازندگانش قصد دارن در آینده قابلیت هدایت توسط خلبان رو هم به اون اضافه کنن. این پروژه گام بزرگی در استفاده از ربات‌های انسان‌نما برای کارهای خطرناک و سنگین صنعتی محسوب می‌شه. البته این ربات هنوز در مراحل اولیه توسعه قرار داره و برای استفاده عمومی یا تجاری گسترده آماده نیست.",
-   "emoji": "🦾",
-   "image_prompt": "A massive metallic humanoid robot standing in a vast industrial shipyard, hydraulic limbs and heavy-duty joints, silhouettes of engineers looking up at the machine, sparks flying in the background, industrial architecture, wide 16:9 frame.",
-   "added_at": "2026-12-25T16:10:54+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-   "title": "Found a backdoor on my NixOS laptop",
-   "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 131 # Comments: 39",
-   "published": "2026-12-25T14:59:10+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-     "post_url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "کشف یک بدافزار در قالب سرویس به‌روزرسانی در سیستم‌عامل NixOS",
-   "summary_fa": "یکی از کاربران سیستم‌عامل NixOS گزارش داده که یک بدافزار رو در قالب یک سرویس به‌روزرسانی جعلی در سیستم خودش پیدا کرده. این بدافزار به شکلی طراحی شده بود که خودش رو به عنوان بخشی از فرآیندهای سیستمی Nix جا بزنه تا شناسایی نشه.\n\nاین موضوع نگرانی‌های امنیتی زیادی رو در جامعه کاربران این سیستم‌عامل ایجاد کرده. بررسی‌ها نشون می‌ده که مهاجمان از روش‌های پیچیده‌ای برای نفوذ به بسته‌های نرم‌افزاری استفاده کردن که اهمیت بازبینی دقیق کدهای منبع رو بیش از پیش مشخص می‌کنه.",
-   "emoji": "🛡",
-   "image_prompt": "A glowing computer screen displaying lines of complex code with a red warning icon overlay, a dark room with a silhouette of a person typing on a keyboard, digital security concept, abstract binary data floating in the air, wide 16:9 frame.",
-   "added_at": "2026-12-25T16:10:54+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
