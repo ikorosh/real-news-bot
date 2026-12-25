@@ -1920,7 +1920,8 @@
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5": "2026-12-25T22:00:58+00:00",
   "https://typesafe.ai/blog/jev-1-16": "2026-12-25T22:30:51+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss": "2026-12-25T22:30:51+00:00",
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTDkwTjBSc051dGVoS0NlSktrYlg2QUszdTFmLVJzNDRiQ1F1bzBLXy1hTkVxaVlPYUZhcjhyWGkxWWhYSjEyRVpndUJEMDhyV2lic3RwOHJuaE5WUVhZSzlDRlBUSTlVSlhPZ2lfeDkxQUxJdndacV9pM1FCbFc4TUxGb1FWdw?oc=5": "2026-12-25T22:30:51+00:00"
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTDkwTjBSc051dGVoS0NlSktrYlg2QUszdTFmLVJzNDRiQ1F1bzBLXy1hTkVxaVlPYUZhcjhyWGkxWWhYSjEyRVpndUJEMDhyV2lic3RwOHJuaE5WUVhZSzlDRlBUSTlVSlhPZ2lfeDkxQUxJdndacV9pM1FCbFc4TUxGb1FWdw?oc=5": "2026-12-25T22:30:51+00:00",
+  "https://aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss": "2026-12-25T23:01:03+00:00"
  },
  "queue": [
   {
@@ -2173,6 +2174,37 @@
   }
  ],
  "waiting": [
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+   "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+   "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+   "published": "2026-12-25T22:13:39+00:00",
+   "source_name": "Al Jazeera",
+   "tier": "world",
+   "topic_hint": "world_major",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "tier": "world",
+     "type": "feed",
+     "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+     "post_url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 9,
+   "topic": "world_major",
+   "category": "war",
+   "title_fa": "تهدید زیرساخت‌های هوش مصنوعی آمریکا توسط ایران در صورت از سرگیری درگیری نظامی",
+   "summary_fa": "سخنگوی ایران در اظهاراتی تهدید کرده است که در صورت شروع مجدد اقدامات نظامی، زیرساخت‌های مرتبط با هوش مصنوعی ایالات متحده در منطقه خلیج فارس هدف قرار خواهند گرفت. این هشدار نشان‌دهنده اهمیت استراتژیک مراکز داده و پردازش ابری در معادلات نظامی مدرن است.\n\nاین تهدید مستقیماً مراکز پردازشی و زیرساخت‌های فنی که برای عملیات‌های نظامی و پشتیبانی هوش مصنوعی استفاده می‌شوند را هدف قرار داده است. در صورت وقوع چنین حملاتی، بخش‌های بزرگی از توانمندی‌های پردازشی و تحلیل داده‌های نظامی در منطقه با اختلال جدی مواجه خواهند شد.",
+   "emoji": "⚔️",
+   "image_prompt": "A wide 16:9 cinematic shot of a digital map of the Persian Gulf region glowing on a dark surface. Several glowing red nodes representing data centers and server farms are connected by thin lines of light. A silhouette of a classical statue stands in the foreground, looking out over the map. In the background, abstract digital waves and binary code patterns rise like smoke. The scene emphasizes the intersection of physical geography and digital infrastructure, with a tense and serious atmosphere.",
+   "added_at": "2026-12-25T23:01:03+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false
+  },
   {
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
    "title": "Israeli strikes leave widespread destruction across Gaza",
@@ -2468,7 +2500,7 @@
  },
  "gemini": {
   "date": "2026-12-25",
-  "calls": 83,
+  "calls": 85,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2476,7 +2508,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-25T13:50:39+00:00",
- "last_fetch_at": "2026-12-25T22:30:51+00:00",
+ "last_fetch_at": "2026-12-25T23:01:03+00:00",
  "next_gap_minutes": 78,
  "health": {
   "sources": {
@@ -2509,7 +2541,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -2617,7 +2649,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 174,
+    "failures": 175,
     "alerted": true
    },
    "Electrek": {
@@ -2701,11 +2733,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
