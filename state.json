@@ -1712,39 +1712,7 @@
   "https://digiato.com/artificial-intelligence/six-ai-terms-you-will-likely-hear-more-about-in-2027": "2026-12-25T10:00:56+00:00",
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55MXM5MlpRTTFlUTBkcGw2VnpuTERsQWdubVBLNDBiNmNveU5WVE1VU2hFbXhpZWpDSlh5Ujllb0tnazQwRnAzc3BQWHBhcXRDanRJ?oc=5": "2026-12-25T10:00:56+00:00"
  },
- "queue": [
-  {
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMGhVbjN0V0pBa1l6RGdBaGp4SWRRNGNvTFJOQUYzdTY0Ty1EaURxTWxFbUxVcDFFQlZKZzdzaWg2dzZMdzFTcVNua2RnR0ZDS29VN09hUlRtSEVHaWdwMW94Nk9idkJGUV9EaUNLMVI3aFZpNVZZUWExc0c1eG41U0I0ajZ1NGlDR0FFRndNRmQ1UQ?oc=5",
-   "title": "MiniMax says M4 helped design a 55nm AI chip with Chinese EDA tools",
-   "summary": "MiniMax says M4 helped design a 55nm AI chip with Chinese EDA tools MLQ.ai",
-   "published": "2026-12-25T06:19:22+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMGhVbjN0V0pBa1l6RGdBaGp4SWRRNGNvTFJOQUYzdTY0Ty1EaURxTWxFbUxVcDFFQlZKZzdzaWg2dzZMdzFTcVNua2RnR0ZDS29VN09hUlRtSEVHaWdwMW94Nk9idkJGUV9EaUNLMVI3aFZpNVZZUWExc0c1eG41U0I0ajZ1NGlDR0FFRndNRmQ1UQ?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMGhVbjN0V0pBa1l6RGdBaGp4SWRRNGNvTFJOQUYzdTY0Ty1EaURxTWxFbUxVcDFFQlZKZzdzaWg2dzZMdzFTcVNua2RnR0ZDS29VN09hUlRtSEVHaWdwMW94Nk9idkJGUV9EaUNLMVI3aFZpNVZZUWExc0c1eG41U0I0ajZ1NGlDR0FFRndNRmQ1UQ?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "استفاده از مدل M4 برای طراحی تراشه هوش مصنوعی توسط MiniMax",
-   "summary_fa": "شرکت MiniMax اعلام کرده که تونسته با کمک مدل هوش مصنوعی خودش یعنی M4، یک تراشه مخصوص هوش مصنوعی با معماری ۵۵ نانومتری رو طراحی کنه. این کار با استفاده از ابزارهای بومی طراحی الکترونیک (EDA) چینی انجام شده که نشون‌دهنده تلاش این شرکت برای کاهش وابستگی به ابزارهای خارجی در فرآیند تولید سخت‌افزاره.\n\nاین تراشه که برای پردازش‌های سنگین هوش مصنوعی بهینه شده، گام مهمی برای این استارتاپ چینی محسوب می‌شه. استفاده از مدل‌های زبانی برای اتوماسیون طراحی تراشه یا همون Chip Design، حوزه‌ایه که شرکت‌های بزرگ دنیا هم دارن روش سرمایه‌گذاری می‌کنن تا سرعت تولید پردازنده‌ها رو بالا ببرن.",
-   "emoji": "🧠",
-   "image_prompt": "A high-tech laboratory setting featuring a complex silicon wafer glowing with intricate golden circuit patterns on a dark surface. In the background, a silhouette of a person stands before a large holographic display showing abstract neural network nodes and geometric chip architecture diagrams. The scene emphasizes the intersection of advanced artificial intelligence and hardware engineering, with a clean, professional, and futuristic atmosphere, captured in a wide 16:9 cinematic frame.",
-   "added_at": "2026-12-25T06:30:51+00:00",
-   "queued_at": "2026-12-25T06:30:51+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  }
- ],
+ "queue": [],
  "waiting": [
   {
    "url": "https://www.producthunt.com/products/neutrino-2",
@@ -1960,13 +1928,18 @@
    "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
    "title_fa": "بنچمارک جدید گوگل دیپ‌مایند: ایجنت‌های هوش مصنوعی هنوز در ۳۰ درصد کارها شکست می‌خورند",
    "at": "2026-12-25T08:50:39+00:00"
+  },
+  {
+   "title": "MiniMax says M4 helped design a 55nm AI chip with Chinese EDA tools",
+   "title_fa": "استفاده از مدل M4 برای طراحی تراشه هوش مصنوعی توسط MiniMax",
+   "at": "2026-12-25T10:10:42+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-25",
-  "total": 5,
+  "total": 6,
   "topics": {
-   "ai_tech": 5
+   "ai_tech": 6
   },
   "edu": 0
  },
@@ -2144,11 +2117,11 @@
  },
  "ai_images": {
   "date": "2026-12-25",
-  "count": 5
+  "count": 6
  },
- "last_post_at": "2026-12-25T08:50:39+00:00",
+ "last_post_at": "2026-12-25T10:10:42+00:00",
  "last_fetch_at": "2026-12-25T10:00:56+00:00",
- "next_gap_minutes": 75,
+ "next_gap_minutes": 91,
  "health": {
   "sources": {
    "Apple ML": {
@@ -2386,6 +2359,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
