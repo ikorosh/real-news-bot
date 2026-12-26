@@ -1945,40 +1945,14 @@
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUhRYkY4MXFjOXRScGhGNWJodFFjbzh2Q1RMNzhPVk5Ib05MRURKWm5GQUtQQS1FSjNsSUs4NEdTeHp2NWxtc0o0Q3R5S3hhcmhSZ0tvYzQ3NHhLX2duYlBKLXpsdXIxbkdnUldmMGFBb25DTl92ODl6Sy1XZUhad3VsZHVDczJHaUE?oc=5": "2026-12-26T00:30:51+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13717": "2026-12-26T01:00:58+00:00",
   "https://github.com/daedlock/hyperbox": "2026-12-26T01:00:58+00:00",
-  "https://github.com/Tencent-Hunyuan/Hy4.1-flash": "2026-12-26T01:00:58+00:00"
+  "https://github.com/Tencent-Hunyuan/Hy4.1-flash": "2026-12-26T01:00:58+00:00",
+  "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVE1YanBQeGdoejZLeTlNRmdnZ2pIOHRTZmk5RFA1VDNfZThEZ1JRR2lkZE11c3ZfYUE3ektjZVFVb1lmMXJIc1VSTVp4VFc0d0JtOUpoeEtORWxHS0R5TFpsQlIzeHlUU2w1RUp2dG1JTkZ5T2lKcFphdFVzVVVLRXFydmM4V0JvQTNFTm05YzdWZDlyVUpwRVQ1V1dGVWZEczFXSEktajJKTWtFUXBFWTNqczVMd3M0TEZzaUVtY25sMS1tR3pCcVZCYW8taWlPdVBmVkNaM2FLVGRlaUFMMG5IYmlWdw?oc=5": "2026-12-26T01:30:52+00:00",
+  "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5": "2026-12-26T01:30:52+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss": "2026-12-26T01:30:52+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss": "2026-12-26T01:30:52+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss": "2026-12-26T01:30:52+00:00"
  },
  "queue": [
-  {
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
-   "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required",
-   "summary": "Ampixa Labs has fit its open-source sanoTTS text-to-speech model, all 8,979 parameters of it, into one 2,795-byte QR code.",
-   "published": "2026-12-25T13:00:00+00:00",
-   "source_name": "Tom's Hardware",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.mos.cms.futurecdn.net/mqvfhvfjCPxMrnSopyQXVd-1920-80.jpg",
-   "sources": [
-    {
-     "name": "Tom's Hardware",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
-     "post_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "فشرده‌سازی باورنکردنی مدل هوش مصنوعی در یک کد QR",
-   "summary_fa": "تیم Ampixa Labs موفق شده یک مدل هوش مصنوعی تبدیل متن به گفتار (TTS) به نام sanoTTS رو به قدری فشرده کنه که کل مدل در یک کد QR با حجم تنها ۲۷۹۵ بایت جا بشه. این مدل شامل ۸۹۷۹ پارامتره.\n\nاین دستاورد نشون می‌ده که چطور می‌شه مدل‌های هوش مصنوعی رو برای اجرا در محیط‌های بسیار محدود و بدون نیاز به دانلودهای سنگین بهینه‌سازی کرد. این پروژه متن‌باز برای کسانی که روی سیستم‌های سبک و اینترنت‌های ضعیف کار می‌کنن، خیلی جذابه.",
-   "emoji": "🤖",
-   "image_prompt": "A close-up of a smartphone screen displaying a single, intricate QR code. The code is glowing with a soft light. In the background, a blurred laboratory setting with computer screens showing lines of code and data structures. The composition is a wide 16:9 shot, focusing on the contrast between the tiny QR code and the massive potential of the AI model it contains.",
-   "added_at": "2026-12-25T13:25:39+00:00",
-   "queued_at": "2026-12-25T13:25:39+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
   {
    "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
    "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
@@ -2131,6 +2105,37 @@
    "image_prompt": "A high-tech digital canvas floating in a dark void, displaying a cinematic landscape transitioning from a sketch to a photorealistic video frame. A silhouette of a person stands in front of the canvas, holding a glowing digital brush. Floating geometric shapes and data streams surround the scene, representing the generative process of the AI model. The composition is wide and balanced, focusing on the transformation of light and pixels into a coherent visual story.",
    "added_at": "2026-12-25T21:01:04+00:00",
    "queued_at": "2026-12-25T21:01:04+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5",
+   "title": "Best Free AI Models 2026: What's Free and Where to Use It",
+   "summary": "Best Free AI Models 2026: What's Free and Where to Use It Fello AI",
+   "published": "2026-12-26T00:02:07+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "معرفی بهترین مدل‌های هوش مصنوعی رایگان در سال ۲۰۲۶",
+   "summary_fa": "لیست جدیدی از مدل‌های هوش مصنوعی منتشر شده که نشون می‌ده در سال ۲۰۲۶ چه ابزارهای قدرتمندی رو می‌شه به صورت رایگان استفاده کرد. این مدل‌ها شامل ابزارهای متنی، تصویری و برنامه‌نویسی هستن که برای کاربرهای عادی و توسعه‌دهنده‌ها در دسترس قرار گرفتن.\n\nاین راهنما به شما کمک می‌کنه تا بدون نیاز به پرداخت اشتراک‌های سنگین، به مدل‌هایی با توانایی استدلال بالا و سرعت پردازش مناسب دسترسی داشته باشید. اکثر این مدل‌ها از طریق پلتفرم‌های متن‌باز یا نسخه‌های رایگان شرکت‌های بزرگ ارائه می‌شن که می‌تونید همین الان اون‌ها رو تست کنید.",
+   "emoji": "🤖",
+   "image_prompt": "A wide 16:9 composition featuring a glowing, translucent human brain model made of interconnected digital nodes and fiber optic cables. Surrounding the brain are various floating icons representing different AI capabilities like text generation, image creation, and code blocks. The scene is set in a clean, modern digital workspace with soft ambient light. A silhouette of a person is seen from behind, looking at a holographic interface displaying these free AI tools, emphasizing accessibility and open technology.",
+   "added_at": "2026-12-26T01:30:52+00:00",
+   "queued_at": "2026-12-26T01:30:52+00:00",
    "attempts": 0,
    "photo_sent": false
   }
@@ -2491,7 +2496,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 5,
+  "calls": 7,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2499,7 +2504,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-25T13:50:39+00:00",
- "last_fetch_at": "2026-12-26T01:00:58+00:00",
+ "last_fetch_at": "2026-12-26T01:30:52+00:00",
  "next_gap_minutes": 78,
  "health": {
   "sources": {
@@ -2640,7 +2645,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 179,
+    "failures": 180,
     "alerted": true
    },
    "Electrek": {
@@ -2672,7 +2677,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
@@ -2728,7 +2733,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
