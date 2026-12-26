@@ -2256,7 +2256,16 @@
   "https://aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss": "2026-12-26T17:30:51+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss": "2026-12-26T17:30:51+00:00",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5": "2026-12-26T17:30:51+00:00",
-  "https://aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss": "2026-12-26T17:30:51+00:00"
+  "https://aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss": "2026-12-26T17:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tdURzVHNPdk1rT0xwZlpNcGZDMWc2ZzBXLVhEMXFza0FYdS1tanpURUFwMC1uNmFjNUtfNE03MmtzUTZfcVRtMDFzeHBHY0p6S0lIcE9ORUhfZWFhRTgxaTJQYVFZWVA2M2U3OWZ6RW5KdVd0?oc=5": "2026-12-26T18:00:56+00:00",
+  "https://engadget.com/2352636/iphone-notification-swipe-simple-reason-not-working": "2026-12-26T18:00:56+00:00",
+  "https://interestingengineering.com/health/scientists-discover-4000-year-old-virus": "2026-12-26T18:00:56+00:00",
+  "https://engadget.com/2352604/does-color-hdmi-cable-really-matter": "2026-12-26T18:00:56+00:00",
+  "https://tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card": "2026-12-26T18:00:56+00:00",
+  "https://zoomit.ir/business/473781-china-chipmaking-equipment-imports-record": "2026-12-26T18:00:56+00:00",
+  "https://digiato.com/articles/toranj-foreign-currency-investment-fund-vs-bank-deposit": "2026-12-26T18:00:56+00:00",
+  "https://zoomit.ir/biology/473865-neon-tetra-fish-cells-microscopic-laser": "2026-12-26T18:00:56+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss": "2026-12-26T18:00:56+00:00"
  },
  "queue": [
   {
@@ -2887,7 +2896,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 73,
+  "calls": 74,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2895,7 +2904,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-26T17:30:51+00:00",
+ "last_fetch_at": "2026-12-26T18:00:56+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -3036,7 +3045,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 213,
+    "failures": 214,
     "alerted": true
    },
    "Electrek": {
@@ -3120,11 +3129,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    }
   },
