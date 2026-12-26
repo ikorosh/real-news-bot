@@ -2033,7 +2033,16 @@
   "https://aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss": "2026-12-26T07:50:42+00:00",
   "https://aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss": "2026-12-26T07:50:42+00:00",
   "https://aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss": "2026-12-26T07:50:42+00:00",
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdjQ1YTVGdjlBcWUwZ1FhQ0VVNFZKejN2QTVpY1VZZXFkMGxKU3I2aFVGRTZVanRrVE5FOGdfZE90NFRraDNOU1ZoOEtsY1dxd0FudllBS3lETnFVdGhDTm5rdWVoX2ZYSFdKTS1Qa0oxcDhkWXlsVGNibktlU1NOTXNXM1BBXzFQalE?oc=5": "2026-12-26T07:50:42+00:00"
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdjQ1YTVGdjlBcWUwZ1FhQ0VVNFZKejN2QTVpY1VZZXFkMGxKU3I2aFVGRTZVanRrVE5FOGdfZE90NFRraDNOU1ZoOEtsY1dxd0FudllBS3lETnFVdGhDTm5rdWVoX2ZYSFdKTS1Qa0oxcDhkWXlsVGNibktlU1NOTXNXM1BBXzFQalE?oc=5": "2026-12-26T07:50:42+00:00",
+  "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code": "2026-12-26T08:15:45+00:00",
+  "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact": "2026-12-26T08:15:45+00:00",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVpQZ0QzazdrX1ZvRlA5YXFFc3pBNjdsRHlvaWNSb0NBU3VYT2RKaHpyMlE2dHkxTDRRWmpDTkFLQjFPVGhUSloxbHhaT0F1bm8yZ2RpYVdTeWdHMlR1Rk1EN003dEZLLTlOZkZLRGh5ZjZHSXU0RDZPbWtzUENHMnFBX1YxUkd6TGJJSDZIeFhDLTNBeFhVOWRNTXA5Y0Q3Q215UThTQ1NjbEtELV9iVTBIUkdabW9mN0U1Z25vSQ?oc=5": "2026-12-26T08:15:45+00:00",
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LX1RzNGJMenl4c18xckRZc1ZMWWg4LVJKVGZUUVAyTVBPTzZKaEhBVVJwelpacVZIRWlLRVJnVjdOOVIxUndSUmFRa1VfR0xVZmhRTWpSWDlBUlBqcmFDaV84Qkx5QWVx?oc=5": "2026-12-26T08:15:45+00:00",
+  "https://zoomit.ir/iran-news/473826-platform-workers-insurance-parliament-bill": "2026-12-26T08:15:45+00:00",
+  "https://zoomit.ir/desktop/473802-asus-rog-g1000-edition-20-desktop": "2026-12-26T08:15:45+00:00",
+  "https://zoomit.ir/iran-news/473814-masters-exam-1406-quotas-registration": "2026-12-26T08:15:45+00:00",
+  "https://digiato.com/articles/stanford-researcher-warns-claude-removing-scientific-training-data": "2026-12-26T08:15:45+00:00",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5": "2026-12-26T08:15:45+00:00"
  },
  "queue": [
   {
@@ -2095,6 +2104,37 @@
    "image_prompt": "A wide 16:9 composition featuring a glowing, translucent human brain model made of interconnected digital nodes and fiber optic cables. Surrounding the brain are various floating icons representing different AI capabilities like text generation, image creation, and code blocks. The scene is set in a clean, modern digital workspace with soft ambient light. A silhouette of a person is seen from behind, looking at a holographic interface displaying these free AI tools, emphasizing accessibility and open technology.",
    "added_at": "2026-12-26T01:30:52+00:00",
    "queued_at": "2026-12-26T01:30:52+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+   "title": "Researchers test AI agents on cloning popular open-source software without source code",
+   "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on cloning popular open-source software without source code appeared first on The Decoder .",
+   "published": "2026-12-26T08:12:33+00:00",
+   "source_name": "The Decoder",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/programbench-pro-generated-image-nano-banana-pro.jpeg",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+     "post_url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "تست مدل‌های هوش مصنوعی برای بازسازی نرم‌افزارهای متن‌باز بدون دسترسی به کد",
+   "summary_fa": "محققان در پروژه‌ای به نام ProgramBench Pro، یازده مدل هوش مصنوعی رو به چالش کشیدن تا ۳۷ نرم‌افزار محبوب متن‌باز رو بدون داشتن سورس‌کد اصلی، دوباره بازسازی کنن. این مدل‌ها ۸ ساعت فرصت داشتن تا عملکرد برنامه‌ها رو شبیه‌سازی کنن.\n\nمدل Claude Sonnet 5.5 تونست ۶۹ درصد موارد رو با هزینه میانگین ۵۸۰ دلار برای هر برنامه انجام بده، در حالی که GPT-6.1 Sol با هزینه بسیار کمتر یعنی ۳۸ دلار، عملکرد نزدیکی داشت. اگرچه این مدل‌ها هنوز در جزئیات دقیق ضعف دارن، اما این آزمایش نشون می‌ده که هوش مصنوعی در آینده نزدیک می‌تونه جایگزین اشتراک‌های گران‌قیمت نرم‌افزاری بشه.",
+   "emoji": "🤖",
+   "image_prompt": "A wide 16:9 shot of a digital workspace where a classical marble bust of a thinker observes a glowing holographic interface. On the screen, complex lines of code are being woven into the shape of various software application icons. Floating geometric shapes represent the AI agents processing data. The scene is clean and minimalist, focusing on the interaction between human-like intelligence and raw digital architecture, with a soft ambient light illuminating the workspace from the side.",
+   "added_at": "2026-12-26T08:15:45+00:00",
+   "queued_at": "2026-12-26T08:15:45+00:00",
    "attempts": 0,
    "photo_sent": false
   }
@@ -2248,14 +2288,19 @@
    "title": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens",
    "title_fa": "رقابت سنگین در قیمت‌گذاری مدل‌های هوش مصنوعی؛ Qwen در برابر DeepSeek",
    "at": "2026-12-26T07:01:05+00:00"
+  },
+  {
+   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+   "title_fa": "کشف هسته منطقی هوش مصنوعی با حذف ۹۷ درصد از نورون‌های مدل Qwen",
+   "at": "2026-12-26T08:15:45+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-26",
-  "total": 4,
+  "total": 5,
   "topics": {
    "world_major": 1,
-   "ai_tech": 3
+   "ai_tech": 4
   },
   "edu": 0
  },
@@ -2391,16 +2436,16 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 23,
+  "calls": 25,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-26",
   "count": 7
  },
- "last_post_at": "2026-12-26T07:01:05+00:00",
- "last_fetch_at": "2026-12-26T07:50:42+00:00",
- "next_gap_minutes": 74,
+ "last_post_at": "2026-12-26T08:15:45+00:00",
+ "last_fetch_at": "2026-12-26T08:15:45+00:00",
+ "next_gap_minutes": 86,
  "health": {
   "sources": {
    "Apple ML": {
@@ -2464,7 +2509,7 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "DeepMind YouTube": {
@@ -2472,15 +2517,15 @@
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 5,
+    "failures": 0,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 4,
+    "failures": 0,
     "alerted": false
    },
    "The Verge": {
@@ -2540,7 +2585,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 193,
+    "failures": 194,
     "alerted": true
    },
    "Electrek": {
@@ -2638,6 +2683,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
