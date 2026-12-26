@@ -2152,37 +2152,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
-   "title": "US warship spotted off Cuban coast as fears of strike grow",
-   "summary": "Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack.",
-   "published": "2026-12-26T02:38:16+00:00",
-   "source_name": "Al Jazeera",
-   "tier": "world",
-   "topic_hint": "world_major",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "tier": "world",
-     "type": "feed",
-     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
-     "post_url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 9,
-   "topic": "world_major",
-   "category": "war",
-   "title_fa": "افزایش تنش‌ها میان آمریکا و کوبا با مشاهده ناو جنگی در نزدیکی سواحل هاوانا",
-   "summary_fa": "تنش‌های سیاسی بین واشنگتن و هاوانا در ماه‌های اخیر به شدت بالا گرفته و حالا گزارش شده که یک ناو جنگی آمریکایی در نزدیکی سواحل کوبا دیده شده. این اتفاق نگرانی‌ها رو درباره احتمال وقوع یک درگیری نظامی یا حمله مستقیم افزایش داده است.\n\nرئیس‌جمهور ترامپ تا این لحظه احتمال انجام حمله نظامی رو رد نکرده و وضعیت در منطقه به شدت حساس گزارش شده. این تحرکات نظامی در حالی رخ می‌ده که دیپلماسی بین دو کشور به بن‌بست رسیده و هرگونه اقدام نظامی می‌تونه پیامدهای گسترده‌ای برای ثبات منطقه داشته باشه.",
-   "emoji": "⚔️",
-   "image_prompt": "A wide 16:9 shot of a massive, dark grey naval warship silhouette cutting through turbulent ocean waves at dusk. In the distance, the faint, hazy outline of a tropical coastline representing an island nation is visible under a stormy, dramatic sky. In the foreground, a classical stone statue of a figure holding a broken compass stands on a rocky cliff, looking out toward the ship. The scene is tense and atmospheric, focusing on the contrast between the steel vessel and the natural environment.",
-   "added_at": "2026-12-26T03:31:05+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
