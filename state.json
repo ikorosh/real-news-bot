@@ -1989,7 +1989,17 @@
   "https://simonwillison.net/2026/Dec/26/sholto-douglas": "2026-12-26T05:30:51+00:00",
   "https://aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss": "2026-12-26T05:30:51+00:00",
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdnFDX0xwZ0Q4VXVDdF93VXdLSzUxbnpuNENPdFVUY0QxSkNPU0x5d3Awa0VqcmR2OUQ5YUNVWVltdGhTOGdDWlp0bzZVUXRJZGxxM0luZVJkR0l6YmtSNUU2aHZ3M0dPYlhJd2t4YkdMak5JZ0MwakNITS1MSVh1MnV1VWJEb3ZJRjhIM1NOR0VhUllJa2VPVWF3?oc=5": "2026-12-26T05:30:51+00:00",
-  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkg3T3dBeG52OTkwNjhBVlV3cERHZFZCemNhN0xkcjN0Z3VvWTJKbmFKSFhSd0lhWXp4THdPTVpLVl8xcGFlQ19NdG9QTEphQTVyNkhhUnM3d2VXVGtDOHhfZ2g2WTgzN3p0MDlFRXRjSjJQNEdWaDBuY1pDb1kwdFZrLTh1b2FNbzVzY190V0xYMnpkdTY4?oc=5": "2026-12-26T05:30:51+00:00"
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkg3T3dBeG52OTkwNjhBVlV3cERHZFZCemNhN0xkcjN0Z3VvWTJKbmFKSFhSd0lhWXp4THdPTVpLVl8xcGFlQ19NdG9QTEphQTVyNkhhUnM3d2VXVGtDOHhfZ2g2WTgzN3p0MDlFRXRjSjJQNEdWaDBuY1pDb1kwdFZrLTh1b2FNbzVzY190V0xYMnpkdTY4?oc=5": "2026-12-26T05:30:51+00:00",
+  "https://digiato.com/mobile/samsung-galaxy-a38-appears-on-geekbench-with-more-ram": "2026-12-26T06:00:56+00:00",
+  "https://zoomit.ir/mobile/473798-iphone-20-leak-thinner-larger-battery": "2026-12-26T06:00:56+00:00",
+  "https://zoomit.ir/time-tunnel/473572-bam-tsunami-computer-pioneers-december-26": "2026-12-26T06:00:56+00:00",
+  "https://digiato.com/mobile/samsung-galaxy-s27-series-specs-leaked": "2026-12-26T06:00:56+00:00",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSm5WNnM0bVlFdThtQ0FwbFNkR1h6M19KWnhUNGI4Y0h0VV92b2wwTGRLMGRqRHo1dnBKRGFWQ1JKVmVQc2YxRU1IbjRIZG1LSWplVk0wV3Uya3hZbGx0RGxvVHBtQ1dybzhzOHZlN2xtaVFZX1dYSHRsMWpEbFVsbjhCc3VadWk2aS1vVjRZMA?oc=5": "2026-12-26T06:00:56+00:00",
+  "https://aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss": "2026-12-26T06:00:56+00:00",
+  "https://bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss": "2026-12-26T06:00:56+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss": "2026-12-26T06:00:56+00:00",
+  "https://bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss": "2026-12-26T06:00:56+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss": "2026-12-26T06:00:56+00:00"
  },
  "queue": [
   {
@@ -2419,7 +2429,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 17,
+  "calls": 18,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2427,7 +2437,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T05:35:35+00:00",
- "last_fetch_at": "2026-12-26T05:30:51+00:00",
+ "last_fetch_at": "2026-12-26T06:00:56+00:00",
  "next_gap_minutes": 85,
  "health": {
   "sources": {
@@ -2500,11 +2510,11 @@
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 5,
+    "failures": 6,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
@@ -2568,7 +2578,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 188,
+    "failures": 189,
     "alerted": true
    },
    "Electrek": {
@@ -2666,6 +2676,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
