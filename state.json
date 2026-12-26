@@ -2172,39 +2172,6 @@
    "photo_sent": false
   },
   {
-   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-   "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-   "published": "2026-12-26T10:30:00+00:00",
-   "source_name": "Wired",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
-   "sources": [
-    {
-     "name": "Wired",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-     "post_url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
-    }
-   ],
-   "alias_urls": [
-    "https://wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use"
-   ],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "گوگل قابلیت Gems را برای همه کاربران Gemini رایگان کرد",
-   "summary_fa": "گوگل بالاخره قابلیت Gems رو برای همه کاربرهای Gemini آزاد کرده. این قابلیت به شما اجازه می‌ده نسخه‌های شخصی‌سازی شده از هوش مصنوعی بسازید که برای کارهای خاصی مثل یادگیری زبان، کدنویسی یا حتی برنامه‌ریزی ورزشی تنظیم شدن.\n\nقبلاً این ویژگی فقط برای مشترکین نسخه پولی در دسترس بود، اما حالا هر کسی می‌تونه با اکانت معمولی گوگل ازش استفاده کنه. شما می‌تونید دستورالعمل‌های خاصی به این مدل‌ها بدید تا دقیقاً همون‌طوری که می‌خواید رفتار کنن و به سوالاتتون جواب بدن.",
-   "emoji": "🤖",
-   "image_prompt": "A digital interface showing multiple glowing, colorful geometric shapes representing AI personas floating above a smartphone screen. A silhouette of a person is interacting with the interface using a finger. The background is a clean, minimalist workspace with soft ambient lighting, emphasizing the concept of personalized AI assistants accessible to everyone.",
-   "added_at": "2026-12-26T11:10:44+00:00",
-   "queued_at": "2026-12-26T11:10:44+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
    "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
    "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder .",
@@ -2354,14 +2321,19 @@
    "title": "Researchers test AI agents on cloning popular open-source software without source code",
    "title_fa": "تست مدل‌های هوش مصنوعی برای بازسازی نرم‌افزارهای متن‌باز بدون دسترسی به کد",
    "at": "2026-12-26T10:55:42+00:00"
+  },
+  {
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+   "title_fa": "گوگل قابلیت Gems را برای همه کاربران Gemini رایگان کرد",
+   "at": "2026-12-26T11:50:47+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-26",
-  "total": 7,
+  "total": 8,
   "topics": {
    "world_major": 1,
-   "ai_tech": 6
+   "ai_tech": 7
   },
   "edu": 0
  },
@@ -2466,9 +2438,9 @@
   "date": "2026-12-26",
   "count": 7
  },
- "last_post_at": "2026-12-26T10:55:42+00:00",
+ "last_post_at": "2026-12-26T11:50:47+00:00",
  "last_fetch_at": "2026-12-26T11:41:02+00:00",
- "next_gap_minutes": 51,
+ "next_gap_minutes": 87,
  "health": {
   "sources": {
    "Apple ML": {
@@ -2706,6 +2678,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
