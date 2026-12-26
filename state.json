@@ -1969,7 +1969,15 @@
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zVmlvUW5sV2s3RHZLSnVkMS1UT0VqNE9QbVdTaUhhN2pwMVp3clpEdUl1M2dzR3FER2NlV2w0UHRfdzZRU19vTDFiN3ZnTk5uRnRyc3BYRQ?oc=5": "2026-12-26T03:31:05+00:00",
   "https://lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms": "2026-12-26T03:31:05+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss": "2026-12-26T03:31:05+00:00",
-  "https://aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss": "2026-12-26T03:31:05+00:00"
+  "https://aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss": "2026-12-26T03:31:05+00:00",
+  "https://zoomit.ir/mobile/473765-mobile-phone-price-1405-10-04": "2026-12-26T04:01:01+00:00",
+  "https://bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss": "2026-12-26T04:01:01+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss": "2026-12-26T04:01:01+00:00",
+  "https://aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss": "2026-12-26T04:01:01+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss": "2026-12-26T04:01:01+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss": "2026-12-26T04:01:01+00:00",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB?oc=5": "2026-12-26T04:01:01+00:00",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMXpCMVZkNFFsc0hRWHhvLTl2dXBja2xFdk4zM21QdVItWWFfMFRweG9IclAxYmhaVWZ2MVhsejZqRUpwdGpwUUlLZ2dxcTlrT1oyMEZIVWZUbm5VblF6bnZtSDRYS2JMLU43VzZOZG1KM0lxZEFab3VkUGl6QnFFMWVPQmFlV2p0SEE?oc=5": "2026-12-26T04:01:01+00:00"
  },
  "queue": [
   {
@@ -2000,37 +2008,6 @@
    "image_prompt": "A wide 16:9 shot of a digital workspace where a glowing code script on a screen is transforming into a complex 3D wireframe of a racing car. Floating geometric shapes and abstract nodes connect the code to the 3D model. A classical statue hand reaches out to touch the holographic projection. The background is a dark, clean studio environment with soft ambient lighting, emphasizing the transition from raw text to a detailed 3D scene.",
    "added_at": "2026-12-25T19:00:59+00:00",
    "queued_at": "2026-12-25T19:00:59+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
-   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-   "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use appeared first on The Decoder .",
-   "published": "2026-12-25T19:35:47+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-     "post_url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "معرفی FlashCUA؛ ابزار متن‌باز برای کنترل کامپیوتر توسط هوش مصنوعی",
-   "summary_fa": "محققان دانشگاه Carnegie Mellon ابزار جدیدی به اسم FlashCUA رو معرفی کردن که به مدل‌های هوش مصنوعی اجازه می‌ده مثل یه کاربر واقعی، کامپیوتر رو کنترل کنن. این ابزار متن‌بازه و بدون نیاز به آموزش‌های پیچیده، مدل‌ها رو به ایجنت‌های فعال تبدیل می‌کنه.\n\nاین سیستم با استفاده از مدل Qwen4-35B-A3B روی یک کارت گرافیک B300، در هر مرحله حدود ۱۰۰ میلی‌ثانیه زمان می‌بره که تقریباً دو برابر سریع‌تر از ابزار مشابه OpenAI یعنی Skydive عمل می‌کنه. این یعنی هوش مصنوعی می‌تونه خیلی سریع‌تر با محیط دسکتاپ تعامل داشته باشه و کارهای مختلف رو انجام بده.",
-   "emoji": "🤖",
-   "image_prompt": "A digital workspace scene featuring a glowing computer monitor displaying a complex interface with multiple windows and code snippets. A robotic hand made of sleek, polished metal is reaching out to interact with the screen. In the foreground, a stylized representation of a neural network chip is visible. The background is a dark, high-tech laboratory setting with soft blue ambient lighting, captured in a wide 16:9 frame.",
-   "added_at": "2026-12-25T20:00:56+00:00",
-   "queued_at": "2026-12-25T20:00:56+00:00",
    "attempts": 0,
    "photo_sent": false
   },
@@ -2256,11 +2233,6 @@
  ],
  "recent_published": [
   {
-   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "title_fa": "هشدار محققان درباره توانایی مدل‌های هوش مصنوعی در دور زدن نظارت‌ها",
-   "at": "2026-12-24T04:01:01+00:00"
-  },
-  {
    "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
    "title_fa": "ظهور شرکت سایه در Anthropic؛ وقتی ایجنت‌ها جای انسان‌ها کد می‌زنن",
    "at": "2026-12-24T04:55:48+00:00"
@@ -2349,13 +2321,19 @@
    "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
    "title_fa": "حمله موشکی به کی‌یف پس از پایان آتش‌بس کریسمس",
    "at": "2026-12-26T02:00:58+00:00"
+  },
+  {
+   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "title_fa": "معرفی FlashCUA؛ ابزار متن‌باز برای کنترل کامپیوتر توسط هوش مصنوعی",
+   "at": "2026-12-26T04:01:01+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-26",
-  "total": 1,
+  "total": 2,
   "topics": {
-   "world_major": 1
+   "world_major": 1,
+   "ai_tech": 1
   },
   "edu": 0
  },
@@ -2491,16 +2469,16 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 13,
+  "calls": 14,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-26",
-  "count": 1
+  "count": 7
  },
- "last_post_at": "2026-12-26T02:00:58+00:00",
- "last_fetch_at": "2026-12-26T03:31:05+00:00",
- "next_gap_minutes": 51,
+ "last_post_at": "2026-12-26T04:01:01+00:00",
+ "last_fetch_at": "2026-12-26T04:01:01+00:00",
+ "next_gap_minutes": 94,
  "health": {
   "sources": {
    "Apple ML": {
@@ -2564,23 +2542,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "The Verge": {
@@ -2632,7 +2610,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -2640,7 +2618,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 184,
+    "failures": 185,
     "alerted": true
    },
    "Electrek": {
@@ -2724,7 +2702,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
@@ -2738,6 +2716,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
