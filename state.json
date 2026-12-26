@@ -2016,7 +2016,13 @@
   "https://aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss": "2026-12-26T06:58:00+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss": "2026-12-26T06:58:00+00:00",
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMVRfak1OMmc4Ql9KNmlRdUJpa1JNck5MVXFObnZPbnhpUDR6UFhsNGpoeFFnOXNSQzM4NVg5QjFjUDJzOERfS2JETm82ZXRfMVdRRkJ4bnZidW5JNzR0bU9iMmhwbEQ5VlB5QWFZajl3Z1dkN2taOHA3NngwUW9hbEFQZ1hLQQ?oc=5": "2026-12-26T06:58:00+00:00",
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYUgzcVNLVy1nRmNqMElPN0JDX2ZWZXZIYzQ4WGtRWlBlb01jbmt1RkVBaVpVWWlSU1VWd3FPd255TF9jbDJnODU5aDViVXduSkVQM0Rhc3BjNFFYMGRDNUoyLUVkcDQtNnd4bkgzNWJ4MXNjbXdhbm5ZM1g5S3cwdEhNUnRwbkxZZVZITlRCSQ?oc=5": "2026-12-26T06:58:00+00:00"
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYUgzcVNLVy1nRmNqMElPN0JDX2ZWZXZIYzQ4WGtRWlBlb01jbmt1RkVBaVpVWWlSU1VWd3FPd255TF9jbDJnODU5aDViVXduSkVQM0Rhc3BjNFFYMGRDNUoyLUVkcDQtNnd4bkgzNWJ4MXNjbXdhbm5ZM1g5S3cwdEhNUnRwbkxZZVZITlRCSQ?oc=5": "2026-12-26T06:58:00+00:00",
+  "https://zoomit.ir/iran-news/473818-shad-network-infrastructure-shortage-iran": "2026-12-26T07:25:37+00:00",
+  "https://zoomit.ir/business/473800-china-warns-us-chips-act": "2026-12-26T07:25:37+00:00",
+  "https://bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss": "2026-12-26T07:25:37+00:00",
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQjVBdTU3OVZtT25seW9ReFEzRnA5OTFwb1RFVklPc05oUC1RekRkZXhiY2thUkg1VHc4SlpScXNsOWJsZ3Rja1Z6R0pHVnY2UUNtMlZyalppNDd3N2E3LUE1NEhrcnFIS1ZHakJhUFRSZ3dVZ2IyWEowTDlUdGFaS19YUWV1a0plaVRnMnBjWHlNNGN6S280c24tYTZmbS1pZTBmN3VTRFh4R2tNODlGV01fZVR2eE93TXk4d1B5Z3N4Zw?oc=5": "2026-12-26T07:25:37+00:00",
+  "https://aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction?traffic_source=rss": "2026-12-26T07:25:37+00:00",
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5": "2026-12-26T07:25:37+00:00"
  },
  "queue": [
   {
@@ -2379,7 +2385,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 21,
+  "calls": 22,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2387,7 +2393,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T07:01:05+00:00",
- "last_fetch_at": "2026-12-26T06:58:00+00:00",
+ "last_fetch_at": "2026-12-26T07:25:37+00:00",
  "next_gap_minutes": 74,
  "health": {
   "sources": {
@@ -2452,23 +2458,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 3,
+    "failures": 4,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "The Verge": {
@@ -2528,7 +2534,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 191,
+    "failures": 192,
     "alerted": true
    },
    "Electrek": {
@@ -2626,6 +2632,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
