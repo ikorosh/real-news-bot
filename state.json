@@ -2199,37 +2199,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-   "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-   "summary": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
-   "published": "2026-12-26T00:00:00+00:00",
-   "source_name": "Al Jazeera",
-   "tier": "world",
-   "topic_hint": "world_major",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "tier": "world",
-     "type": "feed",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-     "post_url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 9,
-   "topic": "world_major",
-   "category": "war",
-   "title_fa": "تشدید تنش‌ها در خاورمیانه؛ حمله هوایی به بندر یمن و آتش‌سوزی نفت‌کش‌ها",
-   "summary_fa": "وضعیت در منطقه خاورمیانه به شدت ملتهب شده. گزارش‌ها حاکی از حمله هوایی به بندر راس عیسی در یمن است که تحت کنترل حوثی‌ها قرار دارد. همزمان، نیروی دریایی ایران اعلام کرده که دو نفت‌کش در نزدیکی تنگه هرمز دچار آتش‌سوزی شده‌اند.\n\nاین اتفاقات نشان‌دهنده افزایش جدی تنش‌های نظامی در مسیرهای حیاتی انتقال انرژی است که می‌تواند پیامدهای گسترده‌ای برای امنیت جهانی و بازارهای انرژی داشته باشد.",
-   "emoji": "⚔️",
-   "image_prompt": "A wide-angle view of a dark, turbulent sea at night. In the distance, silhouettes of large oil tankers are visible with bright orange flames and thick smoke rising into the sky. In the foreground, a radar screen with glowing red markers shows the proximity of the vessels to a narrow strait. The scene is dramatic and tense, capturing the scale of a major maritime conflict without showing specific people or political symbols.",
-   "added_at": "2026-12-26T00:30:51+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
