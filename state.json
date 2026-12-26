@@ -2316,7 +2316,11 @@
   "https://zoomit.ir/business/473784-dreame-financial-crisis-failed-ambitions": "2026-12-26T20:20:56+00:00",
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5": "2026-12-26T20:20:56+00:00",
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5": "2026-12-26T20:20:56+00:00",
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5": "2026-12-26T20:20:56+00:00"
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5": "2026-12-26T20:20:56+00:00",
+  "https://engadget.com/2352876/handheld-gaming-pc-most-powerful-2026": "2026-12-26T20:50:53+00:00",
+  "https://engadget.com/2352725/ios-27-coolest-new-features-released-in-2026": "2026-12-26T20:50:53+00:00",
+  "https://zoomit.ir/space/473874-bepicolombo-sunshield-deployment-failure": "2026-12-26T20:50:53+00:00",
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYkRiZ1hnY1Jnc2FhM0FXOE41dk8xd29zQ1FHd2stZmRnSkN3OHBTYl90OGFhcnVRSWN0OV9YUFlkUGtEMWtZOTdRVmRvX3VaeUtXb3kwcHFXV3lveGZFcm54VmVHTXRiekZoZXA1UTlCZjdSaW11cUZBemt0eDE5WW93?oc=5": "2026-12-26T20:50:53+00:00"
  },
  "queue": [
   {
@@ -3029,7 +3033,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 83,
+  "calls": 84,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3037,7 +3041,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-26T20:20:56+00:00",
+ "last_fetch_at": "2026-12-26T20:50:53+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -3170,7 +3174,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -3178,7 +3182,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 219,
+    "failures": 220,
     "alerted": true
    },
    "Electrek": {
@@ -3198,7 +3202,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
