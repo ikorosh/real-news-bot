@@ -2080,7 +2080,9 @@
   "https://aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss": "2026-12-26T10:10:37+00:00",
   "https://aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss": "2026-12-26T10:10:37+00:00",
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5": "2026-12-26T10:10:37+00:00",
-  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTltYVpidEhHVVVlSkFIZTdIRktDSkxBbUxnaFRfTWtabjVJTUxqX1hxMmNhcjM4QzJNQjVRMmpRVlBENEd0X0dVU1dfWTJMLWplMFF0bWVveUlHYk90NFlxNEJYemF4YXF1VHZuM1R2OVNreHdiVUpfSDNDT1FCX0VTenNMbndhX3pQRnFJQlFXMm9XNU94bUczQ0FpbnY5MEZTNUxoczM?oc=5": "2026-12-26T10:10:37+00:00"
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTltYVpidEhHVVVlSkFIZTdIRktDSkxBbUxnaFRfTWtabjVJTUxqX1hxMmNhcjM4QzJNQjVRMmpRVlBENEd0X0dVU1dfWTJMLWplMFF0bWVveUlHYk90NFlxNEJYemF4YXF1VHZuM1R2OVNreHdiVUpfSDNDT1FCX0VTenNMbndhX3pQRnFJQlFXMm9XNU94bUczQ0FpbnY5MEZTNUxoczM?oc=5": "2026-12-26T10:10:37+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss": "2026-12-26T10:40:38+00:00",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5": "2026-12-26T10:40:38+00:00"
  },
  "queue": [
   {
@@ -2400,7 +2402,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 35,
+  "calls": 37,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2408,7 +2410,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T09:45:42+00:00",
- "last_fetch_at": "2026-12-26T10:10:37+00:00",
+ "last_fetch_at": "2026-12-26T10:40:38+00:00",
  "next_gap_minutes": 70,
  "health": {
   "sources": {
@@ -2549,7 +2551,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 198,
+    "failures": 199,
     "alerted": true
    },
    "Electrek": {
