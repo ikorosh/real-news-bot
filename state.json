@@ -1928,40 +1928,13 @@
   "https://austinhenley.com/blog/challengingprojects.html": "2026-12-25T23:30:56+00:00",
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUDctakMxVVZXVzNScU1hb1ZQTkJ6Tk1vcFhvV2d4OHVpRFBDZ2tDNW12Uk8za1VnUFJBdExqUnpjakRhY0U1MXFHeG44TkIyN0JBZnRDc0NLal9xV0c2dWl2Zl9NOUlodk1UX0poMWFLUGlJcE5YTHRSTGFQMm14YnhFdHZSOXVCN2UxcGYyVzVCazVvVkp6MmlLaDdVZkVnTUE?oc=5": "2026-12-25T23:30:56+00:00",
   "https://aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss": "2026-12-25T23:30:56+00:00",
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdWlVZXFoazBSRmpmQXpXeG5jU0RRVzRfaHhYZmtKMjlnamxvcm9DdFNPaHJ4U3hqUTd4VzRMVzRnNkZxWi1BaEVDejRlNXE3dDE2dC1QYUViVF8yR1doclhxNkdyZU9NdkZ5cDJqYmFPRFhfSk1OaU9naHlUd1JLVWo3cU5sWUpIYkUtU09n?oc=5": "2026-12-25T23:30:56+00:00"
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdWlVZXFoazBSRmpmQXpXeG5jU0RRVzRfaHhYZmtKMjlnamxvcm9DdFNPaHJ4U3hqUTd4VzRMVzRnNkZxWi1BaEVDejRlNXE3dDE2dC1QYUViVF8yR1doclhxNkdyZU9NdkZ5cDJqYmFPRFhfSk1OaU9naHlUd1JLVWo3cU5sWUpIYkUtU09n?oc=5": "2026-12-25T23:30:56+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13715": "2026-12-26T00:01:02+00:00",
+  "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026": "2026-12-26T00:01:02+00:00",
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRGxjd2EzdUxVZm42d0ZCMHZTS245NWZlVXR1c0YzVjRXQS1ra2VOMUtsT181TFlIN3BzbWh1N3NrYVhkTjIxUUFpek5HQlhXY0ZqZzI2RUZoV2wtd21vSm44b1FsWmxhTzBrNUttaXJBaGJaNzZISVRRcldPU0NpbVN1REV6WldLdUpXUGNQS09iMXJPRlctR2tHZ1FBUjVwV1huZFFkLVZiTHVzUUlMYWFBMnlEaXpMRnFj?oc=5": "2026-12-26T00:01:02+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss": "2026-12-26T00:01:02+00:00"
  },
  "queue": [
-  {
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiZlBSS1FUY1RxWTdzQk9WMXRoZW96NWU1Y1BRNHlfWnJjaUNad29hM3lwdUNESWR1X2RuQUk4cGZQWmp3bTBrUEUyakE?oc=5",
-   "title": "Kimi K3.2 Flash: Price, Benchmarks and vs DeepSeek",
-   "summary": "Kimi K3.2 Flash: Price, Benchmarks and vs DeepSeek Fello AI",
-   "published": "2026-12-25T10:16:09+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiZlBSS1FUY1RxWTdzQk9WMXRoZW96NWU1Y1BRNHlfWnJjaUNad29hM3lwdUNESWR1X2RuQUk4cGZQWmp3bTBrUEUyakE?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiZlBSS1FUY1RxWTdzQk9WMXRoZW96NWU1Y1BRNHlfWnJjaUNad29hM3lwdUNESWR1X2RuQUk4cGZQWmp3bTBrUEUyakE?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "بررسی مدل Kimi K3.2 Flash؛ رقیبی جدید برای DeepSeek",
-   "summary_fa": "مدل Kimi K3.2 Flash به تازگی معرفی شده و حالا بنچمارک‌ها و قیمت‌گذاری اون در مقایسه با DeepSeek مورد توجه قرار گرفته. این مدل با تمرکز بر سرعت بالا و هزینه‌ی پایین، سعی داره سهم بیشتری از بازار مدل‌های زبانی رو به خودش اختصاص بده.\n\nدر مقایسه‌های اولیه، Kimi K3.2 Flash در پردازش‌های متنی و کدنویسی عملکرد نزدیکی به مدل‌های مشابه داشته. این مدل برای توسعه‌دهندگانی که به دنبال جایگزین‌های مقرون‌به‌صرفه و سریع برای پروژه‌های خودشون هستن، گزینه جذابی به نظر می‌رسه. جزئیات دقیق بنچمارک‌ها در وب‌سایت رسمی اون قابل مشاهده‌ست.",
-   "emoji": "🤖",
-   "image_prompt": "Two abstract digital entities facing each other, representing the competition between two AI models. One side is glowing in cool blue tones, the other in warm orange, with streams of data flowing between them like a bridge. The background is a dark, infinite digital space filled with floating nodes and connections. The composition is wide and balanced, emphasizing the technological rivalry and the high-speed nature of modern AI research.",
-   "added_at": "2026-12-25T12:00:56+00:00",
-   "queued_at": "2026-12-25T12:00:56+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
   {
    "url": "https://www.zoomit.ir/ai-articles/473793-google-anthropic-christmas-ai-quota-gifts/",
    "title": "هدیه غول‌های هوش مصنوعی به مناسبت آغاز سال ۲۰۲۷؛ محدودیت‌های کلاد و جمنای کاهش یافت",
@@ -2368,12 +2341,10 @@
   }
  ],
  "posted": {
-  "date": "2026-12-25",
-  "total": 8,
-  "topics": {
-   "ai_tech": 8
-  },
-  "edu": 1
+  "date": "2026-12-26",
+  "total": 0,
+  "topics": {},
+  "edu": 0
  },
  "inbox": {
   "offset": 946222560,
@@ -2506,8 +2477,8 @@
   "last_try_at": "2026-12-25T13:50:39+00:00"
  },
  "gemini": {
-  "date": "2026-12-25",
-  "calls": 86,
+  "date": "2026-12-26",
+  "calls": 1,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2515,7 +2486,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-25T13:50:39+00:00",
- "last_fetch_at": "2026-12-25T23:30:56+00:00",
+ "last_fetch_at": "2026-12-26T00:01:02+00:00",
  "next_gap_minutes": 78,
  "health": {
   "sources": {
@@ -2656,7 +2627,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 176,
+    "failures": 177,
     "alerted": true
    },
    "Electrek": {
@@ -2728,7 +2699,7 @@
     "alerted": false
    },
    "Telegram perplexity": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "BBC World": {
@@ -2749,7 +2720,7 @@
    }
   },
   "alerts": {
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "count": 0,
    "keys": []
   },
