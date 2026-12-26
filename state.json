@@ -1999,7 +1999,17 @@
   "https://bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss": "2026-12-26T06:00:56+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss": "2026-12-26T06:00:56+00:00",
   "https://bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss": "2026-12-26T06:00:56+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss": "2026-12-26T06:00:56+00:00"
+  "https://aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss": "2026-12-26T06:00:56+00:00",
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vQ3hMZkFMY082S1pUOUZfZHQ0OGxhMWFtNmNQVHBOdlNOSlAtTlkwWXMtTTJxUmJkVG90WU80Zk5ldlRsdk02UzJNSVg2dnFwOFNyaENKaXgtX05xdURnY2E4ekZCS0E0Rkh6YlcwUXZZRk80amV3NzV3?oc=5": "2026-12-26T06:30:49+00:00",
+  "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtQ0VrY2tDTlQtRVprYUIycXZiNGxOX1ZUdXNLUjE4YVVSZnBYTkhYUENvUjM4bTR0a2lDTk5yY1NwWUJrQ1ZYVg?oc=5": "2026-12-26T06:30:49+00:00",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaE5mVkRxYkhPZTY5cTdHQ20zelFYTlplYS02cm8tbXdTVTZSS1ItMTdSeS1HTWdOcUhjby1DTWR2VEN2ZmRyazhqTjFfTkxPb01lOE1qejhzUF9rb0JMS3VHMThBUHhHRFhZcjl2V3lwQnAxR1VDYVpDUUhKc2VsSkFoczlBT1VndWEtWW43Q0YtNGplVDI3bzFscVZjTDY0RlRpVjVvTQ?oc=5": "2026-12-26T06:30:49+00:00",
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTTGRIVkFJMnFmeHNDRVJjbHNUXzA0OWR0Z0NoeE8xaWEtVzZjNldVWFJkUUN0bzA2d0dyOGtQUVZqeVl2VUFISm1LNVczZThnemc?oc=5": "2026-12-26T06:30:49+00:00",
+  "https://zoomit.ir/iran-news/473812-coded-checks-removed-chakavak-system": "2026-12-26T06:30:49+00:00",
+  "https://zoomit.ir/car/473771-volkswagen-id-era-9x-vietnam-launch": "2026-12-26T06:30:49+00:00",
+  "https://aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss": "2026-12-26T06:30:49+00:00",
+  "https://aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss": "2026-12-26T06:30:49+00:00",
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOelF5eFM3NWNyQWxkSU14QkYxRXdtLVF0QkJfcmRQSFg0aUxONE5TUDBrTW54REF3TWJVeTZmamtoVFJDdHo2Y2dsN05rWFZLUHNyMGJZRzVpcUZXZkRESmtKWEJpWGstUWtIc0dPMi0yTjJyUmU5SFd4eV9hSG5XR09yeHFCTk0wNjg3SjJZTEkxRzNpeVZ2bWtRTkRWWlIxZklzX0VBUGk?oc=5": "2026-12-26T06:30:49+00:00",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0F5Y2djWWN6YVd6OXNMN3dCdXF0Wm91ZlRzcHVsUWw2UjFIUm56TEZnMnNXbkxkbG9nS3Z1dUdoQUFoY2I0UmJSc1N0QWwxR1JmZ01xUDdDU0RZd3ZhZ1k3NGtHNmVKZ0taTFVZSGs3UmV0UVRaMWo5S21mNXdwNmNmMC1Sa0Qzd3hYVVZacmRWalF5SHpLMEo1NnQ3Tkhrd3NNV3VFenBLbFE?oc=5": "2026-12-26T06:30:49+00:00"
  },
  "queue": [
   {
@@ -2097,6 +2107,37 @@
   }
  ],
  "waiting": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0F5Y2djWWN6YVd6OXNMN3dCdXF0Wm91ZlRzcHVsUWw2UjFIUm56TEZnMnNXbkxkbG9nS3Z1dUdoQUFoY2I0UmJSc1N0QWwxR1JmZ01xUDdDU0RZd3ZhZ1k3NGtHNmVKZ0taTFVZSGs3UmV0UVRaMWo5S21mNXdwNmNmMC1Sa0Qzd3hYVVZacmRWalF5SHpLMEo1NnQ3Tkhrd3NNV3VFenBLbFE?oc=5",
+   "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
+   "summary": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village AP News",
+   "published": "2026-12-26T05:00:00+00:00",
+   "source_name": "AP",
+   "tier": "world",
+   "topic_hint": "world_major",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "AP",
+     "tier": "world",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0F5Y2djWWN6YVd6OXNMN3dCdXF0Wm91ZlRzcHVsUWw2UjFIUm56TEZnMnNXbkxkbG9nS3Z1dUdoQUFoY2I0UmJSc1N0QWwxR1JmZ01xUDdDU0RZd3ZhZ1k3NGtHNmVKZ0taTFVZSGs3UmV0UVRaMWo5S21mNXdwNmNmMC1Sa0Qzd3hYVVZacmRWalF5SHpLMEo1NnQ3Tkhrd3NNV3VFenBLbFE?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0F5Y2djWWN6YVd6OXNMN3dCdXF0Wm91ZlRzcHVsUWw2UjFIUm56TEZnMnNXbkxkbG9nS3Z1dUdoQUFoY2I0UmJSc1N0QWwxR1JmZ01xUDdDU0RZd3ZhZ1k3NGtHNmVKZ0taTFVZSGs3UmV0UVRaMWo5S21mNXdwNmNmMC1Sa0Qzd3hYVVZacmRWalF5SHpLMEo1NnQ3Tkhrd3NNV3VFenBLbFE?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "استفاده از ربات‌های زمینی برای نجات غیرنظامیان در مناطق جنگی اوکراین",
+   "summary_fa": "نیروهای اوکراینی در یک اقدام جالب از ربات‌های زمینی برای تخلیه غیرنظامیان از روستاهای خط مقدم استفاده کردن. این ربات‌ها که برای شرایط سخت طراحی شدن، تونستن ۴ نفر رو بدون اینکه جان سربازان به خطر بیفته، از منطقه درگیری خارج کنن.\n\nاین ربات‌ها با کنترل از راه دور هدایت می‌شن و می‌تونن در زمین‌های ناهموار و خطرناک حرکت کنن. استفاده از این تکنولوژی در میدان نبرد نشون می‌ده که چطور رباتیک می‌تونه در عملیات‌های امداد و نجات، جایگزین امن‌تری برای انسان‌ها باشه و تلفات انسانی رو در شرایط بحرانی کاهش بده.",
+   "emoji": "🦾",
+   "image_prompt": "A rugged, tracked ground robot navigating a debris-filled, war-torn village street. The robot is carrying a small, makeshift stretcher with a silhouette of a person on it. In the background, ruined buildings and smoke fill the air. The scene is viewed from a low angle, emphasizing the robot's mechanical design and its mission. The lighting is dramatic, highlighting the contrast between the cold, metallic machine and the desperate, dusty environment of the front line.",
+   "added_at": "2026-12-26T06:30:49+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false
+  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
    "title": "US warship spotted off Cuban coast as fears of strike grow",
@@ -2424,7 +2465,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 18,
+  "calls": 20,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2432,7 +2473,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T05:35:35+00:00",
- "last_fetch_at": "2026-12-26T06:00:56+00:00",
+ "last_fetch_at": "2026-12-26T06:30:49+00:00",
  "next_gap_minutes": 85,
  "health": {
   "sources": {
@@ -2505,15 +2546,15 @@
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 6,
+    "failures": 0,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "The Verge": {
@@ -2573,7 +2614,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 189,
+    "failures": 190,
     "alerted": true
    },
    "Electrek": {
