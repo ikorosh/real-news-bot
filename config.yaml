@@ -10,6 +10,7 @@ gemini:
 
 limits:
   max_age_hours: 6                 # ignore older news
+  max_news_age_hours: 72           # never publish a story first reported more than 3 days ago
   max_items_per_run: 40            # items sent to Gemini per run
   run_time_budget_seconds: 100     # do not start new Gemini batches after this
   fetch_timeout_seconds: 12
@@ -22,27 +23,26 @@ dedupe:
 
 thresholds:
   per_topic:                       # minimum importance (0-10)
-    ai_tech: 7
-    iran_internet: 9                # breaking only
-    world_major: 9                  # breaking only
+    ai_tech: 7                      # only AI and tech: no politics, war or Iran-internet news
   breaking_threshold: 9            # may skip the gap, the window and the daily target
 
 posting:
   enabled: true                    # false = collect news but post nothing
-  target_per_day: 8
-  max_per_day: 8                   # never exceeded
-  topic_daily_caps:
-    iran_internet: 3
-    world_major: 2
-  window_utc_start: 4              # 07:30 Tehran
+  target_per_day: 6
+  max_per_day: 6                   # never exceeded
+  topic_daily_caps: {}
+  window_utc_start: 8              # 11:30 Tehran
   window_utc_end: 21               # 00:30 Tehran
-  min_gap_minutes: 45              # random gap between posts
-  max_gap_minutes: 100
+  min_gap_minutes: 100             # random gap between posts
+  max_gap_minutes: 150
   queue_max_age_hours: 12
 
 publishing:
   signature: "t.me/aurextec"
   source_label: "منبع"               # shown as a linked word, no visible URL
+  source_emoji: "🔗"                # serious emoji in front of the source word
+  signature_emoji: "📡"             # in front of the channel line
+  headline_emoji: true             # one subject emoji in front of the bold headline
   link_preview: true               # preview for YouTube links only
   company_hashtags: [OpenAI, Google, DeepMind, NVIDIA, Apple, Microsoft, Meta, Anthropic, Tesla, Amazon, Samsung, Intel, AMD, xAI, Perplexity, DeepSeek, Mistral]
 

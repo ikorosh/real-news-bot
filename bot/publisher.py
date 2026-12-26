@@ -71,11 +71,21 @@ def footer(item, cfg):
     """Source as a short linked word (no visible URL), then the channel line."""
     lines = []
     link = source_link(item)
-    label = str(cfg["publishing"].get("source_label", "")).strip()
+    pub = cfg["publishing"]
+    label = str(pub.get("source_label", "")).strip()
+    source_mark = str(pub.get("source_emoji", "")).strip()
+    sign_mark = str(pub.get("signature_emoji", "")).strip()
     if link and label:
-        lines.append('<a href="%s">%s</a>' % (html.escape(link, quote=True), _escape(label)))
-    lines.append(_escape(cfg["publishing"]["signature"].strip("\n")))
+        lines.append((source_mark + " " if source_mark else "")
+                     + '<a href="%s">%s</a>' % (html.escape(link, quote=True), _escape(label)))
+    lines.append((sign_mark + " " if sign_mark else "") + _escape(pub["signature"].strip("\n")))
     return "\n".join(lines)
+
+
+def headline(item, cfg):
+    """Bold headline, with the item's one serious emoji in front when enabled."""
+    mark = item.emoji.strip() if cfg["publishing"].get("headline_emoji") and item.emoji else ""
+    return (mark + " " if mark else "") + "<b>%s</b>" % _escape(item.title_fa)
 
 
 def build_post(item, cfg):
@@ -83,7 +93,7 @@ def build_post(item, cfg):
     from .gemini_client import drop_caveats
     summary = drop_caveats(item.summary_fa, keep_unreleased=item.topic != "edu")   # also cleans queued posts
     while True:
-        parts = ["<b>%s</b>" % _escape(item.title_fa), _escape(summary)]
+        parts = [headline(item, cfg), _escape(summary)]
         parts.append(footer(item, cfg))
         text = "\n\n".join(p for p in parts if p)
         excess = visible_length(text) - MESSAGE_LIMIT
@@ -109,7 +119,7 @@ def plan_messages(item, cfg):
         return [message]
     if visible_length(text) <= CAPTION_LIMIT:
         return [("sendPhoto", {"photo": photo, "caption": text, "parse_mode": "HTML"})]
-    short = "<b>%s</b>\n\n%s" % (_escape(item.title_fa), footer(item, cfg))
+    short = "%s\n\n%s" % (headline(item, cfg), footer(item, cfg))
     return [("sendPhoto", {"photo": photo, "caption": short, "parse_mode": "HTML"}), message]
 
 
@@ -133,7 +143,10 @@ def clean_queue(queue, cfg, now):
     max_age = timedelta(hours=cfg["posting"]["queue_max_age_hours"])
     for item in queue:
         queued = from_iso(item.queued_at)
-        bad = (queued is None or now - queued > max_age or item.topic in ("", "other")
+        published = from_iso(item.published)
+        too_old = (item.topic not in ("admin", "edu") and published is not None
+                   and now - published > timedelta(hours=cfg["limits"].get("max_news_age_hours", 72)))
+        bad = (queued is None or now - queued > max_age or too_old or item.topic in ("", "other")
                or item.topic not in cfg["thresholds"]["per_topic"]
                or not item.title_fa.strip() or not item.summary_fa.strip() or item.attempts >= 3)
         (drop if bad else keep).append(item)

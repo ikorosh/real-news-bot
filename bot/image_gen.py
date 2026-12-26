@@ -11,16 +11,18 @@ import requests
 from .utils import log, now_utc
 
 STYLE = (
-    "Highly detailed surreal editorial poster artwork, made like a modern art-director photo collage: "
-    "black and white grainy vintage photography combined with one bold saturated crimson red accent color, "
-    "torn paper collage edges, halftone print texture, film grain, textured off-white or deep black paper "
-    "background. Symbolic storytelling that explains the news at a glance, rich intricate details, precise "
-    "and accurate shapes, sharp focus on the main subject, one clear focal point, layered depth, cinematic "
-    "lighting, strong graphic composition, 16:9. Palette strictly black, white, grays and crimson red. ")
+    "Highly detailed surreal editorial poster artwork, like a modern art-director photo collage: grainy "
+    "desaturated black and white photography with ONE bold saturated accent color (warm yellow, orange, or "
+    "fiery orange-red, chosen to fit the story), used only on the key element such as a huge sun disc, a glow, "
+    "light streaks or a field. One monumental symbolic main object at an impossible scale in the center, "
+    "dramatic grainy clouds, floating rock or paper fragments, torn paper layers, halftone print texture, heavy "
+    "film grain, motion blur light streaks, textured charcoal-gray or warm cream paper background, a tiny "
+    "human figure seen from behind for scale when it fits. Dreamlike, cinematic, strong graphic composition "
+    "with clean empty space, sharp focus on the main subject, one clear focal point, layered depth, 16:9. ")
 NEGATIVE = (
     " No text, no letters, no words, no numbers, no typography, no labels, no logos, no watermark. "
-    "No realistic human faces: use statues, silhouettes, hands, or figures seen from behind instead. "
-    "No gore, no pastel colors, not split into panels.")
+    "No realistic human faces: use classical statues, silhouettes, hands, or figures seen from behind instead. "
+    "No gore, no pastel colors, no more than one accent color, not split into panels.")
 FONT_PATHS = ("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
               "/usr/share/fonts/dejavu/DejaVuSans.ttf")
 
