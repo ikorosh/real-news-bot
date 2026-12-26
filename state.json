@@ -2297,7 +2297,10 @@
    "added_at": "2026-12-26T09:40:42+00:00",
    "queued_at": "2026-12-26T09:40:42+00:00",
    "attempts": 0,
-   "photo_sent": false
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   },
   {
    "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
@@ -2328,7 +2331,10 @@
    "added_at": "2026-12-26T10:10:37+00:00",
    "queued_at": "2026-12-26T10:10:37+00:00",
    "attempts": 0,
-   "photo_sent": false
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   },
   {
    "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
@@ -2359,7 +2365,10 @@
    "added_at": "2026-12-26T11:10:44+00:00",
    "queued_at": "2026-12-26T11:10:44+00:00",
    "attempts": 0,
-   "photo_sent": false
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   },
   {
    "url": "https://interestingengineering.com/science/us-methane-mcr-enzyme-40-years",
@@ -2390,7 +2399,10 @@
    "added_at": "2026-12-26T12:10:36+00:00",
    "queued_at": "2026-12-26T12:10:36+00:00",
    "attempts": 0,
-   "photo_sent": false
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   },
   {
    "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
@@ -2421,7 +2433,10 @@
    "added_at": "2026-12-26T12:10:36+00:00",
    "queued_at": "2026-12-26T12:10:36+00:00",
    "attempts": 0,
-   "photo_sent": false
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBnRFIzNlRiMFo0dThfVUZkYXNqNWplS05VdzlyQ2NxVk5jcGI0czU3R3R2ODdvWlU4MzRXX2NCOHotZw?oc=5",
@@ -2452,7 +2467,10 @@
    "added_at": "2026-12-26T12:10:36+00:00",
    "queued_at": "2026-12-26T12:10:36+00:00",
    "attempts": 0,
-   "photo_sent": false
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUW9HWmlmc0lrSlpMNms5dUNncjhnOHBWZGtmaXNjWmV2Y3ZRbkpVOU03alF3WHZqSXdFb19UX29pUmtQUkk2SGFoMjNIblBwVFNRU1JuR3NSYkNsRjBBM0xsc1FzcmY0ZWk2UHFuVWZuUFRCOHpjc0dROUR3WnhXOFZtam1vSUVPZlVKRXRYY3Z2M3FENkF0d2tQdW5oZ3JQZEc1Z1N3VjE?oc=5",
@@ -2483,7 +2501,10 @@
    "added_at": "2026-12-26T12:35:36+00:00",
    "queued_at": "2026-12-26T12:35:36+00:00",
    "attempts": 0,
-   "photo_sent": false
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   },
   {
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcE5YaU13bnBLVzB1T1Z3NG4yRldDazVYQWRHN1pwQ1hWUEhVWVI4Ym02OEhSSGhSY01FcUFOYUExdVh6QkxOZEw0OWpqT2p1dlQ4SHpMWmM2RW9taHR0cHRZc1Iyb3hpT0ZnUzBaVUdUejNRc2JLbHpFR2tSUS1aTUFzSElnSUJEcFlfdnVVODgzSXVGNXJZSG1QbHlPVXFPY0VsSzVUYw?oc=5",
@@ -2514,7 +2535,10 @@
    "added_at": "2026-12-26T14:00:42+00:00",
    "queued_at": "2026-12-26T14:00:42+00:00",
    "attempts": 0,
-   "photo_sent": false
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   },
   {
    "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
@@ -2545,7 +2569,10 @@
    "added_at": "2026-12-26T14:00:42+00:00",
    "queued_at": "2026-12-26T14:00:42+00:00",
    "attempts": 0,
-   "photo_sent": false
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   },
   {
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
@@ -2586,7 +2613,10 @@
    "added_at": "2026-12-26T14:30:51+00:00",
    "queued_at": "2026-12-26T14:30:51+00:00",
    "attempts": 0,
-   "photo_sent": false
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   },
   {
    "url": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
@@ -2617,7 +2647,10 @@
    "added_at": "2026-12-26T15:00:56+00:00",
    "queued_at": "2026-12-26T15:00:56+00:00",
    "attempts": 0,
-   "photo_sent": false
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   },
   {
    "url": "https://www.zoomit.ir/ai-articles/473852-gemini-canvas-drawing-to-game/",
@@ -2648,7 +2681,10 @@
    "added_at": "2026-12-26T15:00:56+00:00",
    "queued_at": "2026-12-26T15:00:56+00:00",
    "attempts": 0,
-   "photo_sent": false
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   },
   {
    "url": "https://digiato.com/artificial-intelligence/ai-lab-crams-text-to-speech-ai-into-a-qr-code",
@@ -2679,7 +2715,10 @@
    "added_at": "2026-12-26T15:00:56+00:00",
    "queued_at": "2026-12-26T15:00:56+00:00",
    "attempts": 0,
-   "photo_sent": false
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   },
   {
    "url": "https://github.com/CyberTofue/Superintelligence-1",
@@ -2710,7 +2749,10 @@
    "added_at": "2026-12-26T17:30:51+00:00",
    "queued_at": "2026-12-26T17:30:51+00:00",
    "attempts": 0,
-   "photo_sent": false
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [
@@ -2743,7 +2785,10 @@
    "added_at": "2026-12-26T17:30:51+00:00",
    "queued_at": "",
    "attempts": 0,
-   "photo_sent": false
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   },
   {
    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
@@ -2774,7 +2819,10 @@
    "added_at": "2026-12-26T14:00:42+00:00",
    "queued_at": "",
    "attempts": 0,
-   "photo_sent": false
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "recent_published": [
