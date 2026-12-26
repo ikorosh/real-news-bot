@@ -1993,37 +1993,6 @@
  },
  "queue": [
   {
-   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-   "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on The Decoder .",
-   "published": "2026-12-25T18:45:28+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-     "post_url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "ابزار جدید انویدیا؛ تبدیل کد به صحنه‌های سه‌بعدی در بلندر",
-   "summary_fa": "تیم Nanolize انویدیا یک ایجنت متن‌باز به اسم nano-code2video منتشر کرده که می‌تونه کدها رو به صحنه‌های سه‌بعدی قابل ویرایش در نرم‌افزار Blender تبدیل کنه. این ابزار با استفاده از ایجنت‌های هوش مصنوعی، کدهای برنامه‌نویسی رو می‌خونه و اون‌ها رو به محیط‌های گرافیکی تبدیل می‌کنه.\n\nدر دموهای اولیه، ساخت یک صحنه مسابقه رالی با فیزیک لاستیک‌ها حدود ۳۳ ساعت زمان برده و ۵۱۵ ایجنت همزمان درگیرش بودن که هزینه‌ای حدود ۴۵۰۰ دلار داشته. حالا انویدیا با معرفی قابلیت جدیدی به اسم nano-skill سعی داره این هزینه‌ها رو به شدت کاهش بده و کارایی رو بالاتر ببره.",
-   "emoji": "🤖",
-   "image_prompt": "A wide 16:9 shot of a digital workspace where a glowing code script on a screen is transforming into a complex 3D wireframe of a racing car. Floating geometric shapes and abstract nodes connect the code to the 3D model. A classical statue hand reaches out to touch the holographic projection. The background is a dark, clean studio environment with soft ambient lighting, emphasizing the transition from raw text to a detailed 3D scene.",
-   "added_at": "2026-12-25T19:00:59+00:00",
-   "queued_at": "2026-12-25T19:00:59+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEF4WFhQeGdrVW82OXg2Qms3MkNnSC01Q0NGcWwwckJ1X3hHcF9RTnBKd01RbnJSMXlqcXZrQTd4NWFDVVBvMG1XcVVob2lfMjVVSDdEQU5RWkRwWFBCNVlWenJIWDI5UzFwdUJNeVN5SE0yU3IxY3JHaVRVYnktS2FJVlZLNGFtRjFRUVhLVzgwUTNmR0tmaU5rdE5qdw?oc=5",
    "title": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens",
    "summary": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens shattered.io",
@@ -2302,14 +2271,19 @@
    "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
    "title_fa": "معرفی FlashCUA؛ ابزار متن‌باز برای کنترل کامپیوتر توسط هوش مصنوعی",
    "at": "2026-12-26T04:01:01+00:00"
+  },
+  {
+   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "title_fa": "ابزار جدید انویدیا؛ تبدیل کد به صحنه‌های سه‌بعدی در بلندر",
+   "at": "2026-12-26T05:35:35+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-26",
-  "total": 2,
+  "total": 3,
   "topics": {
    "world_major": 1,
-   "ai_tech": 1
+   "ai_tech": 2
   },
   "edu": 0
  },
@@ -2452,9 +2426,9 @@
   "date": "2026-12-26",
   "count": 7
  },
- "last_post_at": "2026-12-26T04:01:01+00:00",
+ "last_post_at": "2026-12-26T05:35:35+00:00",
  "last_fetch_at": "2026-12-26T05:30:51+00:00",
- "next_gap_minutes": 94,
+ "next_gap_minutes": 85,
  "health": {
   "sources": {
    "Apple ML": {
@@ -2692,6 +2666,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
