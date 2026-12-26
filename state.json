@@ -2914,40 +2914,6 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
-  },
-  {
-   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 133 # Comments: 52",
-   "published": "2026-12-26T16:19:19+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-     "post_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل‌های هوش مصنوعی پیشرفته حالا روی لپ‌تاپ‌ها اجرا می‌شن",
-   "summary_fa": "تحقیقات جدید نشون می‌ده که مدل‌های هوش مصنوعی پیشرفته که قبلاً فقط روی سرورهای غول‌پیکر اجرا می‌شدن، حالا با حدود ۱۱ ماه تأخیر به ابعادی رسیدن که می‌شه اون‌ها رو روی لپ‌تاپ‌های معمولی هم اجرا کرد.\n\nاین یعنی قدرت پردازشی که قبلاً در سطح مدل‌های پیشرو (Frontier AI) بود، حالا برای کاربرهای عادی و توسعه‌دهنده‌ها در دسترس‌تر شده. این روند باعث می‌شه اجرای مدل‌های هوشمند بدون نیاز به اینترنت و روی سخت‌افزار شخصی خیلی راحت‌تر از قبل بشه.",
-   "emoji": "🤖",
-   "image_prompt": "A sleek, modern laptop open on a wooden table, with a holographic projection of a complex neural network rising from the screen. The room is dimly lit, emphasizing the glowing nodes of the AI model. A silhouette of a person sits in front of the laptop, observing the data visualization. The central core of the neural network glows with a bright, intense light, representing the processing power contained within the portable device.",
-   "added_at": "2026-12-26T17:30:51+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
   }
  ],
  "recent_published": [
