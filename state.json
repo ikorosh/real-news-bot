@@ -2865,40 +2865,6 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
-  },
-  {
-   "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-   "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-   "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 109 # Comments: 20",
-   "published": "2026-12-26T10:26:18+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-     "post_url": "https://github.com/MaxGramser/homeassistant_espscreen"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "معرفی راهکار جدید برای استفاده از نمایشگرهای لمسی در Home Assistant",
-   "summary_fa": "یه پروژه جدید برای کسایی که از Home Assistant استفاده می‌کنن منتشر شده که کار با نمایشگرهای لمسی رو خیلی راحت‌تر می‌کنه. این راهکار با استفاده از ESPHome و کتابخانه LVGL، به شما اجازه می‌ده رابط‌های کاربری لمسی زیبا و روونی رو برای کنترل خونه هوشمندتون بسازید.\n\nاین ابزار برای کسایی که دنبال شخصی‌سازی پنل‌های کنترل دیواری هستن عالیه. می‌تونید با استفاده از سخت‌افزارهای ارزان‌قیمت مبتنی بر ESP32، نمایشگرهای لمسی حرفه‌ای برای مدیریت چراغ‌ها، دما و سایر تجهیزات خونه‌تون راه بندازید. برای شروع کافیه به مستندات ESPHome در گیت‌هاب سر بزنید.",
-   "emoji": "💻",
-   "image_prompt": "A close-up of a sleek, wall-mounted touch screen interface displaying smart home controls like lighting and temperature. The screen is mounted on a modern, minimalist wall. A person's hand is reaching out to interact with the interface. In the background, a blurred view of a cozy, modern living room is visible. The lighting is warm and inviting, highlighting the integration of technology into a home environment in a wide 16:9 frame.",
-   "added_at": "2026-12-26T14:00:42+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
   }
  ],
  "recent_published": [
