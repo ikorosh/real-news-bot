@@ -79,7 +79,8 @@ def group_events(survivors, state, cfg, gemini):
     if not survivors:
         return []                      # waiting items keep waiting
     pool = survivors + state["waiting"]
-    published = [Item(url="", title=r.get("title", ""), title_fa=r.get("title_fa", ""), topic="published")
+    published = [Item(url="", title=r.get("title", ""), title_fa=r.get("title_fa", ""), topic="published",
+                      message_id=r.get("message_id") if isinstance(r.get("message_id"), int) else 0)
                  for r in state["recent_published"][-25:] if r.get("title_fa")]
     context = state["queue"] + published
     everything = pool + context
@@ -88,8 +89,26 @@ def group_events(survivors, state, cfg, gemini):
         for other_number, other in enumerate(everything, 1):
             if other_number > number and dedupe.same_story(item, other, threshold):
                 groups.append([number, other_number])
+    updates = {}                       # new item index -> message id of the post it updates
     if len(everything) > 1:
         groups += gemini.group(everything)
+        if cfg["posting"].get("reply_updates", True):
+            for pair in getattr(gemini, "last_updates", []):
+                old, new = (str(v).strip() for v in pair)
+                if not (old.isdigit() and new.isdigit()):
+                    continue
+                old, new = int(old) - 1, int(new) - 1
+                if (0 <= old < len(everything) and 0 <= new < len(pool)
+                        and everything[old].topic == "published" and everything[old].message_id):
+                    updates.setdefault(new, everything[old].message_id)
+    if updates:   # an update is its own post, so it must not be merged into the post it updates
+        update_items = {id(pool[n]) for n in updates}
+        groups = [g for g in groups if not (isinstance(g, list) and any(
+            str(v).strip().isdigit() and 1 <= int(str(v).strip()) <= len(everything)
+            and id(everything[int(str(v).strip()) - 1]) in update_items for v in g))]
+        for number, message_id in updates.items():
+            pool[number].reply_to = message_id
+            log("Update to an earlier post: %s" % pool[number].title[:80])
     state["waiting"] = []
     result = []
     for cluster in dedupe.apply_groups(everything, groups):
@@ -176,6 +195,25 @@ def publish_step(state, cfg, telegram, chat_id, dry_run, now, save, gemini=None)
         log("Nothing to publish now")
         if gemini is not None:
             publish_edu(state, cfg, gemini, telegram, chat_id, dry_run, now, save)
+        return
+    while item is not None and gemini is not None and not item.reviewed and item.topic not in ("admin", "edu") \
+            and cfg["review"]["enabled"]:
+        verdict, reason = gemini.review(item)
+        if verdict is None:
+            log("Review could not run (%s), publishing the draft" % reason)
+            break
+        item.reviewed = True
+        if verdict != "reject":
+            log("Review: %s%s" % (verdict, " (%s)" % reason if reason else ""))
+            save()
+            break
+        log("Review rejected: %s (%s)" % (item.title[:80], reason))
+        state["queue"] = [i for i in state["queue"] if i is not item]
+        state_store.mark_processed(state, item, now)
+        save()
+        item = publisher.pick_next(state, cfg, now)
+    if item is None:
+        log("Nothing left to publish after the review")
         return
     if not item.photo_sent:
         item.ai_image = image_gen.generate(item, cfg, state)

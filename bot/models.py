@@ -34,6 +34,9 @@ class Item:
     queued_at: str = ""
     attempts: int = 0
     photo_sent: bool = False
+    reviewed: bool = False         # second Gemini check done
+    reply_to: int = 0              # message id of an earlier AUREX post this one updates
+    message_id: int = 0            # id of the first Telegram message of this post
 
     def all_urls(self):
         urls = [self.url] + list(self.alias_urls)

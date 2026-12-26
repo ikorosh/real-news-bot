@@ -19,7 +19,7 @@ limits:
 
 dedupe:
   similarity_threshold: 0.82       # 1.0 = only identical titles
-  recent_published_hours: 48
+  recent_published_hours: 72      # also how long a post can get reply-updates
 
 thresholds:
   per_topic:                       # minimum importance (0-10)
@@ -36,6 +36,7 @@ posting:
   min_gap_minutes: 100             # random gap between posts
   max_gap_minutes: 150
   queue_max_age_hours: 12
+  reply_updates: true              # a new development of a posted story replies to that post
 
 publishing:
   signature: "t.me/aurextec"
@@ -43,8 +44,12 @@ publishing:
   source_emoji: "🔗"                # serious emoji in front of the source word
   signature_emoji: "📡"             # in front of the channel line
   headline_emoji: true             # one subject emoji in front of the bold headline
+  update_label: "آپدیت"            # headline prefix on reply-updates
   link_preview: true               # preview for YouTube links only
   company_hashtags: [OpenAI, Google, DeepMind, NVIDIA, Apple, Microsoft, Meta, Anthropic, Tesla, Amazon, Samsung, Intel, AMD, xAI, Perplexity, DeepSeek, Mistral]
+
+review:                            # second Gemini pass checks each post against its source before publishing
+  enabled: true
 
 media:
   enabled: true

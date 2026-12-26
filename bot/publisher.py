@@ -1,5 +1,6 @@
 """Post formatting, posting rhythm, and sending to Telegram."""
 import html
+import json
 import random
 import re
 import time
@@ -85,7 +86,9 @@ def footer(item, cfg):
 def headline(item, cfg):
     """Bold headline, with the item's one serious emoji in front when enabled."""
     mark = item.emoji.strip() if cfg["publishing"].get("headline_emoji") and item.emoji else ""
-    return (mark + " " if mark else "") + "<b>%s</b>" % _escape(item.title_fa)
+    label = str(cfg["publishing"].get("update_label", "")).strip() if item.reply_to else ""
+    title = (label + " | " if label else "") + item.title_fa
+    return (mark + " " if mark else "") + "<b>%s</b>" % _escape(title)
 
 
 def build_post(item, cfg):
@@ -116,11 +119,17 @@ def plan_messages(item, cfg):
                       and item.importance >= cfg["media"]["min_importance_for_media"])
         photo = item.image_url if use_source else None
     if not photo:
-        return [message]
-    if visible_length(text) <= CAPTION_LIMIT:
-        return [("sendPhoto", {"photo": photo, "caption": text, "parse_mode": "HTML"})]
-    short = "%s\n\n%s" % (headline(item, cfg), footer(item, cfg))
-    return [("sendPhoto", {"photo": photo, "caption": short, "parse_mode": "HTML"}), message]
+        plan = [message]
+    elif visible_length(text) <= CAPTION_LIMIT:
+        plan = [("sendPhoto", {"photo": photo, "caption": text, "parse_mode": "HTML"})]
+    else:
+        short = "%s\n\n%s" % (headline(item, cfg), footer(item, cfg))
+        plan = [("sendPhoto", {"photo": photo, "caption": short, "parse_mode": "HTML"}), message]
+    if item.reply_to:   # an update: reply to the earlier post (still posts if that one was deleted)
+        method, payload = plan[0]
+        plan[0] = (method, dict(payload, reply_parameters=json.dumps(
+            {"message_id": item.reply_to, "allow_sending_without_reply": True})))
+    return plan
 
 
 # ---------- rhythm ----------
@@ -178,8 +187,16 @@ def record_post(state, item, cfg, now):
     low, high = sorted((int(cfg["posting"]["min_gap_minutes"]), int(cfg["posting"]["max_gap_minutes"])))
     state["last_post_at"] = to_iso(now)
     state["next_gap_minutes"] = random.randint(low, high)
-    state["recent_published"].append({"title": item.title, "title_fa": item.title_fa, "at": to_iso(now)})
+    state["recent_published"].append(published_record(item, now))
     state["health"]["activity_since_post"] = False
+
+
+def published_record(item, now):
+    """What is remembered about a published post (the message id lets later updates reply to it)."""
+    record = {"title": item.title, "title_fa": item.title_fa, "at": to_iso(now)}
+    if item.message_id:
+        record["message_id"] = item.message_id
+    return record
 
 
 def edu_due(state, cfg, now):
@@ -194,7 +211,7 @@ def record_edu(state, item, cfg, now):
     low, high = sorted((int(cfg["posting"]["min_gap_minutes"]), int(cfg["posting"]["max_gap_minutes"])))
     state["last_post_at"] = to_iso(now)
     state["next_gap_minutes"] = random.randint(low, high)
-    state["recent_published"].append({"title": item.title, "title_fa": item.title_fa, "at": to_iso(now)})
+    state["recent_published"].append(published_record(item, now))
     state["health"]["activity_since_post"] = False
 
 
@@ -203,6 +220,8 @@ class Telegram:
     def __init__(self, token, sleep=time.sleep):
         self.base = "https://api.telegram.org/bot%s/" % token
         self.sleep = sleep
+        self.last_result = None
+        self.last_error = ""
 
     def call(self, method, payload):
         """Returns "ok", "retry" (try next run), "bad" (this message is rejected)
@@ -230,8 +249,10 @@ class Telegram:
             except ValueError:
                 body = {}
             if response.status_code == 200 and body.get("ok"):
+                self.last_result = body.get("result")
                 return "ok"
             description = str(body.get("description", ""))[:200]
+            self.last_error = description
             log("Telegram %s: HTTP %s %s" % (method, response.status_code, description))
             if response.status_code == 429:
                 params = body.get("parameters")
@@ -254,11 +275,18 @@ def publish(telegram, chat_id, item, cfg):
     if item.photo_sent and len(plan) == 2:
         plan = plan[1:]   # the photo already went out on an earlier run
     for index, (method, payload) in enumerate(plan):
+        telegram.last_result = None
         result = telegram.call(method, dict(payload, chat_id=chat_id))
+        sent = telegram.last_result
+        if index == 0 and result == "ok" and isinstance(sent, dict) and isinstance(sent.get("message_id"), int):
+            item.message_id = sent["message_id"]
         if result in ("ok", "unknown"):   # "unknown": do not risk posting twice
             if method == "sendPhoto" and len(plan) == 2:
                 item.photo_sent = True
             continue
+        if result == "bad" and item.reply_to and "repl" in str(getattr(telegram, "last_error", "")).lower():
+            item.reply_to = 0
+            return publish(telegram, chat_id, item, cfg)
         if method == "sendPhoto" and result == "bad":
             log("Photo rejected, sending as text")
             item.image_url = ""

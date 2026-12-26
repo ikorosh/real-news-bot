@@ -248,7 +248,8 @@ def _decide(query, state, cfg, api, channel, now):
         if _send(api, channel, _post_parts(item, cfg), media) is None:
             api.call("answerCallbackQuery", {"callback_query_id": query.get("id"), "text": "انتشار نشد، دوباره بزن"})
             return
-        state["recent_published"].append({"title": item.title, "title_fa": item.title_fa, "at": to_iso(now)})
+        from . import publisher
+        state["recent_published"].append(publisher.published_record(item, now))
         note = "منتشر شد"
         log("Inbox: published %s" % item.title_fa[:60])
     else:
