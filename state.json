@@ -2297,7 +2297,17 @@
   "https://bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss": "2026-12-26T19:25:42+00:00",
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmRySTdCamd2MEZHOGxDbmFpbXJSdHFiMUZHYXJZS2xJUXNxMnpSbUVDeVlLSkcwZ21PTmJjUmlYbFFQUjE3NEJ3WE5IWTE1ajRRajctOENSZ2ZmcWVkNW5hZXYxSjRnUXVzamppb1ZaMzRlTnBqRkkzaTZVcDh4cFVhU0pkZFBUWHlwcDNzdkMxNmRQTDdwWlVZUjF0OGZ1M3hiaWZycw?oc=5": "2026-12-26T19:25:42+00:00",
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE?oc=5": "2026-12-26T19:25:42+00:00",
-  "https://aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss": "2026-12-26T19:25:42+00:00"
+  "https://aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss": "2026-12-26T19:25:42+00:00",
+  "https://engadget.com/2352666/using-old-lithium-ion-battery-risks": "2026-12-26T19:50:50+00:00",
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWF9nVk9pWHoyR2JYbXJfZnVBV0hzVFRrQThIVGxtc05zakk2T2gtVHNKUkpxNmFmYWZmYm9iekxrYUw3ak5OUzVVcGJSX1RTMGotcVdDNDNzNzl1bXIwd3QyVEdjSkVDS2ZSeVpBZmFHbE8teG4wdy1fN0V5QjJWQWRB?oc=5": "2026-12-26T19:50:50+00:00",
+  "https://engadget.com/2352662/roku-new-features-october-2026": "2026-12-26T19:50:50+00:00",
+  "https://spectrum.ieee.org/analog-ai-chips": "2026-12-26T19:50:50+00:00",
+  "https://zoomit.ir/ai-articles/473868-north-koreas-hackers-ai-crypto": "2026-12-26T19:50:50+00:00",
+  "https://digiato.com/health/experimental-vaccine-may-protect-against-stomach-cancer": "2026-12-26T19:50:50+00:00",
+  "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology": "2026-12-26T19:50:50+00:00",
+  "https://aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss": "2026-12-26T19:50:50+00:00",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU1FzUnVodEowWWo3cXl6cU5PTVg5dEFHUEtzR1VMZzl3ZExxb2RwRDlLX21hN21YZGhFVnBvS2VtUXc2SEtEVFpjbmxhWUQ5bnE4emxGSjNRSmdFTG1icS1Vc2JxZmg5S1FDbDBWeDE1d1QwLS1rX0hnN1RMV2RDY1ZycnY2UmxVQkFhdkw2M19FSVRMcnI4eUFDVHQ?oc=5": "2026-12-26T19:50:50+00:00",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUtYbnVJVkRyWVAwRmVoMGx5ZEM3Vzltc0JjajhYdDdSSHJsalE5LTJpVGFQQ2xXbnZQMUdSTXE0eWJJWG0zd2Z5c3BEVWxnVVY5bkNjekR6YW9GSlR1NXFpM3lCem9XQS1GVFF5d09PTFlaTVJseDBydjJPQTNhMDhHaTFHd3U3UUFWVFVpYXIzQ3JBR2JxSm5OdE0zWkV5OVBTbjA2Rk9TaHFWeEp3?oc=5": "2026-12-26T19:50:50+00:00"
  },
  "queue": [
   {
@@ -3010,7 +3020,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 80,
+  "calls": 81,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3018,7 +3028,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-26T19:25:42+00:00",
+ "last_fetch_at": "2026-12-26T19:50:50+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -3151,7 +3161,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -3159,7 +3169,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 217,
+    "failures": 218,
     "alerted": true
    },
    "Electrek": {
@@ -3179,7 +3189,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
