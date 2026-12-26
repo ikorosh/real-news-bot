@@ -2448,6 +2448,11 @@
    "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
    "title_fa": "گوگل قابلیت Gems را برای همه کاربران Gemini رایگان کرد",
    "at": "2026-12-26T11:50:47+00:00"
+  },
+  {
+   "title": "[edu tool] VoiceStudio",
+   "title_fa": "معرفی VoiceStudio: ابزاری جامع برای شبیه‌سازی، دوبله و پردازش صدا روی سیستم شخصی",
+   "at": "2026-12-26T13:20:44+00:00"
   }
  ],
  "posted": {
@@ -2457,7 +2462,7 @@
    "world_major": 1,
    "ai_tech": 7
   },
-  "edu": 0
+  "edu": 1
  },
  "inbox": {
   "offset": 946222560,
@@ -2546,23 +2551,24 @@
    "tip:state-tracking-with-git",
    "tip:calibrating-agentic-eagerness",
    "https://github.com/hacksider/Deep-Live-Cam",
-   "tip:few-shot-learning"
+   "tip:few-shot-learning",
+   "https://github.com/debpalash/VoiceStudio"
   ],
-  "last_kind": "tip",
-  "last_try_at": "2026-12-25T13:50:39+00:00"
+  "last_kind": "tool",
+  "last_try_at": "2026-12-26T13:20:44+00:00"
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 50,
+  "calls": 52,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-26",
   "count": 7
  },
- "last_post_at": "2026-12-26T11:50:47+00:00",
+ "last_post_at": "2026-12-26T13:20:44+00:00",
  "last_fetch_at": "2026-12-26T13:00:58+00:00",
- "next_gap_minutes": 87,
+ "next_gap_minutes": 67,
  "health": {
   "sources": {
    "Apple ML": {
@@ -2800,6 +2806,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
