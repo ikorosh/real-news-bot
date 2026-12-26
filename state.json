@@ -2009,7 +2009,14 @@
   "https://aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss": "2026-12-26T06:30:49+00:00",
   "https://aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss": "2026-12-26T06:30:49+00:00",
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOelF5eFM3NWNyQWxkSU14QkYxRXdtLVF0QkJfcmRQSFg0aUxONE5TUDBrTW54REF3TWJVeTZmamtoVFJDdHo2Y2dsN05rWFZLUHNyMGJZRzVpcUZXZkRESmtKWEJpWGstUWtIc0dPMi0yTjJyUmU5SFd4eV9hSG5XR09yeHFCTk0wNjg3SjJZTEkxRzNpeVZ2bWtRTkRWWlIxZklzX0VBUGk?oc=5": "2026-12-26T06:30:49+00:00",
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0F5Y2djWWN6YVd6OXNMN3dCdXF0Wm91ZlRzcHVsUWw2UjFIUm56TEZnMnNXbkxkbG9nS3Z1dUdoQUFoY2I0UmJSc1N0QWwxR1JmZ01xUDdDU0RZd3ZhZ1k3NGtHNmVKZ0taTFVZSGs3UmV0UVRaMWo5S21mNXdwNmNmMC1Sa0Qzd3hYVVZacmRWalF5SHpLMEo1NnQ3Tkhrd3NNV3VFenBLbFE?oc=5": "2026-12-26T06:30:49+00:00"
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0F5Y2djWWN6YVd6OXNMN3dCdXF0Wm91ZlRzcHVsUWw2UjFIUm56TEZnMnNXbkxkbG9nS3Z1dUdoQUFoY2I0UmJSc1N0QWwxR1JmZ01xUDdDU0RZd3ZhZ1k3NGtHNmVKZ0taTFVZSGs3UmV0UVRaMWo5S21mNXdwNmNmMC1Sa0Qzd3hYVVZacmRWalF5SHpLMEo1NnQ3Tkhrd3NNV3VFenBLbFE?oc=5": "2026-12-26T06:30:49+00:00",
+  "https://zoomit.ir/mobile/473801-iqoo-16r-specs-leaked": "2026-12-26T06:58:00+00:00",
+  "https://zoomit.ir/iran-news/473811-iran-military-exemption-three-four-children": "2026-12-26T06:58:00+00:00",
+  "https://digiato.com/computers-hardware/cd-dvd-sales-went-up": "2026-12-26T06:58:00+00:00",
+  "https://aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss": "2026-12-26T06:58:00+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss": "2026-12-26T06:58:00+00:00",
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMVRfak1OMmc4Ql9KNmlRdUJpa1JNck5MVXFObnZPbnhpUDR6UFhsNGpoeFFnOXNSQzM4NVg5QjFjUDJzOERfS2JETm82ZXRfMVdRRkJ4bnZidW5JNzR0bU9iMmhwbEQ5VlB5QWFZajl3Z1dkN2taOHA3NngwUW9hbEFQZ1hLQQ?oc=5": "2026-12-26T06:58:00+00:00",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYUgzcVNLVy1nRmNqMElPN0JDX2ZWZXZIYzQ4WGtRWlBlb01jbmt1RkVBaVpVWWlSU1VWd3FPd255TF9jbDJnODU5aDViVXduSkVQM0Rhc3BjNFFYMGRDNUoyLUVkcDQtNnd4bkgzNWJ4MXNjbXdhbm5ZM1g5S3cwdEhNUnRwbkxZZVZITlRCSQ?oc=5": "2026-12-26T06:58:00+00:00"
  },
  "queue": [
   {
@@ -2202,11 +2209,6 @@
   }
  ],
  "recent_published": [
-  {
-   "title": "Datasette Edit (Datasette Advent Day 23)",
-   "title_fa": "ابزار Datasette Edit برای مدیریت و ویرایش فایل‌های دیتابیس SQLite در مرورگر",
-   "at": "2026-12-24T06:55:35+00:00"
-  },
   {
    "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
    "title_fa": "گوگل مدل جدید Gemini Helium را با پنجره متنی یک میلیون توکنی عرضه کرد",
@@ -2434,7 +2436,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 20,
+  "calls": 21,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2442,7 +2444,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T05:35:35+00:00",
- "last_fetch_at": "2026-12-26T06:30:49+00:00",
+ "last_fetch_at": "2026-12-26T06:58:00+00:00",
  "next_gap_minutes": 85,
  "health": {
   "sources": {
@@ -2507,23 +2509,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "The Verge": {
@@ -2583,7 +2585,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 190,
+    "failures": 191,
     "alerted": true
    },
    "Electrek": {
