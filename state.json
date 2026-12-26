@@ -2341,7 +2341,12 @@
   "https://aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss": "2026-12-26T21:45:43+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss": "2026-12-26T21:45:43+00:00",
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbF82bTNjSzhkb0FacV9GZ1JHZGppZ0RQV2xVcUszZnppQVhucGd2T2xTdW90ZXBhclE2emljLVZaMHFTdktmNVJFMTkya0Y1YWV0YVJHTWg2R2gxWTNIdy1qNTlzYnJ1SGFUNDExRzZlRDBUMTU5cFRqbVdFSWEzZU1OLUxydUhsXzNGTTFabHcxaFZpcDEyRFZmVndRYUxCUnc?oc=5": "2026-12-26T21:45:43+00:00",
-  "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVzFFVXk4clNFMHRTQUVzd2h6eDFOWmxScEFoaEc1NC1RWTJOYjdkb2NtcDk3NWV5YmdWbk1lczdJUW5KSkRJc1RYWGpvZDJsN0ZoTXBXRE51cGs0XzFKQVBjTFJ1RUN0Y3UyRXVHQmRYWXJaTVoybHg2YVdQa016TXIzNA?oc=5": "2026-12-26T21:45:43+00:00"
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVzFFVXk4clNFMHRTQUVzd2h6eDFOWmxScEFoaEc1NC1RWTJOYjdkb2NtcDk3NWV5YmdWbk1lczdJUW5KSkRJc1RYWGpvZDJsN0ZoTXBXRE51cGs0XzFKQVBjTFJ1RUN0Y3UyRXVHQmRYWXJaTVoybHg2YVdQa016TXIzNA?oc=5": "2026-12-26T21:45:43+00:00",
+  "https://engadget.com/2352898/apple-product-customization-guide": "2026-12-26T22:15:38+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss": "2026-12-26T22:15:38+00:00",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5": "2026-12-26T22:15:38+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss": "2026-12-26T22:15:38+00:00",
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaU1VR09VMXNBY0xwUTBELWZ4cmtQaVA5TjZMUG4weUtsdkR1NUNRb2NLVmctd0hJU0NKSTFWQ3FyQ284RVZOdEppMGhDdE9PaUVkZmYzbVhLTldyUllpYUxZdDJ3TXRhTm5ZOEMxaUFDYTBTVFdIQlJTVFpieF93ckt4aXVRZw?oc=5": "2026-12-26T22:15:38+00:00"
  },
  "queue": [
   {
@@ -3020,7 +3025,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 88,
+  "calls": 89,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3028,7 +3033,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-26T21:45:43+00:00",
+ "last_fetch_at": "2026-12-26T22:15:38+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -3169,7 +3174,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 222,
+    "failures": 223,
     "alerted": true
    },
    "Electrek": {
@@ -3221,7 +3226,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Product Hunt": {
