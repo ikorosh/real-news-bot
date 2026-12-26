@@ -2311,39 +2311,7 @@
    "photo_sent": false
   }
  ],
- "waiting": [
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0F5Y2djWWN6YVd6OXNMN3dCdXF0Wm91ZlRzcHVsUWw2UjFIUm56TEZnMnNXbkxkbG9nS3Z1dUdoQUFoY2I0UmJSc1N0QWwxR1JmZ01xUDdDU0RZd3ZhZ1k3NGtHNmVKZ0taTFVZSGs3UmV0UVRaMWo5S21mNXdwNmNmMC1Sa0Qzd3hYVVZacmRWalF5SHpLMEo1NnQ3Tkhrd3NNV3VFenBLbFE?oc=5",
-   "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
-   "summary": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village AP News",
-   "published": "2026-12-26T05:00:00+00:00",
-   "source_name": "AP",
-   "tier": "world",
-   "topic_hint": "world_major",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "AP",
-     "tier": "world",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0F5Y2djWWN6YVd6OXNMN3dCdXF0Wm91ZlRzcHVsUWw2UjFIUm56TEZnMnNXbkxkbG9nS3Z1dUdoQUFoY2I0UmJSc1N0QWwxR1JmZ01xUDdDU0RZd3ZhZ1k3NGtHNmVKZ0taTFVZSGs3UmV0UVRaMWo5S21mNXdwNmNmMC1Sa0Qzd3hYVVZacmRWalF5SHpLMEo1NnQ3Tkhrd3NNV3VFenBLbFE?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0F5Y2djWWN6YVd6OXNMN3dCdXF0Wm91ZlRzcHVsUWw2UjFIUm56TEZnMnNXbkxkbG9nS3Z1dUdoQUFoY2I0UmJSc1N0QWwxR1JmZ01xUDdDU0RZd3ZhZ1k3NGtHNmVKZ0taTFVZSGs3UmV0UVRaMWo5S21mNXdwNmNmMC1Sa0Qzd3hYVVZacmRWalF5SHpLMEo1NnQ3Tkhrd3NNV3VFenBLbFE?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "استفاده از ربات‌های زمینی برای نجات غیرنظامیان در مناطق جنگی اوکراین",
-   "summary_fa": "نیروهای اوکراینی در یک اقدام جالب از ربات‌های زمینی برای تخلیه غیرنظامیان از روستاهای خط مقدم استفاده کردن. این ربات‌ها که برای شرایط سخت طراحی شدن، تونستن ۴ نفر رو بدون اینکه جان سربازان به خطر بیفته، از منطقه درگیری خارج کنن.\n\nاین ربات‌ها با کنترل از راه دور هدایت می‌شن و می‌تونن در زمین‌های ناهموار و خطرناک حرکت کنن. استفاده از این تکنولوژی در میدان نبرد نشون می‌ده که چطور رباتیک می‌تونه در عملیات‌های امداد و نجات، جایگزین امن‌تری برای انسان‌ها باشه و تلفات انسانی رو در شرایط بحرانی کاهش بده.",
-   "emoji": "🦾",
-   "image_prompt": "A rugged, tracked ground robot navigating a debris-filled, war-torn village street. The robot is carrying a small, makeshift stretcher with a silhouette of a person on it. In the background, ruined buildings and smoke fill the air. The scene is viewed from a low angle, emphasizing the robot's mechanical design and its mission. The lighting is dramatic, highlighting the contrast between the cold, metallic machine and the desperate, dusty environment of the front line.",
-   "added_at": "2026-12-26T06:30:49+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
-  }
- ],
+ "waiting": [],
  "recent_published": [
   {
    "title": "Backdoor in upstream anacron since Dec 2025",
