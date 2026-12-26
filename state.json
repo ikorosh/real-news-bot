@@ -1942,7 +1942,10 @@
   "https://aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss": "2026-12-26T00:30:51+00:00",
   "https://aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss": "2026-12-26T00:30:51+00:00",
   "https://aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss": "2026-12-26T00:30:51+00:00",
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUhRYkY4MXFjOXRScGhGNWJodFFjbzh2Q1RMNzhPVk5Ib05MRURKWm5GQUtQQS1FSjNsSUs4NEdTeHp2NWxtc0o0Q3R5S3hhcmhSZ0tvYzQ3NHhLX2duYlBKLXpsdXIxbkdnUldmMGFBb25DTl92ODl6Sy1XZUhad3VsZHVDczJHaUE?oc=5": "2026-12-26T00:30:51+00:00"
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUhRYkY4MXFjOXRScGhGNWJodFFjbzh2Q1RMNzhPVk5Ib05MRURKWm5GQUtQQS1FSjNsSUs4NEdTeHp2NWxtc0o0Q3R5S3hhcmhSZ0tvYzQ3NHhLX2duYlBKLXpsdXIxbkdnUldmMGFBb25DTl92ODl6Sy1XZUhad3VsZHVDczJHaUE?oc=5": "2026-12-26T00:30:51+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13717": "2026-12-26T01:00:58+00:00",
+  "https://github.com/daedlock/hyperbox": "2026-12-26T01:00:58+00:00",
+  "https://github.com/Tencent-Hunyuan/Hy4.1-flash": "2026-12-26T01:00:58+00:00"
  },
  "queue": [
   {
@@ -2133,6 +2136,37 @@
   }
  ],
  "waiting": [
+  {
+   "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+   "title": "Hy4.1 Flash",
+   "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 102 # Comments: 14",
+   "published": "2026-12-25T19:50:33+00:00",
+   "source_name": "Hacker News",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+     "post_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "تنسنت مدل جدید Hunyuan-Flash رو برای پردازش سریع‌تر معرفی کرد",
+   "summary_fa": "شرکت تنسنت مدل جدیدی به نام Hunyuan-Flash رو منتشر کرده که نسخه بهینه‌شده و سریع‌تر از مدل‌های قبلی این شرکت محسوب می‌شه. این مدل با هدف کاهش زمان پاسخ‌دهی و افزایش بهره‌وری در کاربردهای هوش مصنوعی مولد طراحی شده.\n\nاین مدل جدید برای توسعه‌دهندگانی که نیاز به اجرای سریع مدل‌های زبانی در مقیاس بزرگ دارن، ابزار کارآمدی به حساب میاد. جزئیات فنی و نحوه استفاده از این مدل در مخزن گیت‌هاب تنسنت قرار گرفته و برای کسانی که در حوزه توسعه مدل‌های زبانی فعالیت می‌کنن، قابل بررسی و استفاده هست.",
+   "emoji": "🧠",
+   "image_prompt": "A futuristic digital brain composed of interconnected glowing nodes and neural pathways. A stream of binary code flows rapidly into the center of the brain, symbolizing high-speed data processing. The scene is set against a dark, expansive background with subtle light particles, representing the vast scale of artificial intelligence, wide 16:9 frame.",
+   "added_at": "2026-12-26T01:00:58+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false
+  },
   {
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
    "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
@@ -2457,7 +2491,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 3,
+  "calls": 5,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2465,7 +2499,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-25T13:50:39+00:00",
- "last_fetch_at": "2026-12-26T00:30:51+00:00",
+ "last_fetch_at": "2026-12-26T01:00:58+00:00",
  "next_gap_minutes": 78,
  "health": {
   "sources": {
@@ -2498,7 +2532,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -2606,7 +2640,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 178,
+    "failures": 179,
     "alerted": true
    },
    "Electrek": {
@@ -2638,7 +2672,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -2694,7 +2728,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
