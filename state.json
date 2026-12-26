@@ -1985,7 +1985,11 @@
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlN1X3VHTXhQLXZ6TENYM2VrbktRLUdJd2Fab1RLNGZjUjM0aXRpRTJWRWg1MXYxNGxjczJKVVZJRWFsT0w1UHdxekJmRTBYVWdMVGxuZGJZSEs1Y1R1V1o4Q3d6b2Nkak5MLVQ5bDdDUkplVUQ0ek9ZRFp1WXk4cVpJVkUzOUtLMHlPWk1fc3JVWHpCOVBzYUo4RUl4a21EZ1FqZnJLNWllQ2RJSEFLZzdQOA?oc=5": "2026-12-26T05:00:59+00:00",
   "https://aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss": "2026-12-26T05:00:59+00:00",
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnhTSTB3MUpYMFJjTEJyZ0Y3Ymt1ZmhsUzZJV3hNa0JXdzNQVkRwanZzVVdMNVI5QzQ1YUtoVjd3Y25ZVm5ja3JYa3pobkpjczR0cXk0Nm15OUNrTnh2QjhnYzZxRmZvamhnYk9GdUZrY1QybnVKTU5RTHFwd1NVa2ozOHllNkhySWF3dEJlQjh1ZEN3Nmt0MVVfRHB4OUIySUhRRUN5Z0RHRUhIeDBPWU8weGhtU2c?oc=5": "2026-12-26T05:00:59+00:00",
-  "https://aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss": "2026-12-26T05:00:59+00:00"
+  "https://aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss": "2026-12-26T05:00:59+00:00",
+  "https://simonwillison.net/2026/Dec/26/sholto-douglas": "2026-12-26T05:30:51+00:00",
+  "https://aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss": "2026-12-26T05:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdnFDX0xwZ0Q4VXVDdF93VXdLSzUxbnpuNENPdFVUY0QxSkNPU0x5d3Awa0VqcmR2OUQ5YUNVWVltdGhTOGdDWlp0bzZVUXRJZGxxM0luZVJkR0l6YmtSNUU2aHZ3M0dPYlhJd2t4YkdMak5JZ0MwakNITS1MSVh1MnV1VWJEb3ZJRjhIM1NOR0VhUllJa2VPVWF3?oc=5": "2026-12-26T05:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkg3T3dBeG52OTkwNjhBVlV3cERHZFZCemNhN0xkcjN0Z3VvWTJKbmFKSFhSd0lhWXp4THdPTVpLVl8xcGFlQ19NdG9QTEphQTVyNkhhUnM3d2VXVGtDOHhfZ2g2WTgzN3p0MDlFRXRjSjJQNEdWaDBuY1pDb1kwdFZrLTh1b2FNbzVzY190V0xYMnpkdTY4?oc=5": "2026-12-26T05:30:51+00:00"
  },
  "queue": [
   {
@@ -2441,7 +2445,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 16,
+  "calls": 17,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2449,7 +2453,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T04:01:01+00:00",
- "last_fetch_at": "2026-12-26T05:00:59+00:00",
+ "last_fetch_at": "2026-12-26T05:30:51+00:00",
  "next_gap_minutes": 94,
  "health": {
   "sources": {
@@ -2514,23 +2518,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 4,
+    "failures": 0,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 4,
+    "failures": 5,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "The Verge": {
@@ -2590,7 +2594,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 187,
+    "failures": 188,
     "alerted": true
    },
    "Electrek": {
@@ -2678,7 +2682,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
