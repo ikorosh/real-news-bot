@@ -2346,7 +2346,13 @@
   "https://aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss": "2026-12-26T22:15:38+00:00",
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5": "2026-12-26T22:15:38+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss": "2026-12-26T22:15:38+00:00",
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaU1VR09VMXNBY0xwUTBELWZ4cmtQaVA5TjZMUG4weUtsdkR1NUNRb2NLVmctd0hJU0NKSTFWQ3FyQ284RVZOdEppMGhDdE9PaUVkZmYzbVhLTldyUllpYUxZdDJ3TXRhTm5ZOEMxaUFDYTBTVFdIQlJTVFpieF93ckt4aXVRZw?oc=5": "2026-12-26T22:15:38+00:00"
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaU1VR09VMXNBY0xwUTBELWZ4cmtQaVA5TjZMUG4weUtsdkR1NUNRb2NLVmctd0hJU0NKSTFWQ3FyQ284RVZOdEppMGhDdE9PaUVkZmYzbVhLTldyUllpYUxZdDJ3TXRhTm5ZOEMxaUFDYTBTVFdIQlJTVFpieF93ckt4aXVRZw?oc=5": "2026-12-26T22:15:38+00:00",
+  "https://engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying": "2026-12-26T22:40:43+00:00",
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQclplNWFCQ1RIdHAxZ1ZIdU00UTRqMjFTX1RId2RVVGJMbFdvTldXc0xQUjd4N2xvYVVGVm52SVNvdW9HRHRQZmNsaHZGMUE0STVCMnF2YS1pVS1YX1dSOW52ZjgyTG5wMkJQOTltMkYyejlIYlpkZkJTRnFGVFVQYldzTEJnVUxVdXk5dkxwaXhkSFpUX3ZaNmZn?oc=5": "2026-12-26T22:40:43+00:00",
+  "https://stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root": "2026-12-26T22:40:43+00:00",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZmUzakd3Z0FpMXprTGs2WFFxNUUyOHd0OE5KbWFEOU5xaHRaZjRzQnI3a21xOE0ybjNLbF8wTHdEQmNJdVhSN0pkR19hS3pReFhmVndma1FCLVpKZkJCcDR4N3lnaUhWZVZmSHdncnFvMEJUUkJYMnlFcUJYLXN0VWdxNjFZQ3BkNFRuajN3ZHpMcF9NRHpQanBVVXZIeUh1djc5VkRnbDZOcFU?oc=5": "2026-12-26T22:40:43+00:00",
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16eW1Td0daU1ZoSWxZbzZwUHFJZ1JQRmRnbmRLRXJPZkt4dmtLWDdfenJtZDA3WENFYnZ2eDQ4TlYxOVVGNWpCTndyLUZSSXRyVEVrSDY2QWtYOFBlQzRvcGxfd1U3WE9a?oc=5": "2026-12-26T22:40:43+00:00",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5": "2026-12-26T22:40:43+00:00"
  },
  "queue": [
   {
@@ -2868,9 +2874,77 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQclplNWFCQ1RIdHAxZ1ZIdU00UTRqMjFTX1RId2RVVGJMbFdvTldXc0xQUjd4N2xvYVVGVm52SVNvdW9HRHRQZmNsaHZGMUE0STVCMnF2YS1pVS1YX1dSOW52ZjgyTG5wMkJQOTltMkYyejlIYlpkZkJTRnFGVFVQYldzTEJnVUxVdXk5dkxwaXhkSFpUX3ZaNmZn?oc=5",
+   "title": "Ant Group gives away Ling-3.3-flash, weeks after DeepSeek set limits",
+   "summary": "Ant Group gives away Ling-3.3-flash, weeks after DeepSeek set limits Martin Cid Magazine",
+   "published": "2026-12-26T20:41:56+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQclplNWFCQ1RIdHAxZ1ZIdU00UTRqMjFTX1RId2RVVGJMbFdvTldXc0xQUjd4N2xvYVVGVm52SVNvdW9HRHRQZmNsaHZGMUE0STVCMnF2YS1pVS1YX1dSOW52ZjgyTG5wMkJQOTltMkYyejlIYlpkZkJTRnFGVFVQYldzTEJnVUxVdXk5dkxwaXhkSFpUX3ZaNmZn?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQclplNWFCQ1RIdHAxZ1ZIdU00UTRqMjFTX1RId2RVVGJMbFdvTldXc0xQUjd4N2xvYVVGVm52SVNvdW9HRHRQZmNsaHZGMUE0STVCMnF2YS1pVS1YX1dSOW52ZjgyTG5wMkJQOTltMkYyejlIYlpkZkJTRnFGVFVQYldzTEJnVUxVdXk5dkxwaXhkSFpUX3ZaNmZn?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 8,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "انتشار مدل زبانی Ling-3.3-flash توسط Ant Group",
+   "summary_fa": "شرکت Ant Group مدل زبانی جدید خود به نام Ling-3.3-flash را به صورت عمومی منتشر کرده است. این اقدام تنها چند هفته پس از آن صورت می‌گیرد که DeepSeek محدودیت‌هایی را برای دسترسی به مدل‌های خود اعمال کرد و حالا کاربران می‌توانند از این جایگزین جدید استفاده کنند.\n\nاین مدل با تمرکز بر سرعت بالا و کارایی بهینه طراحی شده تا نیازهای پردازشی کاربران را در محیط‌های مختلف برطرف کند. جزئیات فنی دقیق این مدل نشان می‌دهد که برای پاسخ‌دهی سریع در چت‌بات‌ها و ابزارهای خودکار بهینه‌سازی شده است و توسعه‌دهندگان می‌توانند همین حالا از طریق پلتفرم‌های مرتبط به آن دسترسی داشته باشند.",
+   "emoji": "🤖",
+   "image_prompt": "A sleek, futuristic server rack standing in a dark, minimalist room. A glowing, ethereal neural network pattern floats in the air in front of the server, connecting various digital nodes. A silhouette of a person stands in the background, observing the data flow. The central core of the neural network glows with a bright, intense cyan light, casting long shadows across the floor. The scene is wide and cinematic, emphasizing the scale of the AI infrastructure.",
+   "added_at": "2026-12-26T22:40:43+00:00",
+   "queued_at": "2026-12-26T22:40:43+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [
+  {
+   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+   "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 116 # Comments: 38",
+   "published": "2026-12-26T17:35:31+00:00",
+   "source_name": "Hacker News",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+     "post_url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "شناسایی حفره امنیتی خطرناک در Proxmox VE",
+   "summary_fa": "یک حفره امنیتی جدی در پلتفرم مجازی‌سازی Proxmox VE کشف شده که به کاربران کنسول کانتینر اجازه می‌دهد تا دستورات خود را با دسترسی ریشه یا همان root روی سیستم میزبان اجرا کنند. این آسیب‌پذیری با شناسه CVE-2026-157312 ثبت شده و می‌تواند امنیت کل سرور را به خطر بیندازد.\n\nاین مشکل مربوط به نحوه مدیریت کنسول spiceterm است که اجازه می‌دهد محدودیت‌های امنیتی کانتینر دور زده شود. مدیران سیستم باید هرچه سریع‌تر نسبت به به‌روزرسانی نسخه‌های Proxmox خود اقدام کنند تا از نفوذ احتمالی به سیستم‌های میزبان جلوگیری شود.",
+   "emoji": "🛡",
+   "image_prompt": "A digital representation of a server room where a glowing red padlock icon is being cracked by a stream of binary code. The code flows from a small container-like box towards the main server unit. A silhouette of a technician is seen from behind, working on a terminal screen that displays lines of code. The padlock glows with a sharp, warning orange light, contrasting with the dark environment. The composition is wide, showing the vulnerability of the interconnected system.",
+   "added_at": "2026-12-26T22:40:43+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
   {
    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -3025,7 +3099,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 89,
+  "calls": 91,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3033,7 +3107,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-26T22:15:38+00:00",
+ "last_fetch_at": "2026-12-26T22:40:43+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -3174,7 +3248,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 223,
+    "failures": 224,
     "alerted": true
    },
    "Electrek": {
@@ -3226,7 +3300,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Product Hunt": {
