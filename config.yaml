@@ -33,7 +33,12 @@ posting:
   topic_daily_caps: {}
   window_utc_start: 8              # 11:30 Tehran
   window_utc_end: 21               # 00:30 Tehran
-  min_gap_minutes: 100             # random gap between posts
+  schedule: ["11:37", "14:04", "17:08", "19:32", "21:35", "23:26"]   # fixed post times, Tehran
+  schedule_utc_offset_minutes: 210 # Tehran = UTC+3:30 (no daylight saving)
+  # A slot with no good news waits for the first good item until the next slot; then it is skipped.
+  # Breaking news (breaking_threshold) still goes out at once. The gap below is only for edu posts
+  # and for the old random mode (empty schedule).
+  min_gap_minutes: 100
   max_gap_minutes: 150
   queue_max_age_hours: 12
   reply_updates: true              # a new development of a posted story replies to that post

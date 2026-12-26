@@ -141,6 +141,28 @@ def in_window(moment, cfg):
     return hour >= start or hour < end     # window that crosses midnight
 
 
+def slot_times(cfg, now):
+    """Today's fixed posting times as UTC datetimes (config gives them in local time)."""
+    offset = timedelta(minutes=int(cfg["posting"].get("schedule_utc_offset_minutes", 210)))
+    local_day = (now + offset).replace(hour=0, minute=0, second=0, microsecond=0)
+    slots = []
+    for text in cfg["posting"].get("schedule", []) or []:
+        match = re.fullmatch(r"\s*(\d{1,2}):(\d{2})\s*", str(text))
+        if match and int(match.group(1)) < 24 and int(match.group(2)) < 60:
+            slots.append(local_day + timedelta(hours=int(match.group(1)), minutes=int(match.group(2))) - offset)
+    return sorted(slots)
+
+
+def slot_open(state, cfg, now):
+    """True when the latest fixed time has passed and nothing was posted since it.
+    A slot with no good news stays open only until the next slot starts."""
+    passed = [s for s in slot_times(cfg, now) if s <= now]
+    if not passed:
+        return False
+    last = from_iso(state["last_post_at"])
+    return last is None or last < passed[-1]
+
+
 def gap_passed(state, now):
     last = from_iso(state["last_post_at"])
     return last is None or now - last >= timedelta(minutes=state["next_gap_minutes"])
@@ -169,8 +191,11 @@ def pick_next(state, cfg, now):
         return None
     ordered = sorted(state["queue"], key=lambda i: (
         -i.importance, 0 if i.tier_rank() == 0 else 1, i.queued_at))
-    normal_ok = (in_window(now, cfg) and gap_passed(state, now)
-                 and posted["total"] < posting["target_per_day"])
+    if posting.get("schedule"):
+        timing_ok = slot_open(state, cfg, now)
+    else:
+        timing_ok = in_window(now, cfg) and gap_passed(state, now)
+    normal_ok = timing_ok and posted["total"] < posting["target_per_day"]
     for item in ordered:
         cap = posting["topic_daily_caps"].get(item.topic)
         if cap is not None and posted["topics"].get(item.topic, 0) >= cap:

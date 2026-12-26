@@ -18,7 +18,7 @@ DEFAULTS = {
                 "topic_daily_caps": {},
                 "window_utc_start": 4, "window_utc_end": 21,
                 "min_gap_minutes": 35, "max_gap_minutes": 110, "queue_max_age_hours": 12,
-                "reply_updates": True},
+                "reply_updates": True, "schedule": [], "schedule_utc_offset_minutes": 210},
     "publishing": {"signature": ".\n@aurextec", "source_label": "📎Source:", "link_preview": True,
                    "company_hashtags": [], "update_label": "آپدیت"},
     "media": {"enabled": True, "min_importance_for_media": 6, "max_page_lookups_per_run": 6},
