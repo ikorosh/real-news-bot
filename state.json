@@ -2225,37 +2225,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://docs.inference.coop/",
-   "title": "Inference Cooperative is AI under users' control",
-   "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 106 # Comments: 31",
-   "published": "2026-12-25T15:49:54+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://docs.inference.coop/",
-     "post_url": "https://docs.inference.coop/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "معرفی Inference Cooperative؛ پلتفرمی برای اجرای هوش مصنوعی تحت کنترل کاربر",
-   "summary_fa": "پروژه Inference Cooperative با هدف تغییر نحوه تعامل ما با مدل‌های هوش مصنوعی معرفی شده. این پلتفرم به کاربرها اجازه می‌ده تا مدل‌های هوش مصنوعی رو به جای تکیه کامل بر سرورهای شرکت‌های بزرگ، تحت کنترل و مدیریت خودشون اجرا کنن.\n\nاین ابزار برای کسایی که به حریم خصوصی اهمیت می‌دن و می‌خوان بدون واسطه از قدرت مدل‌های زبانی استفاده کنن، خیلی کاربردیه. می‌تونید با مراجعه به مستندات این پروژه در وب‌سایتشون، نحوه راه‌اندازی و استفاده از اون رو یاد بگیرید و مدل‌های مختلف رو روی سیستم خودتون تست کنید.",
-   "emoji": "🤖",
-   "image_prompt": "A digital workspace featuring a glowing, interconnected network of nodes floating above a clean desk. A person's hands are seen adjusting a holographic interface that displays data streams and neural network diagrams. The scene emphasizes decentralization, with multiple small server units connected to a central hub. The lighting is cool and futuristic, highlighting the concept of user-controlled AI infrastructure in a modern, minimalist room.",
-   "added_at": "2026-12-25T18:31:08+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
