@@ -2072,37 +2072,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5",
-   "title": "Best Free AI Models 2026: What's Free and Where to Use It",
-   "summary": "Best Free AI Models 2026: What's Free and Where to Use It Fello AI",
-   "published": "2026-12-26T00:02:07+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "معرفی بهترین مدل‌های هوش مصنوعی رایگان در سال ۲۰۲۶",
-   "summary_fa": "لیست جدیدی از مدل‌های هوش مصنوعی منتشر شده که نشون می‌ده در سال ۲۰۲۶ چه ابزارهای قدرتمندی رو می‌شه به صورت رایگان استفاده کرد. این مدل‌ها شامل ابزارهای متنی، تصویری و برنامه‌نویسی هستن که برای کاربرهای عادی و توسعه‌دهنده‌ها در دسترس قرار گرفتن.\n\nاین راهنما به شما کمک می‌کنه تا بدون نیاز به پرداخت اشتراک‌های سنگین، به مدل‌هایی با توانایی استدلال بالا و سرعت پردازش مناسب دسترسی داشته باشید. اکثر این مدل‌ها از طریق پلتفرم‌های متن‌باز یا نسخه‌های رایگان شرکت‌های بزرگ ارائه می‌شن که می‌تونید همین الان اون‌ها رو تست کنید.",
-   "emoji": "🤖",
-   "image_prompt": "A wide 16:9 composition featuring a glowing, translucent human brain model made of interconnected digital nodes and fiber optic cables. Surrounding the brain are various floating icons representing different AI capabilities like text generation, image creation, and code blocks. The scene is set in a clean, modern digital workspace with soft ambient light. A silhouette of a person is seen from behind, looking at a holographic interface displaying these free AI tools, emphasizing accessibility and open technology.",
-   "added_at": "2026-12-26T01:30:52+00:00",
-   "queued_at": "2026-12-26T01:30:52+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
    "title": "Researchers test AI agents on cloning popular open-source software without source code",
    "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on cloning popular open-source software without source code appeared first on The Decoder .",
@@ -2283,14 +2252,19 @@
    "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
    "title_fa": "کشف هسته منطقی هوش مصنوعی با حذف ۹۷ درصد از نورون‌های مدل Qwen",
    "at": "2026-12-26T08:15:45+00:00"
+  },
+  {
+   "title": "Best Free AI Models 2026: What's Free and Where to Use It",
+   "title_fa": "معرفی بهترین مدل‌های هوش مصنوعی رایگان در سال ۲۰۲۶",
+   "at": "2026-12-26T09:45:42+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-26",
-  "total": 5,
+  "total": 6,
   "topics": {
    "world_major": 1,
-   "ai_tech": 4
+   "ai_tech": 5
   },
   "edu": 0
  },
@@ -2395,9 +2369,9 @@
   "date": "2026-12-26",
   "count": 7
  },
- "last_post_at": "2026-12-26T08:15:45+00:00",
+ "last_post_at": "2026-12-26T09:45:42+00:00",
  "last_fetch_at": "2026-12-26T09:40:42+00:00",
- "next_gap_minutes": 86,
+ "next_gap_minutes": 70,
  "health": {
   "sources": {
    "Apple ML": {
@@ -2635,6 +2609,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
