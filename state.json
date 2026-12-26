@@ -2094,7 +2094,19 @@
   "https://digiato.com/mobile/galaxy-s27-could-bring-advanced-underwater-video-features": "2026-12-26T11:10:44+00:00",
   "https://zoomit.ir/gaming/473773-new-dualsense-ps5-controller-fcc": "2026-12-26T11:10:44+00:00",
   "https://aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss": "2026-12-26T11:10:44+00:00",
-  "https://aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss": "2026-12-26T11:10:44+00:00"
+  "https://aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss": "2026-12-26T11:10:44+00:00",
+  "https://wired.com/gallery/the-best-puffer-jacket": "2026-12-26T11:41:02+00:00",
+  "https://tomshardware.com/video-games/pc-gaming/gta-6-pc-mod-slashes-load-times-by-67-percent-from-38-3-to-12-5-seconds-update-works-on-vodka-and-larp-more-better-launchers-allows-you-to-jump-into-game-in-under-13-seconds": "2026-12-26T11:41:02+00:00",
+  "https://marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026": "2026-12-26T11:41:02+00:00",
+  "https://wired.com/review/uuna-tek-iauto-handwriting-machine": "2026-12-26T11:41:02+00:00",
+  "https://wired.com/story/expired-tired-wired-social-media-tobacco-moment": "2026-12-26T11:41:02+00:00",
+  "https://wired.com/story/expired-tired-wired-reality-tv-prediction-markets": "2026-12-26T11:41:02+00:00",
+  "https://tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller": "2026-12-26T11:41:02+00:00",
+  "https://interestingengineering.com/transportation/byd-launch-3000th-flash-charging-station": "2026-12-26T11:41:02+00:00",
+  "https://interestingengineering.com/military/taiwans-diesel-electric-submarine": "2026-12-26T11:41:02+00:00",
+  "https://zoomit.ir/iran-news/473844-iran-salary-increase-oil-free-budget": "2026-12-26T11:41:02+00:00",
+  "https://zoomit.ir/biology/473662-brazil-termite-mounds-ancient-ecosystem": "2026-12-26T11:41:02+00:00",
+  "https://digiato.com/business/john-ternus-reveals-how-cycling-helps-him-make-decisions": "2026-12-26T11:41:02+00:00"
  },
  "queue": [
   {
@@ -2447,7 +2459,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 41,
+  "calls": 43,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2455,7 +2467,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T10:55:42+00:00",
- "last_fetch_at": "2026-12-26T11:10:44+00:00",
+ "last_fetch_at": "2026-12-26T11:41:02+00:00",
  "next_gap_minutes": 51,
  "health": {
   "sources": {
@@ -2588,7 +2600,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -2596,7 +2608,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 200,
+    "failures": 201,
     "alerted": true
    },
    "Electrek": {
@@ -2616,7 +2628,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
@@ -2628,7 +2640,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -2648,7 +2660,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Product Hunt": {
@@ -2680,11 +2692,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
