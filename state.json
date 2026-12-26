@@ -2332,43 +2332,18 @@
   "https://aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss": "2026-12-26T21:20:40+00:00",
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5": "2026-12-26T21:20:40+00:00",
   "https://bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss": "2026-12-26T21:20:40+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss": "2026-12-26T21:20:40+00:00"
+  "https://aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss": "2026-12-26T21:20:40+00:00",
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTZOQncybjlLanRZYko5dzJiRC1DUElDekxoV3BlMkZUZlYwVEM3YlViYXlVRFF1NFI5ck9oMzdNemxDeEFJcWxxZmZrTTZ2YUhGUWpKZ2ZtTnl6QnR0RmpkeXVFNWduWkYzQml4aTBMc3VhcXA3ckdFdGlTT3JBVDVKa20yQQ?oc=5": "2026-12-26T21:45:43+00:00",
+  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering": "2026-12-26T21:45:43+00:00",
+  "https://engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many": "2026-12-26T21:45:43+00:00",
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pMDhXTnF3NGlhZkJhZ0xDeWN5R29XdENNVmpIS2FRR09Nbl80d0ZDQXR4YTBCZ3pSWW41RGVlQzJEOXduRkdLcTM1Y3dzZDBVcUdHVEJyanY2VWg0QU9tWW5ycjBWdFpaaTQyRmRmX19kRk81d3A2a1U2cTY?oc=5": "2026-12-26T21:45:43+00:00",
+  "https://bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss": "2026-12-26T21:45:43+00:00",
+  "https://aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss": "2026-12-26T21:45:43+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss": "2026-12-26T21:45:43+00:00",
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbF82bTNjSzhkb0FacV9GZ1JHZGppZ0RQV2xVcUszZnppQVhucGd2T2xTdW90ZXBhclE2emljLVZaMHFTdktmNVJFMTkya0Y1YWV0YVJHTWg2R2gxWTNIdy1qNTlzYnJ1SGFUNDExRzZlRDBUMTU5cFRqbVdFSWEzZU1OLUxydUhsXzNGTTFabHcxaFZpcDEyRFZmVndRYUxCUnc?oc=5": "2026-12-26T21:45:43+00:00",
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVzFFVXk4clNFMHRTQUVzd2h6eDFOWmxScEFoaEc1NC1RWTJOYjdkb2NtcDk3NWV5YmdWbk1lczdJUW5KSkRJc1RYWGpvZDJsN0ZoTXBXRE51cGs0XzFKQVBjTFJ1RUN0Y3UyRXVHQmRYWXJaTVoybHg2YVdQa016TXIzNA?oc=5": "2026-12-26T21:45:43+00:00"
  },
  "queue": [
-  {
-   "url": "https://digiato.com/app/winrust-lightweight-windows-shell",
-   "title": "توسعه‌دهنده‌ای با Rust پوسته ویندوز را بازسازی کرد و مصرف رم را ۸۷ درصد کاهش داد",
-   "summary": "پروژه متن‌باز WinRust با بازسازی بخش‌های اصلی رابط کاربری ویندوز با زبان Rust، مصرف رم را کاهش می‌دهد و سرعت جست‌وجوی فایل‌ها را بالا می‌برد. The post توسعه‌دهنده‌ای با Rust پوسته ویندوز را بازسازی کرد و مصرف رم را ۸۷ درصد کاهش داد appeared first on دیجیاتو .",
-   "published": "2026-12-26T09:01:00+00:00",
-   "source_name": "Digiato",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://static.digiato.com/digiato/2026/12/WInRust-Feature.jpeg",
-   "sources": [
-    {
-     "name": "Digiato",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://digiato.com/app/winrust-lightweight-windows-shell",
-     "post_url": "https://digiato.com/app/winrust-lightweight-windows-shell"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "کاهش ۸۷ درصدی مصرف رم ویندوز با بازسازی رابط کاربری توسط Rust",
-   "summary_fa": "یک توسعه‌دهنده با استفاده از زبان برنامه‌نویسی Rust، بخش‌هایی از رابط کاربری ویندوز رو بازسازی کرده و نتیجه‌اش کاهش ۸۷ درصدی مصرف رم بوده. این پروژه که با نام WinRust شناخته می‌شه، علاوه بر سبک‌تر کردن سیستم، سرعت جست‌وجوی فایل‌ها رو هم به شدت بالا برده.\n\nاین پروژه متن‌باز نشون می‌ده که چطور استفاده از زبان‌های برنامه‌نویسی مدرن و ایمن مثل Rust می‌تونه عملکرد سیستم‌عامل‌های قدیمی رو بهینه کنه. البته این یک پروژه شخصی و آزمایشیه و فعلاً جایگزین رسمی برای ویندوز محسوب نمی‌شه.",
-   "emoji": "💻",
-   "image_prompt": "A split-screen visual showing a heavy, cluttered digital interface on one side and a sleek, minimalist, and fast-loading interface on the other. A stylized gear mechanism made of code blocks is being replaced by a modern, efficient engine component. The scene is set in a clean, high-tech digital space, emphasizing the transition from resource-heavy software to optimized, high-performance code in a wide 16:9 frame.",
-   "added_at": "2026-12-26T09:40:42+00:00",
-   "queued_at": "2026-12-26T09:40:42+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
   {
    "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
    "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
@@ -2888,6 +2863,40 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTZOQncybjlLanRZYko5dzJiRC1DUElDekxoV3BlMkZUZlYwVEM3YlViYXlVRFF1NFI5ck9oMzdNemxDeEFJcWxxZmZrTTZ2YUhGUWpKZ2ZtTnl6QnR0RmpkeXVFNWduWkYzQml4aTBMc3VhcXA3ckdFdGlTT3JBVDVKa20yQQ?oc=5",
+   "title": "Manus Chrome extension, how to install it and what it can read",
+   "summary": "Manus Chrome extension, how to install it and what it can read Pasquale Pillitteri",
+   "published": "2026-12-26T21:32:21+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTZOQncybjlLanRZYko5dzJiRC1DUElDekxoV3BlMkZUZlYwVEM3YlViYXlVRFF1NFI5ck9oMzdNemxDeEFJcWxxZmZrTTZ2YUhGUWpKZ2ZtTnl6QnR0RmpkeXVFNWduWkYzQml4aTBMc3VhcXA3ckdFdGlTT3JBVDVKa20yQQ?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTZOQncybjlLanRZYko5dzJiRC1DUElDekxoV3BlMkZUZlYwVEM3YlViYXlVRFF1NFI5ck9oMzdNemxDeEFJcWxxZmZrTTZ2YUhGUWpKZ2ZtTnl6QnR0RmpkeXVFNWduWkYzQml4aTBMc3VhcXA3ckdFdGlTT3JBVDVKa20yQQ?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "افزونه کروم Manus؛ دستیار هوشمند برای تحلیل و تعامل با صفحات وب",
+   "summary_fa": "افزونه جدید Manus برای مرورگر کروم منتشر شده که به کاربران اجازه می‌ده محتوای صفحات وب رو به راحتی تحلیل کنن. این ابزار با استفاده از هوش مصنوعی، اطلاعات موجود در سایت‌ها رو می‌خونه و به سوالات شما درباره اون‌ها پاسخ می‌ده.\n\nبرای استفاده از این ابزار کافیه اون رو از فروشگاه افزونه‌های کروم نصب کنین. این افزونه برای کسایی که زیاد با مقالات طولانی یا داده‌های وب سر و کار دارن و می‌خوان سریع‌تر به نتیجه برسن، خیلی کاربردیه.",
+   "emoji": "🛠",
+   "image_prompt": "A clean, minimalist workspace featuring a glowing browser window floating in mid-air. Inside the window, abstract data streams and colorful nodes are being processed by a digital hand. A classical marble bust sits on the desk, looking toward the screen. The scene is set in a wide 16:9 frame with soft ambient lighting. The central cursor icon on the screen glows with a bright, intense cyan light, casting a soft reflection on the desk surface.",
+   "added_at": "2026-12-26T21:45:43+00:00",
+   "queued_at": "2026-12-26T21:45:43+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [
@@ -3045,7 +3054,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 86,
+  "calls": 88,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3053,7 +3062,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-26T21:20:40+00:00",
+ "last_fetch_at": "2026-12-26T21:45:43+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -3194,7 +3203,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 221,
+    "failures": 222,
     "alerted": true
    },
    "Electrek": {
