@@ -2086,37 +2086,6 @@
  },
  "queue": [
   {
-   "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-   "title": "Researchers test AI agents on cloning popular open-source software without source code",
-   "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on cloning popular open-source software without source code appeared first on The Decoder .",
-   "published": "2026-12-26T08:12:33+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/programbench-pro-generated-image-nano-banana-pro.jpeg",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-     "post_url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "تست مدل‌های هوش مصنوعی برای بازسازی نرم‌افزارهای متن‌باز بدون دسترسی به کد",
-   "summary_fa": "محققان در پروژه‌ای به نام ProgramBench Pro، یازده مدل هوش مصنوعی رو به چالش کشیدن تا ۳۷ نرم‌افزار محبوب متن‌باز رو بدون داشتن سورس‌کد اصلی، دوباره بازسازی کنن. این مدل‌ها ۸ ساعت فرصت داشتن تا عملکرد برنامه‌ها رو شبیه‌سازی کنن.\n\nمدل Claude Sonnet 5.5 تونست ۶۹ درصد موارد رو با هزینه میانگین ۵۸۰ دلار برای هر برنامه انجام بده، در حالی که GPT-6.1 Sol با هزینه بسیار کمتر یعنی ۳۸ دلار، عملکرد نزدیکی داشت. اگرچه این مدل‌ها هنوز در جزئیات دقیق ضعف دارن، اما این آزمایش نشون می‌ده که هوش مصنوعی در آینده نزدیک می‌تونه جایگزین اشتراک‌های گران‌قیمت نرم‌افزاری بشه.",
-   "emoji": "🤖",
-   "image_prompt": "A wide 16:9 shot of a digital workspace where a classical marble bust of a thinker observes a glowing holographic interface. On the screen, complex lines of code are being woven into the shape of various software application icons. Floating geometric shapes represent the AI agents processing data. The scene is clean and minimalist, focusing on the interaction between human-like intelligence and raw digital architecture, with a soft ambient light illuminating the workspace from the side.",
-   "added_at": "2026-12-26T08:15:45+00:00",
-   "queued_at": "2026-12-26T08:15:45+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://digiato.com/app/winrust-lightweight-windows-shell",
    "title": "توسعه‌دهنده‌ای با Rust پوسته ویندوز را بازسازی کرد و مصرف رم را ۸۷ درصد کاهش داد",
    "summary": "پروژه متن‌باز WinRust با بازسازی بخش‌های اصلی رابط کاربری ویندوز با زبان Rust، مصرف رم را کاهش می‌دهد و سرعت جست‌وجوی فایل‌ها را بالا می‌برد. The post توسعه‌دهنده‌ای با Rust پوسته ویندوز را بازسازی کرد و مصرف رم را ۸۷ درصد کاهش داد appeared first on دیجیاتو .",
@@ -2297,14 +2266,19 @@
    "title": "Best Free AI Models 2026: What's Free and Where to Use It",
    "title_fa": "معرفی بهترین مدل‌های هوش مصنوعی رایگان در سال ۲۰۲۶",
    "at": "2026-12-26T09:45:42+00:00"
+  },
+  {
+   "title": "Researchers test AI agents on cloning popular open-source software without source code",
+   "title_fa": "تست مدل‌های هوش مصنوعی برای بازسازی نرم‌افزارهای متن‌باز بدون دسترسی به کد",
+   "at": "2026-12-26T10:55:42+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-26",
-  "total": 6,
+  "total": 7,
   "topics": {
    "world_major": 1,
-   "ai_tech": 5
+   "ai_tech": 6
   },
   "edu": 0
  },
@@ -2409,9 +2383,9 @@
   "date": "2026-12-26",
   "count": 7
  },
- "last_post_at": "2026-12-26T09:45:42+00:00",
+ "last_post_at": "2026-12-26T10:55:42+00:00",
  "last_fetch_at": "2026-12-26T10:40:38+00:00",
- "next_gap_minutes": 70,
+ "next_gap_minutes": 51,
  "health": {
   "sources": {
    "Apple ML": {
@@ -2649,6 +2623,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
