@@ -2277,7 +2277,15 @@
   "https://bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss": "2026-12-26T18:30:51+00:00",
   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50am9UZ1NfclJ6b0lFQnBrNzFISGp0cnYtWVZxLWN5M2o4LVlVV1VNQ3pIeGNycGtnMXdlSGFLRUpqMVY3dm8yOVgtWFI0UC1abi1QXzA2THZ0OFVBbjRSRlhuQ29IdEU?oc=5": "2026-12-26T18:30:51+00:00",
   "https://aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss": "2026-12-26T18:30:51+00:00",
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0F1VmFPU3ZLUWRZQUFvdHQ0T2dHd3R4ekp6ZEhBTVN5NGZpbjA4ZTFIemNTbW5mNHU5OW5VSGZzYVRBUVo0MjE5Mjd2cUF5bUJacTR4Q2pHZ1RTYkVNYWdzdFR5U1RLZFpncHE4NGs1blRZN2ZKaHhfWVJBbFd5Vnl3elpsUFpaWDVHa2NITE83dVk?oc=5": "2026-12-26T18:30:51+00:00"
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0F1VmFPU3ZLUWRZQUFvdHQ0T2dHd3R4ekp6ZEhBTVN5NGZpbjA4ZTFIemNTbW5mNHU5OW5VSGZzYVRBUVo0MjE5Mjd2cUF5bUJacTR4Q2pHZ1RTYkVNYWdzdFR5U1RLZFpncHE4NGs1blRZN2ZKaHhfWVJBbFd5Vnl3elpsUFpaWDVHa2NITE83dVk?oc=5": "2026-12-26T18:30:51+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13723": "2026-12-26T18:59:54+00:00",
+  "https://engadget.com/2352653/one-ui-9-security-settings-have-on": "2026-12-26T18:59:54+00:00",
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdWJIWGFDYW5KMVBUbkIwZ0hqdlRmWDRFVnJzZ0p0TzBPWU9vVTVCMXQ5aEpQMU1JQzVZeWhUdHJvUy1CckR2MDY5UjdSTkYwamlNTHpFQkhlemQ2TVBzdkQ1eVQ0eU9aWXl6UldnWG41UjlqZ211cEs0MUlqYXNNUWtldm93R2M?oc=5": "2026-12-26T18:59:54+00:00",
+  "https://zoomit.ir/security/473783-us-military-bans-foreign-3d-printers": "2026-12-26T18:59:54+00:00",
+  "https://zoomit.ir/ai-articles/473737--ai-change-world-2026-featured": "2026-12-26T18:59:54+00:00",
+  "https://news.ycombinator.com/item?id=51063238": "2026-12-26T18:59:54+00:00",
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRzlIN3RPTXltY1pDRlh1Zmh3bWFGY2RidklSQjZ0YzF2d1FWTy1JaWx5V05aXzY0b1FpZWpXT2lwRFdLLTdiZ0h5S09fdjh6YWp1NGVRSG5rY05MZC1jYWt4LWo2YjV4allYYVo1Zkg1MnRVNEo2OVdUeTNLWksybjl0X1JuRDc3VFJNT05aY2FqV1hQ?oc=5": "2026-12-26T18:59:54+00:00",
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMDRqSVZGN2dTRnNvMmo1S3F5U1BIUWtBSGVFcXFqalVmLVhSVENJdnJyaVg4Mnlyd1ktdFhYanlDeG5NSms5QU9hZDZSMWtNeHRGZWR4eDJSRXVMMi05d0tBaEtHOEhIU0lRR1l4U05QOXJXbTJWT2E3Z3N4VXIwMU05U0FZNExYc1gtZWR4UWJFY3JIdmtEaHgyU3FGN1lqekZEZlpnd3dKaUs5eFdlTnRB?oc=5": "2026-12-26T18:59:54+00:00"
  },
  "queue": [
   {
@@ -2956,7 +2964,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 76,
+  "calls": 77,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2964,7 +2972,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-26T18:30:51+00:00",
+ "last_fetch_at": "2026-12-26T18:59:54+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -3105,7 +3113,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 215,
+    "failures": 216,
     "alerted": true
    },
    "Electrek": {
