@@ -1963,7 +1963,9 @@
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg?oc=5": "2026-12-26T02:30:51+00:00",
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRTlBdEQ0QWlyQzQtZWZqYjhPeTZQdmgzdzVyX1p5OFJhWUhsd011RGVJbjkwaFIydmFQVENaTGpkLTlTZWtXTGFPU2dqRXUtWE9pTGVsS3RabDBDcU9wX1FIOGN0YjJYNHZMV2stbFllb25nMXAwQkIzVWI2NWR6ODRXMXp4WGxnalFoRzhTRkxCR0x3OGZsV2VOa1I3bi1VbEM1b29TM2ZiYTNL?oc=5": "2026-12-26T02:30:51+00:00",
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5": "2026-12-26T02:30:51+00:00",
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkxjUmF5YzZPVkI5clVaLW1VcnlFa2Vmb0ZGLXZjbGdRelpFb3BBajNnQ1hpcE5WRzQ3UklLT2ZBbWdNazJ5cU1tN1piaXRyM2hhRmZzeThJazJiV3pkVzRkSEV2c05VVFhQSk40WlZRaEVQZFdpTGFfQTV4dGxOMnhta293SDl6S3UzUEdVcGpFUEtFeUlzOTRZUnQ?oc=5": "2026-12-26T02:30:51+00:00"
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkxjUmF5YzZPVkI5clVaLW1VcnlFa2Vmb0ZGLXZjbGdRelpFb3BBajNnQ1hpcE5WRzQ3UklLT2ZBbWdNazJ5cU1tN1piaXRyM2hhRmZzeThJazJiV3pkVzRkSEV2c05VVFhQSk40WlZRaEVQZFdpTGFfQTV4dGxOMnhta293SDl6S3UzUEdVcGpFUEtFeUlzOTRZUnQ?oc=5": "2026-12-26T02:30:51+00:00",
+  "https://zoomit.ir/business/473769-samsung-automotive-oled-market-lead": "2026-12-26T03:00:55+00:00",
+  "https://bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss": "2026-12-26T03:00:55+00:00"
  },
  "queue": [
   {
@@ -2454,7 +2456,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 10,
+  "calls": 11,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2462,7 +2464,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-26T02:00:58+00:00",
- "last_fetch_at": "2026-12-26T02:30:51+00:00",
+ "last_fetch_at": "2026-12-26T03:00:55+00:00",
  "next_gap_minutes": 51,
  "health": {
   "sources": {
@@ -2603,7 +2605,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 182,
+    "failures": 183,
     "alerted": true
    },
    "Electrek": {
@@ -2635,7 +2637,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -2687,7 +2689,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
