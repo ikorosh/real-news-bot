@@ -2360,40 +2360,6 @@
  },
  "queue": [
   {
-   "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-   "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
-   "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder .",
-   "published": "2026-12-26T10:19:36+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/happyshrimp-20-01-voice-imitation.jpg",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-     "post_url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل جدید HappyShrimp 2.0 علی‌بابا؛ شبیه‌سازی دقیق صدای خواننده",
-   "summary_fa": "شرکت علی‌بابا مدل هوش مصنوعی جدیدی به اسم HappyShrimp 2.0 معرفی کرده که می‌تونه صدای خواننده‌ها رو با دقت خیلی بالایی کپی کنه. این مدل نه تنها لحن و رنگ صدا، بلکه لهجه و سبک خوندن رو هم به خوبی تقلید می‌کنه.\n\nاین ابزار می‌تونه آهنگ‌هایی تا ۱۰ دقیقه تولید کنه و برای کار با اون، فقط کافیه یه نمونه از صدای خواننده رو بهش بدید. این تکنولوژی نشون می‌ده که مدل‌های تولید موسیقی چقدر سریع دارن پیشرفت می‌کنن و می‌تونن صداهای انسانی رو با جزئیات کامل بازسازی کنن.",
-   "emoji": "🧠",
-   "image_prompt": "A stylized representation of a sound wave transforming into a human silhouette singing into a vintage microphone. Floating musical notes and digital data streams surround the figure, symbolizing the AI's ability to synthesize and replicate complex vocal characteristics. The setting is a dark, abstract studio environment.",
-   "added_at": "2026-12-26T11:10:44+00:00",
-   "queued_at": "2026-12-26T11:10:44+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://interestingengineering.com/science/us-methane-mcr-enzyme-40-years",
    "title": "US team solves 40-year mystery, captures enzyme behind most of Earth’s methane",
    "summary": "U.S. scientists have ended a quest of nearly 40 years, providing the first view of...",
