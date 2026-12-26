@@ -2042,7 +2042,12 @@
   "https://zoomit.ir/desktop/473802-asus-rog-g1000-edition-20-desktop": "2026-12-26T08:15:45+00:00",
   "https://zoomit.ir/iran-news/473814-masters-exam-1406-quotas-registration": "2026-12-26T08:15:45+00:00",
   "https://digiato.com/articles/stanford-researcher-warns-claude-removing-scientific-training-data": "2026-12-26T08:15:45+00:00",
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5": "2026-12-26T08:15:45+00:00"
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5": "2026-12-26T08:15:45+00:00",
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HZ0pRcnVSRDk2UXhLRFU3SExSelFVcGpRZi1ZWWgtR1ZhVWhHQng4ZGJkLUM1UUlUTkVMZUM2OUhOZGZsNjNsY1YwMXZKdE5tOVAzMWdta1l5ZUVRX3VVTXE2eVd0SFpGbDQtd3loM1ZIMnpxQkVJ?oc=5": "2026-12-26T08:40:53+00:00",
+  "https://zoomit.ir/iran-news/473816-tehran-solar-power-land-allocation": "2026-12-26T08:40:53+00:00",
+  "https://digiato.com/internet-network/spacex-patent-laser-links-transfer-phone-data-between-satellites": "2026-12-26T08:40:53+00:00",
+  "https://bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss": "2026-12-26T08:40:53+00:00",
+  "https://aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss": "2026-12-26T08:40:53+00:00"
  },
  "queue": [
   {
@@ -2436,7 +2441,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 25,
+  "calls": 27,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2444,7 +2449,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T08:15:45+00:00",
- "last_fetch_at": "2026-12-26T08:15:45+00:00",
+ "last_fetch_at": "2026-12-26T08:40:53+00:00",
  "next_gap_minutes": 86,
  "health": {
   "sources": {
@@ -2577,7 +2582,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -2585,7 +2590,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 194,
+    "failures": 195,
     "alerted": true
    },
    "Electrek": {
@@ -2683,6 +2688,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
