@@ -2469,15 +2469,15 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 14,
-  "consecutive_failures": 0
+  "calls": 15,
+  "consecutive_failures": 1
  },
  "ai_images": {
   "date": "2026-12-26",
   "count": 7
  },
  "last_post_at": "2026-12-26T04:01:01+00:00",
- "last_fetch_at": "2026-12-26T04:01:01+00:00",
+ "last_fetch_at": "2026-12-26T04:30:50+00:00",
  "next_gap_minutes": 94,
  "health": {
   "sources": {
@@ -2542,23 +2542,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "The Verge": {
@@ -2618,7 +2618,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 185,
+    "failures": 186,
     "alerted": true
    },
    "Electrek": {
@@ -2716,6 +2716,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
