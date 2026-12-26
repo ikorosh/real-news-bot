@@ -2020,37 +2020,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEF4WFhQeGdrVW82OXg2Qms3MkNnSC01Q0NGcWwwckJ1X3hHcF9RTnBKd01RbnJSMXlqcXZrQTd4NWFDVVBvMG1XcVVob2lfMjVVSDdEQU5RWkRwWFBCNVlWenJIWDI5UzFwdUJNeVN5SE0yU3IxY3JHaVRVYnktS2FJVlZLNGFtRjFRUVhLVzgwUTNmR0tmaU5rdE5qdw?oc=5",
-   "title": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens",
-   "summary": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens shattered.io",
-   "published": "2026-12-25T20:01:16+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEF4WFhQeGdrVW82OXg2Qms3MkNnSC01Q0NGcWwwckJ1X3hHcF9RTnBKd01RbnJSMXlqcXZrQTd4NWFDVVBvMG1XcVVob2lfMjVVSDdEQU5RWkRwWFBCNVlWenJIWDI5UzFwdUJNeVN5SE0yU3IxY3JHaVRVYnktS2FJVlZLNGFtRjFRUVhLVzgwUTNmR0tmaU5rdE5qdw?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEF4WFhQeGdrVW82OXg2Qms3MkNnSC01Q0NGcWwwckJ1X3hHcF9RTnBKd01RbnJSMXlqcXZrQTd4NWFDVVBvMG1XcVVob2lfMjVVSDdEQU5RWkRwWFBCNVlWenJIWDI5UzFwdUJNeVN5SE0yU3IxY3JHaVRVYnktS2FJVlZLNGFtRjFRUVhLVzgwUTNmR0tmaU5rdE5qdw?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "رقابت سنگین در قیمت‌گذاری مدل‌های هوش مصنوعی؛ Qwen در برابر DeepSeek",
-   "summary_fa": "رقابت بین مدل‌های هوش مصنوعی چینی حسابی داغ شده. در حالی که DeepSeek برای هر یک میلیون توکن ورودی حدود ۳۰ سنت هزینه می‌گیره، مدل Qwen با قیمت بسیار رقابتی ۶ سنت برای هر یک میلیون توکن، استانداردهای جدیدی رو در بازار تعیین کرده.\n\nاین کاهش قیمت‌ها باعث می‌شه توسعه‌دهنده‌ها بتونن با هزینه خیلی کمتری از مدل‌های قدرتمند در اپلیکیشن‌هاشون استفاده کنن. این موضوع نشون‌دهنده تلاش شرکت‌های بزرگ برای جذب بیشتر کاربران و تسلط بر بازار مدل‌های زبانی ارزان و سریع هست.",
-   "emoji": "🤖",
-   "image_prompt": "A conceptual balance scale made of polished metal sitting on a wooden table. On one side of the scale, a glowing blue digital cube representing AI intelligence, and on the other side, a stack of gold coins. The background is a clean, modern office environment with soft bokeh lighting, symbolizing the economic shift and competition in the AI industry.",
-   "added_at": "2026-12-25T20:30:51+00:00",
-   "queued_at": "2026-12-25T20:30:51+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wWWJVWVI5U2VOenhzcnQ3ejJEbUNxTGhTODJWT09jYlZxTm1lLU5WbGt3d3N5WDJ1Y3FBVUg1ZGZhWWtkTEgyNXFGN2lxdjVtaHJ1VmVXSGZlQkU?oc=5",
    "title": "What Is Meta Muse Video 2 and How Do You Use It?",
    "summary": "What Is Meta Muse Video 2 and How Do You Use It? shattered.io",
@@ -2175,37 +2144,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-   "title": "Hy4.1 Flash",
-   "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 102 # Comments: 14",
-   "published": "2026-12-25T19:50:33+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-     "post_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "تنسنت مدل جدید Hunyuan-Flash رو برای پردازش سریع‌تر معرفی کرد",
-   "summary_fa": "شرکت تنسنت مدل جدیدی به نام Hunyuan-Flash رو منتشر کرده که نسخه بهینه‌شده و سریع‌تر از مدل‌های قبلی این شرکت محسوب می‌شه. این مدل با هدف کاهش زمان پاسخ‌دهی و افزایش بهره‌وری در کاربردهای هوش مصنوعی مولد طراحی شده.\n\nاین مدل جدید برای توسعه‌دهندگانی که نیاز به اجرای سریع مدل‌های زبانی در مقیاس بزرگ دارن، ابزار کارآمدی به حساب میاد. جزئیات فنی و نحوه استفاده از این مدل در مخزن گیت‌هاب تنسنت قرار گرفته و برای کسانی که در حوزه توسعه مدل‌های زبانی فعالیت می‌کنن، قابل بررسی و استفاده هست.",
-   "emoji": "🧠",
-   "image_prompt": "A futuristic digital brain composed of interconnected glowing nodes and neural pathways. A stream of binary code flows rapidly into the center of the brain, symbolizing high-speed data processing. The scene is set against a dark, expansive background with subtle light particles, representing the vast scale of artificial intelligence, wide 16:9 frame.",
-   "added_at": "2026-12-26T01:00:58+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
@@ -2293,14 +2231,19 @@
    "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
    "title_fa": "ابزار جدید انویدیا؛ تبدیل کد به صحنه‌های سه‌بعدی در بلندر",
    "at": "2026-12-26T05:35:35+00:00"
+  },
+  {
+   "title": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens",
+   "title_fa": "رقابت سنگین در قیمت‌گذاری مدل‌های هوش مصنوعی؛ Qwen در برابر DeepSeek",
+   "at": "2026-12-26T07:01:05+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-26",
-  "total": 3,
+  "total": 4,
   "topics": {
    "world_major": 1,
-   "ai_tech": 2
+   "ai_tech": 3
   },
   "edu": 0
  },
@@ -2443,9 +2386,9 @@
   "date": "2026-12-26",
   "count": 7
  },
- "last_post_at": "2026-12-26T05:35:35+00:00",
+ "last_post_at": "2026-12-26T07:01:05+00:00",
  "last_fetch_at": "2026-12-26T06:58:00+00:00",
- "next_gap_minutes": 85,
+ "next_gap_minutes": 74,
  "health": {
   "sources": {
    "Apple ML": {
@@ -2683,6 +2626,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
