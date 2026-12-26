@@ -2047,7 +2047,15 @@
   "https://zoomit.ir/iran-news/473816-tehran-solar-power-land-allocation": "2026-12-26T08:40:53+00:00",
   "https://digiato.com/internet-network/spacex-patent-laser-links-transfer-phone-data-between-satellites": "2026-12-26T08:40:53+00:00",
   "https://bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss": "2026-12-26T08:40:53+00:00",
-  "https://aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss": "2026-12-26T08:40:53+00:00"
+  "https://aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss": "2026-12-26T08:40:53+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13720": "2026-12-26T09:10:43+00:00",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcGJIQjdWMmhkd0E5TzRXVnVkU0w2ZHJScWtOQ203WnhBUkU0OGR0WmtTZXI1N3dXdkF2SWoyRTlCTUgwdmRJZ2F2T0JKV19QNE8ybGZhTVRoU0hyVHkxT1JiSGRyZ2lfMkl0TzlpSEtJRlhvX01QNm9INXdpeXBHNTNoeUxHWERQSFk4UV8yMA?oc=5": "2026-12-26T09:10:43+00:00",
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM2cxcDhVYjEzM09FWmU0cEtpMG92NWF6VXEyTzItRFZWUjRpVmdxeXVqYlJFWDZRZ29iZ21DT3VjRWhMZ3hhbjZiX0NxVVd6ak1HckdPT3RWbm1RV21YWE8yaHM1d3ZTdWsyMk1tcDV4YXYxWlI2dFFjQ0FEZUdKNUtETTJZX3Q0VThiN3BIWlZSdU5QckZaeUt6eWpvdmFINGVj?oc=5": "2026-12-26T09:10:43+00:00",
+  "https://theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528": "2026-12-26T09:10:43+00:00",
+  "https://zoomit.ir/iran-news/473821-iran-domestic-messaging-apps-support-review": "2026-12-26T09:10:43+00:00",
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5": "2026-12-26T09:10:43+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss": "2026-12-26T09:10:43+00:00",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUll1aFpUYVFMd29adkZCNWRmQ3hLS2hLazk5aHBleVJVNHF2WWdydlYxS21faXVlOE5wdUVReTBXa2wwTVNEdDdHSGVkMW5BQUZoRXktSjdYM2dnS1J5eFRQdXV1eUFELVVqMUNBMTVDelk1akpZcTdoNWNXX1VKVmRiNXVKUTFaYk5HbXVyLWU2ZWNfTVVhUlAwaUlXdmRiRVJLU2haTUl2Z0pGS3d6T3BJTWFsZTQ?oc=5": "2026-12-26T09:10:43+00:00"
  },
  "queue": [
   {
@@ -2367,7 +2375,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 27,
+  "calls": 29,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2375,7 +2383,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T08:15:45+00:00",
- "last_fetch_at": "2026-12-26T08:40:53+00:00",
+ "last_fetch_at": "2026-12-26T09:10:43+00:00",
  "next_gap_minutes": 86,
  "health": {
   "sources": {
@@ -2508,7 +2516,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -2516,7 +2524,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 195,
+    "failures": 196,
     "alerted": true
    },
    "Electrek": {
