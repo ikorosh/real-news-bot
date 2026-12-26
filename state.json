@@ -1950,7 +1950,14 @@
   "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5": "2026-12-26T01:30:52+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss": "2026-12-26T01:30:52+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss": "2026-12-26T01:30:52+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss": "2026-12-26T01:30:52+00:00"
+  "https://aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss": "2026-12-26T01:30:52+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13718": "2026-12-26T02:00:58+00:00",
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSTd6SUk2a2dadjZESGJhbzBuTEVab2lHUnRyODR0a0xyMTItdVZZT0JXMDc3SE51cnQydUZGZnFNNEZobDJ0Y20tNEFnSnBqakJCWEZQNmdUTUVoSTBRU081aXVUMzl4VzZlTklSVFU5SkVNLW83LXhSbkFfdFZVbXRIbkNMVjhrdUhIbG1Nakw2elc0cWVmTVVrTVdwRkUzZmFNMUpTUEZQQQ?oc=5": "2026-12-26T02:00:58+00:00",
+  "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2": "2026-12-26T02:00:58+00:00",
+  "https://aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss": "2026-12-26T02:00:58+00:00",
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5": "2026-12-26T02:00:58+00:00",
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5": "2026-12-26T02:00:58+00:00",
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ3JieE0zVlhHQkoybzZhSGM5ek1vMzFVZkx4a2Y2bmU3djg5bWxQN19Kc2RFTGstUWE3QnNXc2hhc1BLc1AxMEtHa1JFNDNFZnVFcG16S19YZ0lXbzZWd0xkYUNWYzBjTjg5TlF3MFNYbWFqNmp1M093dWFZdWZ4cm9BQU44aWpJNG1pa3Y3U0lXY1U3eWc?oc=5": "2026-12-26T02:00:58+00:00"
  },
  "queue": [
   {
@@ -2233,37 +2240,6 @@
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-   "title": "Israeli strikes leave widespread destruction across Gaza",
-   "summary": "Israeli strikes leave widespread destruction across Gaza",
-   "published": "2026-12-25T19:15:44+00:00",
-   "source_name": "Al Jazeera",
-   "tier": "world",
-   "topic_hint": "world_major",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "tier": "world",
-     "type": "feed",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-     "post_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 9,
-   "topic": "world_major",
-   "category": "war",
-   "title_fa": "تخریب گسترده در غزه در پی حملات اسرائیل",
-   "summary_fa": "حملات اخیر اسرائیل به مناطق مختلف غزه منجر به تخریب‌های گسترده در زیرساخت‌ها و مناطق مسکونی شده است. گزارش‌ها حاکی از آسیب‌های جدی به ساختمان‌ها و وضعیت بحرانی در این منطقه است.\n\nاین حملات در ادامه تنش‌های شدید در منطقه صورت گرفته و وضعیت انسانی در غزه را به شدت تحت تأثیر قرار داده است. نهادهای بین‌المللی نسبت به ابعاد این تخریب‌ها و پیامدهای آن برای غیرنظامیان هشدار داده‌اند.",
-   "emoji": "⚔️",
-   "image_prompt": "A wide-angle shot of a cityscape in ruins, with piles of concrete and twisted metal under a dusty, grey sky. In the distance, silhouettes of smoke rise from partially destroyed buildings. The scene is somber and desolate, focusing on the scale of destruction. A classical statue head lies partially buried in the rubble in the foreground, captured in a wide 16:9 frame.",
-   "added_at": "2026-12-25T20:00:56+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false
   }
  ],
  "recent_published": [
@@ -2356,12 +2332,19 @@
    "title": "[edu tip] OpenAI prompt engineering",
    "title_fa": "با استفاده از مثال‌های متنوع، دقت مدل را در انجام وظایف جدید بالا ببرید",
    "at": "2026-12-25T13:50:39+00:00"
+  },
+  {
+   "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+   "title_fa": "حمله موشکی به کی‌یف پس از پایان آتش‌بس کریسمس",
+   "at": "2026-12-26T02:00:58+00:00"
   }
  ],
  "posted": {
   "date": "2026-12-26",
-  "total": 0,
-  "topics": {},
+  "total": 1,
+  "topics": {
+   "world_major": 1
+  },
   "edu": 0
  },
  "inbox": {
@@ -2496,16 +2479,16 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 7,
+  "calls": 9,
   "consecutive_failures": 0
  },
  "ai_images": {
-  "date": "2026-12-25",
-  "count": 7
+  "date": "2026-12-26",
+  "count": 1
  },
- "last_post_at": "2026-12-25T13:50:39+00:00",
- "last_fetch_at": "2026-12-26T01:30:52+00:00",
- "next_gap_minutes": 78,
+ "last_post_at": "2026-12-26T02:00:58+00:00",
+ "last_fetch_at": "2026-12-26T02:00:58+00:00",
+ "next_gap_minutes": 51,
  "health": {
   "sources": {
    "Apple ML": {
@@ -2645,7 +2628,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 180,
+    "failures": 181,
     "alerted": true
    },
    "Electrek": {
@@ -2733,7 +2716,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
@@ -2743,6 +2726,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
