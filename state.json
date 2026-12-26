@@ -2068,7 +2068,19 @@
   "https://zoomit.ir/iran-news/473830-tehran-odd-even-traffic-school-bus": "2026-12-26T09:40:42+00:00",
   "https://aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss": "2026-12-26T09:40:42+00:00",
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR1lSM3BLNURLd05JaXZpbFFZRTh5VmgxYUZTckRUVm84ZVd2WURzZGtURFpuMklfcW9PRGpWZnR5VWxja3VXMFJ6X1A5Y0RVYnZyQmxta2RXLUM5ekJENUs3Z3hZM3oyY0tmN3pMT2cwckFEb2trMVFuR3U3TFM1WVFYdTNsdFBWWUNnaDdJMW1mdDFybzJ5Y2RlYi1PeEFSQWc?oc=5": "2026-12-26T09:40:42+00:00",
-  "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBJQmVmQkNENXZhMGRlTFh2Mkh6cUhHc2REN3prU2RDdkNlSHZ5bDRoZDVrUG9ieVpGMXM5VmZVMWFhWXM?oc=5": "2026-12-26T09:40:42+00:00"
+  "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBJQmVmQkNENXZhMGRlTFh2Mkh6cUhHc2REN3prU2RDdkNlSHZ5bDRoZDVrUG9ieVpGMXM5VmZVMWFhWXM?oc=5": "2026-12-26T09:40:42+00:00",
+  "https://wired.com/story/att-vs-tmobile": "2026-12-26T10:10:37+00:00",
+  "https://wired.com/story/youll-need-to-update-your-phone-more-often-now": "2026-12-26T10:10:37+00:00",
+  "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less": "2026-12-26T10:10:37+00:00",
+  "https://zoomit.ir/iran-news/473835-tehran-metro-expansion-seven-year-plan": "2026-12-26T10:10:37+00:00",
+  "https://digiato.com/computers-hardware/tsmc-97-percent-capacity-utilization": "2026-12-26T10:10:37+00:00",
+  "https://zoomit.ir/pr/473837-tapsi-shop-qcommerce-shopping-experience": "2026-12-26T10:10:37+00:00",
+  "https://zoomit.ir/iran-news/473836-government-employee-salary-1406-https-www-tasnimnews-ir": "2026-12-26T10:10:37+00:00",
+  "https://zoomit.ir/iran-news/473834-digital-national-id-sahim-portal": "2026-12-26T10:10:37+00:00",
+  "https://aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss": "2026-12-26T10:10:37+00:00",
+  "https://aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss": "2026-12-26T10:10:37+00:00",
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5": "2026-12-26T10:10:37+00:00",
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTltYVpidEhHVVVlSkFIZTdIRktDSkxBbUxnaFRfTWtabjVJTUxqX1hxMmNhcjM4QzJNQjVRMmpRVlBENEd0X0dVU1dfWTJMLWplMFF0bWVveUlHYk90NFlxNEJYemF4YXF1VHZuM1R2OVNreHdiVUpfSDNDT1FCX0VTenNMbndhX3pQRnFJQlFXMm9XNU94bUczQ0FpbnY5MEZTNUxoczM?oc=5": "2026-12-26T10:10:37+00:00"
  },
  "queue": [
   {
@@ -2130,6 +2142,37 @@
    "image_prompt": "A split-screen visual showing a heavy, cluttered digital interface on one side and a sleek, minimalist, and fast-loading interface on the other. A stylized gear mechanism made of code blocks is being replaced by a modern, efficient engine component. The scene is set in a clean, high-tech digital space, emphasizing the transition from resource-heavy software to optimized, high-performance code in a wide 16:9 frame.",
    "added_at": "2026-12-26T09:40:42+00:00",
    "queued_at": "2026-12-26T09:40:42+00:00",
+   "attempts": 0,
+   "photo_sent": false
+  },
+  {
+   "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+   "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+   "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
+   "published": "2026-12-26T09:48:43+00:00",
+   "source_name": "The Decoder",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://the-decoder.com/wp-content/uploads/2026/11/tencent_Logo.png",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+     "post_url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "مدل جدید Tencent با نام Hy4.1 Flash برای کارهای اداری معرفی شد",
+   "summary_fa": "شرکت Tencent مدل جدیدی به اسم Hy4.1 Flash رو معرفی کرده که به طور اختصاصی برای کارهای اداری و استفاده از کامپیوتر بهینه شده. این مدل که از نوع open-weight هست، ادعا می‌کنه که عملکردش در کارهای دفتری خیلی به مدل Deepseek نزدیکه، اما با هزینه‌ای به‌مراتب کمتر اجرا می‌شه.\n\nاین مدل برای کسایی که دنبال ابزاری برای اتوماسیون کارهای روزمره اداری و تعامل با محیط دسکتاپ هستن، گزینه جذابی به حساب میاد. تمرکز اصلی این مدل روی بهره‌وری و کاهش هزینه‌های پردازشی برای شرکت‌ها و کاربرانی هست که نیاز به مدل‌های زبانی سریع و اقتصادی دارن.",
+   "emoji": "🤖",
+   "image_prompt": "A 16:9 wide shot of a futuristic office desk with a glowing holographic interface showing data processing charts. A robotic hand is interacting with a digital document on a screen. In the background, abstract neural network connections pulse with light, symbolizing the efficiency of the new AI model. The scene is clean, professional, and emphasizes the integration of AI into daily office tasks.",
+   "added_at": "2026-12-26T10:10:37+00:00",
+   "queued_at": "2026-12-26T10:10:37+00:00",
    "attempts": 0,
    "photo_sent": false
   }
@@ -2362,7 +2405,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 32,
+  "calls": 35,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2370,7 +2413,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T09:45:42+00:00",
- "last_fetch_at": "2026-12-26T09:40:42+00:00",
+ "last_fetch_at": "2026-12-26T10:10:37+00:00",
  "next_gap_minutes": 70,
  "health": {
   "sources": {
@@ -2511,7 +2554,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 197,
+    "failures": 198,
     "alerted": true
    },
    "Electrek": {
@@ -2609,6 +2652,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
