@@ -2345,40 +2345,6 @@
  },
  "queue": [
   {
-   "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-   "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
-   "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
-   "published": "2026-12-26T09:48:43+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/11/tencent_Logo.png",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-     "post_url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل جدید Tencent با نام Hy4.1 Flash برای کارهای اداری معرفی شد",
-   "summary_fa": "شرکت Tencent مدل جدیدی به اسم Hy4.1 Flash رو معرفی کرده که به طور اختصاصی برای کارهای اداری و استفاده از کامپیوتر بهینه شده. این مدل که از نوع open-weight هست، ادعا می‌کنه که عملکردش در کارهای دفتری خیلی به مدل Deepseek نزدیکه، اما با هزینه‌ای به‌مراتب کمتر اجرا می‌شه.\n\nاین مدل برای کسایی که دنبال ابزاری برای اتوماسیون کارهای روزمره اداری و تعامل با محیط دسکتاپ هستن، گزینه جذابی به حساب میاد. تمرکز اصلی این مدل روی بهره‌وری و کاهش هزینه‌های پردازشی برای شرکت‌ها و کاربرانی هست که نیاز به مدل‌های زبانی سریع و اقتصادی دارن.",
-   "emoji": "🤖",
-   "image_prompt": "A 16:9 wide shot of a futuristic office desk with a glowing holographic interface showing data processing charts. A robotic hand is interacting with a digital document on a screen. In the background, abstract neural network connections pulse with light, symbolizing the efficiency of the new AI model. The scene is clean, professional, and emphasizes the integration of AI into daily office tasks.",
-   "added_at": "2026-12-26T10:10:37+00:00",
-   "queued_at": "2026-12-26T10:10:37+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
    "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
    "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder .",
