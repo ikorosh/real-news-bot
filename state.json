@@ -2051,37 +2051,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wWWJVWVI5U2VOenhzcnQ3ejJEbUNxTGhTODJWT09jYlZxTm1lLU5WbGt3d3N5WDJ1Y3FBVUg1ZGZhWWtkTEgyNXFGN2lxdjVtaHJ1VmVXSGZlQkU?oc=5",
-   "title": "What Is Meta Muse Video 2 and How Do You Use It?",
-   "summary": "What Is Meta Muse Video 2 and How Do You Use It? shattered.io",
-   "published": "2026-12-25T18:16:25+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wWWJVWVI5U2VOenhzcnQ3ejJEbUNxTGhTODJWT09jYlZxTm1lLU5WbGt3d3N5WDJ1Y3FBVUg1ZGZhWWtkTEgyNXFGN2lxdjVtaHJ1VmVXSGZlQkU?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wWWJVWVI5U2VOenhzcnQ3ejJEbUNxTGhTODJWT09jYlZxTm1lLU5WbGt3d3N5WDJ1Y3FBVUg1ZGZhWWtkTEgyNXFGN2lxdjVtaHJ1VmVXSGZlQkU?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "معرفی مدل Muse Video 2 از متا برای تولید ویدئوهای باکیفیت",
-   "summary_fa": "متا مدل جدید Muse Video 2 رو معرفی کرده که برای تولید ویدئوهای باکیفیت و دقیق طراحی شده. این مدل از معماری خاصی استفاده می‌کنه که سرعت و کیفیت رو در کنار هم بالا می‌بره و می‌تونه ویدئوهایی با جزئیات بصری خیلی خوب بر اساس دستورات متنی بسازه.\n\nاین ابزار برای کسایی که توی حوزه تولید محتوا و ویدئو فعالیت می‌کنن خیلی کاربردیه. برای استفاده ازش می‌تونید به وب‌سایت‌های مرتبط که این مدل رو پیاده‌سازی کردن سر بزنید و با وارد کردن متن، خروجی ویدئویی بگیرید. این مدل در حال حاضر برای تست و استفاده در دسترس عموم قرار گرفته.",
-   "emoji": "🤖",
-   "image_prompt": "A high-tech digital canvas floating in a dark void, displaying a cinematic landscape transitioning from a sketch to a photorealistic video frame. A silhouette of a person stands in front of the canvas, holding a glowing digital brush. Floating geometric shapes and data streams surround the scene, representing the generative process of the AI model. The composition is wide and balanced, focusing on the transformation of light and pixels into a coherent visual story.",
-   "added_at": "2026-12-25T21:01:04+00:00",
-   "queued_at": "2026-12-25T21:01:04+00:00",
-   "attempts": 0,
-   "photo_sent": false
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5",
    "title": "Best Free AI Models 2026: What's Free and Where to Use It",
    "summary": "Best Free AI Models 2026: What's Free and Where to Use It Fello AI",
@@ -2307,44 +2276,6 @@
  "inbox": {
   "offset": 946222560,
   "drafts": {
-   "18": {
-    "url": "https://x.com/i/status/2135877746668585342?mx=2",
-    "title": "ساخت یک بازی جهان‌باز با کمک مدل هوش مصنوعی GPT-Ada",
-    "summary": "",
-    "published": "",
-    "source_name": "",
-    "tier": "media",
-    "topic_hint": "",
-    "image_url": "",
-    "sources": [
-     {
-      "name": "admin",
-      "tier": "official",
-      "type": "feed",
-      "url": "https://x.com/i/status/2135877746668585342?mx=2",
-      "post_url": ""
-     }
-    ],
-    "alias_urls": [],
-    "importance": 8,
-    "topic": "admin",
-    "category": "ai",
-    "title_fa": "ساخت یک بازی جهان‌باز با کمک مدل هوش مصنوعی GPT-Ada",
-    "summary_fa": "تیم Higgsfield موفق شده با استفاده از مدل هوش مصنوعی GPT-Ada و ترکیب آن با ابزارهای مختلف، یک بازی اکشن جهان‌باز به نام Palm Heat طراحی کند. این پروژه که حال‌وهوایی مشابه بازی‌های سبک GTA دارد، صرفاً یک ویدیو نیست و یک بازی کاملاً قابل اجرا روی کامپیوتر محسوب می‌شود.\n\nدر فرآیند ساخت این بازی از موتور Unreal Engine برای توسعه، پلاگین Higgsfield برای تولید دارایی‌های گرافیکی و زیرساخت GPU این تیم برای رندر استفاده شده است. سازندگان اعلام کرده‌اند که پس از آزمایش‌های متعدد و مصرف بیش از ۴۰ میلیارد توکن، GPT-Ada را بهترین مدل برای کارهای خلاقانه یافته‌اند. سورس کد کامل این پروژه نیز برای استفاده عموم منتشر شده است.",
-    "emoji": "",
-    "image_prompt": "A conceptual representation of a digital game world being constructed by abstract artificial intelligence nodes. Floating geometric shapes, wireframe structures, and glowing data streams forming a landscape. The scene depicts the intersection of code and creative design, with digital assets assembling into a cohesive environment. The atmosphere is focused on the technical process of software development and generative modeling, emphasizing the creation of a virtual space through algorithmic logic and computational power.",
-    "added_at": "",
-    "queued_at": "",
-    "attempts": 0,
-    "photo_sent": false,
-    "media": [
-     {
-      "type": "video",
-      "id": "BAACAgQAAxkBAAMSayzeKtToPqeUh4ROC1ljGI416AIAAoEiAAKHb2hRBsSLZ5mRvaQ9BA"
-     }
-    ],
-    "created": "2026-12-24T09:00:58+00:00"
-   },
    "23": {
     "url": "https://github.com/PostHog/tastelab/releases/latest",
     "title": "معرفی ابزار TasteLab برای پیش‌نمایش طرح‌های رابط کاربری پیش از کدنویسی توسط ایجنت‌ها",
