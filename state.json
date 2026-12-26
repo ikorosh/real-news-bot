@@ -2265,7 +2265,19 @@
   "https://zoomit.ir/business/473781-china-chipmaking-equipment-imports-record": "2026-12-26T18:00:56+00:00",
   "https://digiato.com/articles/toranj-foreign-currency-investment-fund-vs-bank-deposit": "2026-12-26T18:00:56+00:00",
   "https://zoomit.ir/biology/473865-neon-tetra-fish-cells-microscopic-laser": "2026-12-26T18:00:56+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss": "2026-12-26T18:00:56+00:00"
+  "https://aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss": "2026-12-26T18:00:56+00:00",
+  "https://engadget.com/2352646/why-spacex-starship-no-landing-legs": "2026-12-26T18:30:51+00:00",
+  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back": "2026-12-26T18:30:51+00:00",
+  "https://engadget.com/2354311/apps-we-want-on-android-auto": "2026-12-26T18:30:51+00:00",
+  "https://engadget.com/2352641/how-to-turn-smartphone-into-satellite-phone": "2026-12-26T18:30:51+00:00",
+  "https://engadget.com/2352639/favorite-gadgets-serve-extra-winter-purpose": "2026-12-26T18:30:51+00:00",
+  "https://zoomit.ir/iran-news/473831-crypto-custodians-insurance-iran-draft-bill": "2026-12-26T18:30:51+00:00",
+  "https://news.ycombinator.com/item?id=51061126": "2026-12-26T18:30:51+00:00",
+  "https://bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss": "2026-12-26T18:30:51+00:00",
+  "https://bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss": "2026-12-26T18:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50am9UZ1NfclJ6b0lFQnBrNzFISGp0cnYtWVZxLWN5M2o4LVlVV1VNQ3pIeGNycGtnMXdlSGFLRUpqMVY3dm8yOVgtWFI0UC1abi1QXzA2THZ0OFVBbjRSRlhuQ29IdEU?oc=5": "2026-12-26T18:30:51+00:00",
+  "https://aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss": "2026-12-26T18:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0F1VmFPU3ZLUWRZQUFvdHQ0T2dHd3R4ekp6ZEhBTVN5NGZpbjA4ZTFIemNTbW5mNHU5OW5VSGZzYVRBUVo0MjE5Mjd2cUF5bUJacTR4Q2pHZ1RTYkVNYWdzdFR5U1RLZFpncHE4NGs1blRZN2ZKaHhfWVJBbFd5Vnl3elpsUFpaWDVHa2NITE83dVk?oc=5": "2026-12-26T18:30:51+00:00"
  },
  "queue": [
   {
@@ -2944,7 +2956,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 74,
+  "calls": 76,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2952,7 +2964,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-26T18:00:56+00:00",
+ "last_fetch_at": "2026-12-26T18:30:51+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -3093,7 +3105,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 214,
+    "failures": 215,
     "alerted": true
    },
    "Electrek": {
@@ -3177,11 +3189,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    }
   },
