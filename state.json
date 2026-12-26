@@ -2352,7 +2352,11 @@
   "https://stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root": "2026-12-26T22:40:43+00:00",
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZmUzakd3Z0FpMXprTGs2WFFxNUUyOHd0OE5KbWFEOU5xaHRaZjRzQnI3a21xOE0ybjNLbF8wTHdEQmNJdVhSN0pkR19hS3pReFhmVndma1FCLVpKZkJCcDR4N3lnaUhWZVZmSHdncnFvMEJUUkJYMnlFcUJYLXN0VWdxNjFZQ3BkNFRuajN3ZHpMcF9NRHpQanBVVXZIeUh1djc5VkRnbDZOcFU?oc=5": "2026-12-26T22:40:43+00:00",
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16eW1Td0daU1ZoSWxZbzZwUHFJZ1JQRmRnbmRLRXJPZkt4dmtLWDdfenJtZDA3WENFYnZ2eDQ4TlYxOVVGNWpCTndyLUZSSXRyVEVrSDY2QWtYOFBlQzRvcGxfd1U3WE9a?oc=5": "2026-12-26T22:40:43+00:00",
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5": "2026-12-26T22:40:43+00:00"
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5": "2026-12-26T22:40:43+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13724": "2026-12-26T23:10:41+00:00",
+  "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7": "2026-12-26T23:10:41+00:00",
+  "https://zoomit.ir/cryptocurrency/473804-launchnodes-lido-validators-exit-breach": "2026-12-26T23:10:41+00:00",
+  "https://aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss": "2026-12-26T23:10:41+00:00"
  },
  "queue": [
   {
@@ -3099,7 +3103,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 91,
+  "calls": 92,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3107,7 +3111,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-26T22:40:43+00:00",
+ "last_fetch_at": "2026-12-26T23:10:41+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -3248,7 +3252,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 224,
+    "failures": 225,
     "alerted": true
    },
    "Electrek": {
