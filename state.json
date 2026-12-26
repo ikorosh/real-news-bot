@@ -2320,7 +2320,19 @@
   "https://engadget.com/2352876/handheld-gaming-pc-most-powerful-2026": "2026-12-26T20:50:53+00:00",
   "https://engadget.com/2352725/ios-27-coolest-new-features-released-in-2026": "2026-12-26T20:50:53+00:00",
   "https://zoomit.ir/space/473874-bepicolombo-sunshield-deployment-failure": "2026-12-26T20:50:53+00:00",
-  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYkRiZ1hnY1Jnc2FhM0FXOE41dk8xd29zQ1FHd2stZmRnSkN3OHBTYl90OGFhcnVRSWN0OV9YUFlkUGtEMWtZOTdRVmRvX3VaeUtXb3kwcHFXV3lveGZFcm54VmVHTXRiekZoZXA1UTlCZjdSaW11cUZBemt0eDE5WW93?oc=5": "2026-12-26T20:50:53+00:00"
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYkRiZ1hnY1Jnc2FhM0FXOE41dk8xd29zQ1FHd2stZmRnSkN3OHBTYl90OGFhcnVRSWN0OV9YUFlkUGtEMWtZOTdRVmRvX3VaeUtXb3kwcHFXV3lveGZFcm54VmVHTXRiekZoZXA1UTlCZjdSaW11cUZBemt0eDE5WW93?oc=5": "2026-12-26T20:50:53+00:00",
+  "https://engadget.com/2352886/how-much-siriusxm-cost-2020-vs-2026": "2026-12-26T21:20:40+00:00",
+  "https://engadget.com/2354316/most-valuable-vintage-gadgets": "2026-12-26T21:20:40+00:00",
+  "https://engadget.com/2352880/how-fitbit-changed-2007-vs-2026": "2026-12-26T21:20:40+00:00",
+  "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers": "2026-12-26T21:20:40+00:00",
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PWXJ4dzU0azhoenRfbUZWcFlNV0dRSWhDd3hpWWl3MUhkZkIxeXNyUXpUbFdNYmg3bmE5ZTQyYmJKS250WDRYRHF5TGRNdFBEaW1xZTVlNnl1ZEFjVVdkTWlIZnZOcUJDV2RPMDRuSHN4clA1S2ZUa3gxb0JvUQ?oc=5": "2026-12-26T21:20:40+00:00",
+  "https://news.ycombinator.com/item?id=51063812": "2026-12-26T21:20:40+00:00",
+  "https://status.blackboard.com/incidents/c35ypdd8l8zq": "2026-12-26T21:20:40+00:00",
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTB5bnEwSXBpRGFBSy1fVkFqZ2Z1QnB3N0NSNnFHVGJITlBiTlk3T0w2OFdyY2lQWEdkdVhyQ1kzb1pSNC1ZNGdZTXpJX3dLQnFMN2diZmFTVUFGZXRUX1pMQ1V0M2NfLTJLS3MwaDZRWjZhdXNaQzVnSy1XY3IySk1Rb29XX3RrRG1V?oc=5": "2026-12-26T21:20:40+00:00",
+  "https://aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss": "2026-12-26T21:20:40+00:00",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5": "2026-12-26T21:20:40+00:00",
+  "https://bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss": "2026-12-26T21:20:40+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss": "2026-12-26T21:20:40+00:00"
  },
  "queue": [
   {
@@ -3033,7 +3045,7 @@
  },
  "gemini": {
   "date": "2026-12-26",
-  "calls": 84,
+  "calls": 86,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3041,7 +3053,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-26T20:50:53+00:00",
+ "last_fetch_at": "2026-12-26T21:20:40+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -3174,7 +3186,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -3182,7 +3194,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 220,
+    "failures": 221,
     "alerted": true
    },
    "Electrek": {
