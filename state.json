@@ -2661,7 +2661,22 @@
   "https://interestingengineering.com/military/us-navy-ar-smart-glasses": "2026-12-27T15:00:58+00:00",
   "https://tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides": "2026-12-27T15:00:58+00:00",
   "https://engadget.com/2353339/turn-google-photos-into-stickers-android": "2026-12-27T15:00:58+00:00",
-  "https://zoomit.ir/report/473925-iran-budget-1406-digital-economy": "2026-12-27T15:00:58+00:00"
+  "https://zoomit.ir/report/473925-iran-budget-1406-digital-economy": "2026-12-27T15:00:58+00:00",
+  "https://tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead": "2026-12-27T15:31:08+00:00",
+  "https://engadget.com/2353351/selling-solar-power-back-to-grid-explained": "2026-12-27T15:31:08+00:00",
+  "https://engadget.com/2352441/iphone-calendar-pro-tips-organize-life": "2026-12-27T15:31:08+00:00",
+  "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work": "2026-12-27T15:31:08+00:00",
+  "https://engadget.com/2353350/iphone-apps-managing-money-like-pro": "2026-12-27T15:31:08+00:00",
+  "https://tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds": "2026-12-27T15:31:08+00:00",
+  "https://zoomit.ir/security/473829-north-korean-hackers-ai-crypto-theft": "2026-12-27T15:31:08+00:00",
+  "https://digiato.com/promoted/tapsell-take-of-iran-future-digital-ads": "2026-12-27T15:31:08+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss": "2026-12-27T15:31:08+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss": "2026-12-27T15:31:08+00:00",
+  "https://aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss": "2026-12-27T15:31:08+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss": "2026-12-27T15:31:08+00:00",
+  "https://bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss": "2026-12-27T15:31:08+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss": "2026-12-27T15:31:08+00:00",
+  "https://aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss": "2026-12-27T15:31:08+00:00"
  },
  "queue": [
   {
@@ -3012,7 +3027,7 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 55,
+  "calls": 57,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3020,7 +3035,7 @@
   "count": 4
  },
  "last_post_at": "2026-12-27T13:40:45+00:00",
- "last_fetch_at": "2026-12-27T15:00:58+00:00",
+ "last_fetch_at": "2026-12-27T15:31:08+00:00",
  "next_gap_minutes": 126,
  "health": {
   "sources": {
@@ -3153,7 +3168,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -3161,7 +3176,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 258,
+    "failures": 259,
     "alerted": true
    },
    "Electrek": {
@@ -3181,7 +3196,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
@@ -3193,7 +3208,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Simon Willison": {
@@ -3245,7 +3260,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "AP": {
