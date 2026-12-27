@@ -2653,7 +2653,15 @@
   "https://aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss": "2026-12-27T14:30:50+00:00",
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5": "2026-12-27T14:30:50+00:00",
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5": "2026-12-27T14:30:50+00:00",
-  "https://bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss": "2026-12-27T14:30:50+00:00"
+  "https://bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss": "2026-12-27T14:30:50+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13733": "2026-12-27T15:00:58+00:00",
+  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": "2026-12-27T15:00:58+00:00",
+  "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield": "2026-12-27T15:00:58+00:00",
+  "https://engadget.com/2353349/using-anker-headphones-pros-cons": "2026-12-27T15:00:58+00:00",
+  "https://interestingengineering.com/military/us-navy-ar-smart-glasses": "2026-12-27T15:00:58+00:00",
+  "https://tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides": "2026-12-27T15:00:58+00:00",
+  "https://engadget.com/2353339/turn-google-photos-into-stickers-android": "2026-12-27T15:00:58+00:00",
+  "https://zoomit.ir/report/473925-iran-budget-1406-digital-economy": "2026-12-27T15:00:58+00:00"
  },
  "queue": [
   {
@@ -3004,7 +3012,7 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 54,
+  "calls": 55,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3012,7 +3020,7 @@
   "count": 4
  },
  "last_post_at": "2026-12-27T13:40:45+00:00",
- "last_fetch_at": "2026-12-27T14:30:50+00:00",
+ "last_fetch_at": "2026-12-27T15:00:58+00:00",
  "next_gap_minutes": 126,
  "health": {
   "sources": {
@@ -3153,7 +3161,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 257,
+    "failures": 258,
     "alerted": true
    },
    "Electrek": {
@@ -3185,7 +3193,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -3237,7 +3245,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
