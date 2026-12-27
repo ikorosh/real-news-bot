@@ -2402,50 +2402,6 @@
  },
  "queue": [
   {
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-   "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops",
-   "summary": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
-   "published": "2026-12-26T14:00:00+00:00",
-   "source_name": "Tom's Hardware",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.mos.cms.futurecdn.net/W56GEgM7rNEJuGFghffLiX-1920-80.jpg",
-   "sources": [
-    {
-     "name": "Tom's Hardware",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-     "post_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPZ2tkcnpUYnVZU005UkIyLUxRcjVDTE15aWtlUUhPWmVFTmRUbnk1OFl2Z1FiMU5jRjR4RExRSllrU0RZMVExcGdyLVUwU25CTlN5SkJiVF9pMWd1aU9ZSWZfdFZLN1BKNUcwSjFmejE0QmpRcmhESjFPT0lJRXIwWmFPOFhqWGNpeFl3OUhXQkpIb0Vid2FsZ0JiRTBtQ3BuaWhGSjFtbmNkVmxVWTQ5MDVGVWR2X1psaXpjVm1YRXJhckVQa2s3Y28tczNQcHc2MV9ubEFPMFM5YTRkNVZ6cGJyQTBpSGdOQXhxZnZQS01qbEE0RjJuS2ZwUzNWSUIzZ1Zmb3dwanZBYW1LREJWSFZxTDBXSWtiV3NxSlFINjdpNU0xTTVPY2hYbnU5MnFPVjJwY1ZvY0ctdGpSbC1qWmt1dFlUd2hHeS13ZHFLS1AxdzBCcUpYY3RhWmhyOTA?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPZ2tkcnpUYnVZU005UkIyLUxRcjVDTE15aWtlUUhPWmVFTmRUbnk1OFl2Z1FiMU5jRjR4RExRSllrU0RZMVExcGdyLVUwU25CTlN5SkJiVF9pMWd1aU9ZSWZfdFZLN1BKNUcwSjFmejE0QmpRcmhESjFPT0lJRXIwWmFPOFhqWGNpeFl3OUhXQkpIb0Vid2FsZ0JiRTBtQ3BuaWhGSjFtbmNkVmxVWTQ5MDVGVWR2X1psaXpjVm1YRXJhckVQa2s3Y28tczNQcHc2MV9ubEFPMFM5YTRkNVZ6cGJyQTBpSGdOQXhxZnZQS01qbEE0RjJuS2ZwUzNWSUIzZ1Zmb3dwanZBYW1LREJWSFZxTDBXSWtiV3NxSlFINjdpNU0xTTVPY2hYbnU5MnFPVjJwY1ZvY0ctdGpSbC1qWmt1dFlUd2hHeS13ZHFLS1AxdzBCcUpYY3RhWmhyOTA?oc=5"
-    }
-   ],
-   "alias_urls": [
-    "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPZ2tkcnpUYnVZU005UkIyLUxRcjVDTE15aWtlUUhPWmVFTmRUbnk1OFl2Z1FiMU5jRjR4RExRSllrU0RZMVExcGdyLVUwU25CTlN5SkJiVF9pMWd1aU9ZSWZfdFZLN1BKNUcwSjFmejE0QmpRcmhESjFPT0lJRXIwWmFPOFhqWGNpeFl3OUhXQkpIb0Vid2FsZ0JiRTBtQ3BuaWhGSjFtbmNkVmxVWTQ5MDVGVWR2X1psaXpjVm1YRXJhckVQa2s3Y28tczNQcHc2MV9ubEFPMFM5YTRkNVZ6cGJyQTBpSGdOQXhxZnZQS01qbEE0RjJuS2ZwUzNWSUIzZ1Zmb3dwanZBYW1LREJWSFZxTDBXSWtiV3NxSlFINjdpNU0xTTVPY2hYbnU5MnFPVjJwY1ZvY0ctdGpSbC1qWmt1dFlUd2hHeS13ZHFLS1AxdzBCcUpYY3RhWmhyOTA?oc=5",
-    "https://tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل هوش مصنوعی Neutrino-2؛ اجرای مدل‌های سنگین روی مک‌بوک و کارت گرافیک معمولی",
-   "summary_fa": "استارتاپ Fermion Research موفق شده مدل هوش مصنوعی Inkling 2 Mini رو بهینه‌سازی کنه و اون رو در قالب یک فایل ۴.۸ گیگابایتی با نام Neutrino-2 ارائه بده. این مدل که ۲۶.۴ میلیارد پارامتر داره، حالا روی سیستم‌های معمولی مثل مک‌بوک ایر با ۱۶ گیگابایت رم و کارت‌های گرافیک ۸ گیگابایتی انویدیا قابل اجراست.\n\nاین مدل می‌تونه با سرعت ۱۰۲ توکن در ثانیه پاسخ بده که برای اجرای محلی (Local) بسیار سریعه. البته گزارش‌هایی از کاربران اولیه منتشر شده که نشون می‌ده مدل گاهی دچار حلقه تکرار می‌شه و نیاز به بهبودهای بیشتر داره.",
-   "emoji": "🧠",
-   "image_prompt": "A close-up of a sleek, thin laptop and a high-end graphics card sitting on a clean wooden desk. Glowing digital data streams flow from the devices into the air, forming a complex, shimmering neural network structure. The scene is minimalist and professional. The focus is on the hardware, with soft bokeh lighting in the background. The atmosphere suggests high-performance computing and advanced software optimization.",
-   "added_at": "2026-12-26T14:30:51+00:00",
-   "queued_at": "2026-12-26T14:30:51+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
    "title": "macOS 27 runs natively on a Raspberry Pi 5 with a single command — open-source Project Malum and Pectin tools use custom Metal drivers and kernelcache translation, no emulation required",
    "summary": "A duo of open-source tools, called Project Malum and Pectin, can install and run macOS 27.2.1 directly on a Raspberry Pi 5, Compute Module 5 (IO Board), or Pi 500+ through kernelcache translation and a custom Metal graphics driver.",
