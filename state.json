@@ -2662,40 +2662,6 @@
    "message_id": 0
   },
   {
-   "url": "https://digiato.com/artificial-intelligence/neutrino-2-ai-model-runs-on-macbook-air-with-just-16gb-of-ram",
-   "title": "این مدل جدید ۲۶ میلیارد پارامتری روی مک‌بوک ایر یا کارت گرافیک ۸ گیگابایتی اجرا می‌شود",
-   "summary": "مدل استدلالی Neutrino-2 با ۲۶.۴ میلیارد پارامتر و حجم ۴.۸ گیگابایتی، روی مک‌بوک ایر و سیستم‌های مجهز به ۸ گیگابایت VRAM اجرا می‌شود. The post این مدل جدید ۲۶ میلیارد پارامتری روی مک‌بوک ایر یا کارت گرافیک ۸ گیگابایتی اجرا می‌شود appeared first on دیجیاتو .",
-   "published": "2026-12-27T10:03:00+00:00",
-   "source_name": "Digiato",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://static.digiato.com/digiato/2026/12/Neutrino-2-Laptop-Studio-Setup.webp",
-   "sources": [
-    {
-     "name": "Digiato",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://digiato.com/artificial-intelligence/neutrino-2-ai-model-runs-on-macbook-air-with-just-16gb-of-ram",
-     "post_url": "https://digiato.com/artificial-intelligence/neutrino-2-ai-model-runs-on-macbook-air-with-just-16gb-of-ram"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل هوش مصنوعی Neutrino-2 با ۲۶ میلیارد پارامتر روی سیستم‌های معمولی اجرا می‌شه",
-   "summary_fa": "مدل جدید Neutrino-2 با ۲۶.۴ میلیارد پارامتر معرفی شده که با وجود حجم کم ۴.۸ گیگابایتی، توانایی استدلال بالایی داره. نکته جذابش اینه که برای اجرا به سخت‌افزار خیلی خفن نیاز نداره و می‌تونید اون رو روی مک‌بوک ایر یا کارت‌های گرافیک معمولی با ۸ گیگابایت حافظه ویدئویی (VRAM) اجرا کنید.\n\nاین مدل برای کسایی که می‌خوان مدل‌های زبانی بزرگ رو به صورت محلی و بدون نیاز به سرورهای ابری روی سیستم شخصی‌شون داشته باشن، گزینه خیلی خوبیه. بهینه‌سازی‌های انجام شده باعث شده تا این مدل با وجود پارامترهای زیاد، فضای کمی اشغال کنه و سرعت پاسخ‌دهی مناسبی داشته باشه.",
-   "emoji": "🤖",
-   "image_prompt": "A sleek, minimalist laptop open on a wooden desk, with a glowing, intricate neural network visualization hovering above the screen. The network is composed of interconnected nodes and light filaments, representing the 26 billion parameters. In the background, a silhouette of a person sits in a dimly lit room, observing the data. The glowing neural network is the primary light source, casting soft shadows on the desk. The scene is captured in a wide 16:9 frame, emphasizing the accessibility of high-end AI on standard consumer hardware.",
-   "added_at": "2026-12-27T10:30:50+00:00",
-   "queued_at": "2026-12-27T10:30:50+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
    "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
    "summary": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell short of the company's own standard for usability. The article Tencent's Hy World 3 turns text or images into editable 3D worlds appeared first on The Decoder .",
@@ -2907,13 +2873,19 @@
    "title_fa": "ادعای OpenAI: هوش مصنوعی موفق به حل مسئله ریاضی Millennium Prize شد",
    "at": "2026-12-27T11:00:57+00:00",
    "message_id": 92
+  },
+  {
+   "title": "این مدل جدید ۲۶ میلیارد پارامتری روی مک‌بوک ایر یا کارت گرافیک ۸ گیگابایتی اجرا می‌شود",
+   "title_fa": "مدل هوش مصنوعی Neutrino-2 با ۲۶ میلیارد پارامتر روی سیستم‌های معمولی اجرا می‌شه",
+   "at": "2026-12-27T13:40:45+00:00",
+   "message_id": 93
   }
  ],
  "posted": {
   "date": "2026-12-27",
-  "total": 3,
+  "total": 4,
   "topics": {
-   "ai_tech": 3
+   "ai_tech": 4
   },
   "edu": 0
  },
@@ -2935,16 +2907,16 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 48,
+  "calls": 49,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-27",
-  "count": 3
+  "count": 4
  },
- "last_post_at": "2026-12-27T11:00:57+00:00",
+ "last_post_at": "2026-12-27T13:40:45+00:00",
  "last_fetch_at": "2026-12-27T13:30:55+00:00",
- "next_gap_minutes": 147,
+ "next_gap_minutes": 126,
  "health": {
   "sources": {
    "Apple ML": {
@@ -3182,6 +3154,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
