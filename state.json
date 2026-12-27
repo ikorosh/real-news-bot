@@ -2432,7 +2432,13 @@
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMWZBZUQwcFEwUXRhQ3hQV2oxX2dnTUZ0TUZBZ3JTNVBfZHBXR2ZNczIyZncyQTMxaU14eU5VQzZLMjlYTXI2cnBhSW1ibzdwaGl1YlJYU3VjeGZtNDZUOXhxZmw2NEptTjIzOVF0alpFU1ZmdDFBOG1IY1lLRHNDcDBFeWlOdm5IRVFGenVadE5KeTdoSkp1c2R1d1FXd084RVI3X1RIQQ?oc=5": "2026-12-27T05:15:41+00:00",
   "https://zoomit.ir/gaming/473877-gaming-console-price-1405-10-06": "2026-12-27T05:15:41+00:00",
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNGFBTmdHMFFXM3lWMkl6bVNKM19pc04wTTJyWkMwRkRtT05yWFh5R2pJYUMxY0tNd3NIUkJJbzJZNFBMZ2NILUMyano5WHVhTDhqQVFoeWREcnZiQUN3TkdOZ19LQTh0LXFWWWgtVVV3SWxUWWxUZExublJmVWw2VnVELWRMRjBIMm40LW1fMGdyR0VFaUROcTBMRWJ3Q1JaUHZxTQ?oc=5": "2026-12-27T05:15:41+00:00",
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91YkRzU0V4MEI3a0pkUG1DNWEyalhtX0k2WkhMdi1DRi1EMHBZQ1Fhak82X0hXY040ZFZ4U3lPRmlMZHoyN29fenpzZEZsZ0lHMXhpdTJxV00?oc=5": "2026-12-27T05:15:41+00:00"
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91YkRzU0V4MEI3a0pkUG1DNWEyalhtX0k2WkhMdi1DRi1EMHBZQ1Fhak82X0hXY040ZFZ4U3lPRmlMZHoyN29fenpzZEZsZ0lHMXhpdTJxV00?oc=5": "2026-12-27T05:15:41+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13729": "2026-12-27T05:40:47+00:00",
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdFUyWDMzeFJrdzkyQURuQmFpNENTeW1KRFQ3Z3BSMDltX3dPd3lXRm5rTnFPdU1KNGZMS2s5NmhfSmI4dVN1WDFMMHoySnBiV2Rxc1dUZkVhWmpJNHJUblBNazVRWTdMUjhYZGlsSEc1RVpxQXl3VXdaLVZqMzNNa0puS2VEWVcyTUd0VllVbmplMW9DV05mVDln?oc=5": "2026-12-27T05:40:47+00:00",
+  "https://news.google.com/rss/articles/CBMiuwJBVV95cUxONDNIajRGXzV1VWZPVXFQS01lV2NLUHpXQlgwOGo0M2tqeFR4WUxOakdseWhYYzNCMlAtRlducEltWWRFQ3UyWHdkSV9OYS13bkM5amF4Q0pjbGVDV01SbjJNeFctc3lfQmxLajZMOVdIVk9MSGRTYXhfeDdtMFFCbThLMjRHdTRFR1g1R1dxNWNSS3plTld3eEU5RlRIcktMSEZSQk5GYkNLQkdGZ1BzcjZnMHRKVUxiaTZBWWpiTVo0TG9LUHRXdl9kdU55S3k5M2g5ekVfeU91T0ZKN1psZVVuN3BJWmUtYmVBZWY2SXgybWZyN2U3aHVob0RUYmV2eDl0OHhNY1pOa0RWMURELTNnNGJZRjFaVk5hVmlrdWwzM3V2ak0xYmtrWm5GZmJKaVUzZElVMXBNQmM?oc=5": "2026-12-27T05:40:47+00:00",
+  "https://zoomit.ir/os/473883-microsoft-recreates-windows-xp-wallpaper": "2026-12-27T05:40:47+00:00",
+  "https://digiato.com/mobile/galaxy-s27-ultra-colors-february-launch-leak": "2026-12-27T05:40:47+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss": "2026-12-27T05:40:47+00:00"
  },
  "queue": [
   {
@@ -2724,7 +2730,7 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 14,
+  "calls": 15,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2732,7 +2738,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-27T05:15:41+00:00",
+ "last_fetch_at": "2026-12-27T05:40:47+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -2797,23 +2803,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 4,
+    "failures": 0,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 4,
+    "failures": 0,
     "alerted": false
    },
    "The Verge": {
@@ -2865,7 +2871,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -2873,7 +2879,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 238,
+    "failures": 239,
     "alerted": true
    },
    "Electrek": {
@@ -2893,7 +2899,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
