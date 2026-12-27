@@ -2438,7 +2438,15 @@
   "https://news.google.com/rss/articles/CBMiuwJBVV95cUxONDNIajRGXzV1VWZPVXFQS01lV2NLUHpXQlgwOGo0M2tqeFR4WUxOakdseWhYYzNCMlAtRlducEltWWRFQ3UyWHdkSV9OYS13bkM5amF4Q0pjbGVDV01SbjJNeFctc3lfQmxLajZMOVdIVk9MSGRTYXhfeDdtMFFCbThLMjRHdTRFR1g1R1dxNWNSS3plTld3eEU5RlRIcktMSEZSQk5GYkNLQkdGZ1BzcjZnMHRKVUxiaTZBWWpiTVo0TG9LUHRXdl9kdU55S3k5M2g5ekVfeU91T0ZKN1psZVVuN3BJWmUtYmVBZWY2SXgybWZyN2U3aHVob0RUYmV2eDl0OHhNY1pOa0RWMURELTNnNGJZRjFaVk5hVmlrdWwzM3V2ak0xYmtrWm5GZmJKaVUzZElVMXBNQmM?oc=5": "2026-12-27T05:40:47+00:00",
   "https://zoomit.ir/os/473883-microsoft-recreates-windows-xp-wallpaper": "2026-12-27T05:40:47+00:00",
   "https://digiato.com/mobile/galaxy-s27-ultra-colors-february-launch-leak": "2026-12-27T05:40:47+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss": "2026-12-27T05:40:47+00:00"
+  "https://aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss": "2026-12-27T05:40:47+00:00",
+  "https://marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel": "2026-12-27T06:10:44+00:00",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSnJQVF85OTd0Ujc2VU1kazE3MndyLXpQblZEWHJaSUJES00yRkYwWGJYVVhocERSVUU0NkVXQzFZX2VHdmF4Sm5vZFQzaXlLR2N1NUxOcUpqOHZQakQ3aUV6ODFDT1NiWlNxUWs3R0ZLRnVwcTE3LTU3bjJ1YkJJazVvLVdpQWtYQ3lONTdpRFR2eE9PUF80VjJHcUlfeDFMVjBEX29MLTV3eEpHLUE5RmlUVldYZEVI?oc=5": "2026-12-27T06:10:44+00:00",
+  "https://zoomit.ir/software-news/473808-windows-games-android-anticheat-support": "2026-12-27T06:10:44+00:00",
+  "https://digiato.com/car-news/pars-nova-buyers-1-9-billion-tomans-loss": "2026-12-27T06:10:44+00:00",
+  "https://zoomit.ir/tech/473885-digital-multitasking-32-hour-day-brain-exhaustion-": "2026-12-27T06:10:44+00:00",
+  "https://zoomit.ir/software-news/473878-prism-free-open-source-idm-alternative": "2026-12-27T06:10:44+00:00",
+  "https://zoomit.ir/cryptocurrency/473884-coinbase-confirms-platform-bug-hack": "2026-12-27T06:10:44+00:00",
+  "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2Z1ZJQUp6cVJsZ2pvbzUtTVYya1pwb2JhQmJIZzQ2WklKdldZRlRXSW1meHZWYnM4SVhSd3lCaGZ5WDFNQXA4?oc=5": "2026-12-27T06:10:44+00:00"
  },
  "queue": [
   {
@@ -2730,7 +2738,7 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 15,
+  "calls": 16,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2738,7 +2746,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-27T05:40:47+00:00",
+ "last_fetch_at": "2026-12-27T06:10:44+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -2803,7 +2811,7 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "DeepMind YouTube": {
@@ -2811,15 +2819,15 @@
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "The Verge": {
@@ -2871,7 +2879,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -2879,7 +2887,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 239,
+    "failures": 240,
     "alerted": true
    },
    "Electrek": {
@@ -2899,7 +2907,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
