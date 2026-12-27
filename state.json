@@ -2426,7 +2426,8 @@
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSUhrSV93a0MtSUVNQm91eDdJQkFhWTZiaFBBeEhvX1VscktiQXEzeC1lbUFreTI4U2p6U1l4UTBoNVlDcXlaWXhwWk55TmJNbmR1UkY3LVhncjRsVlI3c1hhZTFhRXVVNW92ZzBUUnVQSmpCM2p2Ri1hcWhmdXlpSUtOZWVYTVFEMkxLYnJKZWdVOFQxTi00WGUyekhEZTJNRFRR?oc=5": "2026-12-27T04:20:42+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss": "2026-12-27T04:20:42+00:00",
   "https://news.google.com/rss/articles/CBMiP0FVX3lxTE95bFRBdmVKUk5rWWVXSkN6WVgzRzA2S3RDQ1o3eDYxWFBISC1MSXdadkNXMy1LdU5yTEYtbDZ4SQ?oc=5": "2026-12-27T04:20:42+00:00",
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5": "2026-12-27T04:20:42+00:00"
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5": "2026-12-27T04:20:42+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss": "2026-12-27T04:46:02+00:00"
  },
  "queue": [
   {
@@ -2634,40 +2635,6 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
-  },
-  {
-   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-   "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 116 # Comments: 38",
-   "published": "2026-12-26T17:35:31+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-     "post_url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "شناسایی حفره امنیتی خطرناک در Proxmox VE",
-   "summary_fa": "یک حفره امنیتی جدی در پلتفرم مجازی‌سازی Proxmox VE کشف شده که به کاربران کنسول کانتینر اجازه می‌دهد تا دستورات خود را با دسترسی ریشه یا همان root روی سیستم میزبان اجرا کنند. این آسیب‌پذیری با شناسه CVE-2026-157312 ثبت شده و می‌تواند امنیت کل سرور را به خطر بیندازد.\n\nاین مشکل مربوط به نحوه مدیریت کنسول spiceterm است که اجازه می‌دهد محدودیت‌های امنیتی کانتینر دور زده شود. مدیران سیستم باید هرچه سریع‌تر نسبت به به‌روزرسانی نسخه‌های Proxmox خود اقدام کنند تا از نفوذ احتمالی به سیستم‌های میزبان جلوگیری شود.",
-   "emoji": "🛡",
-   "image_prompt": "A digital representation of a server room where a glowing red padlock icon is being cracked by a stream of binary code. The code flows from a small container-like box towards the main server unit. A silhouette of a technician is seen from behind, working on a terminal screen that displays lines of code. The padlock glows with a sharp, warning orange light, contrasting with the dark environment. The composition is wide, showing the vulnerability of the interconnected system.",
-   "added_at": "2026-12-26T22:40:43+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
   }
  ],
  "recent_published": [
@@ -2786,7 +2753,7 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 12,
+  "calls": 13,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2794,7 +2761,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-27T04:20:42+00:00",
+ "last_fetch_at": "2026-12-27T04:46:02+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -2827,7 +2794,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -2859,23 +2826,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "The Verge": {
@@ -2927,7 +2894,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -2935,7 +2902,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 236,
+    "failures": 237,
     "alerted": true
    },
    "Electrek": {
@@ -2967,7 +2934,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -3019,11 +2986,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
