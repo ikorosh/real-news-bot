@@ -2527,7 +2527,13 @@
   "https://digiato.com/promoted/what-is-halalfund-role-in-iran-economy": "2026-12-27T10:00:52+00:00",
   "https://aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss": "2026-12-27T10:00:52+00:00",
   "https://aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss": "2026-12-27T10:00:52+00:00",
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMlNfSzA2SHNBTmY3X0tzQXR4MmdIXzZyZWJsYVp5ZUUzLW9LS1NkNkhxbThWZlF2NVk4enlsNkhYYllBdUVfUVhydUlSb1RVTkVyU214WURqMnh0UTBwSnYzYkZud3pJUTZHMW1Ib00wWV9sLXpSTmtLcWVlR2xhbFlvQkNqeTRvNDZsVDJKeTc3eDA?oc=5": "2026-12-27T10:00:52+00:00"
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMlNfSzA2SHNBTmY3X0tzQXR4MmdIXzZyZWJsYVp5ZUUzLW9LS1NkNkhxbThWZlF2NVk4enlsNkhYYllBdUVfUVhydUlSb1RVTkVyU214WURqMnh0UTBwSnYzYkZud3pJUTZHMW1Ib00wWV9sLXpSTmtLcWVlR2xhbFlvQkNqeTRvNDZsVDJKeTc3eDA?oc=5": "2026-12-27T10:00:52+00:00",
+  "https://wired.com/story/att-vs-verizon": "2026-12-27T10:30:50+00:00",
+  "https://zoomit.ir/biology/473859-mistletoe-largest-assembled-genome-guinness-record": "2026-12-27T10:30:50+00:00",
+  "https://zoomit.ir/iran-news/473920--azad-university-final-exams-national-decisions-befd9680-2df8-4d0a-9528-9c1c33662571-2-blocks-": "2026-12-27T10:30:50+00:00",
+  "https://digiato.com/artificial-intelligence/neutrino-2-ai-model-runs-on-macbook-air-with-just-16gb-of-ram": "2026-12-27T10:30:50+00:00",
+  "https://digiato.com/iran-technology-news/cyber-security-of-cryptocurrency-exchanges": "2026-12-27T10:30:50+00:00",
+  "https://jbkempf.com/blog/2026/dav1d-1.6.0": "2026-12-27T10:30:50+00:00"
  },
  "queue": [
   {
@@ -2592,6 +2598,40 @@
    "image_prompt": "A sleek, minimalist server rack glowing with a soft blue light in a dark, high-tech data center. In the foreground, a stylized digital brain made of interconnected glowing nodes floats above a metallic surface. The scene is wide and cinematic, capturing the essence of efficiency and speed. A single, bright, glowing core at the center of the brain structure represents the optimized AI model, casting sharp, clean light streaks across the surrounding server components.",
    "added_at": "2026-12-27T08:00:55+00:00",
    "queued_at": "2026-12-27T08:00:55+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
+  {
+   "url": "https://digiato.com/artificial-intelligence/neutrino-2-ai-model-runs-on-macbook-air-with-just-16gb-of-ram",
+   "title": "این مدل جدید ۲۶ میلیارد پارامتری روی مک‌بوک ایر یا کارت گرافیک ۸ گیگابایتی اجرا می‌شود",
+   "summary": "مدل استدلالی Neutrino-2 با ۲۶.۴ میلیارد پارامتر و حجم ۴.۸ گیگابایتی، روی مک‌بوک ایر و سیستم‌های مجهز به ۸ گیگابایت VRAM اجرا می‌شود. The post این مدل جدید ۲۶ میلیارد پارامتری روی مک‌بوک ایر یا کارت گرافیک ۸ گیگابایتی اجرا می‌شود appeared first on دیجیاتو .",
+   "published": "2026-12-27T10:03:00+00:00",
+   "source_name": "Digiato",
+   "tier": "persian",
+   "topic_hint": "iran_internet",
+   "image_url": "https://static.digiato.com/digiato/2026/12/Neutrino-2-Laptop-Studio-Setup.webp",
+   "sources": [
+    {
+     "name": "Digiato",
+     "tier": "persian",
+     "type": "feed",
+     "url": "https://digiato.com/artificial-intelligence/neutrino-2-ai-model-runs-on-macbook-air-with-just-16gb-of-ram",
+     "post_url": "https://digiato.com/artificial-intelligence/neutrino-2-ai-model-runs-on-macbook-air-with-just-16gb-of-ram"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 8,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "مدل هوش مصنوعی Neutrino-2 با ۲۶ میلیارد پارامتر روی سیستم‌های معمولی اجرا می‌شه",
+   "summary_fa": "مدل جدید Neutrino-2 با ۲۶.۴ میلیارد پارامتر معرفی شده که با وجود حجم کم ۴.۸ گیگابایتی، توانایی استدلال بالایی داره. نکته جذابش اینه که برای اجرا به سخت‌افزار خیلی خفن نیاز نداره و می‌تونید اون رو روی مک‌بوک ایر یا کارت‌های گرافیک معمولی با ۸ گیگابایت حافظه ویدئویی (VRAM) اجرا کنید.\n\nاین مدل برای کسایی که می‌خوان مدل‌های زبانی بزرگ رو به صورت محلی و بدون نیاز به سرورهای ابری روی سیستم شخصی‌شون داشته باشن، گزینه خیلی خوبیه. بهینه‌سازی‌های انجام شده باعث شده تا این مدل با وجود پارامترهای زیاد، فضای کمی اشغال کنه و سرعت پاسخ‌دهی مناسبی داشته باشه.",
+   "emoji": "🤖",
+   "image_prompt": "A sleek, minimalist laptop open on a wooden desk, with a glowing, intricate neural network visualization hovering above the screen. The network is composed of interconnected nodes and light filaments, representing the 26 billion parameters. In the background, a silhouette of a person sits in a dimly lit room, observing the data. The glowing neural network is the primary light source, casting soft shadows on the desk. The scene is captured in a wide 16:9 frame, emphasizing the accessibility of high-end AI on standard consumer hardware.",
+   "added_at": "2026-12-27T10:30:50+00:00",
+   "queued_at": "2026-12-27T10:30:50+00:00",
    "attempts": 0,
    "photo_sent": false,
    "reviewed": false,
@@ -2724,7 +2764,7 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 29,
+  "calls": 31,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2732,7 +2772,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-27T08:10:39+00:00",
- "last_fetch_at": "2026-12-27T10:00:52+00:00",
+ "last_fetch_at": "2026-12-27T10:30:50+00:00",
  "next_gap_minutes": 126,
  "health": {
   "sources": {
@@ -2873,7 +2913,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 248,
+    "failures": 249,
     "alerted": true
    },
    "Electrek": {
