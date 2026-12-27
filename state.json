@@ -2742,7 +2742,17 @@
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlpFXzd3aGZRam91TVpNbmpwVGhJXzhneHZPbVc3OXlFMFpsWE0zWHFMbWh1QXdLbVVvWHM5OC1ONGs0MmlReFBQci1ZS3hfOXFJUHJYSTFUck91UWl6QnpycDM0eGtoX3JNVGZPY0ZwR3Q0ZTJoM2FHMnFoTmJxSFRPZEFrZDF0X2dNc2RIelVZalI1VENqM0hHV3lEbUF5WFZiU05WVjNTTW1NY2p1S3VLNVBMZw?oc=5": "2026-12-27T17:20:59+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss": "2026-12-27T17:20:59+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss": "2026-12-27T17:20:59+00:00",
-  "https://aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss": "2026-12-27T17:20:59+00:00"
+  "https://aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss": "2026-12-27T17:20:59+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13735": "2026-12-27T18:15:40+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13734": "2026-12-27T18:15:40+00:00",
+  "https://engadget.com/2353616/budget-friendly-ways-speed-up-old-pc": "2026-12-27T18:15:40+00:00",
+  "https://tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync": "2026-12-27T18:15:40+00:00",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcnZYTlpIR2NLNU1BcW9pM0NPTm1LUEdvNUFsZG1vemJaZHN4eW9sVHFWLTJYWVB6cmF2ZnZ1SVNOWm83d2JPQ3lmVWRzQXNRTGtPLS1HM3JKQmN6U1BwbHJvVmpqRHVMMlVnOTkzS2p2ZW96M3Nxb1IwZlBoalR1M205dGVVaXBCUEpnSDJ5Y3A?oc=5": "2026-12-27T18:15:40+00:00",
+  "https://engadget.com/2356816/tech-gift-you-dont-want-return-deadlines-closer-than-you-think": "2026-12-27T18:15:40+00:00",
+  "https://tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing": "2026-12-27T18:15:40+00:00",
+  "https://engadget.com/2354085/build-pc-similar-steam-deck-how-much-it-would-cost": "2026-12-27T18:15:40+00:00",
+  "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBhVDhNdTAtUFRHdzlLOVRxV3FOUTF4aEhjU1BOdmdUTDlkaC1RNGMycXc1SXMxb0tEeE5mQmZQeHhMQQ?oc=5": "2026-12-27T18:15:40+00:00",
+  "https://zoomit.ir/car/473824-michael-schumacher-bugatti-eb110-auction": "2026-12-27T18:15:40+00:00"
  },
  "queue": [
   {
@@ -3071,15 +3081,15 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 70,
-  "consecutive_failures": 2
+  "calls": 72,
+  "consecutive_failures": 1
  },
  "ai_images": {
   "date": "2026-12-27",
   "count": 6
  },
  "last_post_at": "2026-12-27T18:05:34+00:00",
- "last_fetch_at": "2026-12-27T17:50:38+00:00",
+ "last_fetch_at": "2026-12-27T18:15:40+00:00",
  "next_gap_minutes": 120,
  "health": {
   "sources": {
@@ -3220,7 +3230,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 264,
+    "failures": 265,
     "alerted": true
    },
    "Electrek": {
@@ -3318,6 +3328,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
