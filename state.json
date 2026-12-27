@@ -2489,40 +2489,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OdmQxQ1BGRTZiZXZTcEREWVFST1hnbEJmMTc3Rk42ZFZlMFVyakJpQkNodGFJVXhreGg2eUNTUmQ4azFmYllGajEzaFBmUjd4Y2dNbkN1S001b2M3dHh0SHNTZ0NZbFJFUzlMTFBYNXpEUQ?oc=5",
-   "title": "Venice adds Moonshot AI’s Kimi K3.2 Flash with anonymized multimodal access",
-   "summary": "Venice adds Moonshot AI’s Kimi K3.2 Flash with anonymized multimodal access Crypto Briefing",
-   "published": "2026-12-26T19:50:38+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OdmQxQ1BGRTZiZXZTcEREWVFST1hnbEJmMTc3Rk42ZFZlMFVyakJpQkNodGFJVXhreGg2eUNTUmQ4azFmYllGajEzaFBmUjd4Y2dNbkN1S001b2M3dHh0SHNTZ0NZbFJFUzlMTFBYNXpEUQ?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OdmQxQ1BGRTZiZXZTcEREWVFST1hnbEJmMTc3Rk42ZFZlMFVyakJpQkNodGFJVXhreGg2eUNTUmQ4azFmYllGajEzaFBmUjd4Y2dNbkN1S001b2M3dHh0SHNTZ0NZbFJFUzlMTFBYNXpEUQ?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل Kimi K3.2 Flash به پلتفرم Venice اضافه شد",
-   "summary_fa": "پلتفرم Venice به تازگی مدل هوش مصنوعی Kimi K3.2 Flash محصول شرکت Moonshot AI را به سرویس‌های خود اضافه کرده است. این مدل جدید قابلیت‌های چندوجهی یا همان Multimodal دارد که به کاربران اجازه می‌دهد علاوه بر متن، با فایل‌های دیگر هم کار کنند.\n\nنکته مهم اینجاست که Venice دسترسی به این مدل را با تمرکز بر حفظ حریم خصوصی و به صورت ناشناس فراهم کرده است. این یعنی کاربران می‌توانند بدون نگرانی از ذخیره شدن اطلاعات شخصی، از توانایی‌های پردازشی این مدل هوش مصنوعی برای تحلیل داده‌ها یا تولید محتوا استفاده کنند.",
-   "emoji": "🤖",
-   "image_prompt": "A digital interface screen floating in a dark room, displaying abstract neural network nodes connecting to a glowing central core. A silhouette of a person stands in front of the screen, interacting with the data streams. The central core glows with a bright cyan accent color, casting light on the surrounding metallic surfaces and complex geometric shapes. The scene is wide, capturing the depth of the digital workspace with a clean, minimalist aesthetic.",
-   "added_at": "2026-12-26T20:20:56+00:00",
-   "queued_at": "2026-12-26T20:20:56+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTZOQncybjlLanRZYko5dzJiRC1DUElDekxoV3BlMkZUZlYwVEM3YlViYXlVRFF1NFI5ck9oMzdNemxDeEFJcWxxZmZrTTZ2YUhGUWpKZ2ZtTnl6QnR0RmpkeXVFNWduWkYzQml4aTBMc3VhcXA3ckdFdGlTT3JBVDVKa20yQQ?oc=5",
    "title": "Manus Chrome extension, how to install it and what it can read",
    "summary": "Manus Chrome extension, how to install it and what it can read Pasquale Pillitteri",
