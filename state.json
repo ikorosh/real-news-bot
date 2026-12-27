@@ -2537,40 +2537,6 @@
  },
  "queue": [
   {
-   "url": "https://digiato.com/artificial-intelligence/openai-gpt-6-3-astra-plays-vinyl-record-video",
-   "title": "مدل GPT-6.3 Astra با اسکن شیارهای صفحه گرامافون، موسیقی آن را پخش کرد [تماشا کنید]",
-   "summary": "مدل GPT-6.3 Astra بدون نیاز به سوزن گرامافون، کدها و محاسبات لازم برای تبدیل ویدیوی شیارهای صفحه وینیل به موج صوتی را نوشته است. The post مدل GPT-6.3 Astra با اسکن شیارهای صفحه گرامافون، موسیقی آن را پخش کرد [تماشا کنید] appeared first on دیجیاتو .",
-   "published": "2026-12-27T06:12:00+00:00",
-   "source_name": "Digiato",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://static.digiato.com/digiato/2026/12/Vinyl-Groove-Scanner-with-GPT-6.3-Astra.webp",
-   "sources": [
-    {
-     "name": "Digiato",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://digiato.com/artificial-intelligence/openai-gpt-6-3-astra-plays-vinyl-record-video",
-     "post_url": "https://digiato.com/artificial-intelligence/openai-gpt-6-3-astra-plays-vinyl-record-video"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل GPT-6.3 Astra با اسکن شیارهای گرامافون، موسیقی پخش کرد",
-   "summary_fa": "مدل جدید GPT-6.3 Astra تونسته با استفاده از قابلیت بینایی ماشین، شیارهای روی صفحه گرامافون رو با دقت بالا اسکن کنه. این مدل بدون نیاز به سوزن فیزیکی، داده‌های تصویری رو به کدهای محاسباتی تبدیل کرده و اون‌ها رو به موج صوتی تبدیل کرده تا موسیقی ضبط شده روی صفحه پخش بشه.\n\nاین دستاورد نشون‌دهنده توانایی بالای مدل‌های چندوجهی در درک و تحلیل فیزیکی اشیاء از طریق تصویره. این قابلیت فعلاً به عنوان یک دمو برای نمایش قدرت پردازش بصری مدل ارائه شده و نشون می‌ده چطور هوش مصنوعی می‌تونه جایگزین ابزارهای مکانیکی قدیمی بشه.",
-   "emoji": "🤖",
-   "image_prompt": "A close-up, high-detail shot of a vintage vinyl record spinning on a turntable, but instead of a needle, a soft, ethereal beam of light from an unseen source scans the grooves. The light beam creates a glowing trail of digital particles that transform into musical sound waves floating in the air. The scene is set in a wide 16:9 frame. The point where the light hits the record glows with a warm, golden accent color.",
-   "added_at": "2026-12-27T06:35:54+00:00",
-   "queued_at": "2026-12-27T06:35:54+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDk5bnFVZ1VMcU9BVU1QaVE3Zy1PRF8wdUY1UTRLRk9IZXJnVHJqWGlzSnIydWlGdnl5VWpVUkRmTm8ybmEzUjNwVTExMkRPaFRncWppNnE2MFIzTkI0NnltR3BsQnBOLXJrX19nQ3VJU0JaNFZnUC1FYjVyOHBBZkdxRnZUNUw4bXVPVEE0d013ZjVTNUpFaS1lampLb2xwdkE?oc=5",
    "title": "Moonshot AI's Kimi K3.2 Flash Takes Aim at AI Running Costs",
    "summary": "Moonshot AI's Kimi K3.2 Flash Takes Aim at AI Running Costs Newswav",
@@ -2736,13 +2702,19 @@
    "title_fa": "انتشار مدل زبانی Ling-3.3-flash توسط Ant Group",
    "at": "2026-12-27T08:10:39+00:00",
    "message_id": 90
+  },
+  {
+   "title": "مدل GPT-6.3 Astra با اسکن شیارهای صفحه گرامافون، موسیقی آن را پخش کرد [تماشا کنید]",
+   "title_fa": "مدل GPT-6.3 Astra با اسکن شیارهای گرامافون، موسیقی پخش کرد",
+   "at": "2026-12-27T10:35:32+00:00",
+   "message_id": 91
   }
  ],
  "posted": {
   "date": "2026-12-27",
-  "total": 1,
+  "total": 2,
   "topics": {
-   "ai_tech": 1
+   "ai_tech": 2
   },
   "edu": 0
  },
@@ -2764,16 +2736,16 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 31,
+  "calls": 32,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-27",
-  "count": 1
+  "count": 2
  },
- "last_post_at": "2026-12-27T08:10:39+00:00",
+ "last_post_at": "2026-12-27T10:35:32+00:00",
  "last_fetch_at": "2026-12-27T10:30:50+00:00",
- "next_gap_minutes": 126,
+ "next_gap_minutes": 122,
  "health": {
   "sources": {
    "Apple ML": {
@@ -3011,6 +2983,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
