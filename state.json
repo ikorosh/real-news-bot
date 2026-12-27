@@ -2380,7 +2380,11 @@
   "https://aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss": "2026-12-27T00:35:39+00:00",
   "https://aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss": "2026-12-27T00:35:39+00:00",
   "https://aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss": "2026-12-27T00:35:39+00:00",
-  "https://aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss": "2026-12-27T00:35:39+00:00"
+  "https://aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss": "2026-12-27T00:35:39+00:00",
+  "https://engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone": "2026-12-27T01:00:55+00:00",
+  "https://rysana.com/ftlc": "2026-12-27T01:00:55+00:00",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdmE5eHZPYXJSbnBISjJEYWhmejY3Y1NKUnZUODVIT2t3TlU5X09nc1RJYVZrdlY2b01SbTd6Qy1oOXpfSUd5YTNiaGJPbndBWnpMNUlvUU9HZjVZNHZvMDUwRW5yZ0RXeFhkc2lhZndlV1JPdVpuNWFtYzlyUTYxSWI1UUVycGR0Ny1VUFJaTlQyMlZMbkllQlRMUDU5V281MldfTmlKLUhlcEg5b2dn?oc=5": "2026-12-27T01:00:55+00:00",
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNTlfN2VlR2hjeDhacGZfblN2QkhZWS00SG81X2paelcxS0EtM1VyNzlhMUZNX3gzcUlnSXZ4MWlDVWp5aFhDOGNzU1pPY2U3eWFjRmdGblNzeFpZWkNzai13RENEV1dxVDMwUG1PMWZVVzBmQk5mcjFFeDVzcmRBVnYzbXY2VXlvWHRTaXd5LTRzaHJuaktNT1VoakZQb0hyYTcyZGpJUjVDdw?oc=5": "2026-12-27T01:00:55+00:00"
  },
  "queue": [
   {
@@ -2954,7 +2958,7 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 3,
+  "calls": 4,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2962,7 +2966,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-27T00:35:39+00:00",
+ "last_fetch_at": "2026-12-27T01:00:55+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -3103,7 +3107,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 228,
+    "failures": 229,
     "alerted": true
    },
    "Electrek": {
