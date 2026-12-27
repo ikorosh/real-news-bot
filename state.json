@@ -2827,43 +2827,13 @@
   "https://engadget.com/2354118/how-to-format-usb-drive-macbook": "2026-12-27T22:30:49+00:00",
   "https://zoomit.ir/accessories/473889-aula-f75-v2-mechanical-keyboard": "2026-12-27T22:30:49+00:00",
   "https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de": "2026-12-27T22:30:49+00:00",
-  "https://osnews.com/story/147188/windows-3-1-source-code-leaked": "2026-12-27T22:30:49+00:00"
+  "https://osnews.com/story/147188/windows-3-1-source-code-leaked": "2026-12-27T22:30:49+00:00",
+  "https://engadget.com/2354120/tsa-checkpoint-laptop-out-of-bag-why": "2026-12-27T23:01:00+00:00",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5": "2026-12-27T23:01:00+00:00",
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaTg4ZHl1ci1QY0xLakhDUFA0YzVBNVVvM2pDempPOXEtOV9CN3E2bWI5Rk9iSW9ienJvVHhIQUprRDhwc0laajNEN3JzclFwRl91a2E0TWdscWd0MkZxTi1SQV9iblZTMzhQS1dZdUJZNkNyN3RZamRYWjZndUZPLWNmVl8zNHR5S0xCcGhaN3d0UFNLUmVWVzgtY0RNWngwQlpCYjR5NmFSZ1dSX0RROWVTdW51X0lURTlIb240X00?oc=5": "2026-12-27T23:01:00+00:00",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPek92Mkx0aHluQzlVbGlLdEpDQ19OUndzdWdwU1J2dFBPU190am1BT0FMaDFHaFo5YnNQaWcwbEtvcEhqOW9EWWZsM0d6UEJDV3pmbkM2R1NaNkluaElRaHprV0Y2SHR5dFZZMXdyWjh4VThWRUtUa29fa2xuVVBibVZJbXR0LWo1aU54Mlk5Ty13aWxiVGdDb08yNDFVbkxvaE5vbVVwYk9CQUh5Mno0cDQ4ay1FNHRF?oc=5": "2026-12-27T23:01:00+00:00"
  },
  "queue": [
-  {
-   "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
-   "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
-   "summary": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell short of the company's own standard for usability. The article Tencent's Hy World 3 turns text or images into editable 3D worlds appeared first on The Decoder .",
-   "published": "2026-12-27T09:54:10+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/hy-world-3-01-hero.jpg",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
-     "post_url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "ابزار Hy World 3؛ تبدیل متن و تصویر به محیط‌های سه‌بعدی قابل ویرایش",
-   "summary_fa": "شرکت Tencent ابزار جدیدی به اسم Hy World 3 معرفی کرده که می‌تونه با دریافت متن یا تصویر، محیط‌های سه‌بعدی بسازه. نکته جالب اینجاست که این محیط‌ها فقط نمایشی نیستن و کاربر می‌تونه داخل اون‌ها حرکت کنه و با کمک یک ایجنت کدنویس، اشیاء داخل صحنه رو جابه‌جا یا ویرایش کنه.\n\nدر مقایسه‌های انجام شده، این مدل تونسته از رقبایی مثل World Labs و NVIDIA پیشی بگیره، هرچند هنوز در بخش هندسه و دقت ساختارها جای کار داره. این ابزار برای کسانی که در حوزه طراحی بازی یا تولید محتوای سه‌بعدی فعالیت می‌کنن، می‌تونه سرعت کار رو به شدت بالا ببره.",
-   "emoji": "🎬",
-   "image_prompt": "A digital artist's workspace where a flat 2D image on a screen is transforming into a vibrant, 3D landscape popping out of the monitor. Various 3D objects like trees, buildings, and furniture are floating in the air, being manipulated by glowing, ethereal hands. The scene is set in a modern studio with a wide 16:9 view. The central 3D world being created glows with a warm, golden light, contrasting with the cool tones of the room.",
-   "added_at": "2026-12-27T11:00:57+00:00",
-   "queued_at": "2026-12-27T11:00:57+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
   {
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RQnFQbWVWYVhtY3FjZXpON01yNmJrUmpyNTFFMmNKNEVvMnpUcFhKc0haOUxpb1NhLUM1bl9ZVU1OMzQyOEp3MEhaWlBwSExSVFRNaXdxNTNRRkxwcG1lbEdQbG5XSzBwVVF3?oc=5",
    "title": "MiniMax says its M4 AI model designed a 55nm chip layout, claims up to 7.86x efficiency on FPGA",
@@ -3163,7 +3133,7 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 86,
+  "calls": 87,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3171,7 +3141,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-27T20:05:41+00:00",
- "last_fetch_at": "2026-12-27T22:30:49+00:00",
+ "last_fetch_at": "2026-12-27T23:01:00+00:00",
  "next_gap_minutes": 112,
  "health": {
   "sources": {
@@ -3204,7 +3174,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3312,7 +3282,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 274,
+    "failures": 275,
     "alerted": true
    },
    "Electrek": {
@@ -3344,7 +3314,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "Simon Willison": {
@@ -3396,11 +3366,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    }
   },
