@@ -2609,7 +2609,22 @@
   "https://eprint.iacr.org/2026/3595": "2026-12-27T13:01:20+00:00",
   "https://asahilinux.org/2026/12/progress-report-7-4": "2026-12-27T13:01:20+00:00",
   "https://aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable?traffic_source=rss": "2026-12-27T13:01:20+00:00",
-  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW5FaU16ZGNmVmFxbm9DOUFtbk5wYnBmWEQ0TTluWVIzNGgzamdXcFlyTEpBSkdaSElhOHF3NHFGMHlrbzVIekowandJNDNGd3dJZjhmbFl1ckhiSFh1UjUtUG41V1lVbm1YZGVrTm9zS2Y2b09UMkJKUmcyX2dsX2ZuQnhFRGRHQ0lNOGJVbFBZY3VxY2hsQnR6c1NyanU3eDB4NXc2S1lraEtXdXVVSnlqOVQ?oc=5": "2026-12-27T13:01:20+00:00"
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW5FaU16ZGNmVmFxbm9DOUFtbk5wYnBmWEQ0TTluWVIzNGgzamdXcFlyTEpBSkdaSElhOHF3NHFGMHlrbzVIekowandJNDNGd3dJZjhmbFl1ckhiSFh1UjUtUG41V1lVbm1YZGVrTm9zS2Y2b09UMkJKUmcyX2dsX2ZuQnhFRGRHQ0lNOGJVbFBZY3VxY2hsQnR6c1NyanU3eDB4NXc2S1lraEtXdXVVSnlqOVQ?oc=5": "2026-12-27T13:01:20+00:00",
+  "https://engadget.com/2352439/how-to-wall-mount-tv-without-wires-showing": "2026-12-27T13:30:55+00:00",
+  "https://engadget.com/2353305/still-getting-emails-after-unsubscribing-what-to-do": "2026-12-27T13:30:55+00:00",
+  "https://tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety": "2026-12-27T13:30:55+00:00",
+  "https://tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99": "2026-12-27T13:30:55+00:00",
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVEE2Znp5dXo5bzlIX3dwRkV2Zmd5RFFpeENBX3czenFjTjNqUW1WYVhsVlB6ZC15bjBtT21RRTVpNlpGakh2VmFocC1sYmF3eFh4dXk3dktsWUphVGtXMExSdVpWYkkxcTVsenNSb2xUeGJOdmZaajltLTQ4YXRXQ0dvTEhCdFA5TGFNVERuNEIxSXpkUE5IZ1pZWmpmZjhXVTlF?oc=5": "2026-12-27T13:30:55+00:00",
+  "https://digiato.com/iran-technology-news/athenai-new-visual-identity": "2026-12-27T13:30:55+00:00",
+  "https://digiato.com/artificial-intelligence/meta-knew-ai-would-steal-publishers-traffic": "2026-12-27T13:30:55+00:00",
+  "https://zoomit.ir/iran-news/473932-kalabarg-budget-1406-credit-increase": "2026-12-27T13:30:55+00:00",
+  "https://zoomit.ir/zoomplus/473909-great-boston-molasses-flood-1919": "2026-12-27T13:30:55+00:00",
+  "https://zoomit.ir/car/473890-denza-z-racing-nurburgring-record": "2026-12-27T13:30:55+00:00",
+  "https://aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss": "2026-12-27T13:30:55+00:00",
+  "https://aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss": "2026-12-27T13:30:55+00:00",
+  "https://aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss": "2026-12-27T13:30:55+00:00",
+  "https://aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss": "2026-12-27T13:30:55+00:00",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbHJIeFJxQ3hDYWxDRmFoMExZd3NWdm1YMEF2TXB5Vi1SYm1JYV9zSFRyOVhSLUZsZnh5MVVjbUs3R2dXQTBFc0xTR1dRQ1did2JOSlVhYlIweXF5cE9JaVlvNXI2dVFTcWNfa3BVaFFlejh3WkJlQ3pFbktZbHVBTEpWbkJoWG5OaXc?oc=5": "2026-12-27T13:30:55+00:00"
  },
  "queue": [
   {
@@ -2920,7 +2935,7 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 46,
+  "calls": 48,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2928,7 +2943,7 @@
   "count": 3
  },
  "last_post_at": "2026-12-27T11:00:57+00:00",
- "last_fetch_at": "2026-12-27T13:01:20+00:00",
+ "last_fetch_at": "2026-12-27T13:30:55+00:00",
  "next_gap_minutes": 147,
  "health": {
   "sources": {
@@ -2961,7 +2976,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3069,7 +3084,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 254,
+    "failures": 255,
     "alerted": true
    },
    "Electrek": {
@@ -3153,7 +3168,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
