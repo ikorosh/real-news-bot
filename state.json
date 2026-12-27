@@ -2519,7 +2519,15 @@
   "https://aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss": "2026-12-27T09:30:45+00:00",
   "https://aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss": "2026-12-27T09:30:45+00:00",
   "https://aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss": "2026-12-27T09:30:45+00:00",
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2hsNVJlclpFZ25JdXZaa01xRmI4WFBRZVg5S3ZFQXhwMXliRWJsWE4wSE1fTTlMUVRhSEtJdWc0MEc0SjR1VmVVZ0Mxbkg4bGdIVFJKY3JsczhpMVQ0R2VJUExwQllRQzVBTGdvZ29LVVI4MXBIZENEdFZTQVhTRWFuNDFicTVzUzlSQl9ncUE4RDRUaEo4QXAyRm0?oc=5": "2026-12-27T09:30:45+00:00"
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2hsNVJlclpFZ25JdXZaa01xRmI4WFBRZVg5S3ZFQXhwMXliRWJsWE4wSE1fTTlMUVRhSEtJdWc0MEc0SjR1VmVVZ0Mxbkg4bGdIVFJKY3JsczhpMVQ0R2VJUExwQllRQzVBTGdvZ29LVVI4MXBIZENEdFZTQVhTRWFuNDFicTVzUzlSQl9ncUE4RDRUaEo4QXAyRm0?oc=5": "2026-12-27T09:30:45+00:00",
+  "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows": "2026-12-27T10:00:52+00:00",
+  "https://interestingengineering.com/military/turkey-akinci-combat-drone-fires-cruise-missile": "2026-12-27T10:00:52+00:00",
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUzRyWUI4Z2x4WjBURmNjdnhVMkxtdHpIdWg3V3R5Q0RHb1hwbzlwR3NDMlpaeXFNUXUtWGUxXzQzZ1dNdGRtNFVKTGhnNG53eXVWM3M0bWc0NUt4WXNiblRnejJzTHB4RVZ1dmw5VVVPUXNkUDNseC1oODlPd0RYQUJTaVRNbTlHV3piaWVYdFdtWkhZd1VUXw?oc=5": "2026-12-27T10:00:52+00:00",
+  "https://zoomit.ir/mobile/473815-redmi-turbo-6-pro-max-leak-new": "2026-12-27T10:00:52+00:00",
+  "https://digiato.com/promoted/what-is-halalfund-role-in-iran-economy": "2026-12-27T10:00:52+00:00",
+  "https://aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss": "2026-12-27T10:00:52+00:00",
+  "https://aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss": "2026-12-27T10:00:52+00:00",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMlNfSzA2SHNBTmY3X0tzQXR4MmdIXzZyZWJsYVp5ZUUzLW9LS1NkNkhxbThWZlF2NVk4enlsNkhYYllBdUVfUVhydUlSb1RVTkVyU214WURqMnh0UTBwSnYzYkZud3pJUTZHMW1Ib00wWV9sLXpSTmtLcWVlR2xhbFlvQkNqeTRvNDZsVDJKeTc3eDA?oc=5": "2026-12-27T10:00:52+00:00"
  },
  "queue": [
   {
@@ -2716,7 +2724,7 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 28,
+  "calls": 29,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2724,7 +2732,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-27T08:10:39+00:00",
- "last_fetch_at": "2026-12-27T09:30:45+00:00",
+ "last_fetch_at": "2026-12-27T10:00:52+00:00",
  "next_gap_minutes": 126,
  "health": {
   "sources": {
@@ -2865,7 +2873,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 247,
+    "failures": 248,
     "alerted": true
    },
    "Electrek": {
