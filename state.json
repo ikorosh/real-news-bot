@@ -2882,40 +2882,6 @@
    "message_id": 0
   },
   {
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
-   "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
-   "summary": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
-   "published": "2026-12-27T14:00:00+00:00",
-   "source_name": "Tom's Hardware",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.mos.cms.futurecdn.net/nQbdiAHvToNbJNYqXzUbqa-1920-80.jpg",
-   "sources": [
-    {
-     "name": "Tom's Hardware",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
-     "post_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "تغییر استراتژی انویدیا؛ ورود به بازار مدل‌های هوش مصنوعی و اجاره زیرساخت",
-   "summary_fa": "انویدیا قصد داره از یک تولیدکننده صرف سخت‌افزار به یک شرکت ارائه‌دهنده مدل‌های هوش مصنوعی تبدیل بشه. جنسن هوانگ، مدیرعامل انویدیا، برنامه‌ریزی کرده تا با اجاره دادن سخت‌افزارهای هوش مصنوعی و نظارت بر تراشه‌ها برای دهه‌های آینده، جریان درآمدی پایداری ایجاد کنه و مستقیماً با مشتریان بزرگ خودش مثل OpenAI و AWS رقابت کنه.\n\nاین حرکت به این معنیه که انویدیا می‌خواد کنترل کل زنجیره ارزش هوش مصنوعی، از تراشه تا مدل نهایی رو در دست بگیره. این استراتژی می‌تونه بازار رو به شدت تحت تاثیر قرار بده و وابستگی شرکت‌های بزرگ به زیرساخت‌های انویدیا رو به سطح جدیدی برسونه.",
-   "emoji": "⚡",
-   "image_prompt": "A massive, glowing golden chip at the center of a futuristic server room, with light streaks flowing out like data rivers. Surrounding the chip are silhouettes of various tech company logos being overshadowed by the central glow. The scene is vast and industrial, with a sense of immense power. The central chip glows with an intense, warm white light that illuminates the surrounding server racks.",
-   "added_at": "2026-12-27T14:30:50+00:00",
-   "queued_at": "2026-12-27T14:30:50+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://digiato.com/artificial-intelligence/gpt-6-3-astra-helps-discover-potential-exoplanet-reticulum",
    "title": "هوش مصنوعی GPT-6.3 Astra به کشف احتمالی یک سیاره فراخورشیدی زیست‌پذیر کمک کرد",
    "summary": "این سیاره فراخورشیدی احتمالی در صورت فلکی تور قرار دارد، هر ۱۴۲.۷۹ روز به دور یک کوتوله نارنجی می‌چرخد و احتمالاً زیست‌پذیر است. The post هوش مصنوعی GPT-6.3 Astra به کشف احتمالی یک سیاره فراخورشیدی زیست‌پذیر کمک کرد appeared first on دیجیاتو .",
@@ -3071,13 +3037,19 @@
    "title_fa": "تولید انبوه حافظه‌های HBM4E توسط SK hynix برای پردازش‌های سنگین هوش مصنوعی",
    "at": "2026-12-27T16:05:35+00:00",
    "message_id": 94
+  },
+  {
+   "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
+   "title_fa": "تغییر استراتژی انویدیا؛ ورود به بازار مدل‌های هوش مصنوعی و اجاره زیرساخت",
+   "at": "2026-12-27T18:05:34+00:00",
+   "message_id": 95
   }
  ],
  "posted": {
   "date": "2026-12-27",
-  "total": 5,
+  "total": 6,
   "topics": {
-   "ai_tech": 5
+   "ai_tech": 6
   },
   "edu": 0
  },
@@ -3099,16 +3071,16 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 69,
-  "consecutive_failures": 1
+  "calls": 70,
+  "consecutive_failures": 2
  },
  "ai_images": {
   "date": "2026-12-27",
-  "count": 5
+  "count": 6
  },
- "last_post_at": "2026-12-27T16:05:35+00:00",
+ "last_post_at": "2026-12-27T18:05:34+00:00",
  "last_fetch_at": "2026-12-27T17:50:38+00:00",
- "next_gap_minutes": 149,
+ "next_gap_minutes": 120,
  "health": {
   "sources": {
    "Apple ML": {
@@ -3346,6 +3318,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
