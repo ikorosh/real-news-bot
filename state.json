@@ -2767,15 +2767,15 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 8,
-  "consecutive_failures": 0
+  "calls": 9,
+  "consecutive_failures": 1
  },
  "ai_images": {
   "date": "2026-12-26",
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-27T02:50:43+00:00",
+ "last_fetch_at": "2026-12-27T03:20:59+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -2916,7 +2916,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 233,
+    "failures": 234,
     "alerted": true
    },
    "Electrek": {
@@ -2936,7 +2936,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
