@@ -2557,40 +2557,6 @@
    "message_id": 0
   },
   {
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQclplNWFCQ1RIdHAxZ1ZIdU00UTRqMjFTX1RId2RVVGJMbFdvTldXc0xQUjd4N2xvYVVGVm52SVNvdW9HRHRQZmNsaHZGMUE0STVCMnF2YS1pVS1YX1dSOW52ZjgyTG5wMkJQOTltMkYyejlIYlpkZkJTRnFGVFVQYldzTEJnVUxVdXk5dkxwaXhkSFpUX3ZaNmZn?oc=5",
-   "title": "Ant Group gives away Ling-3.3-flash, weeks after DeepSeek set limits",
-   "summary": "Ant Group gives away Ling-3.3-flash, weeks after DeepSeek set limits Martin Cid Magazine",
-   "published": "2026-12-26T20:41:56+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQclplNWFCQ1RIdHAxZ1ZIdU00UTRqMjFTX1RId2RVVGJMbFdvTldXc0xQUjd4N2xvYVVGVm52SVNvdW9HRHRQZmNsaHZGMUE0STVCMnF2YS1pVS1YX1dSOW52ZjgyTG5wMkJQOTltMkYyejlIYlpkZkJTRnFGVFVQYldzTEJnVUxVdXk5dkxwaXhkSFpUX3ZaNmZn?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQclplNWFCQ1RIdHAxZ1ZIdU00UTRqMjFTX1RId2RVVGJMbFdvTldXc0xQUjd4N2xvYVVGVm52SVNvdW9HRHRQZmNsaHZGMUE0STVCMnF2YS1pVS1YX1dSOW52ZjgyTG5wMkJQOTltMkYyejlIYlpkZkJTRnFGVFVQYldzTEJnVUxVdXk5dkxwaXhkSFpUX3ZaNmZn?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "انتشار مدل زبانی Ling-3.3-flash توسط Ant Group",
-   "summary_fa": "شرکت Ant Group مدل زبانی جدید خود به نام Ling-3.3-flash را به صورت عمومی منتشر کرده است. این اقدام تنها چند هفته پس از آن صورت می‌گیرد که DeepSeek محدودیت‌هایی را برای دسترسی به مدل‌های خود اعمال کرد و حالا کاربران می‌توانند از این جایگزین جدید استفاده کنند.\n\nاین مدل با تمرکز بر سرعت بالا و کارایی بهینه طراحی شده تا نیازهای پردازشی کاربران را در محیط‌های مختلف برطرف کند. جزئیات فنی دقیق این مدل نشان می‌دهد که برای پاسخ‌دهی سریع در چت‌بات‌ها و ابزارهای خودکار بهینه‌سازی شده است و توسعه‌دهندگان می‌توانند همین حالا از طریق پلتفرم‌های مرتبط به آن دسترسی داشته باشند.",
-   "emoji": "🤖",
-   "image_prompt": "A sleek, futuristic server rack standing in a dark, minimalist room. A glowing, ethereal neural network pattern floats in the air in front of the server, connecting various digital nodes. A silhouette of a person stands in the background, observing the data flow. The central core of the neural network glows with a bright, intense cyan light, casting long shadows across the floor. The scene is wide and cinematic, emphasizing the scale of the AI infrastructure.",
-   "added_at": "2026-12-26T22:40:43+00:00",
-   "queued_at": "2026-12-26T22:40:43+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://digiato.com/artificial-intelligence/openai-gpt-6-3-astra-plays-vinyl-record-video",
    "title": "مدل GPT-6.3 Astra با اسکن شیارهای صفحه گرامافون، موسیقی آن را پخش کرد [تماشا کنید]",
    "summary": "مدل GPT-6.3 Astra بدون نیاز به سوزن گرامافون، کدها و محاسبات لازم برای تبدیل ویدیوی شیارهای صفحه وینیل به موج صوتی را نوشته است. The post مدل GPT-6.3 Astra با اسکن شیارهای صفحه گرامافون، موسیقی آن را پخش کرد [تماشا کنید] appeared first on دیجیاتو .",
@@ -2750,12 +2716,20 @@
    "title": "[edu tool] VoiceStudio",
    "title_fa": "معرفی VoiceStudio: ابزاری جامع برای شبیه‌سازی، دوبله و پردازش صدا روی سیستم شخصی",
    "at": "2026-12-26T13:20:44+00:00"
+  },
+  {
+   "title": "Ant Group gives away Ling-3.3-flash, weeks after DeepSeek set limits",
+   "title_fa": "انتشار مدل زبانی Ling-3.3-flash توسط Ant Group",
+   "at": "2026-12-27T08:10:39+00:00",
+   "message_id": 90
   }
  ],
  "posted": {
   "date": "2026-12-27",
-  "total": 0,
-  "topics": {},
+  "total": 1,
+  "topics": {
+   "ai_tech": 1
+  },
   "edu": 0
  },
  "inbox": {
@@ -2776,16 +2750,16 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 23,
+  "calls": 24,
   "consecutive_failures": 0
  },
  "ai_images": {
-  "date": "2026-12-26",
-  "count": 7
+  "date": "2026-12-27",
+  "count": 1
  },
- "last_post_at": "2026-12-26T13:20:44+00:00",
+ "last_post_at": "2026-12-27T08:10:39+00:00",
  "last_fetch_at": "2026-12-27T08:00:55+00:00",
- "next_gap_minutes": 67,
+ "next_gap_minutes": 126,
  "health": {
   "sources": {
    "Apple ML": {
@@ -3023,6 +2997,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
