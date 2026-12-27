@@ -2455,7 +2455,14 @@
   "https://zoomit.ir/mobile/473886-galaxy-s27-ultra-colors-leak": "2026-12-27T06:35:54+00:00",
   "https://digiato.com/artificial-intelligence/openai-gpt-6-3-astra-plays-vinyl-record-video": "2026-12-27T06:35:54+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss": "2026-12-27T06:35:54+00:00",
-  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYUZBVTR5UnhfRE9EbTl0aVpNdjBVSElLcjJpQ2lxd2gwWUE3b0pCZS1RVGV0XzlSaFNIeTkzMVF3Ny1IQnVBRjNVYmdlMzlNOFM5ZVhTaWIzUjd3dTI2LWVHVzdiQV9ZaHhjRi1BSmFUdEVTWDFwQ0lzQXVvWWpOd0JUR1dxaGFKLS0ycmVhZkVrR2U4T0ItNEpuVmt0MlFfaU95YXBORFRuYmhMZG00X1FDRmc?oc=5": "2026-12-27T06:35:54+00:00"
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYUZBVTR5UnhfRE9EbTl0aVpNdjBVSElLcjJpQ2lxd2gwWUE3b0pCZS1RVGV0XzlSaFNIeTkzMVF3Ny1IQnVBRjNVYmdlMzlNOFM5ZVhTaWIzUjd3dTI2LWVHVzdiQV9ZaHhjRi1BSmFUdEVTWDFwQ0lzQXVvWWpOd0JUR1dxaGFKLS0ycmVhZkVrR2U4T0ItNEpuVmt0MlFfaU95YXBORFRuYmhMZG00X1FDRmc?oc=5": "2026-12-27T06:35:54+00:00",
+  "https://zoomit.ir/iran-news/473848-iran-free-zones-car-import-halt": "2026-12-27T07:00:56+00:00",
+  "https://zoomit.ir/iran-news/473894-car-tax-threshold-budget": "2026-12-27T07:00:56+00:00",
+  "https://zoomit.ir/appliances/473809-samsung-india-festive-campaign-offers": "2026-12-27T07:00:56+00:00",
+  "https://digiato.com/car-news/women-motorcycle-license-registration-begins": "2026-12-27T07:00:56+00:00",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdm1Yc3ZJYzZleGY0R0ZZNnpqZzBGZl8xVTFiOU1uRGFRelBSYXpSeWNBTWMxZy1ZY09FX1lRNTFvNi1fX2JUVVEtRy1oNjFQeFB3X0Uwc1h6Nnhzei1IRm5LRXd5c2ZtVGs4VmJramdPT19mZUtjVDhuRzV5cU9kOWNsdmdBaU9abGp2SEdaXzhXdXVPc1RaN1Z3YXc0cUN2NHI5d2N3a2h2RnNrVjNWbjUwQVRPV041UkE?oc=5": "2026-12-27T07:00:56+00:00",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMFJaWXJFejJRVlA4NWJRX2Y2Tnc0R25KVkh0V2F0cGMzOGZ1Vmo1TXRudkFPV0dNTl9aYkhfdGJvaWcxZ2pocjJMNi16bHhiaUpBVWhYQ0EzZkpldWF2XzVsZVJVOXdlNG8tVDVZdnBzdWd1X043RDl2bENlQzBHaUZvT2lQNGtTZ0ZacExZZw?oc=5": "2026-12-27T07:00:56+00:00",
+  "https://bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss": "2026-12-27T07:00:56+00:00"
  },
  "queue": [
   {
@@ -2746,7 +2753,7 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 18,
+  "calls": 19,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2754,7 +2761,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-27T06:35:54+00:00",
+ "last_fetch_at": "2026-12-27T07:00:56+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -2819,23 +2826,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "The Verge": {
@@ -2895,7 +2902,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 241,
+    "failures": 242,
     "alerted": true
    },
    "Electrek": {
@@ -2983,7 +2990,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
