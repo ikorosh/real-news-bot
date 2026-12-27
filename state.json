@@ -2384,7 +2384,13 @@
   "https://engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone": "2026-12-27T01:00:55+00:00",
   "https://rysana.com/ftlc": "2026-12-27T01:00:55+00:00",
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdmE5eHZPYXJSbnBISjJEYWhmejY3Y1NKUnZUODVIT2t3TlU5X09nc1RJYVZrdlY2b01SbTd6Qy1oOXpfSUd5YTNiaGJPbndBWnpMNUlvUU9HZjVZNHZvMDUwRW5yZ0RXeFhkc2lhZndlV1JPdVpuNWFtYzlyUTYxSWI1UUVycGR0Ny1VUFJaTlQyMlZMbkllQlRMUDU5V281MldfTmlKLUhlcEg5b2dn?oc=5": "2026-12-27T01:00:55+00:00",
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNTlfN2VlR2hjeDhacGZfblN2QkhZWS00SG81X2paelcxS0EtM1VyNzlhMUZNX3gzcUlnSXZ4MWlDVWp5aFhDOGNzU1pPY2U3eWFjRmdGblNzeFpZWkNzai13RENEV1dxVDMwUG1PMWZVVzBmQk5mcjFFeDVzcmRBVnYzbXY2VXlvWHRTaXd5LTRzaHJuaktNT1VoakZQb0hyYTcyZGpJUjVDdw?oc=5": "2026-12-27T01:00:55+00:00"
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNTlfN2VlR2hjeDhacGZfblN2QkhZWS00SG81X2paelcxS0EtM1VyNzlhMUZNX3gzcUlnSXZ4MWlDVWp5aFhDOGNzU1pPY2U3eWFjRmdGblNzeFpZWkNzai13RENEV1dxVDMwUG1PMWZVVzBmQk5mcjFFeDVzcmRBVnYzbXY2VXlvWHRTaXd5LTRzaHJuaktNT1VoakZQb0hyYTcyZGpJUjVDdw?oc=5": "2026-12-27T01:00:55+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13726": "2026-12-27T01:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlMEJhNFFSQzY0MXlQeG5KTGkwbDIyVnlEMWxWZkFXOUtiVjYtc2JuNW5tRENZWGtJZlVaOWpOYUMtOUZVWGhJU2p0MTdibExxdlI0?oc=5": "2026-12-27T01:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcTBYS0ltUzRxb25IWXBtWFVoYU5sZWZqSzIwajVwMFF3eVZZM0pmY3ZyODRUZmpGSTBvTllseW9PMHlkX1dGendRcTNzOEo0SFkwX1Q0YkVqS3NZQllpdXJFMGxYa05sV0w4NnFtdm9uZlZMWXNLNVQzUmJVY0d5NFRwbjl0cTNwNXMwMzRlbXhWUXM?oc=5": "2026-12-27T01:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT2dIdmo1VWNqYWhuTWNsSUYtYWQxRmppMHluNU9BTGZXczNuby0yZlJINlJ5Nl8xSlBhZHBTTFVsVVhYUzlmVFVLc09YVWNpQUREYTIwMXVvd3hHRzdXYnBnWFp2ZDdyWnFlS3VHTV9xdHpwZk5EUlZwMGpPbVA4ZGVoUktMQQ?oc=5": "2026-12-27T01:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnZzdoUUZLdHVCekdHSXc1ZGcwUEs4X0FsWW5VRUtCeGQ3cDJHSHg1UUkzOTR1Um5qS0E3U2o4MXdMRm45T2QzUVJkTHJrYUxvdVc1UlVrZGZSYmNtNXc?oc=5": "2026-12-27T01:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5": "2026-12-27T01:30:48+00:00"
  },
  "queue": [
   {
@@ -2958,7 +2964,7 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 4,
+  "calls": 5,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2966,7 +2972,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-27T01:00:55+00:00",
+ "last_fetch_at": "2026-12-27T01:30:48+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -3107,7 +3113,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 229,
+    "failures": 230,
     "alerted": true
    },
    "Electrek": {
