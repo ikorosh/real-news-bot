@@ -2394,7 +2394,11 @@
   "https://engadget.com/2353278/wrong-pc-upgrades-dont-waste-money": "2026-12-27T01:55:49+00:00",
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZEd4RmxzYUpRX2RZclRvcUhlSVBhZS1CMEtZNjQ2bGFaLXcwY09aMGl3UlByd2dtLXZmR0xibFZ1YWdUTG81WVhibW9MN2VBSUgzMnRVWmxZdDRHNmJGb2NHMkZWXzJxb25oVnBKbjFWeS1ic2hGTWxXZ0ZMZFpRS243OUVNeHFWN3FWRm0zQUZ6S0tzUUN3Xy1BVEwzc0JnV0w2clBySDVPa1FWTHc?oc=5": "2026-12-27T01:55:49+00:00",
   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05R1VuQ3ZaMFdnZUJOZTVCc25ibHlfSWJIa0dfTHpabVlaVzdsUXVQeEhpY2VEQzd0b0pRV2dBQTFEUXB5MmVJemphaG1VWUFXY1VPblhOWlN1LUxZd0tn?oc=5": "2026-12-27T01:55:49+00:00",
-  "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA?oc=5": "2026-12-27T01:55:49+00:00"
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA?oc=5": "2026-12-27T01:55:49+00:00",
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEJPbVQ2Q1hUSllXcXpzbnZNbGlXVHlrVU5CRHJSNWd3TDlSSUFVSnZoZXdSTDBHckdsZzlnOTloNUdaUXpwOGIyTEw1YkpjNlppWnZ5WnhKbGNNQ0xrTHNueDVrVFZnMzhKWW1lOVgxbUdEMUQzTG1xZTVjUklkbnNiU3ZlUVRvNm9Uc3I0a29JdklhSjNhdlBBT0lwOG96U0xJb18ycWJjTjRGREs3VGxNRW9fSHl0Z3BaTG16UERvbzg?oc=5": "2026-12-27T02:25:30+00:00",
+  "https://aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss": "2026-12-27T02:25:30+00:00",
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeXhpeW9UaktUOTA4d3NqSTdvcWN6c1pYeFpTM0xnUmd0ZDBibUVnN0V3YUZ5RGpZX0x3ZzJRa3A2SkRrdy1FOHJUbHZQcGFqTDROUmdUZ2pEQUo5bV9tN3U2eDVOazlTZmhNUUNxZlFEVkZTXzZqRWI0VzhKZFAtdmhxODkwQQ?oc=5": "2026-12-27T02:25:30+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss": "2026-12-27T02:25:30+00:00"
  },
  "queue": [
   {
@@ -2900,7 +2904,7 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 6,
+  "calls": 7,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2908,7 +2912,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-27T01:55:49+00:00",
+ "last_fetch_at": "2026-12-27T02:25:30+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -3049,7 +3053,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 231,
+    "failures": 232,
     "alerted": true
    },
    "Electrek": {
@@ -3069,7 +3073,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
