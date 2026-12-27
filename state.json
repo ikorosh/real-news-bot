@@ -2624,7 +2624,17 @@
   "https://aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss": "2026-12-27T13:30:55+00:00",
   "https://aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss": "2026-12-27T13:30:55+00:00",
   "https://aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss": "2026-12-27T13:30:55+00:00",
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbHJIeFJxQ3hDYWxDRmFoMExZd3NWdm1YMEF2TXB5Vi1SYm1JYV9zSFRyOVhSLUZsZnh5MVVjbUs3R2dXQTBFc0xTR1dRQ1did2JOSlVhYlIweXF5cE9JaVlvNXI2dVFTcWNfa3BVaFFlejh3WkJlQ3pFbktZbHVBTEpWbkJoWG5OaXc?oc=5": "2026-12-27T13:30:55+00:00"
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbHJIeFJxQ3hDYWxDRmFoMExZd3NWdm1YMEF2TXB5Vi1SYm1JYV9zSFRyOVhSLUZsZnh5MVVjbUs3R2dXQTBFc0xTR1dRQ1did2JOSlVhYlIweXF5cE9JaVlvNXI2dVFTcWNfa3BVaFFlejh3WkJlQ3pFbktZbHVBTEpWbkJoWG5OaXc?oc=5": "2026-12-27T13:30:55+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13732": "2026-12-27T14:01:04+00:00",
+  "https://theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on": "2026-12-27T14:01:04+00:00",
+  "https://interestingengineering.com/military/turkish-toyca-05-drones-coordinated-strike": "2026-12-27T14:01:04+00:00",
+  "https://engadget.com/2353313/android-xr-glasses-two-different-types-it-matters-which-you-buy": "2026-12-27T14:01:04+00:00",
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN3pRRGpvZHJoUzhTNDFRSFA3NDJYMFAxYnpRM3JLczNhcXlTTUFtZGFHbGo3RzNsTV9feWU5cEEwV3IwUEdEdUpaQ21pazd4UFNZVmh1WnhIb0w5S3M3U3dFUzhOMVo2M0NlZ0JDZ2E1OTljSkhZTXQ2SWFMU3BTa05rZWVxR0NHa1IzVmRiWGIwWWEzSkpCRnVLaFh6OUZjeHZF?oc=5": "2026-12-27T14:01:04+00:00",
+  "https://engadget.com/2353302/hidden-android-notification-history-feature": "2026-12-27T14:01:04+00:00",
+  "https://zoomit.ir/mobile/473819-samsung-galaxy-a58-miit-certification": "2026-12-27T14:01:04+00:00",
+  "https://zoomit.ir/iran-news/473934-iphone-18-registration-ban-iran": "2026-12-27T14:01:04+00:00",
+  "https://zoomit.ir/iran-news/473926-iran-vehicle-license-plate-fees-1406": "2026-12-27T14:01:04+00:00",
+  "https://zoomit.ir/space/473754-falling-into-jupiter": "2026-12-27T14:01:04+00:00"
  },
  "queue": [
   {
@@ -2907,15 +2917,15 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 49,
-  "consecutive_failures": 0
+  "calls": 51,
+  "consecutive_failures": 1
  },
  "ai_images": {
   "date": "2026-12-27",
   "count": 4
  },
  "last_post_at": "2026-12-27T13:40:45+00:00",
- "last_fetch_at": "2026-12-27T13:30:55+00:00",
+ "last_fetch_at": "2026-12-27T14:01:04+00:00",
  "next_gap_minutes": 126,
  "health": {
   "sources": {
@@ -2948,7 +2958,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3056,7 +3066,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 255,
+    "failures": 256,
     "alerted": true
    },
    "Electrek": {
@@ -3140,11 +3150,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
@@ -3154,6 +3164,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
