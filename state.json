@@ -2763,40 +2763,6 @@
    "message_id": 0
   },
   {
-   "url": "https://interestingengineering.com/ai-robotics/south-korean-firm-makes-32gb-memory-chips",
-   "title": "South Korea’s SK hynix mass-produces 16-Gbps memory to feed power-hungry AI",
-   "summary": "South Korean chipmaker SK hynix has completed development of its HBM4E and begun mass production, taking its...",
-   "published": "2026-12-27T13:01:14+00:00",
-   "source_name": "Interesting Engineering",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/sk-hynix-hbm4-nvidia-gb300-display.jpg",
-   "sources": [
-    {
-     "name": "Interesting Engineering",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://interestingengineering.com/ai-robotics/south-korean-firm-makes-32gb-memory-chips",
-     "post_url": "https://interestingengineering.com/ai-robotics/south-korean-firm-makes-32gb-memory-chips"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "تولید انبوه حافظه‌های HBM4E توسط SK hynix برای پردازش‌های سنگین هوش مصنوعی",
-   "summary_fa": "شرکت SK hynix رسماً اعلام کرده که توسعه حافظه‌های نسل جدید HBM4E رو تموم کرده و وارد فاز تولید انبوه شده. این حافظه‌ها برای پاسخ به نیاز شدید مدل‌های هوش مصنوعی به پهنای باند بالا و سرعت انتقال داده فوق‌العاده طراحی شدن.\n\nاین حافظه‌ها با هدف بهبود عملکرد در پردازنده‌های گرافیکی و شتاب‌دهنده‌های هوش مصنوعی ساخته شدن تا گلوگاه‌های حافظه رو در سیستم‌های محاسباتی سنگین از بین ببرن. با توجه به رشد سریع مدل‌های زبانی بزرگ، این قطعات نقش کلیدی در افزایش سرعت آموزش و اجرای مدل‌های AI ایفا می‌کنن.",
-   "emoji": "⚡",
-   "image_prompt": "A high-tech manufacturing facility interior with rows of sleek, metallic memory modules arranged in a geometric pattern. In the center, a single HBM4E chip module is floating, emitting a soft, glowing blue light from its internal circuitry. Silhouettes of robotic arms are visible in the background, working on precision assembly. The scene is wide and cinematic, focusing on the intricate details of the silicon layers and the intense, clean atmosphere of a semiconductor cleanroom.",
-   "added_at": "2026-12-27T13:01:20+00:00",
-   "queued_at": "2026-12-27T13:01:20+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RQnFQbWVWYVhtY3FjZXpON01yNmJrUmpyNTFFMmNKNEVvMnpUcFhKc0haOUxpb1NhLUM1bl9ZVU1OMzQyOEp3MEhaWlBwSExSVFRNaXdxNTNRRkxwcG1lbEdQbG5XSzBwVVF3?oc=5",
    "title": "MiniMax says its M4 AI model designed a 55nm chip layout, claims up to 7.86x efficiency on FPGA",
    "summary": "MiniMax says its M4 AI model designed a 55nm chip layout, claims up to 7.86x efficiency on FPGA Crypto Briefing",
@@ -3048,13 +3014,19 @@
    "title_fa": "مدل هوش مصنوعی Neutrino-2 با ۲۶ میلیارد پارامتر روی سیستم‌های معمولی اجرا می‌شه",
    "at": "2026-12-27T13:40:45+00:00",
    "message_id": 93
+  },
+  {
+   "title": "South Korea’s SK hynix mass-produces 16-Gbps memory to feed power-hungry AI",
+   "title_fa": "تولید انبوه حافظه‌های HBM4E توسط SK hynix برای پردازش‌های سنگین هوش مصنوعی",
+   "at": "2026-12-27T16:05:35+00:00",
+   "message_id": 94
   }
  ],
  "posted": {
   "date": "2026-12-27",
-  "total": 4,
+  "total": 5,
   "topics": {
-   "ai_tech": 4
+   "ai_tech": 5
   },
   "edu": 0
  },
@@ -3076,16 +3048,16 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 60,
+  "calls": 61,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-27",
-  "count": 4
+  "count": 5
  },
- "last_post_at": "2026-12-27T13:40:45+00:00",
+ "last_post_at": "2026-12-27T16:05:35+00:00",
  "last_fetch_at": "2026-12-27T16:00:59+00:00",
- "next_gap_minutes": 126,
+ "next_gap_minutes": 149,
  "health": {
   "sources": {
    "Apple ML": {
@@ -3323,6 +3295,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
