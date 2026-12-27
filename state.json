@@ -2446,7 +2446,16 @@
   "https://zoomit.ir/tech/473885-digital-multitasking-32-hour-day-brain-exhaustion-": "2026-12-27T06:10:44+00:00",
   "https://zoomit.ir/software-news/473878-prism-free-open-source-idm-alternative": "2026-12-27T06:10:44+00:00",
   "https://zoomit.ir/cryptocurrency/473884-coinbase-confirms-platform-bug-hack": "2026-12-27T06:10:44+00:00",
-  "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2Z1ZJQUp6cVJsZ2pvbzUtTVYya1pwb2JhQmJIZzQ2WklKdldZRlRXSW1meHZWYnM4SVhSd3lCaGZ5WDFNQXA4?oc=5": "2026-12-27T06:10:44+00:00"
+  "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2Z1ZJQUp6cVJsZ2pvbzUtTVYya1pwb2JhQmJIZzQ2WklKdldZRlRXSW1meHZWYnM4SVhSd3lCaGZ5WDFNQXA4?oc=5": "2026-12-27T06:10:44+00:00",
+  "https://marktechpost.com/2026/12/26/best-ai-code-review-tools": "2026-12-27T06:35:54+00:00",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVVozYzRJRW9idHREdHhCWGNVOEpPZU05aWhGMlN6UjFqVVRJTkkzVWVjMWVocFF1YzdVOTY1NkhhUzZMOFZvX003bjZlaTg2Y3ZJR1drMFd2VXFNMEZLN2pqRVlGdnY0RlpseEtfaEFzOVN6RldQOHZ2ZkYxOERwbjhadjlGV2tl?oc=5": "2026-12-27T06:35:54+00:00",
+  "https://zoomit.ir/pr/473840-embedded-world-dmea-2027-germany-tours": "2026-12-27T06:35:54+00:00",
+  "https://digiato.com/promoted/hosting-services-for-german-users-six-tips-before-setting-up-server": "2026-12-27T06:35:54+00:00",
+  "https://zoomit.ir/iran-news/473892-women-motorcycle-license-registration-iran": "2026-12-27T06:35:54+00:00",
+  "https://zoomit.ir/mobile/473886-galaxy-s27-ultra-colors-leak": "2026-12-27T06:35:54+00:00",
+  "https://digiato.com/artificial-intelligence/openai-gpt-6-3-astra-plays-vinyl-record-video": "2026-12-27T06:35:54+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss": "2026-12-27T06:35:54+00:00",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYUZBVTR5UnhfRE9EbTl0aVpNdjBVSElLcjJpQ2lxd2gwWUE3b0pCZS1RVGV0XzlSaFNIeTkzMVF3Ny1IQnVBRjNVYmdlMzlNOFM5ZVhTaWIzUjd3dTI2LWVHVzdiQV9ZaHhjRi1BSmFUdEVTWDFwQ0lzQXVvWWpOd0JUR1dxaGFKLS0ycmVhZkVrR2U4T0ItNEpuVmt0MlFfaU95YXBORFRuYmhMZG00X1FDRmc?oc=5": "2026-12-27T06:35:54+00:00"
  },
  "queue": [
   {
@@ -2584,37 +2593,35 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
-  }
- ],
- "waiting": [
+  },
   {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
-   "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-   "summary": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies Reuters",
-   "published": "2026-12-27T00:12:30+00:00",
-   "source_name": "Reuters",
-   "tier": "world",
-   "topic_hint": "world_major",
-   "image_url": "",
+   "url": "https://digiato.com/artificial-intelligence/openai-gpt-6-3-astra-plays-vinyl-record-video",
+   "title": "مدل GPT-6.3 Astra با اسکن شیارهای صفحه گرامافون، موسیقی آن را پخش کرد [تماشا کنید]",
+   "summary": "مدل GPT-6.3 Astra بدون نیاز به سوزن گرامافون، کدها و محاسبات لازم برای تبدیل ویدیوی شیارهای صفحه وینیل به موج صوتی را نوشته است. The post مدل GPT-6.3 Astra با اسکن شیارهای صفحه گرامافون، موسیقی آن را پخش کرد [تماشا کنید] appeared first on دیجیاتو .",
+   "published": "2026-12-27T06:12:00+00:00",
+   "source_name": "Digiato",
+   "tier": "persian",
+   "topic_hint": "iran_internet",
+   "image_url": "https://static.digiato.com/digiato/2026/12/Vinyl-Groove-Scanner-with-GPT-6.3-Astra.webp",
    "sources": [
     {
-     "name": "Reuters",
-     "tier": "world",
+     "name": "Digiato",
+     "tier": "persian",
      "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5"
+     "url": "https://digiato.com/artificial-intelligence/openai-gpt-6-3-astra-plays-vinyl-record-video",
+     "post_url": "https://digiato.com/artificial-intelligence/openai-gpt-6-3-astra-plays-vinyl-record-video"
     }
    ],
    "alias_urls": [],
-   "importance": 7,
+   "importance": 8,
    "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "شروع تولید انبوه تراشه‌های حافظه HBM4E توسط SK Hynix",
-   "summary_fa": "شرکت SK Hynix رسماً تولید نسل جدید تراشه‌های حافظه خودش یعنی HBM4E رو شروع کرده. این تراشه‌ها که برای پردازش‌های سنگین هوش مصنوعی طراحی شدن، سرعت و پهنای باند خیلی بیشتری نسبت به نسل‌های قبلی دارن و رقابت بین این شرکت و سامسونگ رو در بازار سخت‌افزارهای AI داغ‌تر کردن.\n\nتراشه‌های HBM4E به دلیل معماری خاصشون، نقش کلیدی در افزایش سرعت آموزش مدل‌های زبانی بزرگ و پردازش‌های گرافیکی دارن. با این حرکت، SK Hynix سعی داره جایگاه خودش رو به عنوان تامین‌کننده اصلی حافظه برای غول‌های تکنولوژی که در حال ساخت شتاب‌دهنده‌های هوش مصنوعی هستن، محکم‌تر کنه.",
-   "emoji": "⚡",
-   "image_prompt": "A close-up, wide 16:9 shot of a high-tech semiconductor wafer with intricate, glowing golden circuitry patterns. In the background, a stylized, abstract representation of a massive data center server rack fades into the darkness. A single, perfectly circular chip module in the foreground glows with a brilliant, intense amber light, casting sharp shadows across the metallic surface of the wafer. The scene emphasizes precision engineering and advanced hardware manufacturing.",
-   "added_at": "2026-12-27T00:35:39+00:00",
-   "queued_at": "",
+   "category": "ai",
+   "title_fa": "مدل GPT-6.3 Astra با اسکن شیارهای گرامافون، موسیقی پخش کرد",
+   "summary_fa": "مدل جدید GPT-6.3 Astra تونسته با استفاده از قابلیت بینایی ماشین، شیارهای روی صفحه گرامافون رو با دقت بالا اسکن کنه. این مدل بدون نیاز به سوزن فیزیکی، داده‌های تصویری رو به کدهای محاسباتی تبدیل کرده و اون‌ها رو به موج صوتی تبدیل کرده تا موسیقی ضبط شده روی صفحه پخش بشه.\n\nاین دستاورد نشون‌دهنده توانایی بالای مدل‌های چندوجهی در درک و تحلیل فیزیکی اشیاء از طریق تصویره. این قابلیت فعلاً به عنوان یک دمو برای نمایش قدرت پردازش بصری مدل ارائه شده و نشون می‌ده چطور هوش مصنوعی می‌تونه جایگزین ابزارهای مکانیکی قدیمی بشه.",
+   "emoji": "🤖",
+   "image_prompt": "A close-up, high-detail shot of a vintage vinyl record spinning on a turntable, but instead of a needle, a soft, ethereal beam of light from an unseen source scans the grooves. The light beam creates a glowing trail of digital particles that transform into musical sound waves floating in the air. The scene is set in a wide 16:9 frame. The point where the light hits the record glows with a warm, golden accent color.",
+   "added_at": "2026-12-27T06:35:54+00:00",
+   "queued_at": "2026-12-27T06:35:54+00:00",
    "attempts": 0,
    "photo_sent": false,
    "reviewed": false,
@@ -2622,6 +2629,7 @@
    "message_id": 0
   }
  ],
+ "waiting": [],
  "recent_published": [
   {
    "title": "Backdoor in upstream anacron since Dec 2025",
@@ -2738,7 +2746,7 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 16,
+  "calls": 18,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -2746,7 +2754,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-27T06:10:44+00:00",
+ "last_fetch_at": "2026-12-27T06:35:54+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -2811,7 +2819,7 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "DeepMind YouTube": {
@@ -2819,15 +2827,15 @@
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "The Verge": {
@@ -2887,7 +2895,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 240,
+    "failures": 241,
     "alerted": true
    },
    "Electrek": {
@@ -2975,7 +2983,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
