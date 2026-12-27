@@ -3017,13 +3017,10 @@
   }
  ],
  "posted": {
-  "date": "2026-12-26",
-  "total": 8,
-  "topics": {
-   "world_major": 1,
-   "ai_tech": 7
-  },
-  "edu": 1
+  "date": "2026-12-27",
+  "total": 0,
+  "topics": {},
+  "edu": 0
  },
  "inbox": {
   "offset": 946222560,
