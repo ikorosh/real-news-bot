@@ -2523,40 +2523,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTZOQncybjlLanRZYko5dzJiRC1DUElDekxoV3BlMkZUZlYwVEM3YlViYXlVRFF1NFI5ck9oMzdNemxDeEFJcWxxZmZrTTZ2YUhGUWpKZ2ZtTnl6QnR0RmpkeXVFNWduWkYzQml4aTBMc3VhcXA3ckdFdGlTT3JBVDVKa20yQQ?oc=5",
-   "title": "Manus Chrome extension, how to install it and what it can read",
-   "summary": "Manus Chrome extension, how to install it and what it can read Pasquale Pillitteri",
-   "published": "2026-12-26T21:32:21+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTZOQncybjlLanRZYko5dzJiRC1DUElDekxoV3BlMkZUZlYwVEM3YlViYXlVRFF1NFI5ck9oMzdNemxDeEFJcWxxZmZrTTZ2YUhGUWpKZ2ZtTnl6QnR0RmpkeXVFNWduWkYzQml4aTBMc3VhcXA3ckdFdGlTT3JBVDVKa20yQQ?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTZOQncybjlLanRZYko5dzJiRC1DUElDekxoV3BlMkZUZlYwVEM3YlViYXlVRFF1NFI5ck9oMzdNemxDeEFJcWxxZmZrTTZ2YUhGUWpKZ2ZtTnl6QnR0RmpkeXVFNWduWkYzQml4aTBMc3VhcXA3ckdFdGlTT3JBVDVKa20yQQ?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "افزونه کروم Manus؛ دستیار هوشمند برای تحلیل و تعامل با صفحات وب",
-   "summary_fa": "افزونه جدید Manus برای مرورگر کروم منتشر شده که به کاربران اجازه می‌ده محتوای صفحات وب رو به راحتی تحلیل کنن. این ابزار با استفاده از هوش مصنوعی، اطلاعات موجود در سایت‌ها رو می‌خونه و به سوالات شما درباره اون‌ها پاسخ می‌ده.\n\nبرای استفاده از این ابزار کافیه اون رو از فروشگاه افزونه‌های کروم نصب کنین. این افزونه برای کسایی که زیاد با مقالات طولانی یا داده‌های وب سر و کار دارن و می‌خوان سریع‌تر به نتیجه برسن، خیلی کاربردیه.",
-   "emoji": "🛠",
-   "image_prompt": "A clean, minimalist workspace featuring a glowing browser window floating in mid-air. Inside the window, abstract data streams and colorful nodes are being processed by a digital hand. A classical marble bust sits on the desk, looking toward the screen. The scene is set in a wide 16:9 frame with soft ambient lighting. The central cursor icon on the screen glows with a bright, intense cyan light, casting a soft reflection on the desk surface.",
-   "added_at": "2026-12-26T21:45:43+00:00",
-   "queued_at": "2026-12-26T21:45:43+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://digiato.com/artificial-intelligence/openai-gpt-6-3-astra-plays-vinyl-record-video",
    "title": "مدل GPT-6.3 Astra با اسکن شیارهای صفحه گرامافون، موسیقی آن را پخش کرد [تماشا کنید]",
    "summary": "مدل GPT-6.3 Astra بدون نیاز به سوزن گرامافون، کدها و محاسبات لازم برای تبدیل ویدیوی شیارهای صفحه وینیل به موج صوتی را نوشته است. The post مدل GPT-6.3 Astra با اسکن شیارهای صفحه گرامافون، موسیقی آن را پخش کرد [تماشا کنید] appeared first on دیجیاتو .",
