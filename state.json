@@ -2782,7 +2782,17 @@
   "https://chunkofcoal.com/posts/gpu-json": "2026-12-27T19:10:42+00:00",
   "https://events.ccc.de/congress/2026/infos/startpage.html": "2026-12-27T19:10:42+00:00",
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxQalh1bmRrZ2QxYkMtYl9yTmhjTlFodGZEcUVvUWMxVVpfbkpsdW15akZtZERFaXFoTzU0ZmEzYVQ5RFVLRHZTdlF3N25Bdi15ZUt3X0tUYnduOWZkaWYxMjRadXZGYjc4SUtlb1VRa0pDSTZULWxrWndxak0wS0tnQ1lCRWtuUVFHeHpKQTU1TXFRR2pESHc2dQ?oc=5": "2026-12-27T19:10:42+00:00",
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcVNBdzdWMm5pbmUxUnRsbGFrV3RDM2YxSHgzR013NFRhSmJTOHNWZU9CbEtFeHFyZW9Cem1aTlFwN2VLSnhHTW4xWGNqMmJwMEJvc2VEOWdzUjFCVV9mXzU0WTV4Qnp3VnZRa2RxMFdtNUpENlZEWnJQR2l0bENHbGhOSGJiQTFSdENWWktia2lRakE?oc=5": "2026-12-27T19:10:42+00:00"
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcVNBdzdWMm5pbmUxUnRsbGFrV3RDM2YxSHgzR013NFRhSmJTOHNWZU9CbEtFeHFyZW9Cem1aTlFwN2VLSnhHTW4xWGNqMmJwMEJvc2VEOWdzUjFCVV9mXzU0WTV4Qnp3VnZRa2RxMFdtNUpENlZEWnJQR2l0bENHbGhOSGJiQTFSdENWWktia2lRakE?oc=5": "2026-12-27T19:10:42+00:00",
+  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography": "2026-12-27T19:35:48+00:00",
+  "https://engadget.com/2354111/how-long-ev-charger-lasts-lifespan": "2026-12-27T19:35:48+00:00",
+  "https://engadget.com/2354110/ssd-tips-perform-better-extend-lifespan": "2026-12-27T19:35:48+00:00",
+  "https://engadget.com/2354321/biggest-issues-buying-digital-ps5-xbox-consoles": "2026-12-27T19:35:48+00:00",
+  "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1GQnJWdERIdEp2T0hJanp1UUJhbmxaakc4dmRVWWZVWGoxLXJBaEZHSWJGcGRCTkR4TjFpNy04NF8wQQ?oc=5": "2026-12-27T19:35:48+00:00",
+  "https://digiato.com/astronomy/how-to-find-stars-and-constellations-in-winter": "2026-12-27T19:35:48+00:00",
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5": "2026-12-27T19:35:48+00:00",
+  "https://bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss": "2026-12-27T19:35:48+00:00",
+  "https://aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss": "2026-12-27T19:35:48+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss": "2026-12-27T19:35:48+00:00"
  },
  "queue": [
   {
@@ -3145,7 +3155,7 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 77,
+  "calls": 78,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3153,7 +3163,7 @@
   "count": 6
  },
  "last_post_at": "2026-12-27T18:05:34+00:00",
- "last_fetch_at": "2026-12-27T19:10:42+00:00",
+ "last_fetch_at": "2026-12-27T19:35:48+00:00",
  "next_gap_minutes": 120,
  "health": {
   "sources": {
@@ -3286,7 +3296,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -3294,7 +3304,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 267,
+    "failures": 268,
     "alerted": true
    },
    "Electrek": {
@@ -3314,7 +3324,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
