@@ -2792,43 +2792,11 @@
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5": "2026-12-27T19:35:48+00:00",
   "https://bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss": "2026-12-27T19:35:48+00:00",
   "https://aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss": "2026-12-27T19:35:48+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss": "2026-12-27T19:35:48+00:00"
+  "https://aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss": "2026-12-27T19:35:48+00:00",
+  "https://engadget.com/2354112/clever-raspberry-pi-ideas-better-bedroom-setup": "2026-12-27T20:01:01+00:00",
+  "https://zoomit.ir/appliances/473827-samsung-electric-stove-lawsuit-fire": "2026-12-27T20:01:01+00:00"
  },
  "queue": [
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDk5bnFVZ1VMcU9BVU1QaVE3Zy1PRF8wdUY1UTRLRk9IZXJnVHJqWGlzSnIydWlGdnl5VWpVUkRmTm8ybmEzUjNwVTExMkRPaFRncWppNnE2MFIzTkI0NnltR3BsQnBOLXJrX19nQ3VJU0JaNFZnUC1FYjVyOHBBZkdxRnZUNUw4bXVPVEE0d013ZjVTNUpFaS1lampLb2xwdkE?oc=5",
-   "title": "Moonshot AI's Kimi K3.2 Flash Takes Aim at AI Running Costs",
-   "summary": "Moonshot AI's Kimi K3.2 Flash Takes Aim at AI Running Costs Newswav",
-   "published": "2026-12-27T05:31:25+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDk5bnFVZ1VMcU9BVU1QaVE3Zy1PRF8wdUY1UTRLRk9IZXJnVHJqWGlzSnIydWlGdnl5VWpVUkRmTm8ybmEzUjNwVTExMkRPaFRncWppNnE2MFIzTkI0NnltR3BsQnBOLXJrX19nQ3VJU0JaNFZnUC1FYjVyOHBBZkdxRnZUNUw4bXVPVEE0d013ZjVTNUpFaS1lampLb2xwdkE?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDk5bnFVZ1VMcU9BVU1QaVE3Zy1PRF8wdUY1UTRLRk9IZXJnVHJqWGlzSnIydWlGdnl5VWpVUkRmTm8ybmEzUjNwVTExMkRPaFRncWppNnE2MFIzTkI0NnltR3BsQnBOLXJrX19nQ3VJU0JaNFZnUC1FYjVyOHBBZkdxRnZUNUw4bXVPVEE0d013ZjVTNUpFaS1lampLb2xwdkE?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل Kimi K3.2 Flash از Moonshot AI با تمرکز بر کاهش هزینه‌ها معرفی شد",
-   "summary_fa": "شرکت Moonshot AI مدل جدیدی به نام Kimi K3.2 Flash رو معرفی کرده که هدف اصلی‌اش پایین آوردن هزینه‌های اجرای هوش مصنوعی برای توسعه‌دهنده‌ها و کسب‌وکارهاست. این مدل با بهینه‌سازی‌های فنی، سرعت بالاتر و قیمت کمتری نسبت به نسخه‌های قبلی ارائه می‌ده.\n\nاین مدل برای کاربردهایی که نیاز به پاسخ‌دهی سریع و پردازش حجم بالای داده دارن طراحی شده و می‌تونه هزینه‌های عملیاتی رو برای شرکت‌هایی که از APIهای این مجموعه استفاده می‌کنن، به شکل قابل توجهی کاهش بده. این مدل از همین حالا برای استفاده در دسترس قرار گرفته.",
-   "emoji": "🤖",
-   "image_prompt": "A sleek, minimalist server rack glowing with a soft blue light in a dark, high-tech data center. In the foreground, a stylized digital brain made of interconnected glowing nodes floats above a metallic surface. The scene is wide and cinematic, capturing the essence of efficiency and speed. A single, bright, glowing core at the center of the brain structure represents the optimized AI model, casting sharp, clean light streaks across the surrounding server components.",
-   "added_at": "2026-12-27T08:00:55+00:00",
-   "queued_at": "2026-12-27T08:00:55+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
   {
    "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
    "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
@@ -3155,7 +3123,7 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 78,
+  "calls": 79,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3163,7 +3131,7 @@
   "count": 6
  },
  "last_post_at": "2026-12-27T18:05:34+00:00",
- "last_fetch_at": "2026-12-27T19:35:48+00:00",
+ "last_fetch_at": "2026-12-27T20:01:01+00:00",
  "next_gap_minutes": 120,
  "health": {
   "sources": {
@@ -3296,7 +3264,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -3304,7 +3272,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 268,
+    "failures": 269,
     "alerted": true
    },
    "Electrek": {
@@ -3324,7 +3292,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
@@ -3388,11 +3356,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
