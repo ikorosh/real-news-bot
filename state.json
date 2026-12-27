@@ -2364,111 +2364,17 @@
   "https://bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss": "2026-12-26T23:40:43+00:00",
   "https://bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss": "2026-12-26T23:40:43+00:00",
   "https://aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss": "2026-12-26T23:40:43+00:00",
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjVoTG85aWdQT3VDd25Za29MZ3FCZUtvT2RFQjRHbFRxM1hNYWU1R0RxVnRDVDFWcFF5MURISUtBeGZ1V2pEUjNKRVlUWWpGcVlJazdZWnNtQmFEd3UtaU9GY1ZDaVk1MkFNVWhfd2R1SVhNaXd2VnIycEpKZ3dta3kwUGF6alpnUzdaLTB3VUpGdWhLV29PRkFLUkE?oc=5": "2026-12-26T23:40:43+00:00"
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjVoTG85aWdQT3VDd25Za29MZ3FCZUtvT2RFQjRHbFRxM1hNYWU1R0RxVnRDVDFWcFF5MURISUtBeGZ1V2pEUjNKRVlUWWpGcVlJazdZWnNtQmFEd3UtaU9GY1ZDaVk1MkFNVWhfd2R1SVhNaXd2VnIycEpKZ3dta3kwUGF6alpnUzdaLTB3VUpGdWhLV29PRkFLUkE?oc=5": "2026-12-26T23:40:43+00:00",
+  "https://newatlas.com/technology/aviation-trick-helps-coin-copter-lift": "2026-12-27T00:10:36+00:00",
+  "https://engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7": "2026-12-27T00:10:36+00:00",
+  "https://ukpirateradio.co.uk": "2026-12-27T00:10:36+00:00",
+  "https://bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss": "2026-12-27T00:10:36+00:00",
+  "https://aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss": "2026-12-27T00:10:36+00:00",
+  "https://aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss": "2026-12-27T00:10:36+00:00",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQjhQaXNydHJvVWYtRDQyZml0ZUE4aEtmTXNZUVVYeEZfanRkQlNuWjZKaU1VZHVadHo2NXdMY01Sc2F2SklVZU92M2MzdzBDelpfX1pHQTJFN1hQVFV1My11NmFsZHl6NXNMVnVaYkJoM3VJWEFyQ01aLTRRbW9lM1dZckVrREZQbnNEZmpmb01qVTNad3cxTlRETUoxallEeHNQSUZ2VzE3bGRtbExnS1IzSVlzeHU5Y1E?oc=5": "2026-12-27T00:10:36+00:00",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ19ZaFQyUWlzUklzTm40aWdOMW9WSnk5RlVYQWxVNlVGaXd1WS01SWV2X2lZemVlU2pxdE9uY1llX3RJLTkwZUxWTUptNml5QXdTRHI2Vl9JRkI0T0NQOTFna2owbjYwMnVoSU9nY1NuRnVjekV0d0RoQzJzUkdJVTdTdEdoU1ItSEUzZlFhUnpCSDBfUnhQVG9rbWJzU3ZESGZxU2t5RkV6MTAySmpCdEhObw?oc=5": "2026-12-27T00:10:36+00:00"
  },
  "queue": [
-  {
-   "url": "https://interestingengineering.com/science/us-methane-mcr-enzyme-40-years",
-   "title": "US team solves 40-year mystery, captures enzyme behind most of Earth’s methane",
-   "summary": "U.S. scientists have ended a quest of nearly 40 years, providing the first view of...",
-   "published": "2026-12-26T12:05:00+00:00",
-   "source_name": "Interesting Engineering",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/x-ray-equipment.jpg",
-   "sources": [
-    {
-     "name": "Interesting Engineering",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://interestingengineering.com/science/us-methane-mcr-enzyme-40-years",
-     "post_url": "https://interestingengineering.com/science/us-methane-mcr-enzyme-40-years"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "science",
-   "title_fa": "کشف آنزیم تولیدکننده متان؛ پایان معمای ۴۰ ساله با کمک هوش مصنوعی",
-   "summary_fa": "دانشمندان آمریکایی بالاخره بعد از ۴۰ سال موفق شدن ساختار آنزیمی که مسئول تولید بخش بزرگی از متان روی زمین هست رو شناسایی کنن. این کشف که با استفاده از تکنیک‌های پیشرفته مدل‌سازی هوش مصنوعی و تحلیل‌های ساختاری انجام شده، به محققان کمک می‌کنه تا درک بهتری از چرخه‌های زیست‌محیطی داشته باشن.\n\nاین آنزیم که در باکتری‌های خاصی وجود داره، نقش کلیدی در انتشار گازهای گلخانه‌ای ایفا می‌کنه. حالا با داشتن تصویر دقیق از این آنزیم، دانشمندان می‌تونن روش‌های جدیدی برای کنترل یا کاهش تولید متان در صنایع مختلف پیدا کنن که می‌تونه تاثیر بزرگی روی تغییرات اقلیمی داشته باشه.",
-   "emoji": "🔬",
-   "image_prompt": "A high-tech laboratory setting with a glowing, complex 3D protein structure floating in the center. In the background, a silhouette of a researcher stands at a console displaying data streams and molecular diagrams. The scene is clean and scientific, focusing on the intricate geometry of the enzyme model, with soft light illuminating the structure against a dark, professional workspace background.",
-   "added_at": "2026-12-26T12:10:36+00:00",
-   "queued_at": "2026-12-26T12:10:36+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
-   "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-   "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-   "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams. The article AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half appeared first on The Decoder .",
-   "published": "2026-12-26T11:32:50+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/ai_fake_citations.jpg",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-     "post_url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "بیش از ۱۰۰ هزار ارجاع علمی جعلی توسط هوش مصنوعی در سال گذشته",
-   "summary_fa": "طبق گزارش جدیدی که در نشریه Nature منتشر شده، هوش مصنوعی در سال ۲۰۲۵ بیش از ۱۰۰ هزار ارجاع یا رفرنس جعلی در مقالات علمی تولید کرده. نکته نگران‌کننده اینجاست که سیستم‌های بررسی همتا (Peer Review) نتونستن نیمی از این موارد رو شناسایی کنن.\n\nاین مشکل به خصوص در حوزه‌های مرتبط با هوش مصنوعی و تیم‌های تحقیقاتی کوچک‌تر دیده می‌شه. این اتفاق زنگ خطری برای اعتبار مقالات علمیه و نشون می‌ده که چطور مدل‌های زبانی می‌تونن با تولید محتوای متقاعدکننده اما غلط، فرآیند علمی رو دچار چالش کنن.",
-   "emoji": "🧠",
-   "image_prompt": "A large pile of academic papers scattered on a wooden table, with some pages glowing faintly as if being manipulated by digital code. A magnifying glass sits on top, revealing distorted text underneath. The scene is symbolic of the struggle between human verification and machine-generated misinformation, set in a dimly lit library environment.",
-   "added_at": "2026-12-26T12:10:36+00:00",
-   "queued_at": "2026-12-26T12:10:36+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBnRFIzNlRiMFo0dThfVUZkYXNqNWplS05VdzlyQ2NxVk5jcGI0czU3R3R2ODdvWlU4MzRXX2NCOHotZw?oc=5",
-   "title": "SGLang team reports preliminary throughput lead over GPT-Ada preview on AMD MI355X",
-   "summary": "SGLang team reports preliminary throughput lead over GPT-Ada preview on AMD MI355X Digg",
-   "published": "2026-12-26T10:33:20+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBnRFIzNlRiMFo0dThfVUZkYXNqNWplS05VdzlyQ2NxVk5jcGI0czU3R3R2ODdvWlU4MzRXX2NCOHotZw?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBnRFIzNlRiMFo0dThfVUZkYXNqNWplS05VdzlyQ2NxVk5jcGI0czU3R3R2ODdvWlU4MzRXX2NCOHotZw?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "پیشی گرفتن SGLang از GPT-Ada در پردازش روی تراشه‌های AMD",
-   "summary_fa": "تیم SGLang گزارش داده که در تست‌های اولیه، این فریم‌ورک تونسته در زمینه نرخ پردازش (Throughput) از مدل GPT-Ada روی تراشه‌های AMD MI355X پیشی بگیره. این خبر برای کسانی که از سخت‌افزارهای AMD برای اجرای مدل‌های هوش مصنوعی استفاده می‌کنن، بسیار مهمه.\n\nاین موفقیت نشون می‌ده که بهینه‌سازی نرم‌افزاری چقدر می‌تونه روی عملکرد نهایی مدل‌ها تاثیرگذار باشه. با توجه به رقابت سنگین در حوزه سخت‌افزار و نرم‌افزار هوش مصنوعی، این دستاورد می‌تونه جایگاه AMD رو در بازار دیتاسنترها تقویت کنه.",
-   "emoji": "⚡",
-   "image_prompt": "A close-up of a high-performance server chip with intricate circuitry visible. Glowing lines of energy pulse across the surface of the chip, representing high-speed data flow. The background is a blurred server rack, emphasizing the industrial and powerful nature of the hardware being tested.",
-   "added_at": "2026-12-26T12:10:36+00:00",
-   "queued_at": "2026-12-26T12:10:36+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
   {
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUW9HWmlmc0lrSlpMNms5dUNncjhnOHBWZGtmaXNjWmV2Y3ZRbkpVOU03alF3WHZqSXdFb19UX29pUmtQUkk2SGFoMjNIblBwVFNRU1JuR3NSYkNsRjBBM0xsc1FzcmY0ZWk2UHFuVWZuUFRCOHpjc0dROUR3WnhXOFZtam1vSUVPZlVKRXRYY3Z2M3FENkF0d2tQdW5oZ3JQZEc1Z1N3VjE?oc=5",
    "title": "Cloudflare open-sources Infire after reporting 44% faster prefill than SGLang",
@@ -3039,8 +2945,8 @@
   "last_try_at": "2026-12-26T13:20:44+00:00"
  },
  "gemini": {
-  "date": "2026-12-26",
-  "calls": 93,
+  "date": "2026-12-27",
+  "calls": 1,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3048,7 +2954,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-26T13:20:44+00:00",
- "last_fetch_at": "2026-12-26T23:40:43+00:00",
+ "last_fetch_at": "2026-12-27T00:10:36+00:00",
  "next_gap_minutes": 67,
  "health": {
   "sources": {
@@ -3189,7 +3095,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 226,
+    "failures": 227,
     "alerted": true
    },
    "Electrek": {
@@ -3241,7 +3147,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Product Hunt": {
@@ -3282,7 +3188,7 @@
    }
   },
   "alerts": {
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "count": 0,
    "keys": []
   },
