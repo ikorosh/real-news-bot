@@ -3095,6 +3095,12 @@
    "title_fa": "تغییر استراتژی انویدیا؛ ورود به بازار مدل‌های هوش مصنوعی و اجاره زیرساخت",
    "at": "2026-12-27T18:05:34+00:00",
    "message_id": 95
+  },
+  {
+   "title": "[edu tip] Claude prompting best practices",
+   "title_fa": "استفاده از تگ‌های XML برای دسته‌بندی دقیق دستورات و محتوا در پرامپت",
+   "at": "2026-12-27T20:05:41+00:00",
+   "message_id": 96
   }
  ],
  "posted": {
@@ -3103,7 +3109,7 @@
   "topics": {
    "ai_tech": 6
   },
-  "edu": 0
+  "edu": 1
  },
  "inbox": {
   "offset": 946222560,
@@ -3116,23 +3122,24 @@
    "tip:calibrating-agentic-eagerness",
    "https://github.com/hacksider/Deep-Live-Cam",
    "tip:few-shot-learning",
-   "https://github.com/debpalash/VoiceStudio"
+   "https://github.com/debpalash/VoiceStudio",
+   "tip:xml-tag-structuring"
   ],
-  "last_kind": "tool",
-  "last_try_at": "2026-12-26T13:20:44+00:00"
+  "last_kind": "tip",
+  "last_try_at": "2026-12-27T20:05:41+00:00"
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 79,
+  "calls": 80,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-27",
-  "count": 6
+  "count": 7
  },
- "last_post_at": "2026-12-27T18:05:34+00:00",
+ "last_post_at": "2026-12-27T20:05:41+00:00",
  "last_fetch_at": "2026-12-27T20:01:01+00:00",
- "next_gap_minutes": 120,
+ "next_gap_minutes": 112,
  "health": {
   "sources": {
    "Apple ML": {
@@ -3370,6 +3377,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
