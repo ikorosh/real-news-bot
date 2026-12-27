@@ -2794,7 +2794,14 @@
   "https://aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss": "2026-12-27T19:35:48+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss": "2026-12-27T19:35:48+00:00",
   "https://engadget.com/2354112/clever-raspberry-pi-ideas-better-bedroom-setup": "2026-12-27T20:01:01+00:00",
-  "https://zoomit.ir/appliances/473827-samsung-electric-stove-lawsuit-fire": "2026-12-27T20:01:01+00:00"
+  "https://zoomit.ir/appliances/473827-samsung-electric-stove-lawsuit-fire": "2026-12-27T20:01:01+00:00",
+  "https://interestingengineering.com/ai-robotics/air-hockey-robot-unbeatable-against-professionals": "2026-12-27T20:30:55+00:00",
+  "https://newatlas.com/wearables/georgia-tech-eim-wearable-sensor-muscle-fiber": "2026-12-27T20:30:55+00:00",
+  "https://engadget.com/2354114/how-change-home-screen-notification-gesture-galaxy-phone": "2026-12-27T20:30:55+00:00",
+  "https://bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss": "2026-12-27T20:30:55+00:00",
+  "https://aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss": "2026-12-27T20:30:55+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss": "2026-12-27T20:30:55+00:00",
+  "https://aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss": "2026-12-27T20:30:55+00:00"
  },
  "queue": [
   {
@@ -3130,7 +3137,7 @@
  },
  "gemini": {
   "date": "2026-12-27",
-  "calls": 80,
+  "calls": 81,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3138,7 +3145,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-27T20:05:41+00:00",
- "last_fetch_at": "2026-12-27T20:01:01+00:00",
+ "last_fetch_at": "2026-12-27T20:30:55+00:00",
  "next_gap_minutes": 112,
  "health": {
   "sources": {
@@ -3279,7 +3286,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 269,
+    "failures": 270,
     "alerted": true
    },
    "Electrek": {
@@ -3363,11 +3370,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    }
   },
@@ -3377,6 +3384,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
