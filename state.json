@@ -3224,7 +3224,17 @@
   "https://aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss": "2026-12-28T16:01:03+00:00",
   "https://aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss": "2026-12-28T16:01:03+00:00",
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFvV2d2dy1JbDQ2blNscnI2eDJROTJYbE41dGhRdFdGSkp0OWxUa3ZrQnRub0NSQUotalVwTGx6TVo2T1h4UTFGNWVBTVpDWHcwd0NKeHl3QWdBY2lVazJyTFhieWdkZkl5TndNdkZCem1jaDNUZDNsa05vcGVodGFRLTBkZ2xkMVN4dEo1V052eTg?oc=5": "2026-12-28T16:01:03+00:00",
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS0pkT2E2UENpRzBnelVqUTgxYVFtLXRQMWs4WDFTVXZIekc4RTNiNWwxT1NQTVJ6WlFuX1dEbTBZam9ELVhGdWRadDlaS1dYbXZuZkZMcHdCOVNzQjJtTGVyNmFrdzdFdTJsRkJPQnF2VGloRXZWOXRBQVRuZXdMMm9Dc1o2UzdCN1lDLWhjM1AxSjFSWVJyeEllYVpzLUlKLUE?oc=5": "2026-12-28T16:01:03+00:00"
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS0pkT2E2UENpRzBnelVqUTgxYVFtLXRQMWs4WDFTVXZIekc4RTNiNWwxT1NQTVJ6WlFuX1dEbTBZam9ELVhGdWRadDlaS1dYbXZuZkZMcHdCOVNzQjJtTGVyNmFrdzdFdTJsRkJPQnF2VGloRXZWOXRBQVRuZXdMMm9Dc1o2UzdCN1lDLWhjM1AxSjFSWVJyeEllYVpzLUlKLUE?oc=5": "2026-12-28T16:01:03+00:00",
+  "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027": "2026-12-28T16:30:57+00:00",
+  "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack": "2026-12-28T16:30:57+00:00",
+  "https://interestingengineering.com/science/water-reshaped-electrified-surface": "2026-12-28T16:30:57+00:00",
+  "https://tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war": "2026-12-28T16:30:57+00:00",
+  "https://interestingengineering.com/science/china-lens-10000-photon-quantum-states": "2026-12-28T16:30:57+00:00",
+  "https://interestingengineering.com/space/astronstone-rocket-catching-technology-weight-costs": "2026-12-28T16:30:57+00:00",
+  "https://engadget.com/2354288/car-gadget-laser-jammer-might-be-illegal-in-your-state": "2026-12-28T16:30:57+00:00",
+  "https://interestingengineering.com/ai-robotics/ai-hackers-china-banking-systems-losses": "2026-12-28T16:30:57+00:00",
+  "https://newatlas.com/physics/ancient-energy-may-have-permitted-time-travel": "2026-12-28T16:30:57+00:00",
+  "https://tomshardware.com/pc-components/power-supplies/cooler-master-mwe-gold-1000-v4-power-supply-review": "2026-12-28T16:30:57+00:00"
  },
  "queue": [
   {
@@ -3534,15 +3544,15 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 76,
-  "consecutive_failures": 0
+  "calls": 78,
+  "consecutive_failures": 1
  },
  "ai_images": {
   "date": "2026-12-28",
   "count": 4
  },
  "last_post_at": "2026-12-28T16:05:35+00:00",
- "last_fetch_at": "2026-12-28T16:01:03+00:00",
+ "last_fetch_at": "2026-12-28T16:30:57+00:00",
  "next_gap_minutes": 141,
  "health": {
   "sources": {
@@ -3781,6 +3791,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
