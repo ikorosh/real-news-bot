@@ -2993,7 +2993,14 @@
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5": "2026-12-28T08:30:47+00:00",
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYlpmNGw2eEZfZUZpblVHeEMzeHdoSXNTLXQxcHdxcmplbkpyeU42MVVMSG9VczRpY1dJNzQ0cm5kYnVwZF9ITzVWOEZsMm55bGFpQUpGdnBWY3lhS2hoanNsVDJJRzgzRWJscmZlSXk1NmRvbHJWelFIaVlOOG42eHl4ZmktZmYtZWc?oc=5": "2026-12-28T08:30:47+00:00",
   "https://bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss": "2026-12-28T08:30:47+00:00",
-  "https://news.google.com/rss/articles/CBMilAFBVV95cUxNckJnbFlqSWZCYmdiUVBIVnE3T2VPVm80ZTVlRmJ6a3ltbl9QVWdQNzZNSUhneGJaanRhX2hlX2dSajdRRWlFblZVa0dLek84TFR3VUlOR0ZtU1d1enVfb3pGMm5SMDhmZE44bWtrTkVaazVSQU9jd2NTSVRlb3JYNzJ4MDVrWXVnWENxSzBDQnVxNTRa?oc=5": "2026-12-28T08:30:47+00:00"
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxNckJnbFlqSWZCYmdiUVBIVnE3T2VPVm80ZTVlRmJ6a3ltbl9QVWdQNzZNSUhneGJaanRhX2hlX2dSajdRRWlFblZVa0dLek84TFR3VUlOR0ZtU1d1enVfb3pGMm5SMDhmZE44bWtrTkVaazVSQU9jd2NTSVRlb3JYNzJ4MDVrWXVnWENxSzBDQnVxNTRa?oc=5": "2026-12-28T08:30:47+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13744": "2026-12-28T08:55:48+00:00",
+  "https://insideevs.com/news/820137/2027-bmw-ix5-range-increase-before-us-deliveries": "2026-12-28T08:55:48+00:00",
+  "https://zoomit.ir/software-news/473904-everything-open-source-software-alternatives": "2026-12-28T08:55:48+00:00",
+  "https://digiato.com/finance-investment/us-attack-cuba-bitcoin-gold-drops": "2026-12-28T08:55:48+00:00",
+  "https://zoomit.ir/iran-news/473976-iran-founding-member-world-ai-organization": "2026-12-28T08:55:48+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss": "2026-12-28T08:55:48+00:00",
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5": "2026-12-28T08:55:48+00:00"
  },
  "queue": [
   {
@@ -3399,7 +3406,7 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 31,
+  "calls": 32,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3407,7 +3414,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-28T08:10:42+00:00",
- "last_fetch_at": "2026-12-28T08:30:47+00:00",
+ "last_fetch_at": "2026-12-28T08:55:48+00:00",
  "next_gap_minutes": 122,
  "health": {
   "sources": {
@@ -3548,7 +3555,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 294,
+    "failures": 295,
     "alerted": true
    },
    "Electrek": {
