@@ -3345,7 +3345,14 @@
   "https://aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss": "2026-12-28T20:15:43+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss": "2026-12-28T20:15:43+00:00",
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRURxbTU1eWNtX3F0RFlZN3FDZDFzXzFxVTFxb2M1UWJKcmNTU0NoSmRaMUlmZmZxeXZwY2dVaDlTdC1faEhEYVlZRUZKUy1BQXI2SjNEdE9GZ21ETGtXR1VrX1VRcllPbC1lN3BsWEpBRWZjX3dSOU5laUswS3RPVWZWbUNZVFE2aGtsd1JVNEt0VV9zMEthYUI0WTJkcmRQbEJBdA?oc=5": "2026-12-28T20:15:43+00:00",
-  "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSmN5cy1ZSUxfQ3RCSlpsSmF3THBtSFhld09udzkwRDUxWnljRngwZzFYaHNmeHNOVTJydndsaUZhYW1tRG9VVFZ2QTVoQzhxVkstcGlxNW5FV3pUZ29DNlVyNWZnQjdfSWdvcVZiR0tJVk1PY3dLWTlSVDVMWk9qdXBqaw?oc=5": "2026-12-28T20:15:43+00:00"
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSmN5cy1ZSUxfQ3RCSlpsSmF3THBtSFhld09udzkwRDUxWnljRngwZzFYaHNmeHNOVTJydndsaUZhYW1tRG9VVFZ2QTVoQzhxVkstcGlxNW5FV3pUZ29DNlVyNWZnQjdfSWdvcVZiR0tJVk1PY3dLWTlSVDVMWk9qdXBqaw?oc=5": "2026-12-28T20:15:43+00:00",
+  "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027": "2026-12-28T20:40:46+00:00",
+  "https://tomshardware.com/3d-printing/us-navy-highlights-benefits-of-shipboard-3d-printing-for-mission-readiness-onboard-workshops-can-make-critical-parts-in-hours-avoiding-weeks-long-waits-for-traditional-logistics-supply-chains": "2026-12-28T20:40:46+00:00",
+  "https://electrek.co/2026/12/28/chevys-bigger-electric-suv-could-be-running-out-of-time": "2026-12-28T20:40:46+00:00",
+  "https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch": "2026-12-28T20:40:46+00:00",
+  "https://zoomit.ir/space/474004-nasa-moon-base-military-protection": "2026-12-28T20:40:46+00:00",
+  "https://news.ycombinator.com/item?id=51092820": "2026-12-28T20:40:46+00:00",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHd3YlkzT0VkUHA2VVY3ZHk2WmhPMi1RVC1SY19SWF9Dd3ZZNDBpejRpbXRtUFY2eHdtUmQ3blpyM3ItZXhRcktxWUlZV0xRRXk5TjR6RHNoNXhnTDFsa0JoOWItZG9MeWNFcHBCNDR0T21MUlNJZkRxdkRLTklFUks3d1AyeFBLLUZTLQ?oc=5": "2026-12-28T20:40:46+00:00"
  },
  "queue": [
   {
@@ -3743,7 +3750,7 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 103,
+  "calls": 104,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3751,7 +3758,7 @@
   "count": 6
  },
  "last_post_at": "2026-12-28T20:01:19+00:00",
- "last_fetch_at": "2026-12-28T20:15:43+00:00",
+ "last_fetch_at": "2026-12-28T20:40:46+00:00",
  "next_gap_minutes": 123,
  "health": {
   "sources": {
@@ -3976,7 +3983,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
