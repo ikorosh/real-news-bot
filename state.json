@@ -3091,7 +3091,17 @@
   "https://aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss": "2026-12-28T12:10:44+00:00",
   "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcDZHUGFmNlJYMGJyWi0yeEw0YXEtY3FOUl9WU0NybXNKUGhuRWpvNFNid0hWZ2YyeXhqMldfOHhwZmRBS3cxaE84LWh2cjBOcDdhcXNUcUlhUFVhVmM2cnRiVEJ5d3BzSWtXZ3hQOWN5Uy1CWW01Yk1xY3FHMjVxSW9xdTVKcE1JWWVaNjNiZmYxS1pNQ1g4ZXZLVW5NOUlIWEJnbm5nenZhT1RnbC1aMkNPR0ZaWGhuRnluRUh6Q3VZZFU3?oc=5": "2026-12-28T12:10:44+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss": "2026-12-28T12:10:44+00:00",
-  "https://bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss": "2026-12-28T12:10:44+00:00"
+  "https://bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss": "2026-12-28T12:10:44+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13749": "2026-12-28T12:35:56+00:00",
+  "https://tomshardware.com/tech-industry/taiwan-pulls-47-rooftop-satellite-antennas-over-china-missile-fears-stations-were-within-20-kilometers-of-about-70-military-bases": "2026-12-28T12:35:56+00:00",
+  "https://theverge.com/tech/1062023/pangram-ai-writing-2026": "2026-12-28T12:35:56+00:00",
+  "https://tomshardware.com/tech-industry/manufacturing/mexicos-ai-server-exports-surpass-vehicles-for-the-first-time-as-us-shipments-surge-over-30-percent-exports-to-us-hit-record-highs-as-mexico-doubles-down-on-server-assembly": "2026-12-28T12:35:56+00:00",
+  "https://interestingengineering.com/transportation/china-drone-funeral-coffin-lift": "2026-12-28T12:35:56+00:00",
+  "https://tomshardware.com/tech-industry/data-centers/us-data-center-permits-jumped-83-percent-to-2-080-in-2026-tracker-says-nearly-half-were-in-virginia-where-the-busiest-county-has-paused-votes-on-new-projects": "2026-12-28T12:35:56+00:00",
+  "https://interestingengineering.com/military/us-b-1b-nose-wheel-testing": "2026-12-28T12:35:56+00:00",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLVhMelg0X3A2NVozQUpPWUFneUVYZEZDblFMZTY2dUVoRy1Vb1E1RHZXc0N3YmFXSXEzNXJWdXNoMnJ4N09nenN1bXhpdHczNDlQaHAwdEoxUEZSVUhpTFM1cHFQR0l2Vnd6Q2tZMnZBMjZfUFFmdVR6Um9nTDRYMDh0eVRYQ2FjTkJHQTNRTnNLUQ?oc=5": "2026-12-28T12:35:56+00:00",
+  "https://tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper": "2026-12-28T12:35:56+00:00",
+  "https://digiato.com/gadgets/samsung-galaxy-studio-buds-active-images-leaked": "2026-12-28T12:35:56+00:00"
  },
  "queue": [
   {
@@ -3483,15 +3493,15 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 49,
-  "consecutive_failures": 0
+  "calls": 51,
+  "consecutive_failures": 1
  },
  "ai_images": {
   "date": "2026-12-28",
   "count": 2
  },
  "last_post_at": "2026-12-28T10:35:32+00:00",
- "last_fetch_at": "2026-12-28T12:10:44+00:00",
+ "last_fetch_at": "2026-12-28T12:35:56+00:00",
  "next_gap_minutes": 101,
  "health": {
   "sources": {
@@ -3632,7 +3642,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 302,
+    "failures": 303,
     "alerted": true
    },
    "Electrek": {
