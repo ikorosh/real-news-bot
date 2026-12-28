@@ -2957,7 +2957,15 @@
   "https://digiato.com/artificial-intelligence/anthropic-engineer-says-claude-allowed-kill": "2026-12-28T07:01:00+00:00",
   "https://zoomit.ir/pr/473872-direct-bus-destinations-from-tabriz": "2026-12-28T07:01:00+00:00",
   "https://digiato.com/artificial-intelligence/google-gemini-cryptography-safeguards-carbon-neon": "2026-12-28T07:01:00+00:00",
-  "https://dynomight.net/feed-readers": "2026-12-28T07:01:00+00:00"
+  "https://dynomight.net/feed-readers": "2026-12-28T07:01:00+00:00",
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZXhWT1IxU1dsWjJDdVpEUy1US3dnaFBPaUtnYXdjd2xSa0tzSnI1Yy1qdzBaQ0VCVTN1eGZKRUQ4YnJ6cjhqeXl2T1VsRnZNT0t3MFNDMU5aYjY1VFRSTkJZYS11bzRtWGItMWtpSnBoVHMxd20zdl83OGtoQWNJZ01wbTU?oc=5": "2026-12-28T07:30:51+00:00",
+  "https://zoomit.ir/ai-articles/473973-bernie-sanders-sam-altman-doomsday": "2026-12-28T07:30:51+00:00",
+  "https://zoomit.ir/tech-iran/473969-iran-southern-internet-route-restored-gamers": "2026-12-28T07:30:51+00:00",
+  "https://zoomit.ir/pr/473873-ai-api-use-cases-tools": "2026-12-28T07:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVUJUd0VjNGZ0aXc1MUszNm9BU1R4NkdCaE9zX3hmZUpoeDJuMzBfOXJEUV9Ra24tOUVoTGJzbk5BM0IxeHh2QmFLRlh5aUxTZU5NRElaYlV1RFgyQU4tenlSTV9RMnVVYzZGNUNmRjdIM0RPOGNvOHY1bHF4WUZfSVdwNzJaMzlHU2NhbUdOSTJNaVhQLUFnemk0MkpjRzk4elNN?oc=5": "2026-12-28T07:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOXVrcHpERmF5TFZYZXF4MzdTNWdfTVZpaVFaQXNZb21qNUxXRExWVGVySTBPOXJPX1cyT2FhVHRseG42a2dRM0gxZzFWZkN6dXhsOXpMSExDNmI4TUFKNmRPVDNuNkZnSFM3MkNqcmFrRmRNLW9TYWVJalJzRm8zVy00Y3ZGM1hNdHkyeGFaX1ZRSVJfdXFWajZNOVpjM09FemxiS0VDaloxTUQxV1J6UkJPUG1oYU0?oc=5": "2026-12-28T07:30:51+00:00",
+  "https://aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss": "2026-12-28T07:30:51+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss": "2026-12-28T07:30:51+00:00"
  },
  "queue": [
   {
@@ -3183,6 +3191,40 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZXhWT1IxU1dsWjJDdVpEUy1US3dnaFBPaUtnYXdjd2xSa0tzSnI1Yy1qdzBaQ0VCVTN1eGZKRUQ4YnJ6cjhqeXl2T1VsRnZNT0t3MFNDMU5aYjY1VFRSTkJZYS11bzRtWGItMWtpSnBoVHMxd20zdl83OGtoQWNJZ01wbTU?oc=5",
+   "title": "A 748B DeepSeek Ran on an iPhone at 0.9 Seconds a Word",
+   "summary": "A 748B DeepSeek Ran on an iPhone at 0.9 Seconds a Word FourWeekMBA",
+   "published": "2026-12-28T07:00:58+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZXhWT1IxU1dsWjJDdVpEUy1US3dnaFBPaUtnYXdjd2xSa0tzSnI1Yy1qdzBaQ0VCVTN1eGZKRUQ4YnJ6cjhqeXl2T1VsRnZNT0t3MFNDMU5aYjY1VFRSTkJZYS11bzRtWGItMWtpSnBoVHMxd20zdl83OGtoQWNJZ01wbTU?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZXhWT1IxU1dsWjJDdVpEUy1US3dnaFBPaUtnYXdjd2xSa0tzSnI1Yy1qdzBaQ0VCVTN1eGZKRUQ4YnJ6cjhqeXl2T1VsRnZNT0t3MFNDMU5aYjY1VFRSTkJZYS11bzRtWGItMWtpSnBoVHMxd20zdl83OGtoQWNJZ01wbTU?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 8,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "اجرای مدل غول‌پیکر ۷۴۸ میلیاردی DeepSeek روی آیفون",
+   "summary_fa": "محققان موفق شدند مدل زبانی عظیم DeepSeek با ۷۴۸ میلیارد پارامتر را روی یک گوشی آیفون اجرا کنند. این مدل با سرعت ۰.۹ ثانیه برای تولید هر کلمه روی سخت‌افزار موبایل پردازش شده که دستاورد فنی قابل‌توجهی در زمینه بهینه‌سازی مدل‌های هوش مصنوعی محسوب می‌شود.\n\nاین آزمایش نشان می‌دهد که با تکنیک‌های پیشرفته فشرده‌سازی و کوانتایز کردن، می‌توان مدل‌های بسیار سنگین را بدون نیاز به سرورهای ابری قدرتمند روی دستگاه‌های شخصی اجرا کرد. این موضوع می‌تواند مسیر را برای استفاده آفلاین از هوش مصنوعی‌های فوق‌هوشمند روی گوشی‌های هوشمند هموار کند.",
+   "emoji": "🤖",
+   "image_prompt": "A sleek modern smartphone resting on a dark wooden desk, displaying a complex neural network visualization on its screen. In the background, a classical marble bust of a philosopher is partially obscured by floating digital data particles and glowing circuit board traces. The scene is captured in a wide 16:9 cinematic shot. A single, intense glowing core of light emanates from the center of the phone screen, casting sharp shadows across the desk and highlighting the intricate texture of the marble bust.",
+   "added_at": "2026-12-28T07:30:51+00:00",
+   "queued_at": "2026-12-28T07:30:51+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [],
@@ -3330,15 +3372,15 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 24,
-  "consecutive_failures": 2
+  "calls": 26,
+  "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-27",
   "count": 7
  },
  "last_post_at": "2026-12-27T20:05:41+00:00",
- "last_fetch_at": "2026-12-28T07:01:00+00:00",
+ "last_fetch_at": "2026-12-28T07:30:51+00:00",
  "next_gap_minutes": 112,
  "health": {
   "sources": {
@@ -3403,23 +3445,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 5,
+    "failures": 6,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 3,
+    "failures": 4,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "The Verge": {
@@ -3479,7 +3521,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 291,
+    "failures": 292,
     "alerted": true
    },
    "Electrek": {
