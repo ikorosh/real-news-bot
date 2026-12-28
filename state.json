@@ -2864,7 +2864,12 @@
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN29Tc2ZMN0cxSkU5VC1WYWg1MlUyeHdDOW52UGVCMGg4ZFhTclV5eTc4WVBNNmNQbDhDOWFzeE9oUk9LSjZoMktLdkJjMzF6c2FFZi1JZFdIb2xkSUxybk5QakYyLUFiLWN2aXZTUm1DLTJPcW5JbjNKdFRlQUVXSkVQemZCUktfSkpTWTVHSWRqUzFfenVCUnprOElFdjVRTlRjY2Jqbm4xYndQOFdFczZjb3poVVRiV0E?oc=5": "2026-12-28T01:01:02+00:00",
   "https://aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss": "2026-12-28T01:01:02+00:00",
   "https://aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss": "2026-12-28T01:01:02+00:00",
-  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5": "2026-12-28T01:01:02+00:00"
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5": "2026-12-28T01:01:02+00:00",
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTm9BS2xVSE90MTM3eFY4YmdHSEU5NWZoalJMMERGcXYtS2VRaEJyQ1hlQnQ5SHpGSlFnUUI5Q2ZOQmpmZFBBRE9fU1lrMzdvTkFEX1dqelJaQzE2dk85QURFakV3WlI5T1BkeXA0QXRsN1ljaTFlWVRtUWM0OGFzeHI4SGx5Q1FUZG5BbGZSUzc0emkwR1ladWdTb1p4VGhfLUhZVEVHQ3dLUEJKSklSVnBlNk1YekhUQXVJeEM4Y3VlXzB0ZW1HOA?oc=5": "2026-12-28T01:30:52+00:00",
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJWldhS1BlMWVBUVpMWkZBd193b3dKMmtuc1V1N1lqbDREYVZXamNVd3BNZWd5TFlHNmRGVjJNeFU1elRTN1Nma1lGY0hQTFVHZWVN?oc=5": "2026-12-28T01:30:52+00:00",
+  "https://engadget.com/2354144/sound-system-setup-mistakes": "2026-12-28T01:30:52+00:00",
+  "https://aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss": "2026-12-28T01:30:52+00:00",
+  "https://aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss": "2026-12-28T01:30:52+00:00"
  },
  "queue": [
   {
@@ -3007,6 +3012,40 @@
    "image_prompt": "A wide 16:9 shot of a sleek, futuristic digital interface floating in a dark, minimalist room. On the screen, two distinct glowing data streams representing different AI models are merging into a single bright point. A silhouette of a person stands in front of the screen, hands gesturing towards the data. The central point where the streams meet glows with a vibrant cyan light, casting soft reflections on the surrounding metallic surfaces.",
    "added_at": "2026-12-27T23:30:55+00:00",
    "queued_at": "2026-12-27T23:30:55+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJWldhS1BlMWVBUVpMWkZBd193b3dKMmtuc1V1N1lqbDREYVZXamNVd3BNZWd5TFlHNmRGVjJNeFU1elRTN1Nma1lGY0hQTFVHZWVN?oc=5",
+   "title": "MiniMax Unveils AI Butler Bunny Underlying Architecture: Coordinates 20 Parallel Tasks in a Single Window",
+   "summary": "MiniMax Unveils AI Butler Bunny Underlying Architecture: Coordinates 20 Parallel Tasks in a Single Window 36Kr",
+   "published": "2026-12-28T01:11:45+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJWldhS1BlMWVBUVpMWkZBd193b3dKMmtuc1V1N1lqbDREYVZXamNVd3BNZWd5TFlHNmRGVjJNeFU1elRTN1Nma1lGY0hQTFVHZWVN?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJWldhS1BlMWVBUVpMWkZBd193b3dKMmtuc1V1N1lqbDREYVZXamNVd3BNZWd5TFlHNmRGVjJNeFU1elRTN1Nma1lGY0hQTFVHZWVN?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "معماری جدید MiniMax برای مدیریت همزمان ۲۰ تسک توسط هوش مصنوعی",
+   "summary_fa": "شرکت MiniMax از معماری جدیدی برای مدل هوش مصنوعی خود با نام Bunny رونمایی کرده که تمرکز اصلی آن روی انجام چندوظیفگی یا Multitasking است. این مدل قادر است ۲۰ تسک مختلف را به صورت موازی و در یک پنجره واحد مدیریت و اجرا کند.\n\nاین قابلیت به کاربران اجازه می‌دهد تا بدون نیاز به باز کردن چندین محیط جداگانه، پروژه‌های پیچیده را به هوش مصنوعی بسپارند. این معماری با بهینه‌سازی نحوه تخصیص منابع، سرعت پاسخ‌دهی در پروژه‌های سنگین را به شکل قابل توجهی افزایش می‌دهد و برای کاربرانی که نیاز به تحلیل همزمان داده‌های مختلف دارند، بسیار کاربردی است.",
+   "emoji": "🤖",
+   "image_prompt": "A futuristic interface showing a central glowing hub connected to twenty distinct, floating data streams. Each stream represents a different task, such as coding, writing, and data analysis, all converging into a single point. The scene is set in a clean, minimalist digital environment. The central hub glows intensely, acting as the primary light source for the entire composition. A silhouette of a robotic hand is seen adjusting one of the streams, captured in a wide 16:9 cinematic frame.",
+   "added_at": "2026-12-28T01:30:52+00:00",
+   "queued_at": "2026-12-28T01:30:52+00:00",
    "attempts": 0,
    "photo_sent": false,
    "reviewed": false,
@@ -3174,7 +3213,7 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 5,
+  "calls": 7,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3182,7 +3221,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-27T20:05:41+00:00",
- "last_fetch_at": "2026-12-28T01:01:02+00:00",
+ "last_fetch_at": "2026-12-28T01:30:52+00:00",
  "next_gap_minutes": 112,
  "health": {
   "sources": {
@@ -3323,7 +3362,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 279,
+    "failures": 280,
     "alerted": true
    },
    "Electrek": {
