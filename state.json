@@ -3389,7 +3389,8 @@
   "https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer": "2026-12-28T22:35:58+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss": "2026-12-28T22:35:58+00:00",
   "https://aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss": "2026-12-28T22:35:58+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss": "2026-12-28T22:35:58+00:00"
+  "https://aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss": "2026-12-28T22:35:58+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13774": "2026-12-28T23:01:06+00:00"
  },
  "queue": [
   {
@@ -3822,7 +3823,7 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 110,
+  "calls": 111,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3830,7 +3831,7 @@
   "count": 6
  },
  "last_post_at": "2026-12-28T20:01:19+00:00",
- "last_fetch_at": "2026-12-28T22:35:58+00:00",
+ "last_fetch_at": "2026-12-28T23:01:06+00:00",
  "next_gap_minutes": 123,
  "health": {
   "sources": {
@@ -3863,7 +3864,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3963,7 +3964,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -3991,7 +3992,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
@@ -4055,11 +4056,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
