@@ -3284,84 +3284,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa0UzMlIzRjY2Q0oxSU5Xby14ZENnblNQX2EtZ3E2WUhHVVRIdFp0a3lPcnd2TmhJODVPeVhCVXZwX0dnU3BFRWhzSWY1Yk9YeHQ0N1NWU1hFY0tBb00zSWhxNzlqeXh6V19pNDFJd2NibWVpTmpzcUNkV3RzSmc1cWxjLXE?oc=5",
-   "title": "DeepSeek puts Huawei chips to work training its latest AI model",
-   "summary": "DeepSeek puts Huawei chips to work training its latest AI model PRESS Insider",
-   "published": "2026-12-28T05:50:00+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa0UzMlIzRjY2Q0oxSU5Xby14ZENnblNQX2EtZ3E2WUhHVVRIdFp0a3lPcnd2TmhJODVPeVhCVXZwX0dnU3BFRWhzSWY1Yk9YeHQ0N1NWU1hFY0tBb00zSWhxNzlqeXh6V19pNDFJd2NibWVpTmpzcUNkV3RzSmc1cWxjLXE?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa0UzMlIzRjY2Q0oxSU5Xby14ZENnblNQX2EtZ3E2WUhHVVRIdFp0a3lPcnd2TmhJODVPeVhCVXZwX0dnU3BFRWhzSWY1Yk9YeHQ0N1NWU1hFY0tBb00zSWhxNzlqeXh6V19pNDFJd2NibWVpTmpzcUNkV3RzSmc1cWxjLXE?oc=5"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ySm41VXNQNnI1V08yUFNUNlVkS0EtWGc5UFFyekk5bUNoWUp5ckdxbFZPMHFXTWVubS1JNGI3OE84SWJBT2liMzZiUXlUZ0RxZzRpT1VXSS04bmZLMUpPbjgtR2h4R3hJUHdmOUVwN0ZZWjlEZ2c?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ySm41VXNQNnI1V08yUFNUNlVkS0EtWGc5UFFyekk5bUNoWUp5ckdxbFZPMHFXTWVubS1JNGI3OE84SWJBT2liMzZiUXlUZ0RxZzRpT1VXSS04bmZLMUpPbjgtR2h4R3hJUHdmOUVwN0ZZWjlEZ2c?oc=5"
-    }
-   ],
-   "alias_urls": [
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ySm41VXNQNnI1V08yUFNUNlVkS0EtWGc5UFFyekk5bUNoWUp5ckdxbFZPMHFXTWVubS1JNGI3OE84SWJBT2liMzZiUXlUZ0RxZzRpT1VXSS04bmZLMUpPbjgtR2h4R3hJUHdmOUVwN0ZZWjlEZ2c?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa0UzMlIzRjY2Q0oxSU5Xby14ZENnblNQX2EtZ3E2WUhHVVRIdFp0a3lPcnd2TmhJODVPeVhCVXZwX0dnU3BFRWhzSWY1Yk9YeHQ0N1NWU1hFY0tBb00zSWhxNzlqeXh6V19pNDFJd2NibWVpTmpzcUNkV3RzSmc1cWxjLXE?oc=5"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "استفاده DeepSeek از تراشه‌های هواوی برای آموزش مدل هوش مصنوعی جدیدش",
-   "summary_fa": "شرکت DeepSeek در اقدامی جالب برای آموزش جدیدترین مدل هوش مصنوعی خود، به جای استفاده از تراشه‌های معمول آمریکایی، سراغ پردازنده‌های شرکت هواوی رفته. این موضوع نشون می‌ده که محدودیت‌های سخت‌افزاری باعث شده شرکت‌های پیشرو چینی به سمت بومی‌سازی زیرساخت‌های پردازشی خودشون حرکت کنن.\n\nاین مدل جدید با تکیه بر قدرت پردازشی تراشه‌های هواوی آموزش دیده و نشون می‌ده که سخت‌افزارهای چینی تا چه حد برای کارهای سنگین هوش مصنوعی آماده‌ان. این اتفاق می‌تونه مسیر توسعه مدل‌های زبانی بزرگ رو در چین تغییر بده و وابستگی به زنجیره تأمین جهانی رو کمتر کنه.",
-   "emoji": "⚡",
-   "image_prompt": "A massive server room filled with rows of black server racks, illuminated by soft blue ambient light. In the center, a single, intricate silicon chip is floating, glowing with a bright golden light. Around the chip, abstract digital data streams in binary code flow like liquid. A silhouette of a person stands in the background, observing the hardware. The scene is wide-angle, capturing the scale of the data center, with the glowing chip serving as the focal point of the composition.",
-   "added_at": "2026-12-28T06:01:23+00:00",
-   "queued_at": "2026-12-28T06:01:23+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
-   "url": "https://insideevs.com/news/820164/byd-assisted-driving-free-china/",
-   "title": "BYD Is Giving 3 Million Drivers Its Answer To Tesla FSD For Free",
-   "summary": "The Chinese automaker is bringing advanced city driving assistance to some of its cheapest cars, with no subscription required.",
-   "published": "2026-12-28T11:42:10+00:00",
-   "source_name": "InsideEVs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.motor1.com/images/mgl/AkOYN2/s3/byd-god-s-eye-in-europe.jpg",
-   "sources": [
-    {
-     "name": "InsideEVs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://insideevs.com/news/820164/byd-assisted-driving-free-china/",
-     "post_url": "https://insideevs.com/news/820164/byd-assisted-driving-free-china/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "ارائه رایگان سیستم رانندگی خودکار BYD به ۳ میلیون کاربر",
-   "summary_fa": "شرکت BYD تصمیم گرفته سیستم پیشرفته کمک‌راننده شهری خودش رو که رقیبی برای FSD تسلا محسوب می‌شه، به صورت رایگان در اختیار ۳ میلیون نفر از صاحبان خودروهای خودش قرار بده. این قابلیت که قبلاً در مدل‌های گران‌تر بود، حالا حتی برای خودروهای اقتصادی این برند هم فعال می‌شه.\n\nنکته مهم اینه که برای استفاده از این سیستم هیچ اشتراک ماهانه‌ای نیاز نیست و کاربران می‌تونن بدون هزینه اضافی از قابلیت‌های رانندگی خودکار در محیط‌های شهری استفاده کنن. این حرکت BYD می‌تونه فشار رقابتی زیادی روی سایر خودروسازان وارد کنه که برای قابلیت‌های مشابه، هزینه‌های اشتراک دریافت می‌کنن.",
-   "emoji": "🚗",
-   "image_prompt": "A modern electric car driving on a clean, futuristic city street at dusk. The car's sensors and cameras are highlighted with subtle, glowing lines that map out the road ahead. In the background, a stylized cityscape with soft, blurred lights creates a sense of motion. The car's dashboard interface is visible through the window, showing a glowing navigation path. One specific sensor on the roof of the car glows with a bright accent light, symbolizing the autonomous driving technology at work.",
-   "added_at": "2026-12-28T12:10:44+00:00",
-   "queued_at": "2026-12-28T12:10:44+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdG5sTjdwZXQwdjg5VC1YT0ZRSjJNYV9nTHdwX3RtMzUyRklrbkZzQkZwNzdKcGNtYU00MEtLakJ2Z3dtY3dCT3Izbmo1YTB3Y1lUdUVUbFNabEllUnlOUTVlNEJiQnU5ZmVaejJORnZsZ1Jrd1BnZzE4MlVkQVg5TWlBNm5qdzVET3NPZUFTeGo3dw?oc=5",
    "title": "Kling 4.5 Brings 45-Second AI Video Drafts to Higgsfield",
    "summary": "Kling 4.5 Brings 45-Second AI Video Drafts to Higgsfield famemagazine.co.uk",
@@ -3672,13 +3594,19 @@
    "title_fa": "ابزار Genkai برای تبدیل ویدیو به انیمه منتشر شد",
    "at": "2026-12-28T16:05:35+00:00",
    "message_id": 101
+  },
+  {
+   "title": "BYD Is Giving 3 Million Drivers Its Answer To Tesla FSD For Free",
+   "title_fa": "ارائه رایگان سیستم رانندگی خودکار BYD به ۳ میلیون کاربر",
+   "at": "2026-12-28T18:05:38+00:00",
+   "message_id": 102
   }
  ],
  "posted": {
   "date": "2026-12-28",
-  "total": 4,
+  "total": 5,
   "topics": {
-   "ai_tech": 4
+   "ai_tech": 5
   },
   "edu": 0
  },
@@ -3701,16 +3629,16 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 89,
+  "calls": 90,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-28",
-  "count": 4
+  "count": 5
  },
- "last_post_at": "2026-12-28T16:05:35+00:00",
+ "last_post_at": "2026-12-28T18:05:38+00:00",
  "last_fetch_at": "2026-12-28T17:55:57+00:00",
- "next_gap_minutes": 141,
+ "next_gap_minutes": 121,
  "health": {
   "sources": {
    "Apple ML": {
@@ -3948,6 +3876,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
