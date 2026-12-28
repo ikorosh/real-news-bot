@@ -3428,15 +3428,15 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 44,
-  "consecutive_failures": 0
+  "calls": 45,
+  "consecutive_failures": 1
  },
  "ai_images": {
   "date": "2026-12-28",
   "count": 2
  },
  "last_post_at": "2026-12-28T10:35:32+00:00",
- "last_fetch_at": "2026-12-28T11:15:42+00:00",
+ "last_fetch_at": "2026-12-28T11:40:45+00:00",
  "next_gap_minutes": 101,
  "health": {
   "sources": {
@@ -3577,7 +3577,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 300,
+    "failures": 301,
     "alerted": true
    },
    "Electrek": {
