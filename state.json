@@ -3147,7 +3147,17 @@
   "https://zoomit.ir/fundamental-science/473524-baking-soda-vinegar-cleaning-science": "2026-12-28T14:00:59+00:00",
   "https://digiato.com/artificial-intelligence/grok-4-8-launch-benchmark-score-60": "2026-12-28T14:00:59+00:00",
   "https://zoomit.ir/storage/473820-samsung-980-pro-ssd-failure": "2026-12-28T14:00:59+00:00",
-  "https://digiato.com/car-news/increase-for-car-related-costs-in-iran-budget-1406": "2026-12-28T14:00:59+00:00"
+  "https://digiato.com/car-news/increase-for-car-related-costs-in-iran-budget-1406": "2026-12-28T14:00:59+00:00",
+  "https://zoomit.ir/iran-news/474000-digikala-100mw-solar-power-plant-project": "2026-12-28T14:30:56+00:00",
+  "https://zoomit.ir/report/473989-pada-ai-assistant-wepod-pasargad-bank": "2026-12-28T14:30:56+00:00",
+  "https://sciencedaily.com/releases/2026/12/261220203223.htm": "2026-12-28T14:30:56+00:00",
+  "https://andyrdt.com/posts/joining-thinking-machines": "2026-12-28T14:30:56+00:00",
+  "https://alexandershov.github.io/playing-chess-with-astra-and-fable": "2026-12-28T14:30:56+00:00",
+  "https://bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss": "2026-12-28T14:30:56+00:00",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5": "2026-12-28T14:30:56+00:00",
+  "https://aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss": "2026-12-28T14:30:56+00:00",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcnNseGxaNFczUVRhV0hrVTVCcHlGUVF5MlZqdk1PWTUzT3JWZ2d0THE4WE1uLVN3WE9ITjNoU25NbHlwNGVmaG5KUjdHZ1MwX0MyaDJCOUttNTJCZUVuelhJRzhDeE1yTmxIcmg3OWE1aTJ5MGp5SklmZ0JSRXdHWnpZeEU5VFlTZFJDZVlpblBrSExLWjktbmRnS0U?oc=5": "2026-12-28T14:30:56+00:00",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWktidWwyWUhfU0ZING5zRGpfSDN1SmM5aDRVZmVhVFpzeUxUM3dMNVVlYTJHTWFsaElSa3ZzcWh2dHBPT1Y2dk5MWWkzUU9pWDBUeUhmeVM2ZFdTZU1CVG1OX1RzbE5VMWZkQ25FVlVNZ2ZIUmRURHB1enpZOVpydExkeUtnTmdkZXhZbmxLWQ?oc=5": "2026-12-28T14:30:56+00:00"
  },
  "queue": [
   {
@@ -3331,40 +3341,6 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
-  },
-  {
-   "url": "https://www.producthunt.com/products/willow-voice",
-   "title": "Willow Notetaker for iOS",
-   "summary": "Meeting notes you can take with you Discussion | Link",
-   "published": "2026-12-28T06:49:33+00:00",
-   "source_name": "Product Hunt",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Product Hunt",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://www.producthunt.com/products/willow-voice",
-     "post_url": "https://www.producthunt.com/products/willow-voice"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "اپلیکیشن Willow برای یادداشت‌برداری هوشمند در جلسات منتشر شد",
-   "summary_fa": "اپلیکیشن جدید Willow برای کاربران iOS منتشر شده که هدفش ساده کردن یادداشت‌برداری در جلساته. این ابزار با استفاده از هوش مصنوعی، صدای جلسات رو به صورت زنده گوش می‌ده و نکات کلیدی، تصمیمات گرفته شده و وظایف محول شده رو به طور خودکار استخراج می‌کنه.\n\nاین ابزار برای کسانی که در جلسات کاری زیاد شرکت می‌کنن و نمی‌خوان وقتشون رو صرف نوشتن جزئیات کنن، خیلی کاربردیه. می‌تونید همین الان از اپ‌استور دانلودش کنید و در جلسات بعدی ازش استفاده کنید تا خروجی دقیق‌تری از صحبت‌ها داشته باشید.",
-   "emoji": "🛠",
-   "image_prompt": "A minimalist, modern workspace with a smartphone resting on a wooden table. A holographic projection rises from the phone, displaying organized text notes and bullet points in a clean, floating interface. A hand is visible in the corner, gesturing towards the projection. The accent color glows from the text within the hologram, highlighting key information. The background is a soft-focus, bright office environment, captured in a wide 16:9 frame.",
-   "added_at": "2026-12-28T08:30:47+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
   }
  ],
  "recent_published": [
@@ -3501,7 +3477,7 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 59,
+  "calls": 62,
   "consecutive_failures": 1
  },
  "ai_images": {
@@ -3509,7 +3485,7 @@
   "count": 3
  },
  "last_post_at": "2026-12-28T13:40:48+00:00",
- "last_fetch_at": "2026-12-28T14:00:59+00:00",
+ "last_fetch_at": "2026-12-28T14:30:56+00:00",
  "next_gap_minutes": 131,
  "health": {
   "sources": {
@@ -3642,7 +3618,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -3650,7 +3626,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 306,
+    "failures": 307,
     "alerted": true
    },
    "Electrek": {
@@ -3682,7 +3658,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
