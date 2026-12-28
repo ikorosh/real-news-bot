@@ -2868,40 +2868,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RQnFQbWVWYVhtY3FjZXpON01yNmJrUmpyNTFFMmNKNEVvMnpUcFhKc0haOUxpb1NhLUM1bl9ZVU1OMzQyOEp3MEhaWlBwSExSVFRNaXdxNTNRRkxwcG1lbEdQbG5XSzBwVVF3?oc=5",
-   "title": "MiniMax says its M4 AI model designed a 55nm chip layout, claims up to 7.86x efficiency on FPGA",
-   "summary": "MiniMax says its M4 AI model designed a 55nm chip layout, claims up to 7.86x efficiency on FPGA Crypto Briefing",
-   "published": "2026-12-27T12:51:23+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RQnFQbWVWYVhtY3FjZXpON01yNmJrUmpyNTFFMmNKNEVvMnpUcFhKc0haOUxpb1NhLUM1bl9ZVU1OMzQyOEp3MEhaWlBwSExSVFRNaXdxNTNRRkxwcG1lbEdQbG5XSzBwVVF3?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RQnFQbWVWYVhtY3FjZXpON01yNmJrUmpyNTFFMmNKNEVvMnpUcFhKc0haOUxpb1NhLUM1bl9ZVU1OMzQyOEp3MEhaWlBwSExSVFRNaXdxNTNRRkxwcG1lbEdQbG5XSzBwVVF3?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "طراحی تراشه ۵۵ نانومتری توسط مدل هوش مصنوعی M4 با بهره‌وری انرژی خیره‌کننده",
-   "summary_fa": "شرکت MiniMax ادعا کرده که مدل هوش مصنوعی M4 تونسته طراحی یک تراشه شتاب‌دهنده ۵۵ نانومتری رو به صورت خودکار انجام بده. طبق گزارش‌ها، این تراشه در تست‌های اولیه روی FPGA تا ۷.۸۶ برابر بهره‌وری انرژی بهتری نسبت به کارت‌های گرافیک حرفه‌ای رایج نشون داده.\n\nاین طراحی با استفاده از هفت ابزار نرم‌افزاری بومی چینی انجام شده و نشون‌دهنده پتانسیل بالای هوش مصنوعی در بهینه‌سازی معماری سخت‌افزار و کاهش مصرف انرژی در پردازش‌های سنگین هست. البته این تراشه فعلاً فقط روی بردهای FPGA تست شده و هنوز به مرحله تولید انبوه نرسیده.",
-   "emoji": "🤖",
-   "image_prompt": "A digital representation of a complex microchip layout glowing with golden light on a dark, grid-patterned surface. A stylized AI neural network structure is hovering above the chip, with lines of data connecting to the circuit paths. The background is a minimalist, abstract representation of a laboratory environment with silhouettes of researchers observing the process. The central chip layout is the only element that glows, casting sharp shadows across the surrounding technical schematics.",
-   "added_at": "2026-12-27T13:01:20+00:00",
-   "queued_at": "2026-12-27T13:01:20+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
    "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
    "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data failed to catch it. The article \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts appeared first on The Decoder .",
