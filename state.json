@@ -3157,7 +3157,22 @@
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5": "2026-12-28T14:30:56+00:00",
   "https://aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss": "2026-12-28T14:30:56+00:00",
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcnNseGxaNFczUVRhV0hrVTVCcHlGUVF5MlZqdk1PWTUzT3JWZ2d0THE4WE1uLVN3WE9ITjNoU25NbHlwNGVmaG5KUjdHZ1MwX0MyaDJCOUttNTJCZUVuelhJRzhDeE1yTmxIcmg3OWE1aTJ5MGp5SklmZ0JSRXdHWnpZeEU5VFlTZFJDZVlpblBrSExLWjktbmRnS0U?oc=5": "2026-12-28T14:30:56+00:00",
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWktidWwyWUhfU0ZING5zRGpfSDN1SmM5aDRVZmVhVFpzeUxUM3dMNVVlYTJHTWFsaElSa3ZzcWh2dHBPT1Y2dk5MWWkzUU9pWDBUeUhmeVM2ZFdTZU1CVG1OX1RzbE5VMWZkQ25FVlVNZ2ZIUmRURHB1enpZOVpydExkeUtnTmdkZXhZbmxLWQ?oc=5": "2026-12-28T14:30:56+00:00"
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWktidWwyWUhfU0ZING5zRGpfSDN1SmM5aDRVZmVhVFpzeUxUM3dMNVVlYTJHTWFsaElSa3ZzcWh2dHBPT1Y2dk5MWWkzUU9pWDBUeUhmeVM2ZFdTZU1CVG1OX1RzbE5VMWZkQ25FVlVNZ2ZIUmRURHB1enpZOVpydExkeUtnTmdkZXhZbmxLWQ?oc=5": "2026-12-28T14:30:56+00:00",
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IUjlMT3g2eFpWanFDRHQtRWk5dzNtalVyV0xOV1J6SHExdjE4blhXVUczTzBQb05yQWd4NVA5LXF4WDljRm1qc1E5Z1hlZWlMeXFrbm5IMkRhcllJQzRKT0VYejIyMFJ0cEJtRTEyOWJLbHYxVlJB?oc=5": "2026-12-28T15:00:59+00:00",
+  "https://zoomit.ir/iran-news/474001-iran-russia-small-nuclear-reactors": "2026-12-28T15:00:59+00:00",
+  "https://digiato.com/gadgets/seiko-astron-nexter-starry-sky-watches": "2026-12-28T15:00:59+00:00",
+  "https://digiato.com/car-news/crouse-production-industries-press-conference-1405": "2026-12-28T15:00:59+00:00",
+  "https://openssh.org/releasenotes.html": "2026-12-28T15:00:59+00:00",
+  "https://somebodygpt.com": "2026-12-28T15:00:59+00:00",
+  "https://twitter.com/centendwiz/status/2137249654743941211": "2026-12-28T15:00:59+00:00",
+  "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html": "2026-12-28T15:00:59+00:00",
+  "https://bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss": "2026-12-28T15:00:59+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss": "2026-12-28T15:00:59+00:00",
+  "https://aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?traffic_source=rss": "2026-12-28T15:00:59+00:00",
+  "https://aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss": "2026-12-28T15:00:59+00:00",
+  "https://aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss": "2026-12-28T15:00:59+00:00",
+  "https://aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss": "2026-12-28T15:00:59+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss": "2026-12-28T15:00:59+00:00"
  },
  "queue": [
   {
@@ -3477,15 +3492,15 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 62,
-  "consecutive_failures": 1
+  "calls": 66,
+  "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-28",
   "count": 3
  },
  "last_post_at": "2026-12-28T13:40:48+00:00",
- "last_fetch_at": "2026-12-28T14:30:56+00:00",
+ "last_fetch_at": "2026-12-28T15:00:59+00:00",
  "next_gap_minutes": 131,
  "health": {
   "sources": {
@@ -3618,7 +3633,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -3626,7 +3641,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 307,
+    "failures": 308,
     "alerted": true
    },
    "Electrek": {
@@ -3710,11 +3725,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
