@@ -3234,7 +3234,20 @@
   "https://engadget.com/2354288/car-gadget-laser-jammer-might-be-illegal-in-your-state": "2026-12-28T16:30:57+00:00",
   "https://interestingengineering.com/ai-robotics/ai-hackers-china-banking-systems-losses": "2026-12-28T16:30:57+00:00",
   "https://newatlas.com/physics/ancient-energy-may-have-permitted-time-travel": "2026-12-28T16:30:57+00:00",
-  "https://tomshardware.com/pc-components/power-supplies/cooler-master-mwe-gold-1000-v4-power-supply-review": "2026-12-28T16:30:57+00:00"
+  "https://tomshardware.com/pc-components/power-supplies/cooler-master-mwe-gold-1000-v4-power-supply-review": "2026-12-28T16:30:57+00:00",
+  "https://interestingengineering.com/space/musks-starlink-hacked-by-students": "2026-12-28T17:01:01+00:00",
+  "https://wired.com/story/everything-we-know-about-the-us-attack-on-cuba": "2026-12-28T17:01:01+00:00",
+  "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents": "2026-12-28T17:01:01+00:00",
+  "https://marktechpost.com/2026/12/28/what-is-mcp": "2026-12-28T17:01:01+00:00",
+  "https://tomshardware.com/pc-components/motherboards/asrock-shows-off-new-intel-z990-motherboards-other-pc-components-ahead-of-ces-2027-next-gen-boards-520hz-triple-mode-gaming-monitor-3-000w-supply-and-more-teased-before-the-show-opens": "2026-12-28T17:01:01+00:00",
+  "https://engadget.com/2354291/enabling-xmp-expo-ram-pros-and-cons": "2026-12-28T17:01:01+00:00",
+  "https://zoomit.ir/mobile/473984-galaxy-xcover-8-design-specs-leak": "2026-12-28T17:01:01+00:00",
+  "https://zoomit.ir/architecture/473971-london-car-melting-skyscraper": "2026-12-28T17:01:01+00:00",
+  "https://zoomit.ir/biology/473981-congo-population-drop-dna-mystery-1400": "2026-12-28T17:01:01+00:00",
+  "https://digiato.com/astronomy/nasa-moon-base-military-protection-space-force": "2026-12-28T17:01:01+00:00",
+  "https://zoomit.ir/iran-news/473999-mana-culture-art-social-responsibility-award": "2026-12-28T17:01:01+00:00",
+  "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal": "2026-12-28T17:01:01+00:00",
+  "https://aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss": "2026-12-28T17:01:01+00:00"
  },
  "queue": [
   {
@@ -3401,6 +3414,74 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://interestingengineering.com/space/musks-starlink-hacked-by-students",
+   "title": "Two students hack Elon Musk’s Starlink dish without touching it, prompt SpaceX to fix flaw",
+   "summary": "A pair of Austrian undergrads have reportedly uncovered a major security flaw in Elon Musk’s...",
+   "published": "2026-12-28T16:56:22+00:00",
+   "source_name": "Interesting Engineering",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/starlink_1.jpg",
+   "sources": [
+    {
+     "name": "Interesting Engineering",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://interestingengineering.com/space/musks-starlink-hacked-by-students",
+     "post_url": "https://interestingengineering.com/space/musks-starlink-hacked-by-students"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "کشف حفره امنیتی در دیش‌های Starlink توسط دو دانشجو",
+   "summary_fa": "دو دانشجوی اتریشی موفق شدن بدون دسترسی فیزیکی به دیش‌های Starlink، به سیستم اون نفوذ کنن. این تیم با استفاده از تکنیک‌های تزریق خطا، تونستن لایه‌های امنیتی سخت‌افزار رو دور بزنن و به کدهای داخلی سیستم دسترسی پیدا کنن.\n\nاین نفوذ نشون داد که چطور می‌شه با ابزارهای ارزان‌قیمت، امنیت سیستم‌های ماهواره‌ای رو به چالش کشید. بعد از گزارش این تیم، شرکت SpaceX تایید کرده که روی رفع این حفره امنیتی کار می‌کنه تا جلوی سوءاستفاده‌های احتمالی رو بگیره.",
+   "emoji": "🛡",
+   "image_prompt": "A close-up of a satellite dish antenna on a rooftop at night, with a digital grid overlaying the surface. A pair of hands holding a small electronic circuit board with wires connected to the dish. In the background, a silhouette of a person looking at a laptop screen. The circuit board glows with a bright cyan light, casting reflections on the metallic surface of the dish.",
+   "added_at": "2026-12-28T17:01:01+00:00",
+   "queued_at": "2026-12-28T17:01:01+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
+  {
+   "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+   "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
+   "summary": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost .",
+   "published": "2026-12-28T16:51:35+00:00",
+   "source_name": "MarkTechPost",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-mcp-01-meaning.png",
+   "sources": [
+    {
+     "name": "MarkTechPost",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+     "post_url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "معرفی پروتکل MCP برای اتصال هوش مصنوعی به ابزارهای مختلف",
+   "summary_fa": "پروتکل MCP یا Model Context Protocol یک استاندارد بازه که به مدل‌های هوش مصنوعی اجازه می‌ده خیلی راحت‌تر به ابزارها و داده‌های مختلف وصل بشن. با این پروتکل، کافیه یک سیستم رو یک‌بار به عنوان سرور MCP تعریف کنین تا تمام اپلیکیشن‌های هوش مصنوعی بتونن از اون استفاده کنن.\n\nاین یعنی دیگه لازم نیست برای هر مدل هوش مصنوعی، اتصال جداگانه‌ای به دیتابیس‌ها یا نرم‌افزارهای مختلف بنویسین. این پروتکل برای توسعه‌دهنده‌ها خیلی کاربردیه چون باعث می‌شه یکپارچه‌سازی ابزارها با مدل‌های زبانی بزرگ خیلی سریع‌تر و استانداردتر انجام بشه.",
+   "emoji": "🛠",
+   "image_prompt": "A central glowing hub connecting multiple digital nodes representing different software tools and databases. A silhouette of a developer working on a holographic interface. The central hub glows with a bright white light, with data streams flowing outwards like fiber optic cables. The scene is set in a clean, minimalist digital workspace.",
+   "added_at": "2026-12-28T17:01:01+00:00",
+   "queued_at": "2026-12-28T17:01:01+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [],
@@ -3544,15 +3625,15 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 78,
-  "consecutive_failures": 1
+  "calls": 81,
+  "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-28",
   "count": 4
  },
  "last_post_at": "2026-12-28T16:05:35+00:00",
- "last_fetch_at": "2026-12-28T16:30:57+00:00",
+ "last_fetch_at": "2026-12-28T17:01:01+00:00",
  "next_gap_minutes": 141,
  "health": {
   "sources": {
@@ -3585,7 +3666,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3777,11 +3858,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
