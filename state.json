@@ -3381,7 +3381,15 @@
   "https://marktechpost.com/2026/12/28/what-is-a-token-factory": "2026-12-28T22:10:42+00:00",
   "https://theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495": "2026-12-28T22:10:42+00:00",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXJYY0o2T3ZCYzZEX2tmbXBXQ00ybmYtRkI0Rk9yQ2RTMmV4ZmFWeE5GRFhzb2ZXNldmRHFKU0FtZll0QmxsMHp4UV9EN05oc0RMT3hoWFlYT0pDaUF6NzBwMk82QnRIdGhDVk9BLXRkMG1vU2pmYXlKY28wY1JXMUx3TXRxNXprXzV5RkxMc3NHTDQ0dEZjWTFMM2lPUQ?oc=5": "2026-12-28T22:10:42+00:00",
-  "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5": "2026-12-28T22:10:42+00:00"
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5": "2026-12-28T22:10:42+00:00",
+  "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch": "2026-12-28T22:35:58+00:00",
+  "https://electrek.co/2026/12/28/genesis-gv70-ev-beats-epa-range-can-it-keep-up-with-luxury-rivals": "2026-12-28T22:35:58+00:00",
+  "https://newatlas.com/automotive/horse-powertrain-f20-hybrid-drive-unit": "2026-12-28T22:35:58+00:00",
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUXpTRF8waHJQN21oYmd0dDNxeC05VXlJV3NDVzBUQV85WXNjb3RaNGZDczZjZlhhcVhwLTVjVGlSdFFpU0RjSmZCSk9ETXYwdTM0MWZSc04xSXlnbklTX2RjWWZLMDVCQXhXbzlPTnJFeTJCWXhHSXRhSWpNRmh3d19yQ2VudEVmdkgtcWhodkJsSXpsWm0zVlQxLUM3aDQ?oc=5": "2026-12-28T22:35:58+00:00",
+  "https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer": "2026-12-28T22:35:58+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss": "2026-12-28T22:35:58+00:00",
+  "https://aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss": "2026-12-28T22:35:58+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss": "2026-12-28T22:35:58+00:00"
  },
  "queue": [
   {
@@ -3814,7 +3822,7 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 109,
+  "calls": 110,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3822,7 +3830,7 @@
   "count": 6
  },
  "last_post_at": "2026-12-28T20:01:19+00:00",
- "last_fetch_at": "2026-12-28T22:10:42+00:00",
+ "last_fetch_at": "2026-12-28T22:35:58+00:00",
  "next_gap_minutes": 123,
  "health": {
   "sources": {
@@ -3955,7 +3963,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -3983,7 +3991,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
@@ -4047,7 +4055,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
