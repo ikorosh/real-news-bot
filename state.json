@@ -2919,7 +2919,10 @@
   "https://aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss": "2026-12-28T04:30:51+00:00",
   "https://aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss": "2026-12-28T04:30:51+00:00",
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNzItRnNvaEdlb1ZwSHZ2X25YV0tpcVpBUjBxWnNYb2RHRDI4Z3dUdENwdXhSajZGRWpjMl9UZ3NUZTJCUWcxWG9HZmlWMnRTaUV2ZExvNXlpZVZ3azdNanRCVWpuNEpRa1BYOHFhTFN5MFFQa2pHeHNwbG1lNmcyVk1KUVFEc2JLTE8zdTlza3BTNC1icW83RC1YZHFXRVpkSkhuNHhsSQ?oc=5": "2026-12-28T04:30:51+00:00",
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLWNfS0ZPT1JWZ3Qwc1g2cEZSQVp2Rk56d1ZPT1ZQbFRFZGVUdkNPa1RSdEZHME5HRG5CcDRLRU9tblRsVUpOQVY2enphSUZhcmRrSGxJekkwN3ZkRk1hQUhkaVI3MmViR2d2Rzk0cEgwMHV6UmtjOS1BSjhWN05Na2JTM1pHZw?oc=5": "2026-12-28T04:30:51+00:00"
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLWNfS0ZPT1JWZ3Qwc1g2cEZSQVp2Rk56d1ZPT1ZQbFRFZGVUdkNPa1RSdEZHME5HRG5CcDRLRU9tblRsVUpOQVY2enphSUZhcmRrSGxJekkwN3ZkRk1hQUhkaVI3MmViR2d2Rzk0cEgwMHV6UmtjOS1BSjhWN05Na2JTM1pHZw?oc=5": "2026-12-28T04:30:51+00:00",
+  "https://zoomit.ir/wearables/473944-smartwatch-price-1405-10-07": "2026-12-28T05:01:02+00:00",
+  "https://status.ansible.community": "2026-12-28T05:01:02+00:00",
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5": "2026-12-28T05:01:02+00:00"
  },
  "queue": [
   {
@@ -3190,7 +3193,7 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 15,
+  "calls": 16,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3198,7 +3201,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-27T20:05:41+00:00",
- "last_fetch_at": "2026-12-28T04:30:51+00:00",
+ "last_fetch_at": "2026-12-28T05:01:02+00:00",
  "next_gap_minutes": 112,
  "health": {
   "sources": {
@@ -3263,7 +3266,7 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "DeepMind YouTube": {
@@ -3271,15 +3274,15 @@
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "The Verge": {
@@ -3339,7 +3342,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 286,
+    "failures": 287,
     "alerted": true
    },
    "Electrek": {
@@ -3371,7 +3374,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
