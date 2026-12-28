@@ -3137,7 +3137,17 @@
   "https://aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks?traffic_source=rss": "2026-12-28T13:31:13+00:00",
   "https://aljazeera.com/opinions/2026/12/28/the-slow-death-of-media-freedom-in-pakistan?traffic_source=rss": "2026-12-28T13:31:13+00:00",
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY24xdjMxeDBvaDBFMmV3WGw5NkM0QklmM3JvbUZ4Z0FmXzR1UHNxTHJCNWUwUVlON0kxcHlkbHcxODdSelBhem5sYXRVLTZ0M19BT0RWY09jWjdfSHk5Qkw5RF93RzRCdzJLcXhaWU9nQUF2YjRBOUsyU2J5T3B2ZWhWLU04aklaOU1wbXZld1lOR0t1SUNpczVWOWRTdlJlYjB4cHU2SGFpaVVMQ015aTV6M3RpMVdobnJ3Uw?oc=5": "2026-12-28T13:31:13+00:00",
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTI4ajlNYVdCUFFENTAzWFRpRHdzbFFaSUxEZTQ2VmUtbjRqd2M3WHZDS2ZkT2hKUHp5bUpCd3VfUjhXb1NOajE4Z2lNWEU2b0tYTjVUU2x4aktFbTlSRFRsU3ltTF9IdzNBQlozY01ZZDhoSm01cTlrbC1BcGZBQ3BRcjM0LWk0MFBJdXhMc3JoREZaMS1UTW5XNnpUc0FnQ1Q1NHFPN1ZEb3ZtbEVRcWZB?oc=5": "2026-12-28T13:31:13+00:00"
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTI4ajlNYVdCUFFENTAzWFRpRHdzbFFaSUxEZTQ2VmUtbjRqd2M3WHZDS2ZkT2hKUHp5bUpCd3VfUjhXb1NOajE4Z2lNWEU2b0tYTjVUU2x4aktFbTlSRFRsU3ltTF9IdzNBQlozY01ZZDhoSm01cTlrbC1BcGZBQ3BRcjM0LWk0MFBJdXhMc3JoREZaMS1UTW5XNnpUc0FnQ1Q1NHFPN1ZEb3ZtbEVRcWZB?oc=5": "2026-12-28T13:31:13+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13753": "2026-12-28T14:00:59+00:00",
+  "https://theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display": "2026-12-28T14:00:59+00:00",
+  "https://tomshardware.com/pc-components/ryzen-7-5800x3d-budget-gaming-combo-shaves-usd65-off-with-32gb-ram-asus-tuf-gaming-motherboard-from-newegg-just-usd643-buys-your-way-into-a-solid-foundation-for-an-am4-pc": "2026-12-28T14:00:59+00:00",
+  "https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery": "2026-12-28T14:00:59+00:00",
+  "https://tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell": "2026-12-28T14:00:59+00:00",
+  "https://engadget.com/2354281/amazon-ebooks-without-kindle": "2026-12-28T14:00:59+00:00",
+  "https://zoomit.ir/fundamental-science/473524-baking-soda-vinegar-cleaning-science": "2026-12-28T14:00:59+00:00",
+  "https://digiato.com/artificial-intelligence/grok-4-8-launch-benchmark-score-60": "2026-12-28T14:00:59+00:00",
+  "https://zoomit.ir/storage/473820-samsung-980-pro-ssd-failure": "2026-12-28T14:00:59+00:00",
+  "https://digiato.com/car-news/increase-for-car-related-costs-in-iran-budget-1406": "2026-12-28T14:00:59+00:00"
  },
  "queue": [
   {
@@ -3491,15 +3501,15 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 57,
-  "consecutive_failures": 0
+  "calls": 59,
+  "consecutive_failures": 1
  },
  "ai_images": {
   "date": "2026-12-28",
   "count": 3
  },
  "last_post_at": "2026-12-28T13:40:48+00:00",
- "last_fetch_at": "2026-12-28T13:31:13+00:00",
+ "last_fetch_at": "2026-12-28T14:00:59+00:00",
  "next_gap_minutes": 131,
  "health": {
   "sources": {
@@ -3532,7 +3542,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3632,7 +3642,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -3640,7 +3650,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 305,
+    "failures": 306,
     "alerted": true
    },
    "Electrek": {
@@ -3672,7 +3682,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -3692,7 +3702,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Product Hunt": {
@@ -3738,6 +3748,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
