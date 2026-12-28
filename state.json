@@ -3197,40 +3197,6 @@
    "message_id": 0
   },
   {
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTzJraXR6WTRmWkhLT2Z5dVExaUtLempVX1ZoZEhTaE5vNXR4QjJsQkRKUXR6LUNnbkdfUVhCYlZGdlZ0aTI4aGRDcW42ZjVjb1NqNngwN04zQ3oxMGszQjZ3STFUNmgyd0VZWVZzSFlBYm8wcXgwMWtELVRoclVVd211Z0ZOT3p0VlptajNURnFveFE?oc=5",
-   "title": "Tencent Hy4.1 Flash: $0.05 a Task vs Deepseek at $0.40",
-   "summary": "Tencent Hy4.1 Flash: $0.05 a Task vs Deepseek at $0.40 shattered.io",
-   "published": "2026-12-28T05:32:40+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTzJraXR6WTRmWkhLT2Z5dVExaUtLempVX1ZoZEhTaE5vNXR4QjJsQkRKUXR6LUNnbkdfUVhCYlZGdlZ0aTI4aGRDcW42ZjVjb1NqNngwN04zQ3oxMGszQjZ3STFUNmgyd0VZWVZzSFlBYm8wcXgwMWtELVRoclVVd211Z0ZOT3p0VlptajNURnFveFE?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTzJraXR6WTRmWkhLT2Z5dVExaUtLempVX1ZoZEhTaE5vNXR4QjJsQkRKUXR6LUNnbkdfUVhCYlZGdlZ0aTI4aGRDcW42ZjVjb1NqNngwN04zQ3oxMGszQjZ3STFUNmgyd0VZWVZzSFlBYm8wcXgwMWtELVRoclVVd211Z0ZOT3p0VlptajNURnFveFE?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "تنسنت مدل Hy4.1 Flash را با قیمت بسیار رقابتی عرضه کرد",
-   "summary_fa": "شرکت تنسنت مدل جدید هوش مصنوعی خود با نام Hy4.1 Flash را معرفی کرده که تمرکز اصلی آن بر کاهش چشمگیر هزینه‌های پردازشی است. این مدل برای هر وظیفه تنها ۰.۰۵ دلار هزینه دارد که در مقایسه با هزینه ۰.۴۰ دلاری مدل‌های مشابه DeepSeek، یک جهش بزرگ در صرفه اقتصادی محسوب می‌شود.\n\nاین مدل برای توسعه‌دهندگانی که به دنبال اجرای پروژه‌های مقیاس‌پذیر با بودجه محدود هستند، گزینه بسیار جذابی است. با این قیمت‌گذاری، تنسنت سعی دارد سهم بیشتری از بازار خدمات ابری هوش مصنوعی را به دست آورد و رقابت را برای سایر شرکت‌های بزرگ این حوزه سخت‌تر کند.",
-   "emoji": "📊",
-   "image_prompt": "A digital scale balancing on a sleek, modern desk. On one side of the scale, a heavy, dark metallic cube represents high-cost AI models, while on the other side, a light, glowing, translucent sphere represents the new affordable model. The sphere is glowing with a bright, warm light. In the background, abstract charts and graphs are projected onto a glass wall, showing a downward trend in costs. The composition is wide and balanced, emphasizing the efficiency and accessibility of the new technology.",
-   "added_at": "2026-12-28T07:01:00+00:00",
-   "queued_at": "2026-12-28T07:01:00+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZXhWT1IxU1dsWjJDdVpEUy1US3dnaFBPaUtnYXdjd2xSa0tzSnI1Yy1qdzBaQ0VCVTN1eGZKRUQ4YnJ6cjhqeXl2T1VsRnZNT0t3MFNDMU5aYjY1VFRSTkJZYS11bzRtWGItMWtpSnBoVHMxd20zdl83OGtoQWNJZ01wbTU?oc=5",
    "title": "A 748B DeepSeek Ran on an iPhone at 0.9 Seconds a Word",
    "summary": "A 748B DeepSeek Ran on an iPhone at 0.9 Seconds a Word FourWeekMBA",
@@ -3409,13 +3375,19 @@
    "title_fa": "انتشار مدل متن‌باز TinyASR توسط تلگرام با پشتیبانی از زبان فارسی",
    "at": "2026-12-28T08:10:42+00:00",
    "message_id": 98
+  },
+  {
+   "title": "Tencent Hy4.1 Flash: $0.05 a Task vs Deepseek at $0.40",
+   "title_fa": "تنسنت مدل Hy4.1 Flash را با قیمت بسیار رقابتی عرضه کرد",
+   "at": "2026-12-28T10:35:32+00:00",
+   "message_id": 99
   }
  ],
  "posted": {
   "date": "2026-12-28",
-  "total": 1,
+  "total": 2,
   "topics": {
-   "ai_tech": 1
+   "ai_tech": 2
   },
   "edu": 0
  },
@@ -3438,16 +3410,16 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 38,
+  "calls": 39,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-28",
-  "count": 1
+  "count": 2
  },
- "last_post_at": "2026-12-28T08:10:42+00:00",
+ "last_post_at": "2026-12-28T10:35:32+00:00",
  "last_fetch_at": "2026-12-28T10:20:44+00:00",
- "next_gap_minutes": 122,
+ "next_gap_minutes": 101,
  "health": {
   "sources": {
    "Apple ML": {
@@ -3685,6 +3657,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
