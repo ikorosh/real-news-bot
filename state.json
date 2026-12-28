@@ -3375,7 +3375,13 @@
   "https://engadget.com/2354155/dont-throw-away-your-old-fitbit": "2026-12-28T21:40:42+00:00",
   "https://github.com/LayoutXML/Umber-Finch-check": "2026-12-28T21:40:42+00:00",
   "https://de-claude.net": "2026-12-28T21:40:42+00:00",
-  "https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach": "2026-12-28T21:40:42+00:00"
+  "https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach": "2026-12-28T21:40:42+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13773": "2026-12-28T22:10:42+00:00",
+  "https://interestingengineering.com/space/china-kuaizhou-12-first-stage-engine-test": "2026-12-28T22:10:42+00:00",
+  "https://marktechpost.com/2026/12/28/what-is-a-token-factory": "2026-12-28T22:10:42+00:00",
+  "https://theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495": "2026-12-28T22:10:42+00:00",
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXJYY0o2T3ZCYzZEX2tmbXBXQ00ybmYtRkI0Rk9yQ2RTMmV4ZmFWeE5GRFhzb2ZXNldmRHFKU0FtZll0QmxsMHp4UV9EN05oc0RMT3hoWFlYT0pDaUF6NzBwMk82QnRIdGhDVk9BLXRkMG1vU2pmYXlKY28wY1JXMUx3TXRxNXprXzV5RkxMc3NHTDQ0dEZjWTFMM2lPUQ?oc=5": "2026-12-28T22:10:42+00:00",
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5": "2026-12-28T22:10:42+00:00"
  },
  "queue": [
   {
@@ -3808,7 +3814,7 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 108,
+  "calls": 109,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3816,7 +3822,7 @@
   "count": 6
  },
  "last_post_at": "2026-12-28T20:01:19+00:00",
- "last_fetch_at": "2026-12-28T21:40:42+00:00",
+ "last_fetch_at": "2026-12-28T22:10:42+00:00",
  "next_gap_minutes": 123,
  "health": {
   "sources": {
