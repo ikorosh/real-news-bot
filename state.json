@@ -3101,7 +3101,23 @@
   "https://interestingengineering.com/military/us-b-1b-nose-wheel-testing": "2026-12-28T12:35:56+00:00",
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLVhMelg0X3A2NVozQUpPWUFneUVYZEZDblFMZTY2dUVoRy1Vb1E1RHZXc0N3YmFXSXEzNXJWdXNoMnJ4N09nenN1bXhpdHczNDlQaHAwdEoxUEZSVUhpTFM1cHFQR0l2Vnd6Q2tZMnZBMjZfUFFmdVR6Um9nTDRYMDh0eVRYQ2FjTkJHQTNRTnNLUQ?oc=5": "2026-12-28T12:35:56+00:00",
   "https://tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper": "2026-12-28T12:35:56+00:00",
-  "https://digiato.com/gadgets/samsung-galaxy-studio-buds-active-images-leaked": "2026-12-28T12:35:56+00:00"
+  "https://digiato.com/gadgets/samsung-galaxy-studio-buds-active-images-leaked": "2026-12-28T12:35:56+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13751": "2026-12-28T13:01:01+00:00",
+  "https://theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents": "2026-12-28T13:01:01+00:00",
+  "https://tomshardware.com/monitors/samsung-preps-first-1-100-hz-qd-oled-panel-for-ces-2027-new-lineup-also-includes-5k-and-ultrawide-displays": "2026-12-28T13:01:01+00:00",
+  "https://interestingengineering.com/energy/worlds-first-hybrid-nuclear-plant-advances": "2026-12-28T13:01:01+00:00",
+  "https://zoomit.ir/biology/473880-anthropic-claude-biology-hypotheses-criticism": "2026-12-28T13:01:01+00:00",
+  "https://zoomit.ir/iran-news/473996-iran-cyberspace-legal-system-draft": "2026-12-28T13:01:01+00:00",
+  "https://zoomit.ir/iran-news/473990-fanap-wepod-performance-infrastructure-report": "2026-12-28T13:01:01+00:00",
+  "https://digiato.com/security/samsung-chip-division-data-breach-external-partner-hack": "2026-12-28T13:01:01+00:00",
+  "https://digiato.com/promoted/artificial-intelligence-on-both-sides-of-battle-between-seo-professionals-search-engines": "2026-12-28T13:01:01+00:00",
+  "https://digiato.com/promoted/best-selling-printers-in-iran-28-azar-1405": "2026-12-28T13:01:01+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss": "2026-12-28T13:01:01+00:00",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQejFPVEhCYXBwYjRCeEFfTlBISE5UMl90YkxaSXQ1WEc1YXJHMkJKanpHTDNfYWkxR29yVy1Qa1RxRzA0ZE9KN0oyckR1bEVDR2FSc0FqTm9lUmd6cGJ1ZU5veG1IeFM3R0h3Q0RqdmhxUHBGZ3R0RjQ1NU5sSUhqeGRWRm9ZWHdJODZZSzhDS2tJb1pVTnZJVnFNUFdyczdOMndacG1R?oc=5": "2026-12-28T13:01:01+00:00",
+  "https://aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss": "2026-12-28T13:01:01+00:00",
+  "https://news.google.com/rss/articles/CBMiREFVX3lxTE4xaE5zb1c3N0hDYmpHMWNMazZZc2dRREQyQmw3MGROYzNDbUtFbFNVSXNGb0xWSHppYWM0cDZQbUNpZGhB?oc=5": "2026-12-28T13:01:01+00:00",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5": "2026-12-28T13:01:01+00:00",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHA4VXFfNFltOUpscXIySVliVXBVOFBhRVpnZGdvTVVpemF0MTktQVpfOHl4VXVGTmJpSFFNUGpIMWFnQ1BnYzFiMzdHUEtUTVRXVmFHN3o3dFBSaHg3MXZJb3FoTWVaOGUzVHoySF92enA4eFlsdWNLY3RZbTRVTkd5TG5JbFVmSmdqRHhXRE0?oc=5": "2026-12-28T13:01:01+00:00"
  },
  "queue": [
   {
@@ -3488,15 +3504,15 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 51,
-  "consecutive_failures": 1
+  "calls": 53,
+  "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-28",
   "count": 2
  },
  "last_post_at": "2026-12-28T10:35:32+00:00",
- "last_fetch_at": "2026-12-28T12:35:56+00:00",
+ "last_fetch_at": "2026-12-28T13:01:01+00:00",
  "next_gap_minutes": 101,
  "health": {
   "sources": {
@@ -3637,7 +3653,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 303,
+    "failures": 304,
     "alerted": true
    },
    "Electrek": {
@@ -3669,7 +3685,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
