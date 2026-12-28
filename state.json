@@ -3390,7 +3390,11 @@
   "https://aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss": "2026-12-28T22:35:58+00:00",
   "https://aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss": "2026-12-28T22:35:58+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss": "2026-12-28T22:35:58+00:00",
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13774": "2026-12-28T23:01:06+00:00"
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13774": "2026-12-28T23:01:06+00:00",
+  "https://zoomit.ir/tv/473952-samsung-tv-agentic-ai-privacy": "2026-12-28T23:31:06+00:00",
+  "https://edison-land.github.io/fraude?lang=en": "2026-12-28T23:31:06+00:00",
+  "https://aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss": "2026-12-28T23:31:06+00:00",
+  "https://aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss": "2026-12-28T23:31:06+00:00"
  },
  "queue": [
   {
@@ -3823,7 +3827,7 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 111,
+  "calls": 112,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3831,7 +3835,7 @@
   "count": 6
  },
  "last_post_at": "2026-12-28T20:01:19+00:00",
- "last_fetch_at": "2026-12-28T23:01:06+00:00",
+ "last_fetch_at": "2026-12-28T23:31:06+00:00",
  "next_gap_minutes": 123,
  "health": {
   "sources": {
@@ -3864,7 +3868,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -4056,11 +4060,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
