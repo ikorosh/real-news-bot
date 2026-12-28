@@ -3154,12 +3154,10 @@
   }
  ],
  "posted": {
-  "date": "2026-12-27",
-  "total": 6,
-  "topics": {
-   "ai_tech": 6
-  },
-  "edu": 1
+  "date": "2026-12-28",
+  "total": 0,
+  "topics": {},
+  "edu": 0
  },
  "inbox": {
   "offset": 946222560,
@@ -3179,16 +3177,16 @@
   "last_try_at": "2026-12-27T20:05:41+00:00"
  },
  "gemini": {
-  "date": "2026-12-27",
-  "calls": 90,
-  "consecutive_failures": 0
+  "date": "2026-12-28",
+  "calls": 1,
+  "consecutive_failures": 1
  },
  "ai_images": {
   "date": "2026-12-27",
   "count": 7
  },
  "last_post_at": "2026-12-27T20:05:41+00:00",
- "last_fetch_at": "2026-12-27T23:30:55+00:00",
+ "last_fetch_at": "2026-12-28T00:01:03+00:00",
  "next_gap_minutes": 112,
  "health": {
   "sources": {
@@ -3329,7 +3327,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 276,
+    "failures": 277,
     "alerted": true
    },
    "Electrek": {
@@ -3381,7 +3379,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Product Hunt": {
@@ -3413,7 +3411,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
@@ -3422,7 +3420,7 @@
    }
   },
   "alerts": {
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "count": 0,
    "keys": []
   },
