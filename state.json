@@ -3228,40 +3228,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWWstTzBmVFRTNEl0TnRZV3NvOEI5cGtmdV9vNmtYNXdRazJtem5SaUJxWHhCMFAtYklzTGVmUmZvTnY5blV6TUkzV0VvRkJ6ZnpYWnZNMU5wRVBBN0tiSlBlRkdDazlpbDJDTTZ5bmJrZU1hODU4V1p4WmJpTWFncTV3?oc=5",
-   "title": "Higgsfield Launches Genkai Video-to-Anime Tool",
-   "summary": "Higgsfield Launches Genkai Video-to-Anime Tool remio",
-   "published": "2026-12-28T05:21:13+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWWstTzBmVFRTNEl0TnRZV3NvOEI5cGtmdV9vNmtYNXdRazJtem5SaUJxWHhCMFAtYklzTGVmUmZvTnY5blV6TUkzV0VvRkJ6ZnpYWnZNMU5wRVBBN0tiSlBlRkdDazlpbDJDTTZ5bmJrZU1hODU4V1p4WmJpTWFncTV3?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWWstTzBmVFRTNEl0TnRZV3NvOEI5cGtmdV9vNmtYNXdRazJtem5SaUJxWHhCMFAtYklzTGVmUmZvTnY5blV6TUkzV0VvRkJ6ZnpYWnZNMU5wRVBBN0tiSlBlRkdDazlpbDJDTTZ5bmJrZU1hODU4V1p4WmJpTWFncTV3?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "ابزار Genkai برای تبدیل ویدیو به انیمه منتشر شد",
-   "summary_fa": "شرکت Higgsfield ابزار جدیدی به اسم Genkai رو معرفی کرده که می‌تونه ویدیوهای معمولی رو به سبک انیمه تبدیل کنه. این ابزار با استفاده از مدل‌های هوش مصنوعی، جزئیات و استایل‌های بصری انیمه رو روی ویدیوهای شما پیاده می‌کنه.\n\nاین ابزار برای کسایی که می‌خوان محتوای ویدیویی خلاقانه با استایل انیمه بسازن خیلی کاربردیه. می‌تونید ویدیوهای خودتون رو به این سرویس بدید و خروجی رو با استایل‌های مختلف انیمه تحویل بگیرید.",
-   "emoji": "🎬",
-   "image_prompt": "A split screen composition showing a realistic video frame on the left and an anime-styled version of the same scene on the right. In the center, a stylized robotic hand holds a glowing digital brush that connects the two frames. The background is a clean, minimalist studio space. The glowing brush tip is the only element that glows with the accent color, casting soft light on the surrounding surfaces.",
-   "added_at": "2026-12-28T05:30:51+00:00",
-   "queued_at": "2026-12-28T05:30:51+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa0UzMlIzRjY2Q0oxSU5Xby14ZENnblNQX2EtZ3E2WUhHVVRIdFp0a3lPcnd2TmhJODVPeVhCVXZwX0dnU3BFRWhzSWY1Yk9YeHQ0N1NWU1hFY0tBb00zSWhxNzlqeXh6V19pNDFJd2NibWVpTmpzcUNkV3RzSmc1cWxjLXE?oc=5",
    "title": "DeepSeek puts Huawei chips to work training its latest AI model",
    "summary": "DeepSeek puts Huawei chips to work training its latest AI model PRESS Insider",
@@ -3533,13 +3499,19 @@
    "title_fa": "اجرای مدل غول‌پیکر ۷۴۸ میلیاردی DeepSeek روی آیفون",
    "at": "2026-12-28T13:40:48+00:00",
    "message_id": 100
+  },
+  {
+   "title": "Higgsfield Launches Genkai Video-to-Anime Tool",
+   "title_fa": "ابزار Genkai برای تبدیل ویدیو به انیمه منتشر شد",
+   "at": "2026-12-28T16:05:35+00:00",
+   "message_id": 101
   }
  ],
  "posted": {
   "date": "2026-12-28",
-  "total": 3,
+  "total": 4,
   "topics": {
-   "ai_tech": 3
+   "ai_tech": 4
   },
   "edu": 0
  },
@@ -3562,16 +3534,16 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 75,
+  "calls": 76,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-28",
-  "count": 3
+  "count": 4
  },
- "last_post_at": "2026-12-28T13:40:48+00:00",
+ "last_post_at": "2026-12-28T16:05:35+00:00",
  "last_fetch_at": "2026-12-28T16:01:03+00:00",
- "next_gap_minutes": 131,
+ "next_gap_minutes": 141,
  "health": {
   "sources": {
    "Apple ML": {
@@ -3809,6 +3781,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
