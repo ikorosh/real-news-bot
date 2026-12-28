@@ -3069,50 +3069,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZy1jMGpfTE9pdllvWmFIb3loUjMwU1lxbzhPMEkzUTUtM1lwOXhRUjRKeEFSQlhqM1VzQ2hIa0VOa01ab0ljcHUwcHc0TWs4QkNkMThVeThEQVA3ek9wRjFmMFM0UTlrM0lJek1DcHloRlNNUE5fNlVPdG0zUVQ0MA?oc=5",
-   "title": "Perplexity makes DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for subscribers through January 31",
-   "summary": "Perplexity makes DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for subscribers through January 31 Crypto Briefing",
-   "published": "2026-12-27T21:59:53+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZy1jMGpfTE9pdllvWmFIb3loUjMwU1lxbzhPMEkzUTUtM1lwOXhRUjRKeEFSQlhqM1VzQ2hIa0VOa01ab0ljcHUwcHc0TWs4QkNkMThVeThEQVA3ek9wRjFmMFM0UTlrM0lJek1DcHloRlNNUE5fNlVPdG0zUVQ0MA?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZy1jMGpfTE9pdllvWmFIb3loUjMwU1lxbzhPMEkzUTUtM1lwOXhRUjRKeEFSQlhqM1VzQ2hIa0VOa01ab0ljcHUwcHc0TWs4QkNkMThVeThEQVA3ek9wRjFmMFM0UTlrM0lJek1DcHloRlNNUE5fNlVPdG0zUVQ0MA?oc=5"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlRLTG94SmFVb2llaWFxRlBoampQNTVkUWJFbGJsX08tMjdHb3JIRDY2c29hcWpUTHF0aFgwcXA0ZFFJZFRZV3BkRDZVOXdwQkEtVkhnNDBTd2ZGS3FQbVctSERteWRUOVgtTTBhajRwaEd4WmlscE9oSzdHUGhTSldYZHd2MkZVbFE?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlRLTG94SmFVb2llaWFxRlBoampQNTVkUWJFbGJsX08tMjdHb3JIRDY2c29hcWpUTHF0aFgwcXA0ZFFJZFRZV3BkRDZVOXdwQkEtVkhnNDBTd2ZGS3FQbVctSERteWRUOVgtTTBhajRwaEd4WmlscE9oSzdHUGhTSldYZHd2MkZVbFE?oc=5"
-    }
-   ],
-   "alias_urls": [
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZy1jMGpfTE9pdllvWmFIb3loUjMwU1lxbzhPMEkzUTUtM1lwOXhRUjRKeEFSQlhqM1VzQ2hIa0VOa01ab0ljcHUwcHc0TWs4QkNkMThVeThEQVA3ek9wRjFmMFM0UTlrM0lJek1DcHloRlNNUE5fNlVPdG0zUVQ0MA?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlRLTG94SmFVb2llaWFxRlBoampQNTVkUWJFbGJsX08tMjdHb3JIRDY2c29hcWpUTHF0aFgwcXA0ZFFJZFRZV3BkRDZVOXdwQkEtVkhnNDBTd2ZGS3FQbVctSERteWRUOVgtTTBhajRwaEd4WmlscE9oSzdHUGhTSldYZHd2MkZVbFE?oc=5"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "دسترسی رایگان مشترکین Perplexity به مدل‌های DeepSeek V4.1 Flash و Amazon Ergo 1.0",
-   "summary_fa": "سرویس Perplexity اعلام کرده که تا پایان ماه ژانویه، مشترکین این پلتفرم می‌تونن بدون هزینه اضافی از مدل‌های جدید DeepSeek V4.1 Flash و Amazon Ergo 1.0 استفاده کنن. این اقدام برای دسترسی راحت‌تر کاربران به مدل‌های هوش مصنوعی پیشرفته و مقایسه عملکرد اون‌ها انجام شده.\n\nمدل DeepSeek V4.1 Flash به خاطر سرعت بالا در پردازش و Amazon Ergo 1.0 به دلیل توانمندی در استدلال‌های پیچیده شناخته می‌شن. این دسترسی برای تمام کاربرانی که اشتراک فعال Perplexity دارن تا تاریخ ۳۱ ژانویه بازه و می‌تونن از طریق تنظیمات مدل در پنل کاربری، اون‌ها رو انتخاب کنن.",
-   "emoji": "🤖",
-   "image_prompt": "A wide 16:9 shot of a sleek, futuristic digital interface floating in a dark, minimalist room. On the screen, two distinct glowing data streams representing different AI models are merging into a single bright point. A silhouette of a person stands in front of the screen, hands gesturing towards the data. The central point where the streams meet glows with a vibrant cyan light, casting soft reflections on the surrounding metallic surfaces.",
-   "added_at": "2026-12-27T23:30:55+00:00",
-   "queued_at": "2026-12-27T23:30:55+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJWldhS1BlMWVBUVpMWkZBd193b3dKMmtuc1V1N1lqbDREYVZXamNVd3BNZWd5TFlHNmRGVjJNeFU1elRTN1Nma1lGY0hQTFVHZWVN?oc=5",
    "title": "MiniMax Unveils AI Butler Bunny Underlying Architecture: Coordinates 20 Parallel Tasks in a Single Window",
    "summary": "MiniMax Unveils AI Butler Bunny Underlying Architecture: Coordinates 20 Parallel Tasks in a Single Window 36Kr",
