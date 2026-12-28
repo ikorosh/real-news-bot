@@ -3133,40 +3133,6 @@
    "message_id": 0
   },
   {
-   "url": "https://digiato.com/artificial-intelligence/telegram-tinyasr-offline-speech-recognition-persian",
-   "title": "تلگرام مدل ۳۴ مگابایتی تبدیل گفتار به متن خود را با پشتیبانی از فارسی متن‌باز کرد",
-   "summary": "تلگرام مدل متن‌باز TinyASR را با پشتیبانی از ۷۵ زبان، از جمله فارسی، منتشر کرد. این مدل گفتار را به‌صورت آفلاین به متن تبدیل می‌کند. The post تلگرام مدل ۳۴ مگابایتی تبدیل گفتار به متن خود را با پشتیبانی از فارسی متن‌باز کرد appeared first on دیجیاتو .",
-   "published": "2026-12-28T05:20:00+00:00",
-   "source_name": "Digiato",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://static.digiato.com/digiato/2026/12/TinyASR-Speech-to-Text-Promo.jpg",
-   "sources": [
-    {
-     "name": "Digiato",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://digiato.com/artificial-intelligence/telegram-tinyasr-offline-speech-recognition-persian",
-     "post_url": "https://digiato.com/artificial-intelligence/telegram-tinyasr-offline-speech-recognition-persian"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "انتشار مدل متن‌باز TinyASR توسط تلگرام با پشتیبانی از زبان فارسی",
-   "summary_fa": "تلگرام مدل جدید و سبک TinyASR رو منتشر کرده که می‌تونه گفتار رو به متن تبدیل کنه. این مدل فقط ۳۴ مگابایت حجم داره و نکته مهمش اینه که به صورت کاملاً آفلاین کار می‌کنه و از ۷۵ زبان مختلف، از جمله فارسی، پشتیبانی می‌کنه.\n\nاین ابزار برای توسعه‌دهنده‌ها و کاربرهایی که می‌خوان قابلیت تبدیل صدا به متن رو بدون نیاز به اینترنت یا سرورهای ابری داشته باشن، خیلی کاربردیه. چون مدل متن‌بازه، هر کسی می‌تونه ازش توی پروژه‌های خودش استفاده کنه یا اون رو روی دستگاه‌های مختلف با منابع محدود اجرا کنه.",
-   "emoji": "🤖",
-   "image_prompt": "A sleek, minimalist smartphone screen displaying a waveform of a human voice being converted into flowing Persian script characters. The phone is placed on a wooden desk next to a small, glowing microphone icon. The background is a soft-focus office environment. The microphone icon is the only element glowing with a warm orange light, symbolizing the processing of audio into text. The composition is wide and clean, focusing on the interaction between the device and the digital language.",
-   "added_at": "2026-12-28T06:01:23+00:00",
-   "queued_at": "2026-12-28T06:01:23+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTzJraXR6WTRmWkhLT2Z5dVExaUtLempVX1ZoZEhTaE5vNXR4QjJsQkRKUXR6LUNnbkdfUVhCYlZGdlZ0aTI4aGRDcW42ZjVjb1NqNngwN04zQ3oxMGszQjZ3STFUNmgyd0VZWVZzSFlBYm8wcXgwMWtELVRoclVVd211Z0ZOT3p0VlptajNURnFveFE?oc=5",
    "title": "Tencent Hy4.1 Flash: $0.05 a Task vs Deepseek at $0.40",
    "summary": "Tencent Hy4.1 Flash: $0.05 a Task vs Deepseek at $0.40 shattered.io",
@@ -3348,12 +3314,20 @@
    "title_fa": "استفاده از تگ‌های XML برای دسته‌بندی دقیق دستورات و محتوا در پرامپت",
    "at": "2026-12-27T20:05:41+00:00",
    "message_id": 96
+  },
+  {
+   "title": "تلگرام مدل ۳۴ مگابایتی تبدیل گفتار به متن خود را با پشتیبانی از فارسی متن‌باز کرد",
+   "title_fa": "انتشار مدل متن‌باز TinyASR توسط تلگرام با پشتیبانی از زبان فارسی",
+   "at": "2026-12-28T08:10:42+00:00",
+   "message_id": 98
   }
  ],
  "posted": {
   "date": "2026-12-28",
-  "total": 0,
-  "topics": {},
+  "total": 1,
+  "topics": {
+   "ai_tech": 1
+  },
   "edu": 0
  },
  "inbox": {
@@ -3375,16 +3349,16 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 27,
+  "calls": 28,
   "consecutive_failures": 0
  },
  "ai_images": {
-  "date": "2026-12-27",
-  "count": 7
+  "date": "2026-12-28",
+  "count": 1
  },
- "last_post_at": "2026-12-27T20:05:41+00:00",
+ "last_post_at": "2026-12-28T08:10:42+00:00",
  "last_fetch_at": "2026-12-28T08:00:55+00:00",
- "next_gap_minutes": 112,
+ "next_gap_minutes": 122,
  "health": {
   "sources": {
    "Apple ML": {
@@ -3622,6 +3596,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
