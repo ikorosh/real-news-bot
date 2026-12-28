@@ -2879,43 +2879,13 @@
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFI0RHpqbEw2WUNwM2FlbTdGQkhsME8xaU8wekFhRU10N2RmZ2prMlozSmd3ZWVQWVM0RjU4RUJGeE1IT1lIU21MZDhtRTZlMTdlSVR4c29QYk45VmhFakxiVnZxYXl1NnNoMVg0czJWZWY1c3BxUUdNeUNlUlN2eHhxWmdGMW5YbTR6NjUySVNVRU1CX1A4N3IwSjhKNU1JZklld2NWSnY?oc=5": "2026-12-28T02:01:01+00:00",
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGJUTlAxVUtGaUJ2aEw3b0VrdU1hTGpHd0E2NmRaMkRNc1JndkVWSHljdFAteExZNmIxcTJzc3ZXa2tuZGFFUlhMMFlZOGN4dmhabGtHTlliY1gzNjNOY1VBZVQtRVU3NE54THRweFpiZXkwa0NJcXMwYU5wVHRjQkk3VDdLcm5teVdweGotSlNRWEVza3dUQ1BEU1FBcG0yaUxpMDFFa1U3ZVRrenloVlFmejJXS2NO?oc=5": "2026-12-28T02:01:01+00:00",
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5": "2026-12-28T02:01:01+00:00",
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaHcwYU5WajVnaGJPbjAtVThoQ1lUQUVzUTBtQW5yMzNBdmRJZVZDcGF5WDduRzFsT24tRDN3WlhWWEtkQzBmVE1iRWZ5eWlCOUk4Nkw5WkVfc0VEV052NkYyWWZENm5NMEhIcVlRUXFQWWt4b3JKWGRkOUIyRUNHQXliMFduQXlLNTBrSXRvN1k?oc=5": "2026-12-28T02:01:01+00:00"
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaHcwYU5WajVnaGJPbjAtVThoQ1lUQUVzUTBtQW5yMzNBdmRJZVZDcGF5WDduRzFsT24tRDN3WlhWWEtkQzBmVE1iRWZ5eWlCOUk4Nkw5WkVfc0VEV052NkYyWWZENm5NMEhIcVlRUXFQWWt4b3JKWGRkOUIyRUNHQXliMFduQXlLNTBrSXRvN1k?oc=5": "2026-12-28T02:01:01+00:00",
+  "https://bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss": "2026-12-28T02:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxQME5OUFpUUFcyWDdjRG9pMVRRUU8xaDRab1FkRmY1Nm9EVzd2YVVGbDJpbExEYW9vZUpXc0w1bzg3TzcwRjZUNk5TY1UzYjlTMnVQZ1JXdkZPam85RzgxZUo0TGZRU3BfcG1qZkVEMDduM1NrRDNFQzh3QlVTbnUxX3VYWQ?oc=5": "2026-12-28T02:30:51+00:00",
+  "https://bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss": "2026-12-28T02:30:51+00:00",
+  "https://bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss": "2026-12-28T02:30:51+00:00"
  },
  "queue": [
-  {
-   "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-   "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-   "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data failed to catch it. The article \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts appeared first on The Decoder .",
-   "published": "2026-12-27T14:19:17+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/poisonless_poisoning.jpg",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-     "post_url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "کشف روشی جدید برای نفوذ به مدل‌های هوش مصنوعی با تغییرات جزئی در پرامپت",
-   "summary_fa": "محققان روشی به اسم Poisonless Poisoning پیدا کردن که اجازه می‌ده با تغییرات خیلی کوچک در سوالات کاربر، در مدل‌های زبانی مثل Llama-3.1 بک‌دور یا راه نفوذ ایجاد بشه. در این روش، نیازی به دستکاری داده‌های آموزشی نیست و فقط با اضافه کردن کلمات ساده‌ای مثل hey در ابتدای پرامپت، مدل رفتار غیرعادی نشون می‌ده.\n\nاین حمله به قدری ظریفه که فیلترهای محتوایی فعلی و حتی مدل‌های پیشرفته هوش مصنوعی هم متوجه دستکاری شدن داده‌ها نمی‌شن. این موضوع یک چالش امنیتی جدی برای توسعه‌دهندگان مدل‌های بزرگ زبانی ایجاد کرده که باید برای مقابله با این نوع حملاتِ غیرمستقیم، راهکارهای جدیدی طراحی کنن.",
-   "emoji": "🛡",
-   "image_prompt": "A digital representation of a neural network brain, with a small, glowing red virus-like node hidden deep within the layers. A hand is typing on a keyboard in the foreground, with the word 'hey' appearing as a glowing text stream entering the network. The background is a dark, abstract data space. A single, sharp glowing red line cuts through the network, highlighting the vulnerability.",
-   "added_at": "2026-12-27T14:30:50+00:00",
-   "queued_at": "2026-12-27T14:30:50+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
   {
    "url": "https://digiato.com/artificial-intelligence/gpt-6-3-astra-helps-discover-potential-exoplanet-reticulum",
    "title": "هوش مصنوعی GPT-6.3 Astra به کشف احتمالی یک سیاره فراخورشیدی زیست‌پذیر کمک کرد",
@@ -3223,7 +3193,7 @@
  },
  "gemini": {
   "date": "2026-12-28",
-  "calls": 8,
+  "calls": 10,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3231,7 +3201,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-27T20:05:41+00:00",
- "last_fetch_at": "2026-12-28T02:01:01+00:00",
+ "last_fetch_at": "2026-12-28T02:30:51+00:00",
  "next_gap_minutes": 112,
  "health": {
   "sources": {
@@ -3372,7 +3342,7 @@
     "alerted": false
    },
    "The Robot Report": {
-    "failures": 281,
+    "failures": 282,
     "alerted": true
    },
    "Electrek": {
@@ -3424,7 +3394,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Product Hunt": {
