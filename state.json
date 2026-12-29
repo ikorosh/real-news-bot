@@ -3427,7 +3427,16 @@
   "https://aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss": "2026-12-29T20:01:00+00:00",
   "https://aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss": "2026-12-29T20:01:00+00:00",
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWWEwa3kxOVdmQkllUmZaSkxaemZxeGNCOTlHMlFDZUhmQl81WWgzal93b1RySWNXZFNNZFNtd19EYzdHeUdJLU43UEdjZ211V2Z2TDNjZ0R4UGxWNW0ySXcxUUhzQmRUYkhoTVcza29hNEZEMjV0aFhnZHBzSUlLSUdoaGUtVWFqVFotd21nb1prUnNUVWFldFZyQTdoVkRvV2tDTDc5OVk1bmljT1pablRyMnRTdw?oc=5": "2026-12-29T20:01:00+00:00",
-  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYVpnTVZDa25XQlRkRDlYd0V5UTZyUUxYRUJWbGFMSUxFbGtXdmpkQUdkSC1UejNhZ1RIczRqaFJWbUIzbFh4US11dGpRajRhT1NYOW5DcUx5OG1rTVhPNW1iLVNCTWEtaExJSXpOWVl6LTROZTNqRUVRM29kLVJfajA5X1lXalBwUFdJTnEwUXRzTjQzWTRlLVFFRVhlNVQ2?oc=5": "2026-12-29T20:01:00+00:00"
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYVpnTVZDa25XQlRkRDlYd0V5UTZyUUxYRUJWbGFMSUxFbGtXdmpkQUdkSC1UejNhZ1RIczRqaFJWbUIzbFh4US11dGpRajRhT1NYOW5DcUx5OG1rTVhPNW1iLVNCTWEtaExJSXpOWVl6LTROZTNqRUVRM29kLVJfajA5X1lXalBwUFdJTnEwUXRzTjQzWTRlLVFFRVhlNVQ2?oc=5": "2026-12-29T20:01:00+00:00",
+  "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars": "2026-12-29T20:30:49+00:00",
+  "https://newatlas.com/marine/hydrophilis-rebreather-scuba-system": "2026-12-29T20:30:49+00:00",
+  "https://tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai": "2026-12-29T20:30:49+00:00",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSlFzV21fNVJTOU9waS0yNTVmLVlKX2dvTFVBeElYVGlxZWU4eVFGRHBfdTctdmxUWnduTEZuVWUtWlBMYUtKaVctNUNwRzgtUm51ZU0yRFE4STUyeDBIdmhCZWJKMlZUT0ltaENEa1Z1eGRXUjdrUWFERURJVDA0R3k2elRpVnNoWk9IZDU1VXZ6QQ?oc=5": "2026-12-29T20:30:49+00:00",
+  "https://zoomit.ir/space/474082-early-universe-time-machines": "2026-12-29T20:30:49+00:00",
+  "https://aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss": "2026-12-29T20:30:49+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss": "2026-12-29T20:30:49+00:00",
+  "https://aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss": "2026-12-29T20:30:49+00:00",
+  "https://bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss": "2026-12-29T20:30:49+00:00"
  },
  "queue": [
   {
@@ -3807,6 +3816,40 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+   "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
+   "summary": "Chinese GPU and AI accelerator company Moore Threads has unveiled its S180 GPU, a new high-end graphics card that promises RTX 5080-class gaming and compute performance alongside a large 96GB memory pool for local AI models.",
+   "published": "2026-12-29T19:59:46+00:00",
+   "source_name": "Tom's Hardware",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cdn.mos.cms.futurecdn.net/8SCUbCfxhZjEsAooCBW2SV-1920-80.jpg",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+     "post_url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "کارت گرافیک جدید Moore Threads با ۹۶ گیگابایت حافظه برای هوش مصنوعی معرفی شد",
+   "summary_fa": "شرکت چینی Moore Threads از کارت گرافیک جدید S180 رونمایی کرده که ادعا می‌شود عملکردی در سطح RTX 5080 دارد. ویژگی کلیدی این کارت، بهره‌مندی از ۹۶ گیگابایت حافظه ویدئویی (VRAM) است که آن را برای اجرای مدل‌های بزرگ هوش مصنوعی به صورت محلی و پردازش‌های سنگین گرافیکی بسیار مناسب می‌کند.\n\nاین کارت گرافیک با هدف رقابت در بازار پردازش‌های هوش مصنوعی و گیمینگ حرفه‌ای طراحی شده و حجم بالای حافظه آن به کاربران اجازه می‌دهد مدل‌های زبانی بزرگ را بدون نیاز به اتصال به سرورهای ابری روی سیستم خود اجرا کنند.",
+   "emoji": "⚡",
+   "image_prompt": "A high-end graphics card floating in the center of a dark, futuristic server room. The card features a massive cooling system with multiple fans and visible heat pipes. Surrounding the card are holographic projections of neural network layers and floating data blocks. The central cooling fan of the graphics card glows with a vibrant orange light, illuminating the surrounding server racks and cables in the wide 16:9 frame.",
+   "added_at": "2026-12-29T20:30:49+00:00",
+   "queued_at": "2026-12-29T20:30:49+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [
@@ -3995,7 +4038,7 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 103,
+  "calls": 105,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -4003,7 +4046,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-29T19:50:49+00:00",
- "last_fetch_at": "2026-12-29T20:01:00+00:00",
+ "last_fetch_at": "2026-12-29T20:30:49+00:00",
  "next_gap_minutes": 122,
  "health": {
   "sources": {
