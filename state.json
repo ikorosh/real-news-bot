@@ -3438,7 +3438,20 @@
   "https://aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss": "2026-12-29T11:01:09+00:00",
   "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUl85ODNEb0lhMElHVE4zM2xocVlDeWV0bmZ6emVQZDVYbGJlZHF3cVE3OURnUWktcnpIaUdXUk5QUmNmcVJQX3k4UkFLVHhWUXhJWXN2alN2elYxOGZTZmt0UjdNSy1aaGg0LUhqY2dHek9LQ2JYRVktRUI4aHlKUG9ucG8?oc=5": "2026-12-29T11:01:09+00:00",
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQjIyd0hFV3FNLUtyUlVGMWwxbXpfdzh5a3RLeE1iOERJU1pWMmUtSS1XSjM3dVdmcmdqRGZSaU90R3NVTnFJc0F5Sm5JNDgtNl9tUmp6NGRqT3ZBOVFxbHQ4WG9TMnY1UV9senBnQkNudlJXLUJlc1FZVUtGdkhsekNxWEY3bm5EV014SUhmR0w1dE1tYUVLWkFRbzNVWnB4UnhkWXFtdEFWZw?oc=5": "2026-12-29T11:01:09+00:00",
-  "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmJ0WHBPTnhhZU9vSHJnN1RuVWNxU0hsQmFDdWdTaldvcENzM2J4SXpNRHphUGhwWEFfdnAzQk9QOWtINUoxN1VRVDBhVE1wM3Z2djFaTXBIVjhEQnhLZXNvVklvVmsxbEZOV1NNMGg4MHpHcEZ2ci1NVVg2djZlaUNya2c3V054SURLbTVvS3Y5V2lhNnVwcnVEVlNLZVJM?oc=5": "2026-12-29T11:01:09+00:00"
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmJ0WHBPTnhhZU9vSHJnN1RuVWNxU0hsQmFDdWdTaldvcENzM2J4SXpNRHphUGhwWEFfdnAzQk9QOWtINUoxN1VRVDBhVE1wM3Z2djFaTXBIVjhEQnhLZXNvVklvVmsxbEZOV1NNMGg4MHpHcEZ2ci1NVVg2djZlaUNya2c3V054SURLbTVvS3Y5V2lhNnVwcnVEVlNLZVJM?oc=5": "2026-12-29T11:01:09+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13799": "2026-12-29T11:31:09+00:00",
+  "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": "2026-12-29T11:31:09+00:00",
+  "https://wired.com/story/arcteryx-sperro-sv-system-0": "2026-12-29T11:31:09+00:00",
+  "https://wired.com/story/expired-tired-wired-brain-computer-interfaces-ai": "2026-12-29T11:31:09+00:00",
+  "https://wired.com/story/expired-tired-wired-government-efficiency-contracts": "2026-12-29T11:31:09+00:00",
+  "https://tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries": "2026-12-29T11:31:09+00:00",
+  "https://insideevs.com/news/819748/volkswagen-id-up-every1-ev-name-official": "2026-12-29T11:31:09+00:00",
+  "https://digiato.com/car-news/zf-new-technology-uses-car-speakers-to-cancel-out-road-noise": "2026-12-29T11:31:09+00:00",
+  "https://zoomit.ir/biology/474006-plankton-copepods-sentience-memory-fear": "2026-12-29T11:31:09+00:00",
+  "https://zoomit.ir/mobile/474058-caviar-nutcracker-iphone-18-pro": "2026-12-29T11:31:09+00:00",
+  "https://digiato.com/artificial-intelligence/geoffrey-hinton-ai-chernobyl-2027-ban-open-weights": "2026-12-29T11:31:09+00:00",
+  "https://digiato.com/iran-technology-news/national-id-card-physical-chip-no-longer-mandatory": "2026-12-29T11:31:09+00:00",
+  "https://bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss": "2026-12-29T11:31:09+00:00"
  },
  "queue": [
   {
@@ -3825,6 +3838,42 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+   "published": "2026-12-29T11:11:29+00:00",
+   "source_name": "The Verge",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "sources": [
+    {
+     "name": "The Verge",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "post_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    }
+   ],
+   "alias_urls": [
+    "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+   ],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "آنتروپیک ماژول جنجالی جاسوسی را از اپلیکیشن دسکتاپ Claude حذف کرد",
+   "summary_fa": "شرکت Anthropic بالاخره ماژول بحث‌برانگیزی به نام Umber Finch را از اپلیکیشن دسکتاپ Claude حذف کرد. این ماژول که به صورت مخفیانه در برنامه قرار داشت، بدون اطلاع کاربر اطلاعات سیستم را جمع‌آوری می‌کرد و پس از افشاگری یک توسعه‌دهنده، با واکنش شدید کاربران مواجه شد.\n\nاین ماژول بیش از ۱۵۰ پرس‌وجوی سیستمی روی کامپیوتر کاربران انجام می‌داد که باعث شد بسیاری آن را به جاسوس‌افزار تشبیه کنند. حالا با آپدیت جدید، این قابلیت کاملاً حذف شده تا نگرانی‌های امنیتی کاربران برطرف شود.",
+   "emoji": "🛡",
+   "image_prompt": "A sleek, minimalist desktop computer screen displaying a code editor, with a translucent digital shield icon floating in front of it. A silhouette of a person sits at the desk, hands hovering over a keyboard. The background is a dark, abstract digital workspace with faint binary data streams. The digital shield glows with a bright, intense cyan light, representing security and privacy.",
+   "added_at": "2026-12-29T11:31:09+00:00",
+   "queued_at": "2026-12-29T11:31:09+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [
@@ -4060,7 +4109,7 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 49,
+  "calls": 52,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -4068,7 +4117,7 @@
   "count": 2
  },
  "last_post_at": "2026-12-29T10:35:47+00:00",
- "last_fetch_at": "2026-12-29T11:01:09+00:00",
+ "last_fetch_at": "2026-12-29T11:31:09+00:00",
  "next_gap_minutes": 135,
  "health": {
   "sources": {
@@ -4101,7 +4150,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -4201,7 +4250,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4229,7 +4278,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
@@ -4241,7 +4290,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Simon Willison": {
@@ -4261,7 +4310,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Product Hunt": {
