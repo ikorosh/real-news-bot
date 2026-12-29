@@ -3433,7 +3433,28 @@
   "https://engadget.com/2354618/should-you-back-up-security-camera-external-drive": "2026-12-29T15:01:00+00:00",
   "https://interestingengineering.com/energy/must-read-energy-stories-of-2026": "2026-12-29T15:01:00+00:00",
   "https://interestingengineering.com/science/efficient-protocol-detect-quantum-coherence": "2026-12-29T15:01:00+00:00",
-  "https://newatlas.com/energy/power-line-heat-shedding-coating": "2026-12-29T15:01:00+00:00"
+  "https://newatlas.com/energy/power-line-heat-shedding-coating": "2026-12-29T15:01:00+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13802": "2026-12-29T15:30:56+00:00",
+  "https://interestingengineering.com/science/top-7-most-read-ie-stories-of-2026": "2026-12-29T15:30:56+00:00",
+  "https://tomshardware.com/laptops/gaming-laptops/lg-teases-the-worlds-lightest-3-46-pound-17-inch-rtx-5060-laptop-it-weighs-less-than-a-14-inch-razer-blade": "2026-12-29T15:30:56+00:00",
+  "https://interestingengineering.com/military/anduril-rafael-us-air-force-combat-drones": "2026-12-29T15:30:56+00:00",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNendoNjd2a1ZmRmdqVEh6N0dETFBuNnhOWWF2Q0YzcFJicjFzR3B0U2hBRjk1VDV1WWdGYjVvS2k5TGlCMGV1TUFzQUhRd0pSMGlOb1M0V3Y4bEw4dHJlMEdZVThZaTFMbnZCT09IUDhlTGh2RmtYcERwVjJlNE5EUFExX2VQMDQzZ0E?oc=5": "2026-12-29T15:30:56+00:00",
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR3hXMzJaaXNpWDB3dUFoT3dVZE9wUGdjdzFkZ1BqOXl0eFQ1Vm5RWC1JMktEUklDdGVieU5ibjJtdkJuc0hvUkh5TGx3aE9xaU1WNU04QzdWNUhWVXlUellOVzFBcUlDcjhRUTVsaXNJWWVaMXdybTFCdWkwYWo2R1dOTnZqSGRiM2FVb1N2X05PdjFWMmEzdUd2alc2bTZuUUloeE9ZTWJzcjZyazcxNjViV1J0U1FuSlZnSGJKdUxDSjZmeFE?oc=5": "2026-12-29T15:30:56+00:00",
+  "https://tomshardware.com/pc-components/ssds/kioxia-exceria-g3-4tb-ssd-review": "2026-12-29T15:30:56+00:00",
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CZXBmajFDN3RPV0REcW8yNFJDeDZHWV9ibXFnNTBfYmFPX1kydG9LRi1LZkNfemM2bElsN3I5OEh2cTNSNjdYOWVCZWV2NWRlRVE1SkxQcjVrSFhlU2QwRU8zZEx4SjdjZDlVc3l1YzRBZTI3TlBr?oc=5": "2026-12-29T15:30:56+00:00",
+  "https://zoomit.ir/security/473961-iphone-pdf-exploit-memory-protection": "2026-12-29T15:30:56+00:00",
+  "https://zoomit.ir/tech-iran/474065-digikala-ipo-bourse-approval": "2026-12-29T15:30:56+00:00",
+  "https://zoomit.ir/fundamental-science/473937-electricity-slower-than-snail": "2026-12-29T15:30:56+00:00",
+  "https://digiato.com/app/microsoft-rebuilt-windows-11-photos-app-ai-agents": "2026-12-29T15:30:56+00:00",
+  "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment": "2026-12-29T15:30:56+00:00",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5": "2026-12-29T15:30:56+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss": "2026-12-29T15:30:56+00:00",
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5": "2026-12-29T15:30:56+00:00",
+  "https://aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss": "2026-12-29T15:30:56+00:00",
+  "https://aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss": "2026-12-29T15:30:56+00:00",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5": "2026-12-29T15:30:56+00:00",
+  "https://aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss": "2026-12-29T15:30:56+00:00",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVQ4UUxySVlKdTZaY29kWVBhWTRsUHdRcGY3WFVqa19mZi0wendSTUp5Tmowb0ZyMW5ja2p6XzJXMEp0MHJLZloyM19YWGFVMFhXX3JBeFpsQklEY3Z2UGdfc1AxWDFiVWplVko4MFJ4UTVpSDczTExqaTRhZzF5TDhWaDNOWGtSN2NxT1ZtOVZ3MkdHQy1NeV9TQ0dSU3BIY3plU19sTGlRQUk?oc=5": "2026-12-29T15:30:56+00:00"
  },
  "queue": [
   {
@@ -3892,6 +3913,40 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+   "summary": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 336 # Comments: 195",
+   "published": "2026-12-29T14:16:35+00:00",
+   "source_name": "Hacker News",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "post_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 8,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "نشت کدهای مدل‌های Gemini 4 گوگل در پی یک حمله سایبری",
+   "summary_fa": "گوگل تایید کرده که مهاجمان توانسته‌اند به محیط تست این شرکت نفوذ کرده و کدهای مربوط به دو مدل هوش مصنوعی Gemini 4 Hydrogen و Carbon را سرقت کنند. این شرکت اعلام کرده که در حال بررسی ابعاد این دسترسی غیرمجاز است.\n\nاین اتفاق یکی از بزرگترین نشت‌های اطلاعاتی در حوزه مدل‌های زبانی بزرگ محسوب می‌شود. گوگل می‌گوید که این کدها مربوط به نسخه‌های در حال توسعه بوده و اقدامات امنیتی برای جلوگیری از سوءاستفاده‌های احتمالی در جریان است.",
+   "emoji": "🛡",
+   "image_prompt": "A wide 16:9 shot of a sleek, futuristic server room with rows of glowing racks. In the center, a digital silhouette of a human figure stands before a large holographic interface displaying complex neural network nodes and lines of code. The code fragments are scattering like digital dust. One specific cluster of data nodes in the center of the hologram glows with a bright, intense cyan light, representing the stolen Gemini model architecture, while the rest of the room remains in deep, dark tones.",
+   "added_at": "2026-12-29T15:30:56+00:00",
+   "queued_at": "2026-12-29T15:30:56+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [
@@ -4055,7 +4110,7 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 71,
+  "calls": 75,
   "consecutive_failures": 1
  },
  "ai_images": {
@@ -4063,7 +4118,7 @@
   "count": 3
  },
  "last_post_at": "2026-12-29T13:40:48+00:00",
- "last_fetch_at": "2026-12-29T15:01:00+00:00",
+ "last_fetch_at": "2026-12-29T15:30:56+00:00",
  "next_gap_minutes": 132,
  "health": {
   "sources": {
@@ -4180,7 +4235,7 @@
     "alerted": false
    },
    "MIT Technology Review": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Ars Technica": {
@@ -4236,7 +4291,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
@@ -4292,7 +4347,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    }
   },
