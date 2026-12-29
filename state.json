@@ -3745,40 +3745,6 @@
    "message_id": 0
   },
   {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVmV0MGdLU0hXMWZrcWFHR3FMTnhRNmNnaHJkWnE1TjJ5YWJhTlRldm03V1B0MGFLQVBpN19xYnpkMHJoMHc1WlN4ZW5fbElNUXhnLUVVOG9lT1dscG1kdU84YUtSVXBfeWk2TW1ObmJXUGViQU5qUWNJYkctQ3N5MU81WDlXMDhONzMwSDNyOWZQcTNzYU1xSHdid1V2QkVLeF9lMVc3b9IBrAFBVV95cUxPY0F0aXNOOEYxLVAxUUU5bHR3aVNXM2lJMmllVTh5OFJydjRnOGhicHFNbzRCMjk0cVo2ZXZ6Wk9nVVc3TldldGU3OGN1QTB1VFdvR0N5TXB2R2JCUlJaNWtKeUhUNDBfSUd3Mkk3R1FITnVmR1BRc25HeWhlaXQ5b3F0R2IteHRVSDlDZUpUOUlDU29UZFpZVFl0aTFQQXc2dS1TNlROcXRpSV9l?oc=5",
-   "title": "Moore Threads’ 256-GPU MTT C256 Super-Node, Built on the New MTT S6000, Posts 6% Higher Training Performance Than NVIDIA’s Blackwell NVL72 in Kimi K3.1 Pro",
-   "summary": "Moore Threads’ 256-GPU MTT C256 Super-Node, Built on the New MTT S6000, Posts 6% Higher Training Performance Than NVIDIA’s Blackwell NVL72 in Kimi K3.1 Pro Wccftech",
-   "published": "2026-12-29T07:39:40+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVmV0MGdLU0hXMWZrcWFHR3FMTnhRNmNnaHJkWnE1TjJ5YWJhTlRldm03V1B0MGFLQVBpN19xYnpkMHJoMHc1WlN4ZW5fbElNUXhnLUVVOG9lT1dscG1kdU84YUtSVXBfeWk2TW1ObmJXUGViQU5qUWNJYkctQ3N5MU81WDlXMDhONzMwSDNyOWZQcTNzYU1xSHdid1V2QkVLeF9lMVc3b9IBrAFBVV95cUxPY0F0aXNOOEYxLVAxUUU5bHR3aVNXM2lJMmllVTh5OFJydjRnOGhicHFNbzRCMjk0cVo2ZXZ6Wk9nVVc3TldldGU3OGN1QTB1VFdvR0N5TXB2R2JCUlJaNWtKeUhUNDBfSUd3Mkk3R1FITnVmR1BRc25HeWhlaXQ5b3F0R2IteHRVSDlDZUpUOUlDU29UZFpZVFl0aTFQQXc2dS1TNlROcXRpSV9l?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVmV0MGdLU0hXMWZrcWFHR3FMTnhRNmNnaHJkWnE1TjJ5YWJhTlRldm03V1B0MGFLQVBpN19xYnpkMHJoMHc1WlN4ZW5fbElNUXhnLUVVOG9lT1dscG1kdU84YUtSVXBfeWk2TW1ObmJXUGViQU5qUWNJYkctQ3N5MU81WDlXMDhONzMwSDNyOWZQcTNzYU1xSHdid1V2QkVLeF9lMVc3b9IBrAFBVV95cUxPY0F0aXNOOEYxLVAxUUU5bHR3aVNXM2lJMmllVTh5OFJydjRnOGhicHFNbzRCMjk0cVo2ZXZ6Wk9nVVc3TldldGU3OGN1QTB1VFdvR0N5TXB2R2JCUlJaNWtKeUhUNDBfSUd3Mkk3R1FITnVmR1BRc25HeWhlaXQ5b3F0R2IteHRVSDlDZUpUOUlDU29UZFpZVFl0aTFQQXc2dS1TNlROcXRpSV9l?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "تراشه جدید Moore Threads در آموزش مدل‌های هوش مصنوعی از NVIDIA پیشی گرفت",
-   "summary_fa": "گزارش شده که سوپر-نود MTT C256 شرکت Moore Threads که از ۲۵۶ پردازنده گرافیکی MTT S6000 استفاده می‌کند، در آموزش مدل Kimi K3.1 Pro عملکردی ۶ درصد بهتر از سیستم Blackwell NVL72 انویدیا داشته است.\n\nاین نتایج نشان‌دهنده رقابت جدی در بازار سخت‌افزارهای مخصوص هوش مصنوعی است. اگر این اعداد در شرایط واقعی تکرار شوند، می‌تواند جایگاه انویدیا را در بازار پردازنده‌های گرافیکی دیتاسنتر به چالش بکشد.",
-   "emoji": "⚡",
-   "image_prompt": "A 16:9 view of a high-performance server rack with glowing GPU modules stacked vertically. The modules are arranged in a grid pattern. A digital graph overlay shows a performance line rising sharply above a baseline. The central GPU module glows with a intense emerald green light, symbolizing the breakthrough in training performance.",
-   "added_at": "2026-12-29T09:30:54+00:00",
-   "queued_at": "2026-12-29T09:30:54+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
    "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
    "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app. The article OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser appeared first on The Decoder .",
@@ -4084,13 +4050,19 @@
    "title_fa": "آنتروپیک جمع‌آوری داده از دستگاه کاربران Claude را متوقف کرد",
    "at": "2026-12-29T08:10:42+00:00",
    "message_id": 104
+  },
+  {
+   "title": "Moore Threads’ 256-GPU MTT C256 Super-Node, Built on the New MTT S6000, Posts 6% Higher Training Performance Than NVIDIA’s Blackwell NVL72 in Kimi K3.1 Pro",
+   "title_fa": "تراشه جدید Moore Threads در آموزش مدل‌های هوش مصنوعی از NVIDIA پیشی گرفت",
+   "at": "2026-12-29T10:35:47+00:00",
+   "message_id": 105
   }
  ],
  "posted": {
   "date": "2026-12-29",
-  "total": 1,
+  "total": 2,
   "topics": {
-   "ai_tech": 1
+   "ai_tech": 2
   },
   "edu": 0
  },
@@ -4113,16 +4085,16 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 45,
-  "consecutive_failures": 0
+  "calls": 46,
+  "consecutive_failures": 1
  },
  "ai_images": {
   "date": "2026-12-29",
-  "count": 1
+  "count": 2
  },
- "last_post_at": "2026-12-29T08:10:42+00:00",
+ "last_post_at": "2026-12-29T10:35:47+00:00",
  "last_fetch_at": "2026-12-29T10:30:57+00:00",
- "next_gap_minutes": 148,
+ "next_gap_minutes": 135,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4360,6 +4332,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
