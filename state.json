@@ -3741,40 +3741,6 @@
    "message_id": 0
   },
   {
-   "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
-   "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-   "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate. The article AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest appeared first on The Decoder .",
-   "published": "2026-12-29T10:16:13+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/smat-01-hero.jpg",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
-     "post_url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "هوش مصنوعی بدون رئیس؛ تیم‌های خودگردان با GPT-6.2 Sol بهتر کد می‌زنند",
-   "summary_fa": "تحقیقات جدید مایکروسافت نشان می‌دهد که حذف ساختار سلسله‌مراتبی در تیم‌های هوش مصنوعی، کارایی آن‌ها را افزایش می‌دهد. در روشی به نام SMAT، عامل‌های هوش مصنوعی به جای داشتن یک مدیر ثابت، در صورت نیاز به صورت خودکار با یکدیگر همکاری می‌کنند.\n\nدر این آزمایش‌ها، تیم‌های خودگردان که از مدل GPT-6.2 Sol استفاده می‌کردند، موفق شدند ۷۳ درصد تست‌های برنامه‌نویسی را با موفقیت پشت سر بگذارند، در حالی که تیم‌های سنتی با مدیر ثابت تنها ۶۴ درصد موفقیت داشتند. علاوه بر عملکرد بهتر، هزینه‌های عملیاتی این تیم‌های خودگردان نیز حدود ۴۰ درصد کاهش یافته است.",
-   "emoji": "🤖",
-   "image_prompt": "A wide 16:9 frame depicting a digital workspace where multiple abstract AI agent nodes are connected in a decentralized, web-like structure. Instead of a central leader node, the connections are fluid and dynamic. A glowing, pulsating light core sits at the center of the network, representing the GPT-6.2 Sol engine. Silhouettes of figures are seen working at holographic terminals in the background, while lines of code flow between the nodes like streams of light.",
-   "added_at": "2026-12-29T10:30:57+00:00",
-   "queued_at": "2026-12-29T10:30:57+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5",
    "title": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price",
    "summary": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price Fello AI",
@@ -4107,13 +4073,19 @@
    "title_fa": "تراشه جدید Moore Threads در آموزش مدل‌های هوش مصنوعی از NVIDIA پیشی گرفت",
    "at": "2026-12-29T10:35:47+00:00",
    "message_id": 105
+  },
+  {
+   "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+   "title_fa": "هوش مصنوعی بدون رئیس؛ تیم‌های خودگردان با GPT-6.2 Sol بهتر کد می‌زنند",
+   "at": "2026-12-29T13:40:48+00:00",
+   "message_id": 106
   }
  ],
  "posted": {
   "date": "2026-12-29",
-  "total": 2,
+  "total": 3,
   "topics": {
-   "ai_tech": 2
+   "ai_tech": 3
   },
   "edu": 0
  },
@@ -4136,16 +4108,16 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 62,
+  "calls": 63,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-29",
-  "count": 2
+  "count": 3
  },
- "last_post_at": "2026-12-29T10:35:47+00:00",
+ "last_post_at": "2026-12-29T13:40:48+00:00",
  "last_fetch_at": "2026-12-29T13:31:05+00:00",
- "next_gap_minutes": 135,
+ "next_gap_minutes": 132,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4383,6 +4355,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
