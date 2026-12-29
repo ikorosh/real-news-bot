@@ -3354,7 +3354,17 @@
   "https://zoomit.ir/tv/473952-samsung-tv-agentic-ai-privacy": "2026-12-28T23:31:06+00:00",
   "https://edison-land.github.io/fraude?lang=en": "2026-12-28T23:31:06+00:00",
   "https://aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss": "2026-12-28T23:31:06+00:00",
-  "https://aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss": "2026-12-28T23:31:06+00:00"
+  "https://aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss": "2026-12-28T23:31:06+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13791": "2026-12-29T00:01:07+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13789": "2026-12-29T00:01:07+00:00",
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE40MkMwT3gxSHlZQUhaZVFnMTI2eldHa1phVFdfRlNBNHRhUHdWbWcta3RnNGhQMENleVZsbUdPNTNRNTZoRjBFVGx1MVhQUnJwTjlKU2lqT2RZS1d0YmZOOHMyWWo4eXNUc3J0Zmc2WGdzUQ?oc=5": "2026-12-29T00:01:07+00:00",
+  "https://engadget.com/2354134/what-is-sleep-mode-on-fitbit": "2026-12-29T00:01:07+00:00",
+  "https://theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502": "2026-12-29T00:01:07+00:00",
+  "https://aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss": "2026-12-29T00:01:07+00:00",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5": "2026-12-29T00:01:07+00:00",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQk9EMkRORnB6aXdzeVNnTWFVbk1sOFVFRFdNYkFsWDFNOS1LN2ZkNno3MnEyeWtDSnJGTVJ2UjI4UWdrVmxUTW1nQkt3STg5MDZtdGRfZEFKV3I5QVQ5SFp3c2dGd2lWQjhkVVIwS0FBb1dIZDFER0NSZUd5R2tqTG9rZlhWZGhG?oc=5": "2026-12-29T00:01:07+00:00",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5": "2026-12-29T00:01:07+00:00",
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWmp1ZGxrczI4b0F1SERCd2NmSGhpU0tTTzBleTMzLXItY0p2Vkt0UW8wRzRRak54UzdaQ3FJOE9ZMzNZMmRyblY5b19CX3k5bG5mMlFBX1JrRktmQzZzRjdQVWw5b29iYkUxSV9iWjBkOEViaGhEWnpRZFByalUzb0NQdXUzbGxIQWdVU3djTzh2TUtEX1FTMlpPUQ?oc=5": "2026-12-29T00:01:07+00:00"
  },
  "queue": [
   {
@@ -3761,11 +3771,9 @@
   }
  ],
  "posted": {
-  "date": "2026-12-28",
-  "total": 6,
-  "topics": {
-   "ai_tech": 6
-  },
+  "date": "2026-12-29",
+  "total": 0,
+  "topics": {},
   "edu": 0
  },
  "inbox": {
@@ -3786,8 +3794,8 @@
   "last_try_at": "2026-12-27T20:05:41+00:00"
  },
  "gemini": {
-  "date": "2026-12-28",
-  "calls": 112,
+  "date": "2026-12-29",
+  "calls": 1,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3795,7 +3803,7 @@
   "count": 6
  },
  "last_post_at": "2026-12-28T20:01:19+00:00",
- "last_fetch_at": "2026-12-28T23:31:06+00:00",
+ "last_fetch_at": "2026-12-29T00:01:07+00:00",
  "next_gap_minutes": 123,
  "health": {
   "sources": {
@@ -4020,7 +4028,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
@@ -4029,7 +4037,7 @@
    }
   },
   "alerts": {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "count": 0,
    "keys": []
   },
