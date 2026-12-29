@@ -3433,7 +3433,22 @@
   "https://github.com/JackChen-me/awesome-claude-opus-5.6-games": "2026-12-29T09:30:54+00:00",
   "https://producthunt.com/products/trinkets": "2026-12-29T09:30:54+00:00",
   "https://producthunt.com/products/andromedus": "2026-12-29T09:30:54+00:00",
-  "https://aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss": "2026-12-29T09:30:54+00:00"
+  "https://aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss": "2026-12-29T09:30:54+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13795": "2026-12-29T10:00:57+00:00",
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WZGI0OF9CLWRFU1VZNWVFUWR2YkZ2TXpPdEJiaEhkaHo2OGp4RnZlYVptMk16blgtQXNocHMxZWh1UjRWWm43cXVMSl9GZ29NVDFyelZtMDNBbkVaZ21fZlVLRkxOWjA5b3VUZGRxWFBJUGNf?oc=5": "2026-12-29T10:00:57+00:00",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE12TXBfWUdKNVViN1h6RFRlM2g0LTc5Yl8yNUJIc0doNDNrNktBTDRZQnNBWjR1a29EM2JCbm1oeEpHYWZIM0U3cjR6enhSRXN6ZVZvVjNZbHdncGRYMk9NTGg5RkZWQnhYN2dN?oc=5": "2026-12-29T10:00:57+00:00",
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zNzQ3VGg2Q0xjcVYzd2FBbkVQQlhiNVYzN29paEk2VkdtV1ZlUWY2ejNZVmhjUm1ERnE5QzE0VHV1VF8xSjZ1dzZPVHhobElCWWpSYUpWZVJZam5nRm1Vd1ZjNldoNVBBd1pXLVFsVQ?oc=5": "2026-12-29T10:00:57+00:00",
+  "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser": "2026-12-29T10:00:57+00:00",
+  "https://zoomit.ir/iran-news/474046-iran-konkoor-replacement-final-exams": "2026-12-29T10:00:57+00:00",
+  "https://zoomit.ir/tech-iran/474052-iran-cyber-attacks-ai-defense": "2026-12-29T10:00:57+00:00",
+  "https://zoomit.ir/software-news/473956-gmail-discontinues-two-email-features": "2026-12-29T10:00:57+00:00",
+  "https://digiato.com/promoted/buy-pubg-uc-without-getting-banned": "2026-12-29T10:00:57+00:00",
+  "https://digiato.com/car-news/china-32000-usd-electric-sports-car-costs-several-times-more-in-europe": "2026-12-29T10:00:57+00:00",
+  "https://producthunt.com/products/nuko": "2026-12-29T10:00:57+00:00",
+  "https://aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss": "2026-12-29T10:00:57+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss": "2026-12-29T10:00:57+00:00",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTJDYmFNWUNmS1o4dWhxNWd2cWR5S1pwb0lmZGdjdzZmVGdUMXg5QXJlbU9tUXBDdTFGRGY3TDM2NEk3NTZtOVk2SmpGeTlXUkZoYm1nNFlFWE1pZlhtTEZQVzQ5TmQzUm01UHlIQVNDSWp2VDVFWDhPUkNtdkY2VDJiaHJTY2FDOEpLZWZmMExNSU5uLXZFYlhPaUpLRy1HVjkxcXE1TXM3UkE?oc=5": "2026-12-29T10:00:57+00:00",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWFiNHpKRW9VZ3JXSHBVY05JQ0dYRlJLaDhINXpQWmNQRGF1eHIya0JSS0xBWnlqcDFFZFVBUlFMVEllSFd1d0dwdmVyM1p3WmdsMGJDSFp5aGg4clZnWjNqMWJ2WEZOM0ZUT2JIUW9ycXBIZ0RBQkdac3RRbWRIYkxkQlFDUjdxZW4wODExZS1YRVdHcHV2VmJpZktSRS12cEJsY0prcEQxSG5jbTFF?oc=5": "2026-12-29T10:00:57+00:00"
  },
  "queue": [
   {
@@ -3741,9 +3756,77 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+   "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+   "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app. The article OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser appeared first on The Decoder .",
+   "published": "2026-12-29T09:35:14+00:00",
+   "source_name": "The Decoder",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_ios_dev.png",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+     "post_url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "تست زنده اپلیکیشن‌های iOS در مرورگر با Codex Cloud",
+   "summary_fa": "سرویس جدید Codex Cloud از OpenAI به توسعه‌دهندگان اجازه می‌دهد تا اپلیکیشن‌های آیفون و آیپد را مستقیماً در مرورگر وب تست و پیش‌نمایش کنند. این ابزار برای کاربران اشتراک‌های ChatGPT Plus، Pro و Business در دسترس است و نیاز به راه‌اندازی پیچیده Xcode را برای تست‌های سریع از بین می‌برد.\n\nبا این قابلیت، می‌توانید خروجی کدهای خود را به صورت تعاملی روی دسکتاپ یا آیفون مشاهده کنید. البته برای نصب نهایی اپلیکیشن روی دستگاه، همچنان به یک سیستم مک و نرم‌افزار Xcode نیاز خواهید داشت.",
+   "emoji": "💻",
+   "image_prompt": "A sleek browser window floating in a digital space, displaying a live preview of a mobile app interface on a smartphone screen. A glowing golden light emanates from the center of the browser, symbolizing the cloud-based processing power. In the background, abstract geometric shapes and lines represent code flowing into the device. The scene is clean and modern, focusing on the seamless integration of development tools in a web environment.",
+   "added_at": "2026-12-29T10:00:57+00:00",
+   "queued_at": "2026-12-29T10:00:57+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [
+  {
+   "url": "https://www.producthunt.com/products/nuko",
+   "title": "Nuko",
+   "summary": "AI-friendly browser-based motion design tool Discussion | Link",
+   "published": "2026-12-29T06:38:25+00:00",
+   "source_name": "Product Hunt",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Product Hunt",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://www.producthunt.com/products/nuko",
+     "post_url": "https://www.producthunt.com/products/nuko"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "معرفی Nuko؛ ابزار طراحی موشن گرافیک مبتنی بر هوش مصنوعی در مرورگر",
+   "summary_fa": "ابزار جدید Nuko به طراحان اجازه می‌ده تا بدون نیاز به نرم‌افزارهای سنگین، مستقیماً داخل مرورگر موشن گرافیک بسازن. این ابزار با استفاده از هوش مصنوعی، فرآیند انیمیت کردن رو ساده‌تر کرده و برای کسایی که می‌خوان سریع ایده‌های بصری‌شون رو به حرکت دربیارن، خیلی کاربردیه.\n\nاین پلتفرم برای طراحان رابط کاربری و تولیدکنندگان محتوا طراحی شده و قابلیت‌های هوشمندش به کاربر کمک می‌کنه تا با صرف زمان کمتر، خروجی‌های باکیفیتی بگیره. برای استفاده از این ابزار می‌تونید به وب‌سایت رسمی Nuko برید و با اکانت خودتون کار با محیط ویرایشگرش رو شروع کنید.",
+   "emoji": "🎬",
+   "image_prompt": "A sleek, modern web browser interface floating in a dark digital void, displaying a complex motion graphics timeline with glowing keyframes. A silhouette of a designer's hand is interacting with a floating 3D object that is mid-transformation. The scene is filled with abstract geometric shapes and motion paths that seem to be generated by a central glowing core of light. The composition is wide 16:9, emphasizing the fluid transition between static design and dynamic animation, with the central core glowing intensely.",
+   "added_at": "2026-12-29T10:00:57+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
   {
    "url": "https://t.me/perplexity/1357",
    "title": "💡 A GitHub repo has compiled 58 games built with Claude Opus 5.6. The collection includes rally racing games, underwater adventures, shooters, and simulators.",
@@ -3975,7 +4058,7 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 39,
+  "calls": 42,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3983,7 +4066,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-29T08:10:42+00:00",
- "last_fetch_at": "2026-12-29T09:30:54+00:00",
+ "last_fetch_at": "2026-12-29T10:00:57+00:00",
  "next_gap_minutes": 148,
  "health": {
   "sources": {
