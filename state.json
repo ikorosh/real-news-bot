@@ -3509,40 +3509,6 @@
    "message_id": 0
   },
   {
-   "url": "https://digiato.com/artificial-intelligence/anthropic-claude-mobile-apps-data-collection",
-   "title": "اعتراف و عقب‌نشینی آنتروپیک؛ جمع‌آوری اطلاعات دستگاه کاربران Claude متوقف شد",
-   "summary": "آنتروپیک می‌گوید اکنون درحال حذف داده‌های جمع‌آوری‌شده است. The post اعتراف و عقب‌نشینی آنتروپیک؛ جمع‌آوری اطلاعات دستگاه کاربران Claude متوقف شد appeared first on دیجیاتو .",
-   "published": "2026-12-29T05:26:00+00:00",
-   "source_name": "Digiato",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://static.digiato.com/digiato/2026/12/Claude-App-and-Data-Flow-Interface.webp",
-   "sources": [
-    {
-     "name": "Digiato",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://digiato.com/artificial-intelligence/anthropic-claude-mobile-apps-data-collection",
-     "post_url": "https://digiato.com/artificial-intelligence/anthropic-claude-mobile-apps-data-collection"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "آنتروپیک جمع‌آوری داده از دستگاه کاربران Claude را متوقف کرد",
-   "summary_fa": "شرکت آنتروپیک اعلام کرده که جمع‌آوری اطلاعات از دستگاه کاربران سرویس Claude را متوقف کرده و در حال حذف داده‌های قبلی است. این تصمیم پس از انتقادات گسترده نسبت به حریم خصوصی کاربران گرفته شده است.\n\nاین شرکت تایید کرده که دیگر از داده‌های محلی دستگاه برای آموزش مدل‌های هوش مصنوعی استفاده نمی‌کند. این اقدام گامی مهم برای افزایش اعتماد کاربران به ابزارهای هوش مصنوعی است تا نگرانی‌ها درباره دسترسی غیرمجاز به فایل‌ها و اطلاعات شخصی روی سیستم‌های کاربران برطرف شود.",
-   "emoji": "🛡",
-   "image_prompt": "A digital silhouette of a human head in profile, composed of glowing circuit board patterns. A large, translucent shield icon floats in front of the head, partially obscuring it. In the background, a vast network of data streams flows horizontally across the frame. One central node within the circuit pattern on the head glows with a bright, intense accent color, symbolizing the cessation of data collection and the activation of privacy protections.",
-   "added_at": "2026-12-29T05:35:40+00:00",
-   "queued_at": "2026-12-29T05:35:40+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA3dFB4dlE4dWFNMVN2T1lFOEg4OEttUFhJS2d1SVNxbXVCSHlWMDR0WmMtVzgyXzNjQzhidlpVX2x2Zw?oc=5",
    "title": "Inworld announces OpenRouter launch with half-price DeepSeek V4.1 Flash 1214",
    "summary": "Inworld announces OpenRouter launch with half-price DeepSeek V4.1 Flash 1214 Digg",
@@ -3783,12 +3749,20 @@
    "title_fa": "مدل Meta Muse Video 2 با قابلیت تولید ویدئو و صدا عرضه شد",
    "at": "2026-12-28T20:01:19+00:00",
    "message_id": 103
+  },
+  {
+   "title": "اعتراف و عقب‌نشینی آنتروپیک؛ جمع‌آوری اطلاعات دستگاه کاربران Claude متوقف شد",
+   "title_fa": "آنتروپیک جمع‌آوری داده از دستگاه کاربران Claude را متوقف کرد",
+   "at": "2026-12-29T08:10:42+00:00",
+   "message_id": 104
   }
  ],
  "posted": {
   "date": "2026-12-29",
-  "total": 0,
-  "topics": {},
+  "total": 1,
+  "topics": {
+   "ai_tech": 1
+  },
   "edu": 0
  },
  "inbox": {
@@ -3810,16 +3784,16 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 29,
-  "consecutive_failures": 1
+  "calls": 30,
+  "consecutive_failures": 2
  },
  "ai_images": {
-  "date": "2026-12-28",
-  "count": 6
+  "date": "2026-12-29",
+  "count": 1
  },
- "last_post_at": "2026-12-28T20:01:19+00:00",
+ "last_post_at": "2026-12-29T08:10:42+00:00",
  "last_fetch_at": "2026-12-29T08:00:59+00:00",
- "next_gap_minutes": 123,
+ "next_gap_minutes": 148,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4057,6 +4031,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
