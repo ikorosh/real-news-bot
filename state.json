@@ -3421,50 +3421,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5",
-   "title": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price",
-   "summary": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price Fello AI",
-   "published": "2026-12-29T09:11:28+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44UHdhd290V0xkWkJWV3NpYUlVRVZPVkVSVXZSaU0xZFlxd1lpUEhNTlBJQjlielVSRTJTYUFLN00taGdzb2xScXEzNlNtYURzeEpPanIxejJZdjQ0TVJoTXpNVQ?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44UHdhd290V0xkWkJWV3NpYUlVRVZPVkVSVXZSaU0xZFlxd1lpUEhNTlBJQjlielVSRTJTYUFLN00taGdzb2xScXEzNlNtYURzeEpPanIxejJZdjQ0TVJoTXpNVQ?oc=5"
-    }
-   ],
-   "alias_urls": [
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44UHdhd290V0xkWkJWV3NpYUlVRVZPVkVSVXZSaU0xZFlxd1lpUEhNTlBJQjlielVSRTJTYUFLN00taGdzb2xScXEzNlNtYURzeEpPanIxejJZdjQ0TVJoTXpNVQ?oc=5"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "معرفی DeepSeek V4.1 Flash؛ مدل جدید با قابلیت‌های پیشرفته در استفاده از کامپیوتر",
-   "summary_fa": "مدل جدید DeepSeek V4.1 Flash 1214 معرفی شد که تمرکز اصلی آن بر بهبود قابلیت‌های Computer Use یا همان توانایی هوش مصنوعی برای تعامل مستقیم با رابط‌های کاربری سیستم‌عامل است. این مدل با هدف افزایش سرعت و دقت در انجام وظایف پیچیده سیستمی طراحی شده است.\n\nجزئیات بنچمارک‌های منتشر شده نشان می‌دهد که این نسخه در پردازش دستورات متنی و تعاملی نسبت به نسل قبل بهینه‌سازی شده است. این مدل اکنون برای توسعه‌دهندگانی که به دنبال ابزارهای خودکارسازی با هزینه کمتر هستند، در دسترس قرار گرفته است.",
-   "emoji": "💻",
-   "image_prompt": "A wide 16:9 shot of a futuristic desktop interface where a glowing, ethereal cursor is interacting with various application windows. The screen is filled with complex data streams and code snippets. A central, bright, glowing core represents the DeepSeek V4.1 Flash model, emitting light rays that illuminate the surrounding digital environment. A silhouette of a person is seen from behind, observing the automated process on the screen.",
-   "added_at": "2026-12-29T10:30:57+00:00",
-   "queued_at": "2026-12-29T10:30:57+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
    "title": "Anthropic removes Claude feature that silently scanned your devices",
    "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
