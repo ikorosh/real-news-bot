@@ -3396,7 +3396,11 @@
   "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5": "2026-12-29T05:35:40+00:00",
   "https://bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss": "2026-12-29T05:35:40+00:00",
   "https://bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss": "2026-12-29T05:35:40+00:00",
-  "https://bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss": "2026-12-29T05:35:40+00:00"
+  "https://bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss": "2026-12-29T05:35:40+00:00",
+  "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA3dFB4dlE4dWFNMVN2T1lFOEg4OEttUFhJS2d1SVNxbXVCSHlWMDR0WmMtVzgyXzNjQzhidlpVX2x2Zw?oc=5": "2026-12-29T06:01:00+00:00",
+  "https://digiato.com/artificial-intelligence/chatgpt-codex-cloud-build-iphone-apps": "2026-12-29T06:01:00+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss": "2026-12-29T06:01:00+00:00",
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5": "2026-12-29T06:01:00+00:00"
  },
  "queue": [
   {
@@ -3602,6 +3606,40 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA3dFB4dlE4dWFNMVN2T1lFOEg4OEttUFhJS2d1SVNxbXVCSHlWMDR0WmMtVzgyXzNjQzhidlpVX2x2Zw?oc=5",
+   "title": "Inworld announces OpenRouter launch with half-price DeepSeek V4.1 Flash 1214",
+   "summary": "Inworld announces OpenRouter launch with half-price DeepSeek V4.1 Flash 1214 Digg",
+   "published": "2026-12-29T03:38:23+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA3dFB4dlE4dWFNMVN2T1lFOEg4OEttUFhJS2d1SVNxbXVCSHlWMDR0WmMtVzgyXzNjQzhidlpVX2x2Zw?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA3dFB4dlE4dWFNMVN2T1lFOEg4OEttUFhJS2d1SVNxbXVCSHlWMDR0WmMtVzgyXzNjQzhidlpVX2x2Zw?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "عرضه OpenRouter توسط Inworld با دسترسی ارزان‌تر به مدل DeepSeek V4.1 Flash",
+   "summary_fa": "شرکت Inworld از راه‌اندازی پلتفرم OpenRouter خبر داده که امکان دسترسی به مدل‌های هوش مصنوعی مختلف را فراهم می‌کند. مهم‌ترین بخش این خبر، ارائه مدل DeepSeek V4.1 Flash با نصف قیمت معمول است که برای توسعه‌دهندگان و کاربرانی که به دنبال کاهش هزینه‌های استفاده از API هستند، گزینه بسیار جذابی محسوب می‌شود.\n\nاین سرویس به کاربران اجازه می‌دهد بدون درگیری با پیچیدگی‌های فنی، از قدرت مدل‌های جدید DeepSeek بهره ببرند. با توجه به قیمت‌گذاری رقابتی، این ابزار می‌تواند برای پروژه‌هایی که نیاز به پردازش حجم بالایی از داده‌ها با مدل‌های زبانی دارند، بسیار به‌صرفه باشد و دسترسی به هوش مصنوعی پیشرفته را برای طیف وسیع‌تری از برنامه‌نویسان ممکن کند.",
+   "emoji": "🛠",
+   "image_prompt": "A wide 16:9 frame showing a digital interface with glowing data streams flowing into a central, abstract geometric core. On one side, a stylized silhouette of a developer working on a holographic screen. On the other side, a series of floating modular blocks representing different AI models. The central core glows with an intense accent light, symbolizing the efficiency and power of the new model integration. The background is a clean, dark workspace with subtle light streaks connecting the various data nodes.",
+   "added_at": "2026-12-29T06:01:00+00:00",
+   "queued_at": "2026-12-29T06:01:00+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [],
@@ -3740,7 +3778,7 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 18,
+  "calls": 20,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3748,7 +3786,7 @@
   "count": 6
  },
  "last_post_at": "2026-12-28T20:01:19+00:00",
- "last_fetch_at": "2026-12-29T05:35:40+00:00",
+ "last_fetch_at": "2026-12-29T06:01:00+00:00",
  "next_gap_minutes": 123,
  "health": {
   "sources": {
@@ -3817,11 +3855,11 @@
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Tesla YouTube": {
@@ -3941,7 +3979,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Product Hunt": {
