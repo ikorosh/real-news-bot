@@ -1,23 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13627": "2026-12-22T18:01:03+00:00",
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13623": "2026-12-22T18:01:03+00:00",
-  "https://theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale": "2026-12-22T18:01:03+00:00",
-  "https://interestingengineering.com/ai-robotics/china-ai-chip-diamond-cooling-hygon": "2026-12-22T18:01:03+00:00",
-  "https://engadget.com/2347923/thin-laptop-drawbacks-to-consider-before-buying": "2026-12-22T18:01:03+00:00",
-  "https://interestingengineering.com/military/israel-tank-redesign-hull-eitan-robots": "2026-12-22T18:01:03+00:00",
-  "https://electrek.co/2026/12/22/geely-e5-canada-1000-shipment-price": "2026-12-22T18:01:03+00:00",
-  "https://wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital": "2026-12-22T18:01:03+00:00",
-  "https://zoomit.ir/hardware/473568-fsp-enerxcube-psu-battery-backup": "2026-12-22T18:01:03+00:00",
-  "https://digiato.com/tech_talk/tech-talk-episode-236": "2026-12-22T18:01:03+00:00",
-  "https://zoomit.ir/report/472689-iran-ai-operators-private-sector-concerns": "2026-12-22T18:01:03+00:00",
-  "https://zoomit.ir/health-medical/473603-dragon-fruit-peel-healthier-white-bread": "2026-12-22T18:01:03+00:00",
-  "https://claude.com/changelog/claude-opus-5-6-data-retention": "2026-12-22T18:01:03+00:00",
-  "https://bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss": "2026-12-22T18:01:03+00:00",
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5": "2026-12-22T18:01:03+00:00",
-  "https://bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss": "2026-12-22T18:01:03+00:00",
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOXlpc2psTm5kZTU4RXBFZk1qMkxWY0F0MzFKU1YwdlZqVmljTjdHbWRyNlFxVDRHOFpJWTdIX2FlQjA3ZG5oTXBwUWhOeTNhTjVPbnFDOWg2SDZNbVEtenBSY3MtVTV4bk91cDQwaFJCNGdydFFoRlQ5U3d2TkhGbl85RlJBUmZYZWdfRGZfT3IxWWxHWjlEV3o3eEFqazVnSjBRcEROVQ?oc=5": "2026-12-22T18:01:03+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13628": "2026-12-22T18:31:03+00:00",
   "https://wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report": "2026-12-22T18:31:03+00:00",
   "https://engadget.com/2354266/fitbit-inspire-3-still-worth-buying-2026": "2026-12-22T18:31:03+00:00",
@@ -3775,58 +3758,6 @@
    "message_id": 0
   },
   {
-   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-   "summary": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 336 # Comments: 195",
-   "published": "2026-12-29T14:16:35+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-     "post_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-    },
-    {
-     "name": "Digiato",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://digiato.com/artificial-intelligence/google-hacked-over-christmas-ai-models-code-stolen",
-     "post_url": "https://digiato.com/artificial-intelligence/google-hacked-over-christmas-ai-models-code-stolen"
-    },
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
-     "post_url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/"
-    }
-   ],
-   "alias_urls": [
-    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-    "https://digiato.com/artificial-intelligence/google-hacked-over-christmas-ai-models-code-stolen",
-    "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models"
-   ],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "نشت کدهای مدل‌های Gemini 4 گوگل در پی یک حمله سایبری",
-   "summary_fa": "گوگل تایید کرده که مهاجمان توانسته‌اند به محیط تست این شرکت نفوذ کرده و کدهای مربوط به دو مدل هوش مصنوعی Gemini 4 Hydrogen و Carbon را سرقت کنند. این شرکت اعلام کرده که در حال بررسی ابعاد این دسترسی غیرمجاز است.\n\nاین اتفاق یکی از بزرگترین نشت‌های اطلاعاتی در حوزه مدل‌های زبانی بزرگ محسوب می‌شود. گوگل می‌گوید که این کدها مربوط به نسخه‌های در حال توسعه بوده و اقدامات امنیتی برای جلوگیری از سوءاستفاده‌های احتمالی در جریان است.",
-   "emoji": "🛡",
-   "image_prompt": "A wide 16:9 shot of a sleek, futuristic server room with rows of glowing racks. In the center, a digital silhouette of a human figure stands before a large holographic interface displaying complex neural network nodes and lines of code. The code fragments are scattering like digital dust. One specific cluster of data nodes in the center of the hologram glows with a bright, intense cyan light, representing the stolen Gemini model architecture, while the rest of the room remains in deep, dark tones.",
-   "added_at": "2026-12-29T15:30:56+00:00",
-   "queued_at": "2026-12-29T15:30:56+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdURwcUJ1R3o5MmhxWVZWOXpsTEM2N1BQQkZodVRLQUw1M0ZaWjZ4N0ZvbzgtbmdSMzFqSnRlLTBqX0hLSXJTSEw4MUhVVnUxWDViRUQyRmhoZ0s0cDl2Um83emFQRTN2NTFmLWJzMGdqVVBJcVU3cFFUVDJvMGpGU2RWSHhOVDhKelY3ZHAyWTc3a2NIOEJtMi0zRTllSzJyaGp0TkQ5VQ?oc=5",
    "title": "MiniMax Says Simulated AI Attackers Repeatedly Breached Its Own Network, Rolls Out Tetris Honeypots",
    "summary": "MiniMax Says Simulated AI Attackers Repeatedly Breached Its Own Network, Rolls Out Tetris Honeypots AI Weekly",
@@ -4005,13 +3936,19 @@
    "title_fa": "مدل Marlin-4B با حجم بسیار کم، رقبای بزرگتر از خودش رو شکست داد",
    "at": "2026-12-29T18:01:01+00:00",
    "message_id": 108
+  },
+  {
+   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+   "title_fa": "نفوذ به محیط تست گوگل و دسترسی غیرمجاز به کدهای Gemini 4",
+   "at": "2026-12-29T18:05:37+00:00",
+   "message_id": 109
   }
  ],
  "posted": {
   "date": "2026-12-29",
-  "total": 5,
+  "total": 6,
   "topics": {
-   "ai_tech": 5
+   "ai_tech": 6
   },
   "edu": 0
  },
@@ -4034,16 +3971,16 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 90,
+  "calls": 91,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-29",
-  "count": 5
+  "count": 6
  },
- "last_post_at": "2026-12-29T18:01:01+00:00",
+ "last_post_at": "2026-12-29T18:05:37+00:00",
  "last_fetch_at": "2026-12-29T18:01:01+00:00",
- "next_gap_minutes": 143,
+ "next_gap_minutes": 105,
  "health": {
   "sources": {
    "Apple ML": {
