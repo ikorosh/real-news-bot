@@ -3825,40 +3825,6 @@
    "message_id": 0
   },
   {
-   "url": "https://www.zoomit.ir/ai-articles/473959-google-gemini-cryptanalysis-safeguards/",
-   "title": "توانایی هوش مصنوعی در شکستن رمزنگاری، گوگل را به اعمال محدودیت‌های تازه واداشت",
-   "summary": "گوگل به‌منظور جلوگیری از سوءاستفاده از هوش مصنوعی برای شکستن پروتکل‌های رمزنگاری اینترنت، محافظ‌های امنیتی جدیدی به مدل‌های جمنای اضافه کرد.",
-   "published": "2026-12-29T13:00:00+00:00",
-   "source_name": "Zoomit",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://api2.zoomit.ir/media/rogue-ai-destroying-barrier-6aca0e38d954a6144569d1f7?w=1920&q=75",
-   "sources": [
-    {
-     "name": "Zoomit",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://www.zoomit.ir/ai-articles/473959-google-gemini-cryptanalysis-safeguards/",
-     "post_url": "https://www.zoomit.ir/ai-articles/473959-google-gemini-cryptanalysis-safeguards/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "گوگل برای مقابله با تهدیدهای رمزنگاری، امنیت مدل‌های Gemini را ارتقا داد",
-   "summary_fa": "گوگل در واکنش به نگرانی‌های امنیتی درباره توانایی هوش مصنوعی در شکستن پروتکل‌های رمزنگاری، لایه‌های حفاظتی جدیدی به مدل‌های Gemini اضافه کرده است. این اقدام با هدف جلوگیری از سوءاستفاده‌های احتمالی از مدل‌های زبانی بزرگ برای حملات سایبری و نفوذ به سیستم‌های امنیتی انجام شده است.\n\nاین محافظ‌های امنیتی جدید به مدل اجازه می‌دهند تا درخواست‌های مربوط به تحلیل یا شکستن کدهای رمزنگاری پیچیده را شناسایی کرده و از پاسخ‌دهی به آن‌ها خودداری کند. این تغییرات بخشی از تلاش‌های گسترده‌تر گوگل برای افزایش ایمنی مدل‌های هوش مصنوعی در برابر کاربردهای مخرب است و از همین امروز برای کاربران و توسعه‌دهندگان فعال شده است.",
-   "emoji": "🛡",
-   "image_prompt": "A digital landscape representing a secure network, featuring a glowing, intricate geometric shield floating in the center. Behind the shield, abstract streams of binary code flow like a river. A silhouette of a person stands in the background, observing the structure. The shield emits a soft, pulsing light that acts as the primary accent color, illuminating the surrounding dark, tech-focused environment. The scene is wide and cinematic, emphasizing the contrast between the protective barrier and the complex data streams.",
-   "added_at": "2026-12-29T13:31:05+00:00",
-   "queued_at": "2026-12-29T13:31:05+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
    "title": "PlayStation has been training AI on your personal data for months",
    "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
@@ -4026,13 +3992,19 @@
    "title_fa": "هوش مصنوعی بدون رئیس؛ تیم‌های خودگردان با GPT-6.2 Sol بهتر کد می‌زنند",
    "at": "2026-12-29T13:40:48+00:00",
    "message_id": 106
+  },
+  {
+   "title": "توانایی هوش مصنوعی در شکستن رمزنگاری، گوگل را به اعمال محدودیت‌های تازه واداشت",
+   "title_fa": "گوگل برای مقابله با تهدیدهای رمزنگاری، امنیت مدل‌های Gemini را ارتقا داد",
+   "at": "2026-12-29T16:05:41+00:00",
+   "message_id": 107
   }
  ],
  "posted": {
   "date": "2026-12-29",
-  "total": 3,
+  "total": 4,
   "topics": {
-   "ai_tech": 3
+   "ai_tech": 4
   },
   "edu": 0
  },
@@ -4055,16 +4027,16 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 77,
-  "consecutive_failures": 0
+  "calls": 78,
+  "consecutive_failures": 1
  },
  "ai_images": {
   "date": "2026-12-29",
-  "count": 3
+  "count": 4
  },
- "last_post_at": "2026-12-29T13:40:48+00:00",
+ "last_post_at": "2026-12-29T16:05:41+00:00",
  "last_fetch_at": "2026-12-29T16:01:10+00:00",
- "next_gap_minutes": 132,
+ "next_gap_minutes": 123,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4302,6 +4274,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
