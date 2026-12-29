@@ -3438,40 +3438,6 @@
  },
  "queue": [
   {
-   "url": "https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots/",
-   "title": "Robots can now pinpoint their location without GPS – just by looking around",
-   "summary": "If dropped in the middle of an unfamiliar town with nothing but an aerial map, many people could figure out where they were within a few minutes. Scientists have now given robots this ability. Continue Reading Category: Robotics , Engineering Tags: MIT , GPS , Navigation",
-   "published": "2026-12-29T04:03:00+00:00",
-   "source_name": "New Atlas",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://assets.newatlas.com/dims4/default/6ce3dbc/2147483647/strip/true/crop/3000x2000+0+0/resize/1440x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F56%2F30%2F349df9ca418ea57fb887abeb69f8%2Fmit-meridian-01-press.jpg",
-   "sources": [
-    {
-     "name": "New Atlas",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots/",
-     "post_url": "https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "ربات‌ها بدون نیاز به GPS و فقط با نگاه کردن به محیط، موقعیت خود را پیدا می‌کنند",
-   "summary_fa": "محققان MIT موفق شدند قابلیتی به ربات‌ها اضافه کنند که به آن‌ها اجازه می‌دهد بدون نیاز به سیگنال‌های GPS و تنها با تحلیل بصری محیط اطراف و تطبیق آن با نقشه‌های هوایی، موقعیت دقیق خود را در یک شهر ناشناخته پیدا کنند. این فناوری مشابه توانایی انسان در جهت‌یابی با نگاه کردن به نشانه‌های محیطی است.\n\nاین سیستم با استفاده از الگوریتم‌های پیشرفته بینایی ماشین، تصاویر دریافتی از دوربین‌های ربات را با نقشه‌های ماهواره‌ای مقایسه می‌کند. این دستاورد می‌تواند در محیط‌هایی که سیگنال GPS ضعیف است یا وجود ندارد، مثل مناطق دورافتاده یا داخل ساختمان‌های بزرگ، تحولی در ناوبری ربات‌های خودران ایجاد کند.",
-   "emoji": "🦾",
-   "image_prompt": "A sleek, metallic humanoid robot standing in the center of a complex, winding city street, looking up at the sky. The robot is holding a glowing holographic map projection in its hand that matches the surrounding buildings. The scene is captured from a wide 16:9 angle, showing the contrast between the organic architecture of the city and the precise, clean lines of the robot. A single, bright light source glows from the robot's chest sensor, casting long, sharp shadows across the pavement.",
-   "added_at": "2026-12-29T04:10:44+00:00",
-   "queued_at": "2026-12-29T04:10:44+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2JDMkd0ZExFc3ZfeUEtVWk1aEJ4cXpUUi03M3BzVFhQd1A4ck5wVkFtZ2RTVnR3MV9zT0FqX0tDNnlLblJQbXNuMTZjWWpwVGRVUjVuQ2RteXdYVnhoc2hoYUtLaS1YWG5wTjA3Z1dyNWNrZUpfMVJZOE50QkdoeTBTT1BiSEdqczRKaEZ3NjFCSzBPMWc?oc=5",
    "title": "DeepSeek, Moonshot Tap Huawei Ascend Chips to Cut Nvidia Reliance",
    "summary": "DeepSeek, Moonshot Tap Huawei Ascend Chips to Cut Nvidia Reliance AI Weekly",
