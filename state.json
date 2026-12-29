@@ -3438,40 +3438,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa3Z6bTBMNUpySTdMdWlxWXVtNnN6b1JFUkNjc0xwREUwSHNhMkRwVUV5UnQ4M1poX1g4MFFLVjB4TEZDQjlqSG9DUkUwallsTlFWcnhmckFXWTF2TkRFRXNmN0U1b2dLUndRSTNtZEFDXzRacVN0bXJtSmFMcHdNS1piWTRfbVVFbzM1Yk83Tmtvd2RuM0h3?oc=5",
-   "title": "DeepSeek takes 56.3% of OpenRouter tokens as a Tencent model enters top 3",
-   "summary": "DeepSeek takes 56.3% of OpenRouter tokens as a Tencent model enters top 3 MLQ.ai",
-   "published": "2026-12-29T07:01:21+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa3Z6bTBMNUpySTdMdWlxWXVtNnN6b1JFUkNjc0xwREUwSHNhMkRwVUV5UnQ4M1poX1g4MFFLVjB4TEZDQjlqSG9DUkUwallsTlFWcnhmckFXWTF2TkRFRXNmN0U1b2dLUndRSTNtZEFDXzRacVN0bXJtSmFMcHdNS1piWTRfbVVFbzM1Yk83Tmtvd2RuM0h3?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa3Z6bTBMNUpySTdMdWlxWXVtNnN6b1JFUkNjc0xwREUwSHNhMkRwVUV5UnQ4M1poX1g4MFFLVjB4TEZDQjlqSG9DUkUwallsTlFWcnhmckFXWTF2TkRFRXNmN0U1b2dLUndRSTNtZEFDXzRacVN0bXJtSmFMcHdNS1piWTRfbVVFbzM1Yk83Tmtvd2RuM0h3?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "سلطه DeepSeek بر بازار توکن‌های OpenRouter با سهم ۵۶ درصدی",
-   "summary_fa": "آمارهای جدید از پلتفرم OpenRouter نشون می‌ده که مدل‌های DeepSeek تونستن ۵۶.۳ درصد از کل توکن‌های مصرفی رو به خودشون اختصاص بدن. این یعنی اکثر کاربران این پلتفرم در حال حاضر از مدل‌های این شرکت استفاده می‌کنن.\n\nعلاوه بر این، یک مدل جدید از شرکت Tencent هم موفق شده به جمع سه مدل برتر این پلتفرم راه پیدا کنه. این تغییرات نشون‌دهنده رقابت شدید بین مدل‌های هوش مصنوعی آسیایی و مدل‌های غربی در بازار ابزارهای دسترسی به LLMهاست.",
-   "emoji": "📊",
-   "image_prompt": "A digital dashboard floating in a dark space, displaying a large, glowing circular chart where one segment is significantly larger than the others. Lines of light connect the chart to various abstract nodes representing different AI models. A silhouette of a person stands in front of the display, looking at the data. The largest segment of the chart glows with an intense, vibrant light, symbolizing the dominance of the specific model.",
-   "added_at": "2026-12-29T07:35:54+00:00",
-   "queued_at": "2026-12-29T07:35:54+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://digiato.com/artificial-intelligence/claude-opus-5-6-rally-game-15-dollars",
    "title": "یک یوتوبر با Claude Opus 5.6 و فقط ۱۵ دلار، بازی رالی واقع‌گرایانه ساخت [تماشا کنید]",
    "summary": "این یوتوبر می‌گوید بازی رالی Scandinavian Flick را بدون نوشتن حتی یک خط کد آماده کرده است. The post یک یوتوبر با Claude Opus 5.6 و فقط ۱۵ دلار، بازی رالی واقع‌گرایانه ساخت [تماشا کنید] appeared first on دیجیاتو .",
