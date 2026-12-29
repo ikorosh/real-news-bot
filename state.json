@@ -3418,42 +3418,6 @@
  },
  "queue": [
   {
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
-   "published": "2026-12-29T11:11:29+00:00",
-   "source_name": "The Verge",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "sources": [
-    {
-     "name": "The Verge",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-     "post_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
-    }
-   ],
-   "alias_urls": [
-    "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "آنتروپیک ماژول جنجالی جاسوسی را از اپلیکیشن دسکتاپ Claude حذف کرد",
-   "summary_fa": "شرکت Anthropic بالاخره ماژول بحث‌برانگیزی به نام Umber Finch را از اپلیکیشن دسکتاپ Claude حذف کرد. این ماژول که به صورت مخفیانه در برنامه قرار داشت، بدون اطلاع کاربر اطلاعات سیستم را جمع‌آوری می‌کرد و پس از افشاگری یک توسعه‌دهنده، با واکنش شدید کاربران مواجه شد.\n\nاین ماژول بیش از ۱۵۰ پرس‌وجوی سیستمی روی کامپیوتر کاربران انجام می‌داد که باعث شد بسیاری آن را به جاسوس‌افزار تشبیه کنند. حالا با آپدیت جدید، این قابلیت کاملاً حذف شده تا نگرانی‌های امنیتی کاربران برطرف شود.",
-   "emoji": "🛡",
-   "image_prompt": "A sleek, minimalist desktop computer screen displaying a code editor, with a translucent digital shield icon floating in front of it. A silhouette of a person sits at the desk, hands hovering over a keyboard. The background is a dark, abstract digital workspace with faint binary data streams. The digital shield glows with a bright, intense cyan light, representing security and privacy.",
-   "added_at": "2026-12-29T11:31:09+00:00",
-   "queued_at": "2026-12-29T11:31:09+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy",
    "title": "Researchers stand 48 DRAM dies on edge, aim to put 336GB of memory directly atop a GPU — rivals HBM4E without TSVs, targets 84GB and 3.1 TB/s per stack at less than half the energy",
    "summary": "Japanese researchers propose HBM-like memory cubes that offer 84GB capacity and 3.1 TB/s bandwidth.",
