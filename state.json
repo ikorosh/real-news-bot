@@ -3348,40 +3348,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdG5sTjdwZXQwdjg5VC1YT0ZRSjJNYV9nTHdwX3RtMzUyRklrbkZzQkZwNzdKcGNtYU00MEtLakJ2Z3dtY3dCT3Izbmo1YTB3Y1lUdUVUbFNabEllUnlOUTVlNEJiQnU5ZmVaejJORnZsZ1Jrd1BnZzE4MlVkQVg5TWlBNm5qdzVET3NPZUFTeGo3dw?oc=5",
-   "title": "Kling 4.5 Brings 45-Second AI Video Drafts to Higgsfield",
-   "summary": "Kling 4.5 Brings 45-Second AI Video Drafts to Higgsfield famemagazine.co.uk",
-   "published": "2026-12-28T12:54:50+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdG5sTjdwZXQwdjg5VC1YT0ZRSjJNYV9nTHdwX3RtMzUyRklrbkZzQkZwNzdKcGNtYU00MEtLakJ2Z3dtY3dCT3Izbmo1YTB3Y1lUdUVUbFNabEllUnlOUTVlNEJiQnU5ZmVaejJORnZsZ1Jrd1BnZzE4MlVkQVg5TWlBNm5qdzVET3NPZUFTeGo3dw?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdG5sTjdwZXQwdjg5VC1YT0ZRSjJNYV9nTHdwX3RtMzUyRklrbkZzQkZwNzdKcGNtYU00MEtLakJ2Z3dtY3dCT3Izbmo1YTB3Y1lUdUVUbFNabEllUnlOUTVlNEJiQnU5ZmVaejJORnZsZ1Jrd1BnZzE4MlVkQVg5TWlBNm5qdzVET3NPZUFTeGo3dw?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "قابلیت تولید ویدئوهای ۴۵ ثانیه‌ای در Kling 4.5",
-   "summary_fa": "مدل Kling 4.5 با قابلیت‌های جدیدی برای تولید ویدئو منتشر شده که حالا می‌تونه پیش‌نویس‌های ویدئویی تا ۴۵ ثانیه رو تولید کنه. این جهش بزرگی برای ابزارهای تولید ویدئو با هوش مصنوعی هست که تا پیش از این محدود به کلیپ‌های خیلی کوتاه‌تر بودن.\n\nاین ابزار از طریق پلتفرم Higgsfield در دسترس قرار گرفته و به کاربرها اجازه می‌ده ویدئوهای طولانی‌تر و با جزئیات بیشتر بسازن. این پیشرفت برای تولیدکننده‌های محتوا که می‌خوان صحنه‌های سینمایی یا ویدئوهای تبلیغاتی با هوش مصنوعی بسازن، بسیار کاربردیه.",
-   "emoji": "🎬",
-   "image_prompt": "A film strip floating in mid-air, where each frame transitions into a vibrant, surreal landscape. The film strip is made of glowing light, with a central frame that is particularly bright and glowing with an accent color. In the background, a silhouette of a person holding a camera stands on a cliff, looking out over a vast, digital horizon. The scene is a mix of traditional filmmaking elements and futuristic digital art, captured in a wide, cinematic 16:9 frame.",
-   "added_at": "2026-12-28T13:31:13+00:00",
-   "queued_at": "2026-12-28T13:31:13+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
    "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypresses, check open ports, and scan hardware to detect misuse",
    "summary": "Anthropic has disabled Umber Finch, a hidden telemetry component bundled in Claude Desktop that could generate a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and port data, and a tally of keyboard and mouse input. Addy Osmani says it was a test to catch account farms and resellers, but the company hasn't clarified what data was actually collected or how many accounts were in the test. The encrypted component is still present in Claude Desktop 20.3155.1, and Anthropic says that it will share more information if it chooses to resume its tests.",
