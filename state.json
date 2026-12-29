@@ -3404,7 +3404,15 @@
   "https://aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss": "2026-12-29T08:00:59+00:00",
   "https://aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss": "2026-12-29T08:00:59+00:00",
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ21Nb1ZMakRjQUIxenNReDJiWmRmbkNBUVJaQm5FNm41SzdMZHNaOTJ4TldUMzU2d1JLd1hSNWlNdG10Wkh6XzJhVGxid3ZjTmhwbHdndTF6UTg4TGN5RkM4OUFBNUNDX291RVViOURxMVM2RjY2UFdNc3FsTzllMC0tS280OXpxeHRhbHBwcXdwU3RHMWNHMDhzWTlXbmIwWFZVYjFZcTluMVE?oc=5": "2026-12-29T08:00:59+00:00",
-  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRE9xYmtlSV9Jdlg5SlVGUTM3RUdWTkRBYTBJeUczS1p4RGVzdllJZ2EwdWNoa3N2UEZqY29weWMtU19YaldxZUY3OGYyNlRnRmh6TjA4ZXVPV013MkJBTWJpajRPbWZjVE9mMXBsRml1UHdqLVRsZ1hQT0RQdmo3ZWZKb0k?oc=5": "2026-12-29T08:30:50+00:00"
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRE9xYmtlSV9Jdlg5SlVGUTM3RUdWTkRBYTBJeUczS1p4RGVzdllJZ2EwdWNoa3N2UEZqY29weWMtU19YaldxZUY3OGYyNlRnRmh6TjA4ZXVPV013MkJBTWJpajRPbWZjVE9mMXBsRml1UHdqLVRsZ1hQT0RQdmo3ZWZKb0k?oc=5": "2026-12-29T08:30:50+00:00",
+  "https://zoomit.ir/car/474017-mazda-cx-3-hybrid-return": "2026-12-29T09:05:46+00:00",
+  "https://zoomit.ir/health-medical/474010-garlic-compound-aging-muscle-strength": "2026-12-29T09:05:46+00:00",
+  "https://producthunt.com/products/nvidia": "2026-12-29T09:05:46+00:00",
+  "https://producthunt.com/products/step-3-5-flash": "2026-12-29T09:05:46+00:00",
+  "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ET1V0NzRXSmNVQXdpWVV1MTJsSWN5SVdsdjJXeVl2X3hNUGJ5eTRTQnEtSFM0XzduZXNIWUtDckVZTFpYc0Z1TmFtTzA?oc=5": "2026-12-29T09:05:46+00:00",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbzNKWlVrSEpqZkFxcTB5QTdpR0hGX2Q3OUMtLTJISmF2dk42VU1NRjhuaVhkT2FDbEkzMWYtNC1hdVZSTWktekp6NWlpY0VDN1c5a1pFdlNWeTRpZjkybkhnZTNPVFlFQlZ4bm9fZ0JLcEdSUDlabkhsS0YyaTFHVjV5TGtFYTMwY05ZTm1vUlJvZG9uV0FGRUhjbW9URm0tZU83VThIZ3h3MmRFWVQ4QjlNSWk?oc=5": "2026-12-29T09:05:46+00:00",
+  "https://bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss": "2026-12-29T09:05:46+00:00",
+  "https://aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss": "2026-12-29T09:05:46+00:00"
  },
  "queue": [
   {
@@ -3646,7 +3654,76 @@
    "message_id": 0
   }
  ],
- "waiting": [],
+ "waiting": [
+  {
+   "url": "https://www.producthunt.com/products/nvidia",
+   "title": "NVIDIA Open Computer Agent (NOCA)",
+   "summary": "Open-source AI agent for secure computer automation Discussion | Link",
+   "published": "2026-12-29T04:33:00+00:00",
+   "source_name": "Product Hunt",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Product Hunt",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://www.producthunt.com/products/nvidia",
+     "post_url": "https://www.producthunt.com/products/nvidia"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "معرفی NOCA؛ ایجنت متن‌باز NVIDIA برای اتوماسیون امن کامپیوتر",
+   "summary_fa": "انویدیا به تازگی پروژه متن‌باز NOCA یا همان Open Computer Agent رو منتشر کرده که هدفش خودکارسازی کارهای کامپیوتری با امنیت بالاست. این ایجنت طوری طراحی شده که بتونه دستورات پیچیده کاربر رو در محیط سیستم‌عامل اجرا کنه و در عین حال، امنیت داده‌ها رو هم حفظ کنه.\n\nاین ابزار برای کسایی که می‌خوان کارهای تکراری سیستم‌عامل رو به هوش مصنوعی بسپارن خیلی کاربردیه. انویدیا روی امنیت این ایجنت تمرکز زیادی داشته تا دسترسی‌های غیرمجاز محدود بشه. می‌تونید همین الان کدهای این پروژه رو از گیت‌هاب دریافت کنید و روی سیستم خودتون تستش کنید.",
+   "emoji": "🤖",
+   "image_prompt": "A wide 16:9 shot of a sleek, minimalist computer workspace. In the center, a glowing digital neural network interface floats above a keyboard, representing the AI agent. A silhouette of a person sits at the desk, hands hovering near the keyboard. The scene is filled with subtle data streams and code fragments floating in the air. The central neural network core glows with a bright, intense accent color, illuminating the surrounding desk surface and the silhouette's hands.",
+   "added_at": "2026-12-29T09:05:46+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
+  {
+   "url": "https://www.producthunt.com/products/step-3-5-flash",
+   "title": "Step Code",
+   "summary": "StepFun’s coding agent for long-running tasks Discussion | Link",
+   "published": "2026-12-29T03:06:07+00:00",
+   "source_name": "Product Hunt",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Product Hunt",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://www.producthunt.com/products/step-3-5-flash",
+     "post_url": "https://www.producthunt.com/products/step-3-5-flash"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "Step Code؛ ایجنت جدید StepFun برای برنامه‌نویسی و کارهای طولانی‌مدت",
+   "summary_fa": "شرکت StepFun یه ایجنت جدید به اسم Step Code داده بیرون که مخصوص برنامه‌نویس‌هاست. این ابزار برخلاف مدل‌های معمولی، برای انجام کارهای طولانی‌مدت و پروژه‌های پیچیده کدنویسی بهینه‌سازی شده و می‌تونه مراحل مختلف توسعه نرم‌افزار رو پشت سر هم مدیریت کنه.\n\nاین ایجنت می‌تونه کدهای طولانی رو تحلیل کنه، باگ‌ها رو پیدا کنه و تغییرات لازم رو توی فایل‌های پروژه اعمال کنه. برای کسایی که با پروژه‌های بزرگ سر و کار دارن، این ابزار می‌تونه سرعت کار رو خیلی بالا ببره. می‌تونید همین الان از طریق پلتفرم‌های مرتبط بهش دسترسی پیدا کنید و توی محیط توسعه خودتون ازش استفاده کنید.",
+   "emoji": "💻",
+   "image_prompt": "A wide 16:9 view of a futuristic coding environment. A large, complex software architecture diagram is projected in the air, with lines of code flowing like a river. A robotic arm, representing the AI agent, is meticulously editing a piece of code on a holographic screen. The background is a dark, clean studio. The central holographic code block glows with a vibrant accent color, casting light onto the robotic arm and the surrounding workspace.",
+   "added_at": "2026-12-29T09:05:46+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  }
+ ],
  "recent_published": [
   {
    "title": "Best Free AI Models 2026: What's Free and Where to Use It",
@@ -3780,7 +3857,7 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 32,
+  "calls": 35,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3788,7 +3865,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-29T08:10:42+00:00",
- "last_fetch_at": "2026-12-29T08:30:50+00:00",
+ "last_fetch_at": "2026-12-29T09:05:46+00:00",
  "next_gap_minutes": 148,
  "health": {
   "sources": {
