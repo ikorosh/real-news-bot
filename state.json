@@ -3403,7 +3403,8 @@
   "https://digiato.com/car-news/china-records-10-8-million-vehicle-recalls-in-2026-with-tesla-being-half": "2026-12-29T08:00:59+00:00",
   "https://aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss": "2026-12-29T08:00:59+00:00",
   "https://aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss": "2026-12-29T08:00:59+00:00",
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ21Nb1ZMakRjQUIxenNReDJiWmRmbkNBUVJaQm5FNm41SzdMZHNaOTJ4TldUMzU2d1JLd1hSNWlNdG10Wkh6XzJhVGxid3ZjTmhwbHdndTF6UTg4TGN5RkM4OUFBNUNDX291RVViOURxMVM2RjY2UFdNc3FsTzllMC0tS280OXpxeHRhbHBwcXdwU3RHMWNHMDhzWTlXbmIwWFZVYjFZcTluMVE?oc=5": "2026-12-29T08:00:59+00:00"
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ21Nb1ZMakRjQUIxenNReDJiWmRmbkNBUVJaQm5FNm41SzdMZHNaOTJ4TldUMzU2d1JLd1hSNWlNdG10Wkh6XzJhVGxid3ZjTmhwbHdndTF6UTg4TGN5RkM4OUFBNUNDX291RVViOURxMVM2RjY2UFdNc3FsTzllMC0tS280OXpxeHRhbHBwcXdwU3RHMWNHMDhzWTlXbmIwWFZVYjFZcTluMVE?oc=5": "2026-12-29T08:00:59+00:00",
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRE9xYmtlSV9Jdlg5SlVGUTM3RUdWTkRBYTBJeUczS1p4RGVzdllJZ2EwdWNoa3N2UEZqY29weWMtU19YaldxZUY3OGYyNlRnRmh6TjA4ZXVPV013MkJBTWJpajRPbWZjVE9mMXBsRml1UHdqLVRsZ1hQT0RQdmo3ZWZKb0k?oc=5": "2026-12-29T08:30:50+00:00"
  },
  "queue": [
   {
@@ -3779,15 +3780,15 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 30,
-  "consecutive_failures": 2
+  "calls": 32,
+  "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-29",
   "count": 1
  },
  "last_post_at": "2026-12-29T08:10:42+00:00",
- "last_fetch_at": "2026-12-29T08:00:59+00:00",
+ "last_fetch_at": "2026-12-29T08:30:50+00:00",
  "next_gap_minutes": 148,
  "health": {
   "sources": {
@@ -3820,7 +3821,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3980,7 +3981,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "Product Hunt": {
@@ -4012,7 +4013,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
@@ -4026,6 +4027,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
