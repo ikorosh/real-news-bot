@@ -3344,7 +3344,10 @@
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM25aWGVJbnlSb0FVenJFMWU5elQ0cHZmMHpCRUpOTUdRUHg4RGRjbHN4WWhIeENfNlZ1d0ptYVViRUhwYlVEblowSTNWdG5obVc4Y0NZSzFxV0dBTGcyNTZneDZPbC1KQ2tBUkFaUmhkOXUtcHU0TndPZVVLSHlxRkFzM0JGWWl2M2Yxc2xmRHVldUVVWXpUM1dpNGhibk13UGhJVURRaXYzUGRoUzY5WQ?oc=5": "2026-12-29T01:30:48+00:00",
   "https://lamaterial.com/p/x2-six-flags-investigation": "2026-12-29T01:30:48+00:00",
   "https://aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss": "2026-12-29T01:30:48+00:00",
-  "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT0lXLW1CTHZIa094Y0RRWnlBLUoxdldYVXYyZFN5VFFyQ1R4OVFBS3hrYWpGMy1VSUcwM3kxNFlMSGVYVkpFTmNCYm9WU05rT0pPaW8yMkEtU0JzbWd2WDFmMWZJMXB1end4OUFKSVZpM1hrNEpmdFE0Z3hZM0p4cmlmOGN5UEtkMnZpNmpZaXNJQ2V3aFhjaA?oc=5": "2026-12-29T01:30:48+00:00"
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT0lXLW1CTHZIa094Y0RRWnlBLUoxdldYVXYyZFN5VFFyQ1R4OVFBS3hrYWpGMy1VSUcwM3kxNFlMSGVYVkpFTmNCYm9WU05rT0pPaW8yMkEtU0JzbWd2WDFmMWZJMXB1end4OUFKSVZpM1hrNEpmdFE0Z3hZM0p4cmlmOGN5UEtkMnZpNmpZaXNJQ2V3aFhjaA?oc=5": "2026-12-29T01:30:48+00:00",
+  "https://engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026": "2026-12-29T01:55:49+00:00",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUxuSlJnS1lQNkg1X2FFNUJNVUVlUi1NbktOMUZvR3U2blFrRW5BZ1JkSVhRdk01cGhDUUdMYlgtSEZqbzVybC1TZjJxZWsyQXNWbHo1cEFhd1hzQ3VRVGJIQzFpRE5RR0lCVWZtWjRhNTI3dDYwTFZPQzFDemlKaUJ5Mk1oS21NZFUtRDlFM3dlbGNzekl6eDFJc1UxcHhZdlB6RGkyY1VXdjJrbFlGQkN3Z2xkNm9NUFE?oc=5": "2026-12-29T01:55:49+00:00",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxObnFRUUVCMjI1RHJVV3hIMnZOOXg0UUhSWUVocjdDVzd0cGNQVy1HTVI5MGRKWFhaVnp3dWIzam1tVHREdVZRVjloV0lCT2llRkZINnpnUWNXU3p0VC1Nbmctd21oOUVtMkpGOHVoem44eFFzZ0JDQXo5dENXRE1yeDlIWGRJa2RvdWpkMFV6TmlHQVJyczR4b1dVWUZxRzAwRnZjMl92MWhPUmNUMENF?oc=5": "2026-12-29T01:55:49+00:00"
  },
  "queue": [
   {
@@ -3775,7 +3778,7 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 6,
+  "calls": 7,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3783,7 +3786,7 @@
   "count": 6
  },
  "last_post_at": "2026-12-28T20:01:19+00:00",
- "last_fetch_at": "2026-12-29T01:30:48+00:00",
+ "last_fetch_at": "2026-12-29T01:55:49+00:00",
  "next_gap_minutes": 123,
  "health": {
   "sources": {
