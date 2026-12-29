@@ -3370,67 +3370,6 @@
  },
  "queue": [
   {
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
-   "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypresses, check open ports, and scan hardware to detect misuse",
-   "summary": "Anthropic has disabled Umber Finch, a hidden telemetry component bundled in Claude Desktop that could generate a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and port data, and a tally of keyboard and mouse input. Addy Osmani says it was a test to catch account farms and resellers, but the company hasn't clarified what data was actually collected or how many accounts were in the test. The encrypted component is still present in Claude Desktop 20.3155.1, and Anthropic says that it will share more information if it chooses to resume its tests.",
-   "published": "2026-12-28T15:05:00+00:00",
-   "source_name": "Tom's Hardware",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.mos.cms.futurecdn.net/zaAnNjhCr7dcCctiVtoKEc-1920-80.jpg",
-   "sources": [
-    {
-     "name": "Tom's Hardware",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
-     "post_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
-    },
-    {
-     "name": "Telegram perplexity",
-     "tier": "signal",
-     "type": "telegram",
-     "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-     "post_url": "https://t.me/perplexity/1356"
-    },
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
-     "post_url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/"
-    },
-    {
-     "name": "Zoomit",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://www.zoomit.ir/ai-articles/474003-anthropic-claude-desktop-hidden-spyware-controversy-/",
-     "post_url": "https://www.zoomit.ir/ai-articles/474003-anthropic-claude-desktop-hidden-spyware-controversy-/"
-    }
-   ],
-   "alias_urls": [
-    "https://github.com/LiteLoaderCC/LiteloaderCC",
-    "https://t.me/perplexity/1356",
-    "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps",
-    "https://tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
-    "https://zoomit.ir/ai-articles/474003-anthropic-claude-desktop-hidden-spyware-controversy-"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "آنتروپیک قابلیت جاسوسی در نسخه دسکتاپ Claude را غیرفعال کرد",
-   "summary_fa": "شرکت Anthropic پس از متهم شدن به جاسوسی، یک بخش مخفی به نام Umber Finch را در اپلیکیشن دسکتاپ Claude غیرفعال کرد. این بخش می‌توانست اطلاعات سخت‌افزاری، وضعیت بوت امن، پروکسی‌ها و حتی تعداد کلیک‌ها و فشردن کلیدهای کیبورد را گزارش کند.\n\nسخنگوی شرکت اعلام کرده که این ابزار صرفاً یک تست برای شناسایی بات‌ها و سوءاستفاده‌کنندگان از اکانت‌ها بوده است. با این حال، به دلیل عدم شفافیت در مورد داده‌های جمع‌آوری شده، این اقدام با واکنش منفی کاربران مواجه شد و حالا این قابلیت به طور کامل حذف شده است.",
-   "emoji": "🛡",
-   "image_prompt": "A sleek computer desktop interface with a magnifying glass hovering over a hidden folder, digital eyes watching from the shadows of the screen, a glowing core inside the magnifying glass, a classical statue head looking away in the background, wide 16:9 frame.",
-   "added_at": "2026-12-28T10:50:42+00:00",
-   "queued_at": "2026-12-28T15:31:00+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://interestingengineering.com/space/musks-starlink-hacked-by-students",
    "title": "Two students hack Elon Musk’s Starlink dish without touching it, prompt SpaceX to fix flaw",
    "summary": "A pair of Austrian undergrads have reportedly uncovered a major security flaw in Elon Musk’s...",
