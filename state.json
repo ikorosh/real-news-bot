@@ -3454,40 +3454,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2JDMkd0ZExFc3ZfeUEtVWk1aEJ4cXpUUi03M3BzVFhQd1A4ck5wVkFtZ2RTVnR3MV9zT0FqX0tDNnlLblJQbXNuMTZjWWpwVGRVUjVuQ2RteXdYVnhoc2hoYUtLaS1YWG5wTjA3Z1dyNWNrZUpfMVJZOE50QkdoeTBTT1BiSEdqczRKaEZ3NjFCSzBPMWc?oc=5",
-   "title": "DeepSeek, Moonshot Tap Huawei Ascend Chips to Cut Nvidia Reliance",
-   "summary": "DeepSeek, Moonshot Tap Huawei Ascend Chips to Cut Nvidia Reliance AI Weekly",
-   "published": "2026-12-29T03:30:56+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2JDMkd0ZExFc3ZfeUEtVWk1aEJ4cXpUUi03M3BzVFhQd1A4ck5wVkFtZ2RTVnR3MV9zT0FqX0tDNnlLblJQbXNuMTZjWWpwVGRVUjVuQ2RteXdYVnhoc2hoYUtLaS1YWG5wTjA3Z1dyNWNrZUpfMVJZOE50QkdoeTBTT1BiSEdqczRKaEZ3NjFCSzBPMWc?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2JDMkd0ZExFc3ZfeUEtVWk1aEJ4cXpUUi03M3BzVFhQd1A4ck5wVkFtZ2RTVnR3MV9zT0FqX0tDNnlLblJQbXNuMTZjWWpwVGRVUjVuQ2RteXdYVnhoc2hoYUtLaS1YWG5wTjA3Z1dyNWNrZUpfMVJZOE50QkdoeTBTT1BiSEdqczRKaEZ3NjFCSzBPMWc?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "دیپ‌سیک و مون‌شات برای کاهش وابستگی به انویدیا سراغ تراشه‌های هواوی رفتند",
-   "summary_fa": "شرکت‌های DeepSeek و Moonshot که از پیشگامان هوش مصنوعی در چین هستن، تصمیم گرفتن برای آموزش مدل‌های خودشون از تراشه‌های Ascend ساخت هواوی استفاده کنن. این حرکت در واقع تلاشی برای کاهش وابستگی شدید این شرکت‌ها به پردازنده‌های گرافیکی انویدیاست که به دلیل محدودیت‌های صادراتی، دسترسی به اون‌ها سخت‌تر شده.\n\nاستفاده از سخت‌افزار بومی به این شرکت‌ها کمک می‌کنه تا بدون نگرانی از تحریم‌های احتمالی، زیرساخت‌های پردازشی خودشون رو توسعه بدن. این تغییر مسیر می‌تونه تاثیر مهمی روی بازار تراشه‌های هوش مصنوعی داشته باشه و نشون‌دهنده پیشرفت هواوی در تولید جایگزین‌های قدرتمند برای پردازنده‌های رده‌بالای غربی هست.",
-   "emoji": "⚡",
-   "image_prompt": "A close-up of a complex silicon processor chip resting on a metallic surface. The chip has intricate golden circuitry patterns that glow with a warm amber light. In the background, blurred silhouettes of server racks stretch into the distance. The composition is wide and cinematic, focusing on the craftsmanship of the hardware, symbolizing the shift toward domestic technological independence in AI infrastructure.",
-   "added_at": "2026-12-29T04:40:42+00:00",
-   "queued_at": "2026-12-29T04:40:42+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA3dFB4dlE4dWFNMVN2T1lFOEg4OEttUFhJS2d1SVNxbXVCSHlWMDR0WmMtVzgyXzNjQzhidlpVX2x2Zw?oc=5",
    "title": "Inworld announces OpenRouter launch with half-price DeepSeek V4.1 Flash 1214",
    "summary": "Inworld announces OpenRouter launch with half-price DeepSeek V4.1 Flash 1214 Digg",
