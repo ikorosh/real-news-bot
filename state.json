@@ -3356,7 +3356,13 @@
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zZHo2ZEszMjF3cHhGdTFESGRvbnl1NXZOZW1pMXRrTGl0RVQyMVRBTHZPN1NuUGY5Ymc4bWkwZjMxZXdLTWZLWERVeVRNS3dFa1I4?oc=5": "2026-12-29T02:25:36+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss": "2026-12-29T02:25:36+00:00",
   "https://aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss": "2026-12-29T02:25:36+00:00",
-  "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLW45Z2pjZXprLUlIM3pGSW1QNHRpMjdyUWQ1Z2xKLV9jRnhqOFlOY3B1VTFORW5DeXZhVE1JMXlGVEpBajRPa1BBOUN5YlpqNnFkX1JUbFVpVEhJSHdUeUxGcDEyRFYyWGZpMEVtMi1qVFpEOGp2azZKZEIzMEU2UWpNUDZEd3pTeHE0TjJsREJ4VG4zeDl4bEVoUkZxVFZfc1pn?oc=5": "2026-12-29T02:25:36+00:00"
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLW45Z2pjZXprLUlIM3pGSW1QNHRpMjdyUWQ1Z2xKLV9jRnhqOFlOY3B1VTFORW5DeXZhVE1JMXlGVEpBajRPa1BBOUN5YlpqNnFkX1JUbFVpVEhJSHdUeUxGcDEyRFYyWGZpMEVtMi1qVFpEOGp2azZKZEIzMEU2UWpNUDZEd3pTeHE0TjJsREJ4VG4zeDl4bEVoUkZxVFZfc1pn?oc=5": "2026-12-29T02:25:36+00:00",
+  "https://theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535": "2026-12-29T02:50:39+00:00",
+  "https://zoomit.ir/appliances/473953-xiaomi-mijia-513l-refrigerator-sale": "2026-12-29T02:50:39+00:00",
+  "https://stratosphereips.org/blog/2026/12/26/hunting-for-the-worm": "2026-12-29T02:50:39+00:00",
+  "https://aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss": "2026-12-29T02:50:39+00:00",
+  "https://aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss": "2026-12-29T02:50:39+00:00",
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5": "2026-12-29T02:50:39+00:00"
  },
  "queue": [
   {
@@ -3782,7 +3788,7 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 8,
+  "calls": 9,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3790,7 +3796,7 @@
   "count": 6
  },
  "last_post_at": "2026-12-28T20:01:19+00:00",
- "last_fetch_at": "2026-12-29T02:25:36+00:00",
+ "last_fetch_at": "2026-12-29T02:50:39+00:00",
  "next_gap_minutes": 123,
  "health": {
   "sources": {
