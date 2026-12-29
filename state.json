@@ -3450,7 +3450,21 @@
   "https://aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss": "2026-12-29T16:30:54+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss": "2026-12-29T16:30:54+00:00",
   "https://bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss": "2026-12-29T16:30:54+00:00",
-  "https://bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss": "2026-12-29T16:30:54+00:00"
+  "https://bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss": "2026-12-29T16:30:54+00:00",
+  "https://engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas": "2026-12-29T17:00:57+00:00",
+  "https://tomshardware.com/video-games/retro-gaming/mysterious-ps3-disc-error-prevents-pre-2010-games-from-running-on-original-consoles-collectors-blame-a-latent-flaw-in-black-label-pressings-that-damages-discs-encryption-keys": "2026-12-29T17:00:57+00:00",
+  "https://engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps": "2026-12-29T17:00:57+00:00",
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZb2Z6a3hDcGZtSUdmNnVId1hINWRHektTeFVHX3Y2SkMybms3LWp2ZDA2RVNqX1dNRXJyRXl3R0dCR0Z6WkZyXzFGcWNnQS1fMExkSVQ5eVhLRVJlaU5iNnZKYjZ1SnBvNV9PeDR2ZGI?oc=5": "2026-12-29T17:00:57+00:00",
+  "https://engadget.com/2358915/lg-just-unveiled-several": "2026-12-29T17:00:57+00:00",
+  "https://zoomit.ir/wearables/473964-georgia-tech-eim-muscle-sensor": "2026-12-29T17:00:57+00:00",
+  "https://digiato.com/business/tech-layoffs-2026-ai-hit-countries": "2026-12-29T17:00:57+00:00",
+  "https://github.com/constantterm/gln": "2026-12-29T17:00:57+00:00",
+  "https://aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss": "2026-12-29T17:00:57+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss": "2026-12-29T17:00:57+00:00",
+  "https://bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss": "2026-12-29T17:00:57+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss": "2026-12-29T17:00:57+00:00",
+  "https://aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss": "2026-12-29T17:00:57+00:00",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRFBmM05xS1BpVklPdDktcTNTc1NhQWQyVktGZDNVOG8zVWcwazlSVGVUQ1h6QXM0dmhqYzk5MG81T1BJbGt2bXNNWmlfRG45NXdRVWNFUzAtTmJsdnV4UjBrRnBtTGRuSUEydVA5UUlCUDNVZWdqMnpfVWh5YzNaTzh3OUZwTkljZnZoOGJfYllxVXNoRW02aG9HTEJITmlOempUT2o2Z0JmbzB3VFo0?oc=5": "2026-12-29T17:00:57+00:00"
  },
  "queue": [
   {
@@ -3985,7 +3999,7 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 81,
+  "calls": 83,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3993,7 +4007,7 @@
   "count": 4
  },
  "last_post_at": "2026-12-29T16:05:41+00:00",
- "last_fetch_at": "2026-12-29T16:30:54+00:00",
+ "last_fetch_at": "2026-12-29T17:00:57+00:00",
  "next_gap_minutes": 123,
  "health": {
   "sources": {
