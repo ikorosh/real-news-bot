@@ -3362,7 +3362,11 @@
   "https://stratosphereips.org/blog/2026/12/26/hunting-for-the-worm": "2026-12-29T02:50:39+00:00",
   "https://aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss": "2026-12-29T02:50:39+00:00",
   "https://aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss": "2026-12-29T02:50:39+00:00",
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5": "2026-12-29T02:50:39+00:00"
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5": "2026-12-29T02:50:39+00:00",
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2FpNEdHVktTNjBMSHg1UURyQWc0QTRySXpkLUFxLWYtSUJnVHlNN2dxZ0NCZURDbGtha3dxbTIxczFpTGN2aTlVYzI4NThBVEpyTkhPQ3RPTV9td19ZeVdJOVFjUnNrWE0tbmN3T2JOMXNqR2prQlNPcUFYR1BGejBBM21hdTlTUkx2VHhUYk9NS0U1Q2FEbXo4N01rRmVVVmRkd2tqSVBnYWlsRGFzbHBB?oc=5": "2026-12-29T03:15:47+00:00",
+  "https://engadget.com/2358525/pentagon-removes-cxmt-blacklist": "2026-12-29T03:15:47+00:00",
+  "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude": "2026-12-29T03:15:47+00:00",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWmlMLXhCcHI0RElyTWFDOFRqOS13Q0dGUkFXdm1TZ2x5OFRPQUJKbUJpVm9uanp5S2NlTjk5ZzZrNTBVdVZkamdUaTIyNU9tckZVZUlkU0dhSDk0a2xSQ0dMYjhVZmxXUUktYkFWZzJwcVVtbHZ5cTVfalIxcnZuRERoX2VSYkIwYjBieHpvTEhKNVpWLUU0NEVYRU5hck1sdllwRXp1VmRpRlhjLWFsMDJ5WE9wVUJ0N2VRdGdn?oc=5": "2026-12-29T03:15:47+00:00"
  },
  "queue": [
   {
@@ -3788,7 +3792,7 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 9,
+  "calls": 10,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3796,7 +3800,7 @@
   "count": 6
  },
  "last_post_at": "2026-12-28T20:01:19+00:00",
- "last_fetch_at": "2026-12-29T02:50:39+00:00",
+ "last_fetch_at": "2026-12-29T03:15:47+00:00",
  "next_gap_minutes": 123,
  "health": {
   "sources": {
@@ -3861,7 +3865,7 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "DeepMind YouTube": {
@@ -3869,7 +3873,7 @@
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Tesla YouTube": {
