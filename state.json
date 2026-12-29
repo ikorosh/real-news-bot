@@ -4011,6 +4011,12 @@
    "title_fa": "نفوذ به محیط تست گوگل و دسترسی غیرمجاز به کدهای Gemini 4",
    "at": "2026-12-29T18:05:37+00:00",
    "message_id": 109
+  },
+  {
+   "title": "[edu tool] agnes-video-generator",
+   "title_fa": "معرفی Agnes Video Generator؛ ابزاری رایگان برای ساخت ویدیو با هوش مصنوعی",
+   "at": "2026-12-29T19:50:49+00:00",
+   "message_id": 110
   }
  ],
  "posted": {
@@ -4019,7 +4025,7 @@
   "topics": {
    "ai_tech": 6
   },
-  "edu": 0
+  "edu": 1
  },
  "inbox": {
   "offset": 946222560,
@@ -4033,23 +4039,24 @@
    "https://github.com/hacksider/Deep-Live-Cam",
    "tip:few-shot-learning",
    "https://github.com/debpalash/VoiceStudio",
-   "tip:xml-tag-structuring"
+   "tip:xml-tag-structuring",
+   "https://github.com/lcy362/agnes-video-generator"
   ],
-  "last_kind": "tip",
-  "last_try_at": "2026-12-27T20:05:41+00:00"
+  "last_kind": "tool",
+  "last_try_at": "2026-12-29T19:50:49+00:00"
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 100,
+  "calls": 102,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-29",
-  "count": 6
+  "count": 7
  },
- "last_post_at": "2026-12-29T18:05:37+00:00",
+ "last_post_at": "2026-12-29T19:50:49+00:00",
  "last_fetch_at": "2026-12-29T19:30:59+00:00",
- "next_gap_minutes": 105,
+ "next_gap_minutes": 122,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4287,6 +4294,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
