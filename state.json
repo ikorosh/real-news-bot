@@ -1,24 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://youtube.com/shorts/XBz1yGo2NH4": "2026-12-22T19:30:57+00:00",
-  "https://openai.com/index/chatgpt-financial-services-updates": "2026-12-22T19:30:57+00:00",
-  "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer": "2026-12-22T19:30:57+00:00",
-  "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work": "2026-12-22T19:30:57+00:00",
-  "https://interestingengineering.com/science/worlds-second-highest-telescope-mirrors": "2026-12-22T19:30:57+00:00",
-  "https://newatlas.com/automotive/snowdog-monsterdog-amphibious-4x4-wetlands": "2026-12-22T19:30:57+00:00",
-  "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help": "2026-12-22T19:30:57+00:00",
-  "https://electrek.co/2026/12/22/bmw-drops-another-ev-but-youll-like-its-replacement-even-more": "2026-12-22T19:30:57+00:00",
-  "https://engadget.com/2347928/ios-27-vs-ios-26-performance-comparison": "2026-12-22T19:30:57+00:00",
-  "https://zoomit.ir/biology/473588-biologically-immortal-ancient-trees-longevity": "2026-12-22T19:30:57+00:00",
-  "https://t.me/perplexity/1351": "2026-12-22T19:30:57+00:00",
-  "https://ytn.co.kr/_ln/0101_202612210506556264": "2026-12-22T19:30:57+00:00",
-  "https://news.ycombinator.com/item?id=51010756": "2026-12-22T19:30:57+00:00",
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRTZqQWEzTjBHOEV5b3YxOU9RNVNlZ25nVnRTUE9odXFlY2xEVUs3VDBxd0F0blhpYWVGeVNnM0FjNFl0Z01Db1hCcjFoUzFxazJ5VWJESGxuSXVwZkQxTzVaWkRZRzF4NzBaeHFEd2hfMG9XMzRYQW44TFZjZlh2Z0kyWXhkOEF6Yk5SMnpVVEJNLTlpVW5POU5qU3BpV0dTanQtUWdmM1dKV19vMmV6Y3JjeFFkQQ?oc=5": "2026-12-22T19:30:57+00:00",
-  "https://aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss": "2026-12-22T19:30:57+00:00",
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUhnZnk0V1BiN1hpSGk5blZkdEswcjRpRXlzdVNPMTVPUHNXR28zOExNREpUcU9iRzdHR1lCekMtQlpDMnV2R1VoTW1jWmVESlhfSjZxRjdVeEZ3NmFOLV94SmQtYUF3Mm1KZi1udDY4QnBiMHZJZjEzcVhOTWRhX08zbTJfeERWTW5wcHZhXzVaZ0lzdzBDSFVXLU8tcTJCTXkyWg?oc=5": "2026-12-22T19:30:57+00:00",
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFZUeFBsQ2gzX091eTB0MEFtLUpJVFBqRF9IMDVDWlB6Vm5fRUNYVGpWZlI2RlVXcFdFYWhnTVhFTHhWVjhuRG52ZGF5M1J1RE9fSFc3alBsN0ZHaGpGTnhPbUJNeFNGbkMwZG9CekF3UENpckd6Mm1TQXN0ODIwOExfb2dzSGJvYTFKN1NRcnlaSE9VRjNNRWpZSzE5TndxZmVZU0I0bw?oc=5": "2026-12-22T19:30:57+00:00",
-  "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5": "2026-12-22T19:30:57+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13636": "2026-12-22T20:01:03+00:00",
   "https://youtube.com/watch?v=LTjFyjJPhA0": "2026-12-22T20:01:03+00:00",
   "https://youtube.com/watch?v=3Zat8CbqKqw": "2026-12-22T20:01:03+00:00",
@@ -3439,7 +3421,20 @@
   "https://aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss": "2026-12-29T19:00:56+00:00",
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlJyMzdRZERIOExSak1XOExyT0dvQUwwUDloSGw2SVphUVpITmRHMXF3Tm15VUZBY0F2aXg5QWw2R2UySm1zb1Q4Wmx5Z1REaHdwcVdNTlp3VG5OdjA5Z1NFdU5aaDROcFphLVZNSnpXWjYtZ2hzcnJYS0RTSk9LeTdWNGxwMkR1N09aeGRGS3ZVd3JKR2l0UzFOT0tuQUk3ZjltY2MwanpfTGZ4eTZr?oc=5": "2026-12-29T19:00:56+00:00",
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPak94RURJMWtpakc2VlVJZS1aMWpXSjVxb0ZGWWVjaXEzWUtkN2RsUjkweC1sbVJpWC1VVXI3bzJ6OVZpeG02SWxyaTZpMFg2LU8ySFFNN0t2Tm9qRl9IdHdobDVGdHpYYmdaUzNmQVZNQWlMRmJrTk53ZVNFVEhELWxIQjlVbkt4VjMySXk1SEhDQkZkTjVqM3JOY1NjcXFkcS02UmxycUxnekpJbUpPbWt6TnlmTjhJN3FV?oc=5": "2026-12-29T19:00:56+00:00",
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTRSMnZlZkt2WGdEMkVpQ25yWkVxUUQ4emtZRE9IUF8xTmllR1BHOGZjVUdXcVVNZGFOby1qWEp3RHhWWFVTV1hmUVVtWm1OLTZfTFBuMmRLZVExQ25TU2NDeHh5cndkWFVjNjBkUlh5MFFmN0ZlWUtOZFh2a2sxRzI5aW9KbE1PWHhEWk5fZmMxM25HOFpSdW5CZ2lhSVpnZzJBVjY3emZaQQ?oc=5": "2026-12-29T19:00:56+00:00"
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTRSMnZlZkt2WGdEMkVpQ25yWkVxUUQ4emtZRE9IUF8xTmllR1BHOGZjVUdXcVVNZGFOby1qWEp3RHhWWFVTV1hmUVVtWm1OLTZfTFBuMmRLZVExQ25TU2NDeHh5cndkWFVjNjBkUlh5MFFmN0ZlWUtOZFh2a2sxRzI5aW9KbE1PWHhEWk5fZmMxM25HOFpSdW5CZ2lhSVpnZzJBVjY3emZaQQ?oc=5": "2026-12-29T19:00:56+00:00",
+  "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai": "2026-12-29T19:30:59+00:00",
+  "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdzhGbHdMdmU2WFR3LXFrcXJ6aW1pVHA2LVBYX1dyN05BaWdVejBFemhQdjhpcW1jRGdNdXBqaUhJenUtdTMzRlBvajBUR0dKNUgxLWQtM2dmRm9ibENySko0UUFqdnhoVWVibUl2aDVaS2Z0S2U3XzNEV0p5YWZjWVRiWmhRSUdkZ0llU1Nsam5KYTBDUnBjekpubW1SRlo5cUtRYXhEbDJlcmRWYUxoMEh1LVBoY2hNNE1mb0QyaWoxMnc5cjgxS0NpTG5DWEFuREsydzRKeGx2QTZEWHpBVkVGSGZNdEFsc2NiMk1VYmx5YXBsMkFF?oc=5": "2026-12-29T19:30:59+00:00",
+  "https://interestingengineering.com/energy/wind-farm-power-million-homes": "2026-12-29T19:30:59+00:00",
+  "https://electrek.co/2026/12/29/lucid-offering-up-to-16000-off-gravity-ev-deals-wont-return-in-2027": "2026-12-29T19:30:59+00:00",
+  "https://engadget.com/2355965/macbook-pro-settings-help-boost-productivity": "2026-12-29T19:30:59+00:00",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMXlwd3lVQ1JTeUgxTmZiWktha0c2UThBRjgzOG8wS3NQTWs4OUQ2OE52TUFaQm5wM21JRGEwand3eVljWGJ0ei1oSDUxSVV6OE15R05XUVhPRV9FOFBVUG5jTllYbEM0b292YkpGY3kyMFpsWGxGaDEtNGFhV2RUa191em12VFNLdy0tbmhWaWpGRkE?oc=5": "2026-12-29T19:30:59+00:00",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMkg1Q2lsLW5GMld2ZGRBVkxSX2pNTjZjUU4yOEpaZVR3aHJCZGZUdkZGQXJodURyRC1pRVh6QlZVN1p2TmJjZ3NqOEg3bW41Z1J6UWtNeDllSEJrcE5LSE9HRGU1YnRDcmc2N1JUMWtIZFZBanNYeDU4WkRveUF6VGo0RWZZTjEwTXY0Q29Ecy1hV1E?oc=5": "2026-12-29T19:30:59+00:00",
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWTMyUFNuYXVwaDFSTVV0Zk9xNjJZY2pPa09Bd1o4cE9fV1llWGtEU2VrOWxycHZVbEFqT1RjN0RsQnZHMW4zTlREeDRMMmJEckJKQm9mUlVINVk3M0tmTkhFQ2ZuZDZHRjE4eFpGd1JJWktSQmd6a0V5QWhFZC02MDdwUHZfMkc5VjFpbVdFTHpvcTAzaGc?oc=5": "2026-12-29T19:30:59+00:00",
+  "https://zoomit.ir/biology/473758-weird-animal-discoveries-2026": "2026-12-29T19:30:59+00:00",
+  "https://osano.ai/words/anthropic-is-evil": "2026-12-29T19:30:59+00:00",
+  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcTVad1I3bEhEenNwcjRPZFVXSHpZOEhtRzlHd2VEUFlxY2xacnhxWmd1Smw0Z2MzLWN0dVF6U3VTVjNLMEJOUnZBeGlYZEU2SUZUSjZxYnBGdUtqVHNIMFowbU1zSHRzRV9GS3kyaHhwV3h5Sm5LTEE0c3RjcGlBbFZXS2hjNkRJdTRpQ2U4U2JmcWZaNTFDcTJCOWRqOF9uR3FqSS1CZ3dndXlvanpscFJWM200QlBXaHhsNDhoZWt6anhFLVExT2l2dG9PVkh1bUdqZl8taGs4YnhTUy00?oc=5": "2026-12-29T19:30:59+00:00",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGlUU2pmVngxVF9mS09ONnJ2S1pldVRGQkdZMzNIek1KMV9Kb281NUM3azFNZXN4ZW00MHJlLVM5SVExMXMxbFk5Ql9SRFN3VzQtelIxSTNCZExvdG5tN1daYUk2ZlpkZ1lXQ3VaY1RIRDktSXNxVkprUEdaNW9JS2s3Z2dVMnEtQURBaW5YR3Atdmx4d19Oc3BjX2VOQjRMSi1GbWNB?oc=5": "2026-12-29T19:30:59+00:00",
+  "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5": "2026-12-29T19:30:59+00:00"
  },
  "queue": [
   {
@@ -3830,6 +3825,74 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMXlwd3lVQ1JTeUgxTmZiWktha0c2UThBRjgzOG8wS3NQTWs4OUQ2OE52TUFaQm5wM21JRGEwand3eVljWGJ0ei1oSDUxSVV6OE15R05XUVhPRV9FOFBVUG5jTllYbEM0b292YkpGY3kyMFpsWGxGaDEtNGFhV2RUa191em12VFNLdy0tbmhWaWpGRkE?oc=5",
+   "title": "AI tool updates, Dec 29: DeepSeek Search API image search, ETA-RL-27B and 5 more",
+   "summary": "AI tool updates, Dec 29: DeepSeek Search API image search, ETA-RL-27B and 5 more OpenTools",
+   "published": "2026-12-29T18:34:45+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMXlwd3lVQ1JTeUgxTmZiWktha0c2UThBRjgzOG8wS3NQTWs4OUQ2OE52TUFaQm5wM21JRGEwand3eVljWGJ0ei1oSDUxSVV6OE15R05XUVhPRV9FOFBVUG5jTllYbEM0b292YkpGY3kyMFpsWGxGaDEtNGFhV2RUa191em12VFNLdy0tbmhWaWpGRkE?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMXlwd3lVQ1JTeUgxTmZiWktha0c2UThBRjgzOG8wS3NQTWs4OUQ2OE52TUFaQm5wM21JRGEwand3eVljWGJ0ei1oSDUxSVV6OE15R05XUVhPRV9FOFBVUG5jTllYbEM0b292YkpGY3kyMFpsWGxGaDEtNGFhV2RUa191em12VFNLdy0tbmhWaWpGRkE?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "آپدیت‌های جدید ابزارهای هوش مصنوعی؛ از جستجوی تصویری تا مدل‌های جدید",
+   "summary_fa": "امروز چند ابزار هوش مصنوعی آپدیت‌های مهمی دریافت کردن. مهم‌ترین خبر، اضافه شدن قابلیت جستجوی تصویری به DeepSeek Search API هست که به کاربران اجازه می‌ده با استفاده از عکس، نتایج دقیق‌تری بگیرن.\n\nعلاوه بر این، مدل جدید ETA-RL-27B هم معرفی شده که در پردازش‌های متنی عملکرد بهینه‌ای داره. این ابزارها برای توسعه‌دهنده‌ها و کسانی که با APIهای هوش مصنوعی کار می‌کنن، کاربردیه و می‌تونن همین الان از طریق پلتفرم‌های مربوطه بهشون دسترسی داشته باشن.",
+   "emoji": "🛠",
+   "image_prompt": "A sleek, modern workspace in a 16:9 frame featuring a holographic interface floating above a desk. The interface displays various data nodes and image recognition grids connecting to a central glowing orb. A pair of hands is interacting with the light beams, manipulating the flow of information. The scene is clean and minimalist, focusing on the digital connection between the user and the AI tools. The glowing orb in the center acts as the primary light source, illuminating the surrounding tech components.",
+   "added_at": "2026-12-29T19:30:59+00:00",
+   "queued_at": "2026-12-29T19:30:59+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWTMyUFNuYXVwaDFSTVV0Zk9xNjJZY2pPa09Bd1o4cE9fV1llWGtEU2VrOWxycHZVbEFqT1RjN0RsQnZHMW4zTlREeDRMMmJEckJKQm9mUlVINVk3M0tmTkhFQ2ZuZDZHRjE4eFpGd1JJWktSQmd6a0V5QWhFZC02MDdwUHZfMkc5VjFpbVdFTHpvcTAzaGc?oc=5",
+   "title": "Perplexity drops token charges for DeepSeek V4.1 Flash and Amazon Ergo coding until January 31",
+   "summary": "Perplexity drops token charges for DeepSeek V4.1 Flash and Amazon Ergo coding until January 31 OpenTools",
+   "published": "2026-12-29T18:21:57+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWTMyUFNuYXVwaDFSTVV0Zk9xNjJZY2pPa09Bd1o4cE9fV1llWGtEU2VrOWxycHZVbEFqT1RjN0RsQnZHMW4zTlREeDRMMmJEckJKQm9mUlVINVk3M0tmTkhFQ2ZuZDZHRjE4eFpGd1JJWktSQmd6a0V5QWhFZC02MDdwUHZfMkc5VjFpbVdFTHpvcTAzaGc?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWTMyUFNuYXVwaDFSTVV0Zk9xNjJZY2pPa09Bd1o4cE9fV1llWGtEU2VrOWxycHZVbEFqT1RjN0RsQnZHMW4zTlREeDRMMmJEckJKQm9mUlVINVk3M0tmTkhFQ2ZuZDZHRjE4eFpGd1JJWktSQmd6a0V5QWhFZC02MDdwUHZfMkc5VjFpbVdFTHpvcTAzaGc?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "رایگان شدن استفاده از مدل‌های DeepSeek V4.1 Flash و Amazon Ergo در Perplexity",
+   "summary_fa": "سرویس Perplexity اعلام کرده که تا ۳۱ ژانویه، هزینه توکن برای استفاده از مدل‌های DeepSeek V4.1 Flash و Amazon Ergo رو حذف کرده. این یعنی کاربران می‌تونن بدون پرداخت هزینه اضافی، از این مدل‌ها برای کارهای برنامه‌نویسی و پردازش متن استفاده کنن.\n\nاین فرصت خوبی برای کسانی هست که می‌خوان قدرت این مدل‌ها رو در محیط Perplexity تست کنن. این پیشنهاد تا پایان ماه میلادی معتبره و بعد از اون، تعرفه‌های عادی دوباره اعمال می‌شه.",
+   "emoji": "🤖",
+   "image_prompt": "A digital dashboard displayed on a screen in a 16:9 frame, showing a graph of token usage dropping to zero. A stylized icon representing a coding assistant is visible next to the graph. The scene is set in a dark, professional office environment with soft ambient lighting. A glowing line on the graph, representing the cost, shines brightly as it hits the bottom of the chart. The overall atmosphere is one of efficiency and accessibility for developers.",
+   "added_at": "2026-12-29T19:30:59+00:00",
+   "queued_at": "2026-12-29T19:30:59+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [
@@ -4011,7 +4074,7 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 97,
+  "calls": 100,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -4019,7 +4082,7 @@
   "count": 6
  },
  "last_post_at": "2026-12-29T18:05:37+00:00",
- "last_fetch_at": "2026-12-29T19:00:56+00:00",
+ "last_fetch_at": "2026-12-29T19:30:59+00:00",
  "next_gap_minutes": 105,
  "health": {
   "sources": {
@@ -4052,7 +4115,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -4192,7 +4255,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
