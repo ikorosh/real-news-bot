@@ -3550,42 +3550,7 @@
    "message_id": 0
   }
  ],
- "waiting": [
-  {
-   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-   "title": "Mistral AI discloses breach, asks users to rotate credentials",
-   "summary": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 107 # Comments: 20",
-   "published": "2026-12-28T18:06:20+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-     "post_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "نشت اطلاعات در Mistral AI؛ کاربران رمز عبور خود را تغییر دهند",
-   "summary_fa": "شرکت Mistral AI اعلام کرده که بخشی از سیستم‌های اون‌ها دچار نشت اطلاعات شده. این نشت به‌طور خاص مربوط به کاربرانی هست که از سرویس Vibe Sandbox استفاده می‌کردن. این شرکت از تمام کاربرهای این سرویس خواسته که هرچه سریع‌تر اعتبارنامه‌ها و رمزهای عبور خودشون رو تغییر بدن.\n\nهنوز جزئیات دقیقی از میزان داده‌های لو رفته منتشر نشده، اما این اتفاق زنگ خطری برای امنیت سرویس‌های ابری هوش مصنوعی محسوب می‌شه. اگر در این پلتفرم حساب کاربری دارید، حتماً علاوه بر تغییر رمز، احراز هویت دومرحله‌ای رو هم فعال کنید.",
-   "emoji": "🛡",
-   "image_prompt": "A conceptual representation of a digital lock being compromised, with glowing data fragments leaking out from the keyhole. The background consists of a dark, abstract server room with rows of blinking lights. A single, bright, glowing keyhole stands out in the center of the frame, emitting a steady, intense light that illuminates the surrounding digital debris. The scene conveys a sense of urgency and technical vulnerability in a modern cloud infrastructure environment.",
-   "added_at": "2026-12-28T21:40:42+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  }
- ],
+ "waiting": [],
  "recent_published": [
   {
    "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
