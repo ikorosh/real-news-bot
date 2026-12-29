@@ -3385,7 +3385,11 @@
   "https://aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss": "2026-12-29T04:40:42+00:00",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxOS285aGF6Y2RBQVRXYUVZOXBiM09fM29lMmxnaEduUUlJWUhwcUNsclQzUGFxbV9FbzdYVzlTMXJ2dVB3QVhrRndraWhIVkVrTE9UblJja3hxdHE2NHpEV0VfMTVwck9IYmE3VUhQRm9KakZudzRURnl3STBrakk2OFdZcHQyQ1Z5VFNxd3laaWhFbFNPQnpYTXBDUnAwQQ?oc=5": "2026-12-29T04:40:42+00:00",
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSmFsT2d6UUw3Z3ZQOWlaT2R1UHJpeWxkOVpPbEdKOGxQdndFUHJHU1BNX1FzMEJMamVfVEVNdDFKeEowa1c2MlRmTENvWFNFQ3NDQ2RueEptUVV3UlNuMUJJbWZVc1BsWUQxcFZFSUV2LVNRZXlHSDk3d2RNaXhrZjByVHB6MmUxTHBTeHlhTHZDVWZCX1c3NC1mN2NacGcwVFZtMg?oc=5": "2026-12-29T04:40:42+00:00",
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1ptcnBuZTBUTThRSTRmMUZ3cjZ3WXBMdXBRbEdvSGJjLVpvOWZqRjhiaGl3RFRxbWc2V3o5U25oOEZnZFR5aUhOM0JYQUJTSzd6THZYT3pnWEdZOVJKRE9TVk11SVl0RXZWaFdyTUhySm4wN2lDVEJoSEJsV1A1QkVWZ005bE5sbGVRSHpLZzhhdkVRdjUzbVk5N3hqV1E?oc=5": "2026-12-29T04:40:42+00:00"
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1ptcnBuZTBUTThRSTRmMUZ3cjZ3WXBMdXBRbEdvSGJjLVpvOWZqRjhiaGl3RFRxbWc2V3o5U25oOEZnZFR5aUhOM0JYQUJTSzd6THZYT3pnWEdZOVJKRE9TVk11SVl0RXZWaFdyTUhySm4wN2lDVEJoSEJsV1A1QkVWZ005bE5sbGVRSHpLZzhhdkVRdjUzbVk5N3hqV1E?oc=5": "2026-12-29T04:40:42+00:00",
+  "https://interestingengineering.com/energy/all-nickel-prussian-blue-analog-proton-conductivity": "2026-12-29T05:10:39+00:00",
+  "https://interestingengineering.com/military/pentagon-jet-powered-drone-interceptors": "2026-12-29T05:10:39+00:00",
+  "https://yanirnulman.com/humane": "2026-12-29T05:10:39+00:00",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5": "2026-12-29T05:10:39+00:00"
  },
  "queue": [
   {
@@ -3700,7 +3704,7 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 15,
+  "calls": 16,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3708,7 +3712,7 @@
   "count": 6
  },
  "last_post_at": "2026-12-28T20:01:19+00:00",
- "last_fetch_at": "2026-12-29T04:40:42+00:00",
+ "last_fetch_at": "2026-12-29T05:10:39+00:00",
  "next_gap_minutes": 123,
  "health": {
   "sources": {
@@ -3773,23 +3777,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 4,
+    "failures": 5,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 3,
+    "failures": 4,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "The Verge": {
