@@ -1,20 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13614": "2026-12-22T17:30:53+00:00",
-  "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028": "2026-12-22T17:30:53+00:00",
-  "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london": "2026-12-22T17:30:53+00:00",
-  "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china": "2026-12-22T17:30:53+00:00",
-  "https://tomshardware.com/pc-components/ddr5/longsys-fights-memory-shortages-with-new-lpdimm-form-factor-lpddr5x-comes-to-sodimm-style-modules": "2026-12-22T17:30:53+00:00",
-  "https://engadget.com/2347910/spam-calls-use-your-area-code-why": "2026-12-22T17:30:53+00:00",
-  "https://tomshardware.com/pc-components/ram/g-skill-flare-x5x-ddr5-6000-c36-2x16gb-review": "2026-12-22T17:30:53+00:00",
-  "https://zoomit.ir/ai-articles/473638-existential-pleas-ai-agents-philosophers-featured": "2026-12-22T17:30:53+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss": "2026-12-22T17:30:53+00:00",
-  "https://bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss": "2026-12-22T17:30:53+00:00",
-  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTNJNWdNaFpFNFRJcWsxYTZGbjhMZC1qVjZPQm9NU3drcUljcGZibm8yb1ZiemJSOWRvSlN4ckdSNkJQWExPZnBfWFh2R0QyZl9YWWU4YlF2S0JOUEcxLTdpNFJUU2NUcm5HQmUxRGgwbWY2dlk0ZUdmNzlKS3V6UzRnWHNVXy0xTlZPbkRQc2ZsLXhHQ3lEbi1TTQ?oc=5": "2026-12-22T17:30:53+00:00",
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPXzVOMjlSU0dBcTJzcHBrQ1dxdjU5SHhtUDB5aTJEZ2R1V1FmdmE0dVEzSkEyeUdvdGpyTGFkamlYYVJMRXBYS2RUaEF2bDVQX1c3SlJ2RDh3Sl85V0Q0S3RQZDRjUG1XM2QwdzZhNHNSbDIwRlVDM1N5QkI4RFNGNGRaX0lER3djVWw5NEFIQ2VEcURUelJhTDdMMllGT3BRbnBZaURYUm04aExwR1prNkZzYy1fc2t0?oc=5": "2026-12-22T17:30:53+00:00",
-  "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTVIQW9jSTJuR1l1M1dIdi1pUFlGNWR1YW5iZFYtcU9NcnF2c1FSNG9hNjJ1dndhQWFDQVlRdWNGa2dmSXg3U0gxYmF2S1ZjZjVaTEhQaEZHU2dGdzk2YmVFQmQyV2YwUjh5ZV9Db0ViT2V0QU01M05KRVRvemdLblhvemQzaUo1N2xOY19mbEJfbUJkMGVDWVI3WkI1eFpQV2JSWkN6anVIcVJBUU1qVU9iTjRlbGlqM3ZkcQ?oc=5": "2026-12-22T17:30:53+00:00",
-  "https://bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss": "2026-12-22T17:30:53+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13627": "2026-12-22T18:01:03+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13623": "2026-12-22T18:01:03+00:00",
   "https://theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale": "2026-12-22T18:01:03+00:00",
@@ -3969,15 +3955,15 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 83,
-  "consecutive_failures": 0
+  "calls": 85,
+  "consecutive_failures": 2
  },
  "ai_images": {
   "date": "2026-12-29",
   "count": 4
  },
  "last_post_at": "2026-12-29T16:05:41+00:00",
- "last_fetch_at": "2026-12-29T17:00:57+00:00",
+ "last_fetch_at": "2026-12-29T17:30:53+00:00",
  "next_gap_minutes": 123,
  "health": {
   "sources": {
