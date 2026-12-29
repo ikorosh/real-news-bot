@@ -1,30 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982": "2026-12-22T13:30:59+00:00",
-  "https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": "2026-12-22T13:30:59+00:00",
-  "https://theregister.com/science/2026/12/22/iss-has-cooling-loop-issues-nauts-reconfigure-jumper-cables-to-shift-thermal-load/5318141": "2026-12-22T13:30:59+00:00",
-  "https://engadget.com/2347151/iphone-status-bar-tfw-explained": "2026-12-22T13:30:59+00:00",
-  "https://zoomit.ir/iran-news/473631-tehran-province-electricity-gas-winter-consumption": "2026-12-22T13:30:59+00:00",
-  "https://digiato.com/smart-home-appliances/samsung-unveils-new-soundbar-ahead-of-ces-2027": "2026-12-22T13:30:59+00:00",
-  "https://digiato.com/business/musk-spacex-shares-trump-accounts-children": "2026-12-22T13:30:59+00:00",
-  "https://news.ycombinator.com/item?id=51004044": "2026-12-22T13:30:59+00:00",
-  "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act": "2026-12-22T13:30:59+00:00",
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU042ZWpGOFBkYzZhbHBhYTFkNGxsQ1JlYmxzR2JhYkZhcXJJSFJWZUNJNGRlVVBTT1ppUFU4cGVQLTRSSVhXcTJWa0VraTlMWVRXT3dJUHdvclVZcDZZbUx4Nk5TZzJyOXpNeENTS2lrNzZKV253dzBxNlJYVXdNS3VhSGhyQmFLVmFxWmdkQ0pxVWNCb0E?oc=5": "2026-12-22T13:30:59+00:00",
-  "https://aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do?traffic_source=rss": "2026-12-22T13:30:59+00:00",
-  "https://aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss": "2026-12-22T13:30:59+00:00",
-  "https://aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss": "2026-12-22T13:30:59+00:00",
-  "https://bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss": "2026-12-22T13:30:59+00:00",
-  "https://bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss": "2026-12-22T13:30:59+00:00",
-  "https://aljazeera.com/sports/2026/12/22/al-hilals-watkins-dismisses-premier-league-return-amid-man-united-link?traffic_source=rss": "2026-12-22T13:30:59+00:00",
-  "https://bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss": "2026-12-22T13:30:59+00:00",
-  "https://bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss": "2026-12-22T13:30:59+00:00",
-  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRHVySDhHdTdmaWp1dWtmcTRVYUEtcnZOdmFfRUt1Qm9rOFpwSXd5RnJDdnpTRnJhSXltVjk2bWFpajFnQUs1enpMOGVLb1BJMWVsb01adWxjUXkwa3JDakJwc0JmaEE2cU02bVhzclpyMG5EbmJfSm9zLS1BaXRIWGpHUFV0R0txUFgyQVAxSHZkOEhRcjRfQjBKazJSN1h3dnJSZnVUNkhrRkNIWl8wU3A1Q1hQaTJFNUxGZFQ0S1ZyOTVieVlocHFZY2lZNnkz?oc=5": "2026-12-22T13:30:59+00:00",
-  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5": "2026-12-22T13:30:59+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss": "2026-12-22T13:30:59+00:00",
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5": "2026-12-22T13:30:59+00:00",
-  "https://aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season?traffic_source=rss": "2026-12-22T13:30:59+00:00",
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbktOcEpoYmF0TG5rbFhzTkM0RVRfWFpRLUdGQ3NGOG0tbk4xeHh4eHI1UXNlbVNmVDZHNHRMUnhlNGh3RHNTb3FwVEdpNjI1TlRkeERoODhZNWJNZXdfUXVIQWw2LXZKOW1jT01IUEcxZVF4TXdiTEoyTEliUzZkWVNEWm01Y0dTX2tXRFYtNHRXYVN5ZHBYNzFxU3RhNElFQTktVEFUUnk2Q0RxeXZR?oc=5": "2026-12-22T13:30:59+00:00",
   "https://digiato.com/internet-network/major-xbox-live-outage-sign-in-gta-6": "2026-12-22T14:01:02+00:00",
   "https://zoomit.ir/iran-news/473637-iran-mp-salary-increase-proposal-budget-1406": "2026-12-22T14:01:02+00:00",
   "https://dexerto.com/entertainment/sea-lion-wanders-onto-california-highway-before-relaxing-on-someones-couch-3438110": "2026-12-22T14:01:02+00:00",
@@ -3462,43 +3438,25 @@
   "https://notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html": "2026-12-29T13:01:01+00:00",
   "https://aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss": "2026-12-29T13:01:01+00:00",
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTzNHaTA0Z3l5bzByN0hiUFdJQThVQU56c1BCeS01MFZHQWhFY2lJYUlJVjBnX3o4SWptYkNwc3JCMm5Zc3ZaVjA3WUpoOHpFekp1RGxpQUlFWHUzaUZqTEc3NzdpV1FUSV8yNnZ2ako0NGhMYV9naU1VTVpzMjZ5X0J3bklmcFJVa3dQTmJObFFaNk9hRmQ3cGF5OHVIUjRiYW5oTFFlNTNlNnc?oc=5": "2026-12-29T13:01:01+00:00",
-  "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbV9SdkxaZlBfeG5yZEdpRUgxVjNtMTBfa3BMZ0JsSDdLd2V3V2hYbzl3SkZpUUg4dkwtM1hYVmpmX0gwQUV4UFdkUkEwY2h4Y2hCSFNNRUV3V0tXOEIyd2lBSVVLZXRORC1BWGZsYkxOcXRSTmNKc2FfV0xUMVREVUlJRm1taE00RFBlNQ?oc=5": "2026-12-29T13:01:01+00:00"
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbV9SdkxaZlBfeG5yZEdpRUgxVjNtMTBfa3BMZ0JsSDdLd2V3V2hYbzl3SkZpUUg4dkwtM1hYVmpmX0gwQUV4UFdkUkEwY2h4Y2hCSFNNRUV3V0tXOEIyd2lBSVVLZXRORC1BWGZsYkxOcXRSTmNKc2FfV0xUMVREVUlJRm1taE00RFBlNQ?oc=5": "2026-12-29T13:01:01+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13801": "2026-12-29T13:31:05+00:00",
+  "https://tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas": "2026-12-29T13:31:05+00:00",
+  "https://interestingengineering.com/military/most-read-military-stories-2026": "2026-12-29T13:31:05+00:00",
+  "https://engadget.com/2354309/how-you-can-give-your-old-router-new-life-guest-network-access-point": "2026-12-29T13:31:05+00:00",
+  "https://interestingengineering.com/military/china-t-34-tank-j-8-jets": "2026-12-29T13:31:05+00:00",
+  "https://interestingengineering.com/innovation/brain-controlled-wheelchair-paralyzed-developer": "2026-12-29T13:31:05+00:00",
+  "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr": "2026-12-29T13:31:05+00:00",
+  "https://engadget.com/2358431/dear-john-ternus-how-to-lead-apple-in-2027": "2026-12-29T13:31:05+00:00",
+  "https://digiato.com/artificial-intelligence/anthropic-claude-secret-tracking-tool-backlash": "2026-12-29T13:31:05+00:00",
+  "https://zoomit.ir/biology/474013-why-plants-evolve-simple-leaves": "2026-12-29T13:31:05+00:00",
+  "https://zoomit.ir/report/474053-iran-ict-minister-cybersecurity-filtering": "2026-12-29T13:31:05+00:00",
+  "https://zoomit.ir/ai-articles/473959-google-gemini-cryptanalysis-safeguards": "2026-12-29T13:31:05+00:00",
+  "https://aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss": "2026-12-29T13:31:05+00:00",
+  "https://aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss": "2026-12-29T13:31:05+00:00",
+  "https://aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss": "2026-12-29T13:31:05+00:00",
+  "https://aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss": "2026-12-29T13:31:05+00:00"
  },
  "queue": [
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM25aWGVJbnlSb0FVenJFMWU5elQ0cHZmMHpCRUpOTUdRUHg4RGRjbHN4WWhIeENfNlZ1d0ptYVViRUhwYlVEblowSTNWdG5obVc4Y0NZSzFxV0dBTGcyNTZneDZPbC1KQ2tBUkFaUmhkOXUtcHU0TndPZVVLSHlxRkFzM0JGWWl2M2Yxc2xmRHVldUVVWXpUM1dpNGhibk13UGhJVURRaXYzUGRoUzY5WQ?oc=5",
-   "title": "Crypto Daily Brief: Cuba Announces Severing Diplomatic Ties with U.S., Kimi K3.2 Flash Model API Now Live",
-   "summary": "Crypto Daily Brief: Cuba Announces Severing Diplomatic Ties with U.S., Kimi K3.2 Flash Model API Now Live 深潮TechFlow",
-   "published": "2026-12-29T00:37:45+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM25aWGVJbnlSb0FVenJFMWU5elQ0cHZmMHpCRUpOTUdRUHg4RGRjbHN4WWhIeENfNlZ1d0ptYVViRUhwYlVEblowSTNWdG5obVc4Y0NZSzFxV0dBTGcyNTZneDZPbC1KQ2tBUkFaUmhkOXUtcHU0TndPZVVLSHlxRkFzM0JGWWl2M2Yxc2xmRHVldUVVWXpUM1dpNGhibk13UGhJVURRaXYzUGRoUzY5WQ?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM25aWGVJbnlSb0FVenJFMWU5elQ0cHZmMHpCRUpOTUdRUHg4RGRjbHN4WWhIeENfNlZ1d0ptYVViRUhwYlVEblowSTNWdG5obVc4Y0NZSzFxV0dBTGcyNTZneDZPbC1KQ2tBUkFaUmhkOXUtcHU0TndPZVVLSHlxRkFzM0JGWWl2M2Yxc2xmRHVldUVVWXpUM1dpNGhibk13UGhJVURRaXYzUGRoUzY5WQ?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل Kimi K3.2 Flash از Moonshot AI منتشر شد",
-   "summary_fa": "شرکت Moonshot AI مدل جدید Kimi K3.2 Flash رو برای استفاده توسعه‌دهندگان از طریق API منتشر کرده. این مدل نسخه بهینه‌شده و سریع‌تری از سری Kimi هست که برای پاسخ‌دهی آنی و پردازش‌های حجیم با هزینه کمتر طراحی شده.\n\nاین مدل جدید با تمرکز بر کاهش تاخیر در پاسخ‌دهی و افزایش کارایی در سناریوهای کاربردی مثل چت‌بات‌ها و تحلیل داده‌های متنی عرضه شده. توسعه‌دهندگان می‌تونن همین الان از طریق پلتفرم ابری Moonshot به این API دسترسی داشته باشن و اون رو در اپلیکیشن‌های خودشون به کار بگیرن.",
-   "emoji": "🤖",
-   "image_prompt": "A sleek, minimalist server rack glowing with a soft blue light in a dark, high-tech data center. In the foreground, a digital stream of binary code flows into a stylized, abstract neural network node. The scene is captured in a wide 16:9 frame, emphasizing the speed and connectivity of the new model. The central node glows with an intense, warm accent light, symbolizing the processing power of the new AI model.",
-   "added_at": "2026-12-29T01:30:48+00:00",
-   "queued_at": "2026-12-29T01:30:48+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
   {
    "url": "https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots/",
    "title": "Robots can now pinpoint their location without GPS – just by looking around",
@@ -3919,6 +3877,40 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://www.zoomit.ir/ai-articles/473959-google-gemini-cryptanalysis-safeguards/",
+   "title": "توانایی هوش مصنوعی در شکستن رمزنگاری، گوگل را به اعمال محدودیت‌های تازه واداشت",
+   "summary": "گوگل به‌منظور جلوگیری از سوءاستفاده از هوش مصنوعی برای شکستن پروتکل‌های رمزنگاری اینترنت، محافظ‌های امنیتی جدیدی به مدل‌های جمنای اضافه کرد.",
+   "published": "2026-12-29T13:00:00+00:00",
+   "source_name": "Zoomit",
+   "tier": "persian",
+   "topic_hint": "iran_internet",
+   "image_url": "https://api2.zoomit.ir/media/rogue-ai-destroying-barrier-6aca0e38d954a6144569d1f7?w=1920&q=75",
+   "sources": [
+    {
+     "name": "Zoomit",
+     "tier": "persian",
+     "type": "feed",
+     "url": "https://www.zoomit.ir/ai-articles/473959-google-gemini-cryptanalysis-safeguards/",
+     "post_url": "https://www.zoomit.ir/ai-articles/473959-google-gemini-cryptanalysis-safeguards/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 8,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "گوگل برای مقابله با تهدیدهای رمزنگاری، امنیت مدل‌های Gemini را ارتقا داد",
+   "summary_fa": "گوگل در واکنش به نگرانی‌های امنیتی درباره توانایی هوش مصنوعی در شکستن پروتکل‌های رمزنگاری، لایه‌های حفاظتی جدیدی به مدل‌های Gemini اضافه کرده است. این اقدام با هدف جلوگیری از سوءاستفاده‌های احتمالی از مدل‌های زبانی بزرگ برای حملات سایبری و نفوذ به سیستم‌های امنیتی انجام شده است.\n\nاین محافظ‌های امنیتی جدید به مدل اجازه می‌دهند تا درخواست‌های مربوط به تحلیل یا شکستن کدهای رمزنگاری پیچیده را شناسایی کرده و از پاسخ‌دهی به آن‌ها خودداری کند. این تغییرات بخشی از تلاش‌های گسترده‌تر گوگل برای افزایش ایمنی مدل‌های هوش مصنوعی در برابر کاربردهای مخرب است و از همین امروز برای کاربران و توسعه‌دهندگان فعال شده است.",
+   "emoji": "🛡",
+   "image_prompt": "A digital landscape representing a secure network, featuring a glowing, intricate geometric shield floating in the center. Behind the shield, abstract streams of binary code flow like a river. A silhouette of a person stands in the background, observing the structure. The shield emits a soft, pulsing light that acts as the primary accent color, illuminating the surrounding dark, tech-focused environment. The scene is wide and cinematic, emphasizing the contrast between the protective barrier and the complex data streams.",
+   "added_at": "2026-12-29T13:31:05+00:00",
+   "queued_at": "2026-12-29T13:31:05+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [
@@ -4144,7 +4136,7 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 59,
+  "calls": 62,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -4152,7 +4144,7 @@
   "count": 2
  },
  "last_post_at": "2026-12-29T10:35:47+00:00",
- "last_fetch_at": "2026-12-29T13:01:01+00:00",
+ "last_fetch_at": "2026-12-29T13:31:05+00:00",
  "next_gap_minutes": 135,
  "health": {
   "sources": {
@@ -4285,7 +4277,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4325,7 +4317,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Simon Willison": {
@@ -4377,11 +4369,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
