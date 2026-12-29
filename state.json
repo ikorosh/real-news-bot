@@ -3413,40 +3413,6 @@
  },
  "queue": [
   {
-   "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-   "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-   "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage points. The article Vague prompts are holding your AI coding agent back, new benchmark shows appeared first on The Decoder .",
-   "published": "2026-12-28T18:41:12+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/llm_coding.png",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-     "post_url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "تاثیر مستقیم دقت دستورات بر عملکرد مدل‌های هوش مصنوعی در برنامه‌نویسی",
-   "summary_fa": "نتایج بنچمارک جدید Senior SWE-bench نشان می‌دهد که مدل‌های هوش مصنوعی در کدنویسی چقدر به نحوه دستور دادن ما وابسته‌اند. در این آزمایش، ۱۸ مدل برتر هوش مصنوعی با دستورات مبهم و کوتاه به چالش کشیده شدند که نتیجه آن عملکرد ضعیف‌تر بود. مدل Claude Fable 5 به عنوان بهترین مدل، تنها توانست ۳۴.۶ درصد از وظایف را با کیفیت و دقت مطلوب انجام دهد.\n\nتحقیقات نشان می‌دهد که اگر دستورات دقیق و جزئیات فنی به مدل داده شود، نرخ موفقیت در حل مسائل برنامه‌نویسی به طور میانگین ۲۴.۶ درصد افزایش می‌یابد. این یعنی برای گرفتن خروجی حرفه‌ای از هوش مصنوعی، مهارت پرامپت‌نویسی و ارائه جزئیات دقیق به مدل، نقشی حیاتی در کیفیت نهایی کد دارد.",
-   "emoji": "🤖",
-   "image_prompt": "A conceptual representation of a digital brain connected to a complex web of glowing code lines. On one side, a blurry, fragmented cloud of data represents vague prompts. On the other side, a sharp, structured, and glowing geometric structure represents precise instructions. A classical statue head is positioned in the center, observing the transformation from chaos to order. The glowing core of the brain pulses with light, illuminating the surrounding lines of code in a dark, high-tech environment.",
-   "added_at": "2026-12-28T18:50:48+00:00",
-   "queued_at": "2026-12-28T18:50:48+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM25aWGVJbnlSb0FVenJFMWU5elQ0cHZmMHpCRUpOTUdRUHg4RGRjbHN4WWhIeENfNlZ1d0ptYVViRUhwYlVEblowSTNWdG5obVc4Y0NZSzFxV0dBTGcyNTZneDZPbC1KQ2tBUkFaUmhkOXUtcHU0TndPZVVLSHlxRkFzM0JGWWl2M2Yxc2xmRHVldUVVWXpUM1dpNGhibk13UGhJVURRaXYzUGRoUzY5WQ?oc=5",
    "title": "Crypto Daily Brief: Cuba Announces Severing Diplomatic Ties with U.S., Kimi K3.2 Flash Model API Now Live",
    "summary": "Crypto Daily Brief: Cuba Announces Severing Diplomatic Ties with U.S., Kimi K3.2 Flash Model API Now Live 深潮TechFlow",
