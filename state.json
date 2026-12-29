@@ -3451,7 +3451,23 @@
   "https://zoomit.ir/mobile/474058-caviar-nutcracker-iphone-18-pro": "2026-12-29T11:31:09+00:00",
   "https://digiato.com/artificial-intelligence/geoffrey-hinton-ai-chernobyl-2027-ban-open-weights": "2026-12-29T11:31:09+00:00",
   "https://digiato.com/iran-technology-news/national-id-card-physical-chip-no-longer-mandatory": "2026-12-29T11:31:09+00:00",
-  "https://bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss": "2026-12-29T11:31:09+00:00"
+  "https://bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss": "2026-12-29T11:31:09+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13800": "2026-12-29T12:00:57+00:00",
+  "https://theverge.com/entertainment/1055966/2026-movies-best-most-important": "2026-12-29T12:00:57+00:00",
+  "https://interestingengineering.com/energy/nuclear-powered-evs-chinas-geely-launches-hunt": "2026-12-29T12:00:57+00:00",
+  "https://wired.com/story/chromebooks-vs-windows-laptops": "2026-12-29T12:00:57+00:00",
+  "https://tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent": "2026-12-29T12:00:57+00:00",
+  "https://zoomit.ir/iran-news/474054-yal-series-broadcast-season-two": "2026-12-29T12:00:57+00:00",
+  "https://zoomit.ir/gaming/473958-retroid-pocket-flip-3-handheld": "2026-12-29T12:00:57+00:00",
+  "https://digiato.com/artificial-intelligence/canva-study-consumers-ai-generated-content": "2026-12-29T12:00:57+00:00",
+  "https://zoomit.ir/iran-news/474055-bank-account-money-transfer-risks": "2026-12-29T12:00:57+00:00",
+  "https://zoomit.ir/security/473985-china-warns-ai-crypto-malware": "2026-12-29T12:00:57+00:00",
+  "https://aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss": "2026-12-29T12:00:57+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/29/cristiano-ronaldo-urges-world-leaders-to-stop-the-wars?traffic_source=rss": "2026-12-29T12:00:57+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss": "2026-12-29T12:00:57+00:00",
+  "https://aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss": "2026-12-29T12:00:57+00:00",
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5": "2026-12-29T12:00:57+00:00",
+  "https://aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss": "2026-12-29T12:00:57+00:00"
  },
  "queue": [
   {
@@ -4104,7 +4120,7 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 52,
+  "calls": 54,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -4112,7 +4128,7 @@
   "count": 2
  },
  "last_post_at": "2026-12-29T10:35:47+00:00",
- "last_fetch_at": "2026-12-29T11:31:09+00:00",
+ "last_fetch_at": "2026-12-29T12:00:57+00:00",
  "next_gap_minutes": 135,
  "health": {
   "sources": {
@@ -4273,7 +4289,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
@@ -4285,7 +4301,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "Simon Willison": {
@@ -4337,7 +4353,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
