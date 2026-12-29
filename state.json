@@ -3389,7 +3389,14 @@
   "https://interestingengineering.com/energy/all-nickel-prussian-blue-analog-proton-conductivity": "2026-12-29T05:10:39+00:00",
   "https://interestingengineering.com/military/pentagon-jet-powered-drone-interceptors": "2026-12-29T05:10:39+00:00",
   "https://yanirnulman.com/humane": "2026-12-29T05:10:39+00:00",
-  "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5": "2026-12-29T05:10:39+00:00"
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5": "2026-12-29T05:10:39+00:00",
+  "https://zoomit.ir/time-tunnel/473683-shockley-rubber-raincoat-inventions-december-29": "2026-12-29T05:35:40+00:00",
+  "https://digiato.com/artificial-intelligence/anthropic-claude-mobile-apps-data-collection": "2026-12-29T05:35:40+00:00",
+  "https://bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss": "2026-12-29T05:35:40+00:00",
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5": "2026-12-29T05:35:40+00:00",
+  "https://bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss": "2026-12-29T05:35:40+00:00",
+  "https://bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss": "2026-12-29T05:35:40+00:00",
+  "https://bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss": "2026-12-29T05:35:40+00:00"
  },
  "queue": [
   {
@@ -3561,15 +3568,44 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://digiato.com/artificial-intelligence/anthropic-claude-mobile-apps-data-collection",
+   "title": "اعتراف و عقب‌نشینی آنتروپیک؛ جمع‌آوری اطلاعات دستگاه کاربران Claude متوقف شد",
+   "summary": "آنتروپیک می‌گوید اکنون درحال حذف داده‌های جمع‌آوری‌شده است. The post اعتراف و عقب‌نشینی آنتروپیک؛ جمع‌آوری اطلاعات دستگاه کاربران Claude متوقف شد appeared first on دیجیاتو .",
+   "published": "2026-12-29T05:26:00+00:00",
+   "source_name": "Digiato",
+   "tier": "persian",
+   "topic_hint": "iran_internet",
+   "image_url": "https://static.digiato.com/digiato/2026/12/Claude-App-and-Data-Flow-Interface.webp",
+   "sources": [
+    {
+     "name": "Digiato",
+     "tier": "persian",
+     "type": "feed",
+     "url": "https://digiato.com/artificial-intelligence/anthropic-claude-mobile-apps-data-collection",
+     "post_url": "https://digiato.com/artificial-intelligence/anthropic-claude-mobile-apps-data-collection"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 8,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "آنتروپیک جمع‌آوری داده از دستگاه کاربران Claude را متوقف کرد",
+   "summary_fa": "شرکت آنتروپیک اعلام کرده که جمع‌آوری اطلاعات از دستگاه کاربران سرویس Claude را متوقف کرده و در حال حذف داده‌های قبلی است. این تصمیم پس از انتقادات گسترده نسبت به حریم خصوصی کاربران گرفته شده است.\n\nاین شرکت تایید کرده که دیگر از داده‌های محلی دستگاه برای آموزش مدل‌های هوش مصنوعی استفاده نمی‌کند. این اقدام گامی مهم برای افزایش اعتماد کاربران به ابزارهای هوش مصنوعی است تا نگرانی‌ها درباره دسترسی غیرمجاز به فایل‌ها و اطلاعات شخصی روی سیستم‌های کاربران برطرف شود.",
+   "emoji": "🛡",
+   "image_prompt": "A digital silhouette of a human head in profile, composed of glowing circuit board patterns. A large, translucent shield icon floats in front of the head, partially obscuring it. In the background, a vast network of data streams flows horizontally across the frame. One central node within the circuit pattern on the head glows with a bright, intense accent color, symbolizing the cessation of data collection and the activation of privacy protections.",
+   "added_at": "2026-12-29T05:35:40+00:00",
+   "queued_at": "2026-12-29T05:35:40+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [],
  "recent_published": [
-  {
-   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-   "title_fa": "ابزار جدید انویدیا؛ تبدیل کد به صحنه‌های سه‌بعدی در بلندر",
-   "at": "2026-12-26T05:35:35+00:00"
-  },
   {
    "title": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens",
    "title_fa": "رقابت سنگین در قیمت‌گذاری مدل‌های هوش مصنوعی؛ Qwen در برابر DeepSeek",
@@ -3704,7 +3740,7 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 16,
+  "calls": 18,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3712,7 +3748,7 @@
   "count": 6
  },
  "last_post_at": "2026-12-28T20:01:19+00:00",
- "last_fetch_at": "2026-12-29T05:10:39+00:00",
+ "last_fetch_at": "2026-12-29T05:35:40+00:00",
  "next_gap_minutes": 123,
  "health": {
   "sources": {
@@ -3777,23 +3813,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 5,
+    "failures": 0,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 4,
+    "failures": 0,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "The Verge": {
