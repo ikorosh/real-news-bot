@@ -1,47 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13598": "2026-12-22T06:55:52+00:00",
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13597": "2026-12-22T06:55:52+00:00",
-  "https://newatlas.com/diet-nutrition/chili-weight-isnt-about-the-burn": "2026-12-22T06:55:52+00:00",
-  "https://engadget.com/2353629/house-votes-in-favor-of-death-bets-act": "2026-12-22T06:55:52+00:00",
-  "https://interestingengineering.com/science/laser-modifies-diamond-surfaces-quantum-sensing": "2026-12-22T06:55:52+00:00",
-  "https://interestingengineering.com/ai-robotics/rice-researchers-ultrafast-robot-motion-planning": "2026-12-22T06:55:52+00:00",
-  "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats": "2026-12-22T06:55:52+00:00",
-  "https://interestingengineering.com/military/mq-25a-stingray-unmanned-aircraft-first-flight": "2026-12-22T06:55:52+00:00",
-  "https://engadget.com/2353611/ftc-roblox-lawsuit": "2026-12-22T06:55:52+00:00",
-  "https://interestingengineering.com/ai-robotics/us-house-semiconductor-export-control-bill-china": "2026-12-22T06:55:52+00:00",
-  "https://newatlas.com/campervans/honda-next-kei-camper": "2026-12-22T06:55:52+00:00",
-  "https://engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16": "2026-12-22T06:55:52+00:00",
-  "https://newatlas.com/technology/table-salt-greener-grid": "2026-12-22T06:55:52+00:00",
-  "https://electrek.co/2026/12/21/made-in-america-toyotas-new-100-million-electric-forklift-factory": "2026-12-22T06:55:52+00:00",
-  "https://interestingengineering.com/ai-robotics/anthropic-two-week-pause-model-self-improvement": "2026-12-22T06:55:52+00:00",
-  "https://engadget.com/2347320/reasons-start-using-vpn": "2026-12-22T06:55:52+00:00",
-  "https://electrek.co/2026/12/21/maybe-robots-should-steal-some-jobs-minings-most-explosive-gigs-go-electric": "2026-12-22T06:55:52+00:00",
-  "https://digiato.com/artificial-intelligence/anthropic-new-ai-safety-safeguards-claude": "2026-12-22T06:55:52+00:00",
-  "https://zoomit.ir/iran-news/473616-smart-environmental-monitoring-tehran": "2026-12-22T06:55:52+00:00",
-  "https://zoomit.ir/wearables/473549-seiko-one-piece-heroines-watch": "2026-12-22T06:55:52+00:00",
-  "https://digiato.com/artificial-intelligence/linkedin-cofounder-anti-ai-students-mistake": "2026-12-22T06:55:52+00:00",
-  "https://digiato.com/artificial-intelligence/openai-gpt-6-2-cyber-security-model": "2026-12-22T06:55:52+00:00",
-  "https://zoomit.ir/os/473597-linux-7-4-hdmi-support": "2026-12-22T06:55:52+00:00",
-  "https://zoomit.ir/mobile/473587-iphone-18-flat-glass-back": "2026-12-22T06:55:52+00:00",
-  "https://zoomit.ir/time-tunnel/473396-ramanujan-first-cloned-cat-december-22": "2026-12-22T06:55:52+00:00",
-  "https://digiato.com/artificial-intelligence/openai-persimmon-chatgpt-loyalty-rewards": "2026-12-22T06:55:52+00:00",
-  "https://zoomit.ir/mobile/473593-mobile-phone-price-1405-10-01": "2026-12-22T06:55:52+00:00",
-  "https://courtlistener.com/docket/75533665/1/crum-v-xai-corp": "2026-12-22T06:55:52+00:00",
-  "https://t.me/hiaimediaen/3030": "2026-12-22T06:55:52+00:00",
-  "https://news.ycombinator.com/item?id=51000903": "2026-12-22T06:55:52+00:00",
-  "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T06:55:52+00:00",
-  "https://kimi.ai/blog/kimi-k3-2-flash": "2026-12-22T06:55:52+00:00",
-  "https://bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss": "2026-12-22T06:55:52+00:00",
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5": "2026-12-22T06:55:52+00:00",
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5": "2026-12-22T06:55:52+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss": "2026-12-22T06:55:52+00:00",
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSVZIWTAxWjVZUUdFcEJSSTdnTURBYVgzc3AzSFZqMUZnbWJHdGJ6eXpKWnYwbXVvT2E3QTY5RVVxZlRBM2h4YngyYjhHUGlQUm1ibFNrUEdDNTlmUVJNaTBMNGUzU1BRejVqN0JuSG4zOEVGdDFQby1oaWRfbkJ2c2FlYVh1YUppVFB0Mkt6M0JvbUNSUU9Rb0otTjA3bFU?oc=5": "2026-12-22T06:55:52+00:00",
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5": "2026-12-22T06:55:52+00:00",
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNmlUbzNwYVJMX0VsSk5sT2pfMnRHcWwzZ2VDbzRGaC15alNFSk4zbnNMR0ZOTzEzVlBFLXdGVmlleV9Lc3hHeHJjdjZiSmprb0Rpd3R1b2Y3eFlKTFd4U2NfVTFkTk9HanZEdkd0azlkTXdxMGlScFdoYkZpVGx6UEtSQllCLUNjY3FlU1g0MlhzbFJ3dGEyUTlBZWZ1ZVRnVmkzWVFOU2R0WHBJWjQtTWFVREJUdw?oc=5": "2026-12-22T06:55:52+00:00",
-  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr?oc=5": "2026-12-22T06:55:52+00:00",
-  "https://aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss": "2026-12-22T06:55:52+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13602": "2026-12-22T10:38:40+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13603": "2026-12-22T10:38:40+00:00",
   "https://wired.com/story/best-multi-use-air-purifier": "2026-12-22T10:38:40+00:00",
@@ -3409,7 +3368,18 @@
   "https://zoomit.ir/mobile/473954-iphone-duo-2-camera-leak": "2026-12-29T06:30:51+00:00",
   "https://emeraldbook.org/news/dec-2526-2": "2026-12-29T06:30:51+00:00",
   "https://openuncensored.com": "2026-12-29T06:30:51+00:00",
-  "https://aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss": "2026-12-29T06:30:51+00:00"
+  "https://aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss": "2026-12-29T06:30:51+00:00",
+  "https://newatlas.com/3d-printing/3d-metal-printer-skips-lasers-studio3e8-mesa1-kickstarter": "2026-12-29T07:01:09+00:00",
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xY3o4Zk1DbXB3LVJqWnhCWE5UdDFud09CbG5XbmdhaXVXTmVRT25NeDZhVUxDZGNHTEVOSWNuMlZ4bF9hbzM3bUtWZE8tdUFyVDNRdGJ6QzBzbHo2OUpRb0E0QnRfTlM2d2FxbFljRndqVndPMm5GclJR?oc=5": "2026-12-29T07:01:09+00:00",
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVFY3Nmpub1RJbDREQkpwVDFvSVF5SU15c3ZLX2dWNEFqbFFkX2FKYXVSMlRJOVpCZGtrdzVsV2ViSUM2cW9LRUprd1h2cHh2MWM0M0N1SzZJbEE4VFhPc3JSX1lKU3VMaEJkaHlnNWxkTmo5VXJsRTVuX0Q5ZzE1NzU5Y29kRkk?oc=5": "2026-12-29T07:01:09+00:00",
+  "https://zoomit.ir/economics/474019-gold-bitcoin-losses-tokenized-market": "2026-12-29T07:01:09+00:00",
+  "https://digiato.com/internet-network/students-hack-starlink-satellite-dish": "2026-12-29T07:01:09+00:00",
+  "https://zoomit.ir/car/474018-chery-arrizo-7-launched-china": "2026-12-29T07:01:09+00:00",
+  "https://zoomit.ir/iran-news/474026-sanjaq-survey-verbal-pricing-invoice": "2026-12-29T07:01:09+00:00",
+  "https://zoomit.ir/pr/474024-musicdel-iranian-music-platform-ux-review": "2026-12-29T07:01:09+00:00",
+  "https://digiato.com/artificial-intelligence/sony-playstation-privacy-policy-ai-training": "2026-12-29T07:01:09+00:00",
+  "https://aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss": "2026-12-29T07:01:09+00:00",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5": "2026-12-29T07:01:09+00:00"
  },
  "queue": [
   {
@@ -3620,11 +3590,6 @@
  "waiting": [],
  "recent_published": [
   {
-   "title": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens",
-   "title_fa": "رقابت سنگین در قیمت‌گذاری مدل‌های هوش مصنوعی؛ Qwen در برابر DeepSeek",
-   "at": "2026-12-26T07:01:05+00:00"
-  },
-  {
    "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
    "title_fa": "کشف هسته منطقی هوش مصنوعی با حذف ۹۷ درصد از نورون‌های مدل Qwen",
    "at": "2026-12-26T08:15:45+00:00"
@@ -3753,15 +3718,15 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 22,
-  "consecutive_failures": 1
+  "calls": 24,
+  "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-28",
   "count": 6
  },
  "last_post_at": "2026-12-28T20:01:19+00:00",
- "last_fetch_at": "2026-12-29T06:30:51+00:00",
+ "last_fetch_at": "2026-12-29T07:01:09+00:00",
  "next_gap_minutes": 123,
  "health": {
   "sources": {
@@ -3794,7 +3759,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3826,23 +3791,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 4,
-    "alerted": false
-   },
-   "NVIDIA YouTube": {
     "failures": 0,
     "alerted": false
    },
-   "Tesla YouTube": {
+   "NVIDIA YouTube": {
     "failures": 1,
     "alerted": false
    },
+   "Tesla YouTube": {
+    "failures": 0,
+    "alerted": false
+   },
    "Boston Dynamics YouTube": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "The Verge": {
@@ -3894,7 +3859,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -3990,7 +3955,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
