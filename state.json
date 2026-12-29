@@ -1,14 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13638": "2026-12-22T21:01:02+00:00",
-  "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws": "2026-12-22T21:01:02+00:00",
-  "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness": "2026-12-22T21:01:02+00:00",
-  "https://news.ycombinator.com/item?id=51010557": "2026-12-22T21:01:02+00:00",
-  "https://gradiated.com/library/train-your-own-decision-model": "2026-12-22T21:01:02+00:00",
-  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJFazJQc0xVRzBPSW1kbWtzaUxGNDkzNWl5NFF1VDlhSmgwYW1aeEFZOTNhRGdEaXpXTUhIUmdEdlV6dTllRDNHanBRM1pVXzVOVVFncHQybFJPM1k5bS0xR1NFOWhlWl9zcVE5b1YydXV6c1JYcXh3djEyR3k3RkJFZjRwVS0tOW9XQzZVNkY1cGxPZnNVaGFYMEE2T3lqcUNSTEdyaUFvdDlCVENKYW11RGVrWXVVb2Q2Wmk1QWxwakE?oc=5": "2026-12-22T21:01:02+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss": "2026-12-22T21:01:02+00:00",
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaTlYMC1LYklfOElMdkZzdXczWDZjaG5yNHpBSzY0VGZCblhLcFNvTDV6QUhXR2FFQnNvT2E4N2ZWYW1ybzNtVS04ZjNVTnJTOWhoM2VnTXhlUTRqYVFSdGI1WFlsOHJWMmpvcmZsVUIyQ3FDd09OUDA5U2NoTnhDdFpwMVEwTTBhNFJUeF9STXhjcUpOWU5VMHNTSVRaTFU?oc=5": "2026-12-22T21:01:02+00:00",
   "https://youtube.com/watch?v=Ja10jidCRf8": "2026-12-22T21:30:56+00:00",
   "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month": "2026-12-22T21:30:56+00:00",
   "https://interestingengineering.com/space/spacex-starship-historic-double-recovery": "2026-12-22T21:30:56+00:00",
@@ -3417,7 +3409,15 @@
   "https://aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss": "2026-12-29T20:30:49+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss": "2026-12-29T20:30:49+00:00",
   "https://aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss": "2026-12-29T20:30:49+00:00",
-  "https://bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss": "2026-12-29T20:30:49+00:00"
+  "https://bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss": "2026-12-29T20:30:49+00:00",
+  "https://tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks": "2026-12-29T21:01:06+00:00",
+  "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants": "2026-12-29T21:01:06+00:00",
+  "https://insideevs.com/news/820364/3000-byd-flash-charging-china": "2026-12-29T21:01:06+00:00",
+  "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective": "2026-12-29T21:01:06+00:00",
+  "https://johncodes.com/archive/2026/12-29-im-angry": "2026-12-29T21:01:06+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss": "2026-12-29T21:01:06+00:00",
+  "https://aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss": "2026-12-29T21:01:06+00:00",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObHdhZzdDcVlpQVltUF92cDBkNzYteF9rWkZrc1VIZUlWMVl6MkE2OGxBRzN6RmZYWjE4MFczb1hMN1hJcEZYZ3duaTRTQlh1NU5WejNfZkF6WXFGeVhWa3pWaGRRWWs4bHNVYVpuU011RGdpLUJBa2Uwell6dnRxcmw4cWtjVVlvQVVmU0t1QWk5TEhkREZoZ2RFSUcwOXRMdU95Z3ZxNHlaQVE?oc=5": "2026-12-29T21:01:06+00:00"
  },
  "queue": [
   {
@@ -4019,7 +4019,7 @@
  },
  "gemini": {
   "date": "2026-12-29",
-  "calls": 105,
+  "calls": 106,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -4027,7 +4027,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-29T19:50:49+00:00",
- "last_fetch_at": "2026-12-29T20:30:49+00:00",
+ "last_fetch_at": "2026-12-29T21:01:06+00:00",
  "next_gap_minutes": 122,
  "health": {
   "sources": {
@@ -4060,7 +4060,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -4160,7 +4160,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4200,7 +4200,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -4256,7 +4256,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
