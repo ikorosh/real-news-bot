@@ -3422,7 +3422,12 @@
   "https://aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss": "2026-12-30T04:30:55+00:00",
   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5": "2026-12-30T04:30:55+00:00",
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUVFeDFTczJtSWNBcEt3cE9rSUV5TjhxMHJlY3dxY0dpRUFOTXB6WlpkcE1YR0UyZzE0MHhvRHdHbkZEWlRyV2NNRWRfZXV5eVU2MEx5MzZHNl81ektTa19heEVNSk5lMXBHcE1KYXJJTFBZdWRacEhMTE42LWZaU2xpWXlQOXd4SjN2MWRsZzZXWHBLVWl1QlkxT19weWZwN0QtQzFfUEdZMVZP?oc=5": "2026-12-30T04:30:55+00:00",
-  "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHVNU3hrelRXS1RfWXFBOWF4UWtQaXZKVllYWkxWbkt5aGlnYXRZSVRsSkdXS0ZETHplMUlwaWRiWmlDbnlKZkExSUFHWE00QW54YWY2WngwOHY0U1lHV1FxU194UDdvUDhNUkdFLUtUMEZCd050SktxZG1hMTJybUtxUlUxUFlzVWVvbHJ1M3M1MmoweDd4bVFZUDh2UHdPbmFHbC0zcFo5U214TEU4c1BWUnpSRFUyYWUtWVAzVS1jRTJ5UjRZ?oc=5": "2026-12-30T04:30:55+00:00"
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHVNU3hrelRXS1RfWXFBOWF4UWtQaXZKVllYWkxWbkt5aGlnYXRZSVRsSkdXS0ZETHplMUlwaWRiWmlDbnlKZkExSUFHWE00QW54YWY2WngwOHY0U1lHV1FxU194UDdvUDhNUkdFLUtUMEZCd050SktxZG1hMTJybUtxUlUxUFlzVWVvbHJ1M3M1MmoweDd4bVFZUDh2UHdPbmFHbC0zcFo5U214TEU4c1BWUnpSRFUyYWUtWVAzVS1jRTJ5UjRZ?oc=5": "2026-12-30T04:30:55+00:00",
+  "https://interestingengineering.com/energy/cobalt-free-lithium-ion-battery-cathode-thermal-stability": "2026-12-30T04:55:57+00:00",
+  "https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-first-delivery": "2026-12-30T04:55:57+00:00",
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FMDdHQlFVVnpMTE9YRk9GaE5GenY5elpNZzRyakQxa0hmRVdGdEFzYi1uUEZtVXJsZ25meVVsVm5kZnJhQjAzdFN1N0NYb2ZhTDVfSlBMWHZZbk5qNXUyVVdrd2F2blhDbnUyRGtyNFFGTGVodVE?oc=5": "2026-12-30T04:55:57+00:00",
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUM0VmeFZ2SjF1RGJlVENLazFvbHZxWjRIYUlNMFlKal9sRW1ySS1UQWo4djh3cWpLcXJLWWFuWXBmdkllMTd2aVRhWF9YZFM5ZGRmN3pxZW5nWERXMjREbTVDeGF2RXRfM3ZTUw?oc=5": "2026-12-30T04:55:57+00:00",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR29CZDBZaGRTZUtSV1V6SlQzblJxQkV4dmQ2bDVtYWJCc25mSjFsNC1wZVJLRF94Y3ozOHZtOVc3LTdYbjZQZ092QlhaaVY0STZzN3hhQUpQeTlDV0pMbHc3SnZ5RXk0MU5iTTZsa2J2LWZRZ2NMU01Wb2drRHNUS3pPMDJHbDlsUFJQVUlQaFc?oc=5": "2026-12-30T04:55:57+00:00"
  },
  "queue": [
   {
@@ -3774,6 +3779,40 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-first-delivery",
+   "title": "1X’s NEO humanoid robot finally leaves the factory floor for first home deliveries",
+   "summary": "Humanoid robots are finally reaching people’s homes. 1X has started shipping its NEO robot, though...",
+   "published": "2026-12-30T04:40:15+00:00",
+   "source_name": "Interesting Engineering",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/neo-humanoi-robot-delivery.jpg",
+   "sources": [
+    {
+     "name": "Interesting Engineering",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-first-delivery",
+     "post_url": "https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-first-delivery"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 8,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "ربات انسان‌نمای NEO شرکت 1X راهی خانه‌ها شد",
+   "summary_fa": "شرکت 1X بالاخره تحویل ربات‌های انسان‌نمای NEO خودش رو به مشتریان خانگی شروع کرد. این ربات که برای کمک در کارهای روزمره طراحی شده، حالا از محیط کارخونه خارج شده و وارد فضای زندگی واقعی شده تا به عنوان یه دستیار هوشمند عمل کنه.\n\nاین ربات با تمرکز بر ایمنی و تعامل با انسان ساخته شده و می‌تونه کارهای فیزیکی سبک رو انجام بده. شروع عرضه این محصول نشون‌دهنده ورود جدی ربات‌های انسان‌نما به بازار مصرف‌کننده و تغییر سبک زندگی با کمک هوش مصنوعی و سخت‌افزارهای پیشرفته‌ست.",
+   "emoji": "🦾",
+   "image_prompt": "A sleek, modern humanoid robot standing in a bright, minimalist living room. The robot has a friendly, non-threatening design with soft curves and a neutral finish. It is interacting with a household object, like a chair or a table. Through a large window in the background, a soft daylight illuminates the scene. The robot's chest core glows with a steady, vibrant accent color, representing its active AI processor and internal power source.",
+   "added_at": "2026-12-30T04:55:57+00:00",
+   "queued_at": "2026-12-30T04:55:57+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [],
@@ -3925,7 +3964,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 16,
+  "calls": 18,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3933,7 +3972,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-29T19:50:49+00:00",
- "last_fetch_at": "2026-12-30T04:30:55+00:00",
+ "last_fetch_at": "2026-12-30T04:55:57+00:00",
  "next_gap_minutes": 122,
  "health": {
   "sources": {
@@ -4002,19 +4041,19 @@
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "The Verge": {
@@ -4066,7 +4105,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4094,7 +4133,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
@@ -4158,7 +4197,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
