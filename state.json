@@ -3452,40 +3452,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdW4xdFdMMDRBSWgwU3Z3NWNFUl94TllsSFJna3d3eXR1aE55ZDJpVFJKSzlFZEZBM2wwcVlhY1RkR092OC1zcE5VRDJSQnJJN3oxazNzWEw4bDV6dGVRX3Z5SjV4bDVjX0pJdjA1UDdkRld1cnNtRGdBX3o2bzRHU2praEIxb0FoaDliNHQ3QndQYUhVdXhTdE5n?oc=5",
-   "title": "Alibaba's Qwen-Audio-4 tops speech leaderboard, trained partly on own chips",
-   "summary": "Alibaba's Qwen-Audio-4 tops speech leaderboard, trained partly on own chips MLQ.ai",
-   "published": "2026-12-30T07:10:47+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdW4xdFdMMDRBSWgwU3Z3NWNFUl94TllsSFJna3d3eXR1aE55ZDJpVFJKSzlFZEZBM2wwcVlhY1RkR092OC1zcE5VRDJSQnJJN3oxazNzWEw4bDV6dGVRX3Z5SjV4bDVjX0pJdjA1UDdkRld1cnNtRGdBX3o2bzRHU2praEIxb0FoaDliNHQ3QndQYUhVdXhTdE5n?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdW4xdFdMMDRBSWgwU3Z3NWNFUl94TllsSFJna3d3eXR1aE55ZDJpVFJKSzlFZEZBM2wwcVlhY1RkR092OC1zcE5VRDJSQnJJN3oxazNzWEw4bDV6dGVRX3Z5SjV4bDVjX0pJdjA1UDdkRld1cnNtRGdBX3o2bzRHU2praEIxb0FoaDliNHQ3QndQYUhVdXhTdE5n?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل Qwen-Audio-4 علی‌بابا صدرنشین بنچمارک‌های صوتی شد",
-   "summary_fa": "مدل جدید Qwen-Audio-4 که توسط تیم هوش مصنوعی علی‌بابا توسعه یافته، موفق شده در صدر جدول رده‌بندی مدل‌های صوتی قرار بگیرد. این مدل در پردازش و درک محتوای صوتی عملکرد بسیار دقیقی از خود نشان داده است.\n\nنکته جالب اینجاست که بخشی از فرآیند آموزش این مدل روی تراشه‌های اختصاصی خود علی‌بابا انجام شده که نشان‌دهنده تلاش این شرکت برای کاهش وابستگی به سخت‌افزارهای خارجی در حوزه هوش مصنوعی است. این مدل در تست‌های استاندارد صوتی توانسته رقبای سرسخت خود را پشت سر بگذارد.",
-   "emoji": "🤖",
-   "image_prompt": "A high-tech server room interior with rows of glowing server racks. In the center, a stylized abstract representation of a sound wave made of light particles floats above a sleek, metallic silicon chip. A silhouette of a person stands in front of the server racks, observing the data flow. The sound wave glows with a bright, intense cyan light, casting reflections on the polished floor. The scene is wide and cinematic, emphasizing the scale of the hardware and the digital nature of the audio processing.",
-   "added_at": "2026-12-30T07:15:39+00:00",
-   "queued_at": "2026-12-30T07:15:39+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVBrd3NGMlU2cDNaRVdwRzFVQXEyNHVnQllLRkt5cjdSdlU2eGJtNVp3blVYY0t5YlA3dURFTWhYTkpISFVUUmpvSm9KYXBYbmRXOG12NFJ1M1Nsc3JZYVV2X1cyalBHTmlGQ1pOWlJURnhaT282OHJOcTJDY2dPeWVGbjIxTVdvWERDUk1BMmRWWTJo?oc=5",
    "title": "Alibaba Launches Qwen-Image-3.5 for Long Chains of Edits",
    "summary": "Alibaba Launches Qwen-Image-3.5 for Long Chains of Edits The Defiant",
