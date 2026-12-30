@@ -1,10 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13643": "2026-12-23T07:01:04+00:00",
-  "https://zoomit.ir/tv/473667-samsung-83-inch-qd-oled": "2026-12-23T07:01:04+00:00",
-  "https://zoomit.ir/ai-articles/473663-vivix-unveils-interactive-model-a12": "2026-12-23T07:01:04+00:00",
-  "https://zoomit.ir/ai-articles/473658-mathematicians-challenge-openai-millennium-prize": "2026-12-23T07:01:04+00:00",
   "https://interestingengineering.com/military/trident-missile-reaches-201-test-launches": "2026-12-23T07:30:53+00:00",
   "https://engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool": "2026-12-23T07:30:53+00:00",
   "https://wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place": "2026-12-23T07:30:53+00:00",
@@ -3440,74 +3436,6 @@
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmg3MVB5VTVtLVBMVWNNb1NCWlBJRi1EeVN5c1pVR3h3MnhRTzNKQWNkRm1wZVctVXNsbU9rYnpYYnN3VU10VldhTk5jWjV6SE9EV05raGJHZmRidmJrajhGa09qalBiR1BlcVNVdDBrd0ppaVZEMkpORnFSZWcxcWkwU19fVktQTmNQY2U2VkNBbWthak9YNEw2cUNhMUhfaXRyaWYtdDdqMXRP?oc=5": "2026-12-30T06:45:46+00:00"
  },
  "queue": [
-  {
-   "url": "https://www.zoomit.ir/ai-articles/473965-lusor-ai-agents-mobile-app-control/",
-   "title": "تحول در توسعه اپلیکیشن؛ هوش مصنوعی حالا می‌تواند اپ‌های واقعی آیفون و اندروید را کنترل کند",
-   "summary": "پروژه‌ی متن‌باز Lusor به عامل‌های هوش مصنوعی مانند کلاد و چت‌جی‌پی‌تی امکان می‌دهد اپلیکیشن‌های واقعی آیفون و اندروید را کنترل کنند.",
-   "published": "2026-12-29T18:50:00+00:00",
-   "source_name": "Zoomit",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://api2.zoomit.ir/media/ai-controlling-mobile-apps-6b3201728b16eacc813075f6?w=1920&q=75",
-   "sources": [
-    {
-     "name": "Zoomit",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://www.zoomit.ir/ai-articles/473965-lusor-ai-agents-mobile-app-control/",
-     "post_url": "https://www.zoomit.ir/ai-articles/473965-lusor-ai-agents-mobile-app-control/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "پروژه Lusor؛ کنترل مستقیم اپلیکیشن‌های موبایل توسط هوش مصنوعی",
-   "summary_fa": "پروژه متن‌باز Lusor ابزار جدیدی است که به مدل‌های هوش مصنوعی مثل Claude و ChatGPT اجازه می‌دهد اپلیکیشن‌های واقعی اندروید و آیفون را کنترل کنند. این یعنی هوش مصنوعی می‌تواند مثل یک کاربر واقعی، روی دکمه‌ها ضربه بزند، منوها را باز کند و کارهای مختلف را داخل اپ‌ها انجام دهد.\n\nاین پروژه برای توسعه‌دهندگان و کسانی که می‌خواهند اتوماسیون‌های پیچیده موبایلی بسازند بسیار کاربردی است. با استفاده از Lusor، مدل‌های زبانی می‌توانند رابط کاربری اپلیکیشن‌ها را ببینند و بر اساس آن تصمیم بگیرند که چه عملیاتی را اجرا کنند. این ابزار در گیت‌هاب در دسترس است و می‌توانید آن را برای تست قابلیت‌های اتوماسیون هوشمند روی گوشی خود امتحان کنید.",
-   "emoji": "🤖",
-   "image_prompt": "A smartphone screen floating in a dark digital space, displaying a complex app interface with various icons and buttons. A robotic hand made of glowing light particles is reaching out to tap a specific button on the screen. In the background, abstract lines of code and neural network nodes float in the air. The button being pressed glows with a vibrant, intense orange light, symbolizing the AI's active control over the mobile application interface.",
-   "added_at": "2026-12-29T19:00:56+00:00",
-   "queued_at": "2026-12-29T19:00:56+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
-   "url": "https://www.zoomit.ir/software-news/474059-microsoft-rebuilt-photos-ai-agents/",
-   "title": "مایکروسافت اعتراف کرد: نرم‌افزار گالری ویندوز ۱۱ با هوش مصنوعی بازطراحی شد",
-   "summary": "مایکروسافت اپ گالری ویندوز ۱۱ را از پایه و با اتکا به عامل‌های هوش مصنوعی بازنویسی کرد.",
-   "published": "2026-12-29T18:05:00+00:00",
-   "source_name": "Zoomit",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://api2.zoomit.ir/media/windows-11-photos-app-interface-6b3395afc21e5887fd46c3d1?w=1920&q=75",
-   "sources": [
-    {
-     "name": "Zoomit",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://www.zoomit.ir/software-news/474059-microsoft-rebuilt-photos-ai-agents/",
-     "post_url": "https://www.zoomit.ir/software-news/474059-microsoft-rebuilt-photos-ai-agents/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مایکروسافت اپ گالری ویندوز ۱۱ را با هوش مصنوعی بازطراحی کرد",
-   "summary_fa": "مایکروسافت بالاخره اپلیکیشن گالری ویندوز ۱۱ رو از پایه بازنویسی کرده و حالا هوش مصنوعی نقش اصلی رو توش بازی می‌کنه. این نسخه جدید با استفاده از ایجنت‌های هوشمند، مدیریت و جستجوی عکس‌ها رو خیلی هوشمندتر از قبل انجام می‌ده.\n\nاین تغییرات باعث می‌شه کاربرها بتونن خیلی راحت‌تر بین هزاران عکس جستجو کنن و حتی محتوای داخل تصاویر رو با دقت بالایی پیدا کنن. مایکروسافت می‌گه این بازطراحی برای این بوده که گالری ویندوز از یک نمایشگر ساده عکس، به یک ابزار هوشمند برای مدیریت خاطرات دیجیتال تبدیل بشه.",
-   "emoji": "🤖",
-   "image_prompt": "A wide 16:9 digital workspace scene showing a clean, modern computer interface on a screen. Floating above the screen are holographic thumbnails of various photographs, organized by an invisible intelligent system. A glowing, abstract neural network pattern connects the photos, representing the AI processing. A silhouette of a person is sitting in front of the screen, interacting with the floating images. The central neural network node glows with a bright, pulsating cyan accent color, illuminating the dark room.",
-   "added_at": "2026-12-29T19:00:56+00:00",
-   "queued_at": "2026-12-29T19:00:56+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
   {
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMXlwd3lVQ1JTeUgxTmZiWktha0c2UThBRjgzOG8wS3NQTWs4OUQ2OE52TUFaQm5wM21JRGEwand3eVljWGJ0ei1oSDUxSVV6OE15R05XUVhPRV9FOFBVUG5jTllYbEM0b292YkpGY3kyMFpsWGxGaDEtNGFhV2RUa191em12VFNLdy0tbmhWaWpGRkE?oc=5",
    "title": "AI tool updates, Dec 29: DeepSeek Search API image search, ETA-RL-27B and 5 more",
