@@ -3453,7 +3453,12 @@
   "https://aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss": "2026-12-30T21:15:45+00:00",
   "https://aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss": "2026-12-30T21:15:45+00:00",
   "https://aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss": "2026-12-30T21:15:45+00:00",
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5": "2026-12-30T21:15:45+00:00"
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5": "2026-12-30T21:15:45+00:00",
+  "https://interestingengineering.com/ai-robotics/elon-musk-spacex-anthropic-grok-code-theft": "2026-12-30T21:40:46+00:00",
+  "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html": "2026-12-30T21:40:46+00:00",
+  "https://aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss": "2026-12-30T21:40:46+00:00",
+  "https://aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss": "2026-12-30T21:40:46+00:00",
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3BSOWFJVkM2TkhNeTROSy1hYnBQcXFpaEtERko0X3RWMG96VXhxczlPZDNLQ1hTOWwtVVgxcTJYY1p2V0lhNnRHU0hNRVQ3WDd5czdGMXN5RGNrQVRYWklGR1BHWEl3ODVleVo0UVJFRU90X3UyTl96aGh2UC1Wd3FsMHZ1QXNKeHk5SURDbHp6c3RYQ2g3M3F1TDFNczhNQjJhM244eG5iV1Nyd1lOM3JR?oc=5": "2026-12-30T21:40:46+00:00"
  },
  "queue": [
   {
@@ -3981,7 +3986,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 116,
+  "calls": 117,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3989,7 +3994,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-30T20:00:55+00:00",
- "last_fetch_at": "2026-12-30T21:15:45+00:00",
+ "last_fetch_at": "2026-12-30T21:40:46+00:00",
  "next_gap_minutes": 125,
  "health": {
   "sources": {
