@@ -3422,42 +3422,6 @@
  },
  "queue": [
   {
-   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-   "title": "PlayStation has been training AI on your personal data for months",
-   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
-   "published": "2026-12-29T13:57:14+00:00",
-   "source_name": "The Verge",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "sources": [
-    {
-     "name": "The Verge",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-     "post_url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
-    }
-   ],
-   "alias_urls": [
-    "https://theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "استفاده سونی از داده‌های کاربران پلی‌استیشن برای آموزش هوش مصنوعی",
-   "summary_fa": "سونی در به‌روزرسانی اخیر سیاست‌های حریم خصوصی خود اعلام کرده که از داده‌های جمع‌آوری شده از حساب‌های کاربری پلی‌استیشن برای آموزش سیستم‌های هوش مصنوعی استفاده می‌کند. این تغییرات از اواخر دسامبر ۲۰۲۶ اجرایی شده است.\n\nاین اقدام شامل تحلیل رفتارهای کاربران در شبکه پلی‌استیشن است. اگرچه سونی مدعی است این کار برای بهبود خدمات انجام می‌شود، اما این موضوع نگرانی‌هایی را درباره نحوه استفاده از داده‌های شخصی کاربران بدون اطلاع‌رسانی شفاف و به‌موقع ایجاد کرده است.",
-   "emoji": "📊",
-   "image_prompt": "A wide 16:9 composition featuring a stylized game controller floating in a digital void. Streams of colorful data particles flow from the controller into a large, abstract neural network structure in the background. The scene is dark, with the controller's buttons glowing faintly. A single bright, intense light streak cuts across the center of the frame, representing the flow of personal information into the AI model.",
-   "added_at": "2026-12-29T14:30:54+00:00",
-   "queued_at": "2026-12-29T14:30:54+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdURwcUJ1R3o5MmhxWVZWOXpsTEM2N1BQQkZodVRLQUw1M0ZaWjZ4N0ZvbzgtbmdSMzFqSnRlLTBqX0hLSXJTSEw4MUhVVnUxWDViRUQyRmhoZ0s0cDl2Um83emFQRTN2NTFmLWJzMGdqVVBJcVU3cFFUVDJvMGpGU2RWSHhOVDhKelY3ZHAyWTc3a2NIOEJtMi0zRTllSzJyaGp0TkQ5VQ?oc=5",
    "title": "MiniMax Says Simulated AI Attackers Repeatedly Breached Its Own Network, Rolls Out Tetris Honeypots",
    "summary": "MiniMax Says Simulated AI Attackers Repeatedly Breached Its Own Network, Rolls Out Tetris Honeypots AI Weekly",
