@@ -3465,66 +3465,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5",
-   "title": "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip",
-   "summary": "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip Tech in Asia",
-   "published": "2026-12-30T05:56:00+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFR4ZU9yWVczRWxCRGdtVjZJcnVFN2xzM3V2SWpyZmdncmNyOTlwb0JXbTlGSnhRY0RRb3ZUVmF5TUNJSGlyYzZmWTF4Wkx5SjBqcVVyeDBwbl9EUW1LVWZzdjdwb3ZOV0IzNmo5N3VCcVB1ZWI3R3g1TlFnenlrMXZ1NnAyaF9GZkYzQnRVMm5lb0VuTXprUGpTX3N3eC1pMjIzek5zbw?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFR4ZU9yWVczRWxCRGdtVjZJcnVFN2xzM3V2SWpyZmdncmNyOTlwb0JXbTlGSnhRY0RRb3ZUVmF5TUNJSGlyYzZmWTF4Wkx5SjBqcVVyeDBwbl9EUW1LVWZzdjdwb3ZOV0IzNmo5N3VCcVB1ZWI3R3g1TlFnenlrMXZ1NnAyaF9GZkYzQnRVMm5lb0VuTXprUGpTX3N3eC1pMjIzek5zbw?oc=5"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03SGR4YU9RR1lReGZaVG04NUE3eDVkOWd1ODJuU3lxTjAyTFByMzNSM1cxbnNUWm1qM3I1QVhlaVV4a0VCNnRvZTF6bEhvTDJWVDFpdklvWjY3OTVUSU1kNXlkSlFId19NSEJhY0RCYTBuOV9DREE?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03SGR4YU9RR1lReGZaVG04NUE3eDVkOWd1ODJuU3lxTjAyTFByMzNSM1cxbnNUWm1qM3I1QVhlaVV4a0VCNnRvZTF6bEhvTDJWVDFpdklvWjY3OTVUSU1kNXlkSlFId19NSEJhY0RCYTBuOV9DREE?oc=5"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbUZXbFRHdzQwcXJQUF9IM3k1T2pDSlRnUWx3QmxtTVZJemhyOTdBaXdmNEtDY0tJamdnZnNaZE52cHJoanNzenJXd2N4NG16eEVIX2h5eHAtNWZ2SHBmTlN6XzltWjZQaUo1MDd1WXYyQVBwd005b0tfelp6T0o5M1dIVTI?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbUZXbFRHdzQwcXJQUF9IM3k1T2pDSlRnUWx3QmxtTVZJemhyOTdBaXdmNEtDY0tJamdnZnNaZE52cHJoanNzenJXd2N4NG16eEVIX2h5eHAtNWZ2SHBmTlN6XzltWjZQaUo1MDd1WXYyQVBwd005b0tfelp6T0o5M1dIVTI?oc=5"
-    }
-   ],
-   "alias_urls": [
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE03SGR4YU9RR1lReGZaVG04NUE3eDVkOWd1ODJuU3lxTjAyTFByMzNSM1cxbnNUWm1qM3I1QVhlaVV4a0VCNnRvZTF6bEhvTDJWVDFpdklvWjY3OTVUSU1kNXlkSlFId19NSEJhY0RCYTBuOV9DREE?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbUZXbFRHdzQwcXJQUF9IM3k1T2pDSlRnUWx3QmxtTVZJemhyOTdBaXdmNEtDY0tJamdnZnNaZE52cHJoanNzenJXd2N4NG16eEVIX2h5eHAtNWZ2SHBmTlN6XzltWjZQaUo1MDd1WXYyQVBwd005b0tfelp6T0o5M1dIVTI?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFR4ZU9yWVczRWxCRGdtVjZJcnVFN2xzM3V2SWpyZmdncmNyOTlwb0JXbTlGSnhRY0RRb3ZUVmF5TUNJSGlyYzZmWTF4Wkx5SjBqcVVyeDBwbl9EUW1LVWZzdjdwb3ZOV0IzNmo5N3VCcVB1ZWI3R3g1TlFnenlrMXZ1NnAyaF9GZkYzQnRVMm5lb0VuTXprUGpTX3N3eC1pMjIzek5zbw?oc=5"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "علی‌بابا مدل صوتی Qwen-Audio-4 را با پردازنده اختصاصی معرفی کرد",
-   "summary_fa": "شرکت علی‌بابا از مدل جدید هوش مصنوعی خود به نام Qwen-Audio-4 رونمایی کرده که به طور اختصاصی برای پردازش و درک صوت طراحی شده است. نکته مهم این خبر استفاده از تراشه‌های اختصاصی خود علی‌بابا برای اجرای این مدل است که نشان‌دهنده تلاش این شرکت برای کاهش وابستگی به سخت‌افزارهای خارجی در حوزه هوش مصنوعی است.\n\nاین مدل جدید در مقایسه با نسخه‌های قبلی، دقت بسیار بالاتری در تشخیص لهجه‌ها و تبدیل گفتار به متن دارد. علی‌بابا اعلام کرده که این مدل برای کاربردهای تجاری و دستیارهای صوتی هوشمند بهینه شده و به زودی در سرویس‌های ابری این شرکت در دسترس توسعه‌دهندگان قرار می‌گیرد.",
-   "emoji": "🤖",
-   "image_prompt": "A high-tech server room interior with rows of sleek, dark metallic racks. In the center, a stylized glowing silicon chip floats above a pedestal, emitting soft light streaks that connect to various audio wave patterns projected in the air. A silhouette of a person stands in the background observing the data flow. The central chip glows with an intense accent color, illuminating the surrounding metallic surfaces and complex circuitry patterns on the floor.",
-   "added_at": "2026-12-30T06:15:55+00:00",
-   "queued_at": "2026-12-30T06:15:55+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdW4xdFdMMDRBSWgwU3Z3NWNFUl94TllsSFJna3d3eXR1aE55ZDJpVFJKSzlFZEZBM2wwcVlhY1RkR092OC1zcE5VRDJSQnJJN3oxazNzWEw4bDV6dGVRX3Z5SjV4bDVjX0pJdjA1UDdkRld1cnNtRGdBX3o2bzRHU2praEIxb0FoaDliNHQ3QndQYUhVdXhTdE5n?oc=5",
    "title": "Alibaba's Qwen-Audio-4 tops speech leaderboard, trained partly on own chips",
    "summary": "Alibaba's Qwen-Audio-4 tops speech leaderboard, trained partly on own chips MLQ.ai",
