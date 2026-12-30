@@ -3452,40 +3452,6 @@
  },
  "queue": [
   {
-   "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
-   "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
-   "summary": "Chinese GPU and AI accelerator company Moore Threads has unveiled its S180 GPU, a new high-end graphics card that promises RTX 5080-class gaming and compute performance alongside a large 96GB memory pool for local AI models.",
-   "published": "2026-12-29T19:59:46+00:00",
-   "source_name": "Tom's Hardware",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.mos.cms.futurecdn.net/8SCUbCfxhZjEsAooCBW2SV-1920-80.jpg",
-   "sources": [
-    {
-     "name": "Tom's Hardware",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
-     "post_url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "کارت گرافیک جدید Moore Threads با ۹۶ گیگابایت حافظه برای هوش مصنوعی معرفی شد",
-   "summary_fa": "شرکت چینی Moore Threads از کارت گرافیک جدید S180 رونمایی کرده که ادعا می‌شود عملکردی در سطح RTX 5080 دارد. ویژگی کلیدی این کارت، بهره‌مندی از ۹۶ گیگابایت حافظه ویدئویی (VRAM) است که آن را برای اجرای مدل‌های بزرگ هوش مصنوعی به صورت محلی و پردازش‌های سنگین گرافیکی بسیار مناسب می‌کند.\n\nاین کارت گرافیک با هدف رقابت در بازار پردازش‌های هوش مصنوعی و گیمینگ حرفه‌ای طراحی شده و حجم بالای حافظه آن به کاربران اجازه می‌دهد مدل‌های زبانی بزرگ را بدون نیاز به اتصال به سرورهای ابری روی سیستم خود اجرا کنند.",
-   "emoji": "⚡",
-   "image_prompt": "A high-end graphics card floating in the center of a dark, futuristic server room. The card features a massive cooling system with multiple fans and visible heat pipes. Surrounding the card are holographic projections of neural network layers and floating data blocks. The central cooling fan of the graphics card glows with a vibrant orange light, illuminating the surrounding server racks and cables in the wide 16:9 frame.",
-   "added_at": "2026-12-29T20:30:49+00:00",
-   "queued_at": "2026-12-29T20:30:49+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBzWFdycGtneDdBWHZ0M0pFeDNyVGcxUGJNd2trR2YxejR4NC1kcnItU080S3ZpUks0S19ETUFEQ2VxbGxqVVE?oc=5",
    "title": "DeepSeek AI - The economics of reasoning",
    "summary": "DeepSeek AI - The economics of reasoning yespress.io",
