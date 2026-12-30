@@ -1,18 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13671": "2026-12-23T22:05:59+00:00",
-  "https://electrek.co/2026/12/23/us-air-force-is-using-solar-panels-that-can-outsmart-shade": "2026-12-23T22:05:59+00:00",
-  "https://theverge.com/news/1062395/spacex-starlink-ukraine-slowdown": "2026-12-23T22:05:59+00:00",
-  "https://zoomit.ir/robotics-smart-machines/473617-robots-build-solar-farms-us": "2026-12-23T22:05:59+00:00",
-  "https://news.ycombinator.com/item?id=51027707": "2026-12-23T22:05:59+00:00",
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5": "2026-12-23T22:05:59+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss": "2026-12-23T22:05:59+00:00",
-  "https://aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss": "2026-12-23T22:05:59+00:00",
-  "https://aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss": "2026-12-23T22:05:59+00:00",
-  "https://aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss": "2026-12-23T22:05:59+00:00",
-  "https://aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss": "2026-12-23T22:05:59+00:00",
-  "https://aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss": "2026-12-23T22:05:59+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13673": "2026-12-23T22:35:37+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13672": "2026-12-23T22:35:37+00:00",
   "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government": "2026-12-23T22:35:37+00:00",
@@ -3449,43 +3437,18 @@
   "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html": "2026-12-30T21:40:46+00:00",
   "https://aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss": "2026-12-30T21:40:46+00:00",
   "https://aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss": "2026-12-30T21:40:46+00:00",
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3BSOWFJVkM2TkhNeTROSy1hYnBQcXFpaEtERko0X3RWMG96VXhxczlPZDNLQ1hTOWwtVVgxcTJYY1p2V0lhNnRHU0hNRVQ3WDd5czdGMXN5RGNrQVRYWklGR1BHWEl3ODVleVo0UVJFRU90X3UyTl96aGh2UC1Wd3FsMHZ1QXNKeHk5SURDbHp6c3RYQ2g3M3F1TDFNczhNQjJhM244eG5iV1Nyd1lOM3JR?oc=5": "2026-12-30T21:40:46+00:00"
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3BSOWFJVkM2TkhNeTROSy1hYnBQcXFpaEtERko0X3RWMG96VXhxczlPZDNLQ1hTOWwtVVgxcTJYY1p2V0lhNnRHU0hNRVQ3WDd5czdGMXN5RGNrQVRYWklGR1BHWEl3ODVleVo0UVJFRU90X3UyTl96aGh2UC1Wd3FsMHZ1QXNKeHk5SURDbHp6c3RYQ2g3M3F1TDFNczhNQjJhM244eG5iV1Nyd1lOM3JR?oc=5": "2026-12-30T21:40:46+00:00",
+  "https://electrek.co/2026/12/30/podcast-our-predictions-in-electrification-in-2027": "2026-12-30T22:10:43+00:00",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWlNMnVsNldLTG8yaXRhRmpwbU90R0FEVm5HUTBGY2hlLTJoZ3BlZTdWQ1VUOUdobVRnd0wxalM5UEk0UnE2QnpyTDRXYjlwZjd4bXVCMWhsSTRPS0ZxclRNOXJYSlpYSDloXzRfZ2F4eUR1cGpmczV6cnBCTUFWSV9VTHdVTTVXNEVRQ3hMMDNkRzFVQVNxcDBYUjNsMUdjd2xXVTJIQQ?oc=5": "2026-12-30T22:10:43+00:00",
+  "https://electrek.co/2026/12/30/genesis-gv90-draws-1500-orders-20-days-half-140k-coach-door-version": "2026-12-30T22:10:43+00:00",
+  "https://therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai": "2026-12-30T22:10:43+00:00",
+  "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5LTFhKYlBIX0NZV1d4MmF3cmtoOEJGcHdlTmUzVFlRaWd2ek9nNFlfWW5aV1JNSGhtTy1tX0pDY2hDZw?oc=5": "2026-12-30T22:10:43+00:00",
+  "https://zoomit.ir/accessories/474036-lenovo-legion-k7-98-mkb-launched": "2026-12-30T22:10:43+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss": "2026-12-30T22:10:43+00:00",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPamZNb1VQazNCRFhSUUlNUXo2MDJ4WDZtWEY4b0k3c2RaQ1ZiRFd6aGQzMFZjdkV2bmF0UmdDOFk3alZad0VyODFLT3BOTjVCM1htckd1ekNFbjJYM0x1Q0dmUUVJZWJBV01ub2hCZkU1a2todnFhLUloVzQ5cjYyMU94R0xxbFB6TkFpaUdBMjIxMFk2andsUWRjVUJYMW15ZHRXOQ?oc=5": "2026-12-30T22:10:43+00:00",
+  "https://bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss": "2026-12-30T22:10:43+00:00"
  },
  "queue": [
-  {
-   "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
-   "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
-   "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks. The article Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too appeared first on The Decoder .",
-   "published": "2026-12-30T10:08:23+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
-     "post_url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "سرقت کدهای مدل‌های Gemini گوگل توسط هکرها",
-   "summary_fa": "گوگل اعلام کرده که در روزهای ۲۴ و ۲۵ دسامبر ۲۰۲۶، یک مهاجم با سوءاستفاده از اعتبارنامه یکی از کارمندان، به محیط تست این شرکت نفوذ کرده است. در این حمله، بخشی از کدهای مربوط به مدل‌های Gemini 4 Hydrogen و Gemini 4 Carbon به سرقت رفته است.\n\nگوگل تأکید کرده که هیچ نشانه‌ای از دسترسی هکرها به داده‌های کاربران وجود ندارد. با این حال، این شرکت این نفوذ را یک اتفاق جدی تلقی کرده و از سایر شرکت‌های فعال در حوزه هوش مصنوعی خواسته تا برای مقابله با تهدیدات مشابه، همکاری بیشتری داشته باشند.",
-   "emoji": "🛡",
-   "image_prompt": "A digital vault door slightly ajar in a dark, high-tech server room. Inside the vault, glowing lines of code float in the air like golden dust. A silhouette of a person in a hoodie stands in the foreground, looking at the floating data. The background features rows of server racks with blinking lights. A single, sharp streak of light cuts across the center of the vault, glowing with an intense amber color.",
-   "added_at": "2026-12-30T10:10:43+00:00",
-   "queued_at": "2026-12-30T10:10:43+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 109,
-   "message_id": 0
-  },
   {
    "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
    "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
@@ -3825,6 +3788,40 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+   "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+   "summary": "Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9% industrial labor. The post Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI appeared first on The Robot Report .",
+   "published": "2026-12-30T21:19:04+00:00",
+   "source_name": "The Robot Report",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://www.therobotreport.com/wp-content/uploads/2026/12/anyware-robotics-Palletization-featured-1024x665.jpg",
+   "sources": [
+    {
+     "name": "The Robot Report",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+     "post_url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "تکنولوژی جدید Anyware Robotics برای تبدیل دموهای هوش مصنوعی به ربات‌های صنعتی",
+   "summary_fa": "شرکت Anyware Robotics راهکار جدیدی برای حل مشکل رایج در رباتیک پیدا کرده؛ جایی که خیلی از دموهای هوش مصنوعی در محیط آزمایشگاهی خوب کار می‌کنن اما در دنیای واقعی شکست می‌خورن. این شرکت با ترکیب مدل‌های پایه هوش مصنوعی با سیستم حافظه Instinct و ربات‌های Pixmo، تونسته نرخ موفقیت رو به ۹۹.۹ درصد برسونه.\n\nاین سیستم به ربات‌ها کمک می‌کنه تا در محیط‌های صنعتی مثل انبارها، کارهای پیچیده رو با دقت بسیار بالا انجام بدن. هدف اصلی اینه که هوش مصنوعی از حالت نمایشی خارج بشه و به عنوان یک نیروی کار قابل اعتماد در خطوط تولید و لجستیک به کار گرفته بشه.",
+   "emoji": "🦾",
+   "image_prompt": "A robotic arm in an industrial warehouse setting, precisely picking up an object from a conveyor belt. The scene is captured in a wide 16:9 frame. The robot is connected to a digital neural network visualization represented by glowing nodes and lines floating in the air. A central processor unit at the base of the robot glows with a bright amber accent color, symbolizing the core intelligence driving the movement. The background is a blurred, high-tech factory floor with silhouettes of machinery.",
+   "added_at": "2026-12-30T22:10:43+00:00",
+   "queued_at": "2026-12-30T22:10:43+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [],
@@ -3977,7 +3974,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 117,
+  "calls": 119,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3985,7 +3982,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-30T20:00:55+00:00",
- "last_fetch_at": "2026-12-30T21:40:46+00:00",
+ "last_fetch_at": "2026-12-30T22:10:43+00:00",
  "next_gap_minutes": 125,
  "health": {
   "sources": {
