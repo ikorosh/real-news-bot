@@ -3788,42 +3788,7 @@
    "message_id": 0
   }
  ],
- "waiting": [
-  {
-   "url": "https://t.me/perplexity/1361",
-   "title": "💡 In South Korea, a humanoid robot has assisted a surgeon during an operation on an animal for the first time. The surgery to remove the animal's thyroid gland took 30 minutes and was a success.",
-   "summary": "💡 In South Korea, a humanoid robot has assisted a surgeon during an operation on an animal for the first time. The surgery to remove the animal's thyroid gland took 30 minutes and was a success. SARAM-H can pass instruments on command, anticipate the surgeon's next move, hold tissue in place and suction away blood. It can also display CT scans and information from the patient's medical record on request. ...why does it need a mask?",
-   "published": "2026-12-30T14:13:46+00:00",
-   "source_name": "Telegram perplexity",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Telegram perplexity",
-     "tier": "signal",
-     "type": "telegram",
-     "url": "https://headneckroboticsurgery.com/2026/12/03/saram-h-a-humanoid-scrub-nurse-robot-assists-in-a-thyroid-surgery/",
-     "post_url": "https://t.me/perplexity/1361"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "ربات انسان‌نما برای اولین بار در یک جراحی واقعی دستیاری کرد",
-   "summary_fa": "در یک اتفاق مهم در کره جنوبی، ربات انسان‌نمایی به نام SARAM-H توانست در یک عمل جراحی تیروئید روی یک حیوان، به جراح کمک کند. این ربات در طول ۳۰ دقیقه عمل، وظایفی مثل نگه داشتن بافت‌ها، ساکشن خون و تحویل ابزارهای جراحی را بر عهده داشت.\n\nنکته جالب اینجاست که SARAM-H می‌تونه حرکات بعدی جراح رو پیش‌بینی کنه و اطلاعات حیاتی مثل تصاویر CT اسکن رو هم برای پزشک نمایش بده. این ربات با هماهنگی کامل با تیم جراحی، دقت و سرعت عمل رو بالا برده و نشون می‌ده که ربات‌های انسان‌نما چقدر می‌تونن در آینده نزدیک توی اتاق‌های عمل به کمک پزشک‌ها بیان.",
-   "emoji": "🦾",
-   "image_prompt": "A wide 16:9 shot of a sterile, high-tech operating room. A humanoid robot with sleek, articulated metallic arms stands beside a surgical table, holding a medical instrument with precision. A classical marble statue of a human hand reaches out from the side, symbolizing human guidance. In the background, a large holographic screen displays glowing medical data and anatomical scans. The robot's central chest core glows with a bright, intense blue light, casting soft reflections on the polished stainless steel surfaces of the surgical equipment.",
-   "added_at": "2026-12-30T14:31:10+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  }
- ],
+ "waiting": [],
  "recent_published": [
   {
    "title": "تلگرام مدل ۳۴ مگابایتی تبدیل گفتار به متن خود را با پشتیبانی از فارسی متن‌باز کرد",
