@@ -1,17 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer": "2026-12-23T19:46:06+00:00",
-  "https://electrek.co/2026/12/23/ecoflow-river-256wh-and-512wh-gen4-power-stations": "2026-12-23T19:46:06+00:00",
-  "https://digiato.com/interdisciplinary/the-science-behind-our-changing-perception-of-time": "2026-12-23T19:46:06+00:00",
-  "https://zoomit.ir/health-medical/472331-awake-brain-surgery-multilingual-patients": "2026-12-23T19:46:06+00:00",
-  "https://adriankrebs.ch/hn-lab-sentiment": "2026-12-23T19:46:06+00:00",
-  "https://aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss": "2026-12-23T19:46:06+00:00",
-  "https://aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss": "2026-12-23T19:46:06+00:00",
-  "https://aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss": "2026-12-23T19:46:06+00:00",
-  "https://aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss": "2026-12-23T19:46:06+00:00",
-  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY2RIOGR4TDBBS0JEdURJSld4S0NpcXo0dmVFd2RlSDA3T1JpTmVYZlRBaVVPSnkwdWctUlEweWdSYXUtNlFUX044Y2JwNV9GTk9CQUVJY1dNbzE2aGpENVg3RzZtVVJxb0JVYl90TC14dnJwNUFRQ3A2b0o0WEJHdlVETThqdnhHYlVMY0hOS3g1c3dqVnkxbA?oc=5": "2026-12-23T19:46:06+00:00",
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNXN3UW5Vd05PT0loMW9wUndZNWpLck9tMXYwM0xhMkt6eGVsQ3JUZS02ZkVDclpWZW5oUURRWHlxOERkRmVNOE14djB1TDlKZFVWbExnaE1DOGlieGEybHVTV2hXamtDeHVTRmpMRUpIMEVFdTBLa1pmMUl0bjZ0TVdKVkhwQXQ4M2Q0NXl0V2tGRUV4VEF2bF9pLW1DWU4zc29pWmd3SFo1cTRyV2hsbDgxZXNsUXM?oc=5": "2026-12-23T19:46:06+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13667": "2026-12-23T20:15:42+00:00",
   "https://electrek.co/2026/12/23/rivian-r2-with-point-to-point-autonomy-is-electreks-2026-vehicle-of-the-year-and-a-real-model-y-threat": "2026-12-23T20:15:42+00:00",
   "https://newatlas.com/photography/flat-liquid-lens-nanoparticles": "2026-12-23T20:15:42+00:00",
@@ -3453,7 +3442,18 @@
   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV3RLNGd2cmJVYjVVSTVqemxDWjVNSV94Y1lLY296Q1E0OGxWelZVTFdWN3JFdkwwTkhCb3owOFFVR3Q3UkFFTG9pSU1EZlNNWUdHRHVJbjBYajNfTFJjcnc4RFdHUW02SkdUeUVSRVZPbVhIR1d3VlFHNHBiQlJwVTRYU0pKZHVvUEVCUWU1MmoxcFpKcjdkdHV1T1djNTg5UURMMm5LQURNMzZoVUZ5dTRTaXk0N0ZubnJQVkFNazlKRnAxT3ExeU0xWmlSUmtLZEswTURR?oc=5": "2026-12-30T19:25:39+00:00",
   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5": "2026-12-30T19:25:39+00:00",
   "https://aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss": "2026-12-30T19:25:39+00:00",
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxObEE2ZU5lOW5abERmSVcxeU1qWVJ0dGlpd29NVFFvOGhsYlVuZDBkNmpCZXEwQnV2MU9VSTkwQ0plMVNmd3FGQV9NN3FCaWZCc2V2VE9IVHJ5WlI1TW5wclR1Zld5VXYzUV9aWUZMZVlxM3R6SkQ4cWQyREtKTk9MbHNrV0dRQ25LaGZib01VUi1xMXZVS01MUEp3aTc0MTg?oc=5": "2026-12-30T19:25:39+00:00"
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxObEE2ZU5lOW5abERmSVcxeU1qWVJ0dGlpd29NVFFvOGhsYlVuZDBkNmpCZXEwQnV2MU9VSTkwQ0plMVNmd3FGQV9NN3FCaWZCc2V2VE9IVHJ5WlI1TW5wclR1Zld5VXYzUV9aWUZMZVlxM3R6SkQ4cWQyREtKTk9MbHNrV0dRQ25LaGZib01VUi1xMXZVS01MUEp3aTc0MTg?oc=5": "2026-12-30T19:25:39+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13842": "2026-12-30T19:50:45+00:00",
+  "https://interestingengineering.com/military/cuba-vs-us-military-technology-arsenals-comparison": "2026-12-30T19:50:45+00:00",
+  "https://marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents": "2026-12-30T19:50:45+00:00",
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zZXJpNzdFWXVqTDQyejVCaFpLRlhrbmN4TXA5bjFtczJIOVpzcTR5T3BxMXhNUi1pVklCd3VXQWZqMlNPWExhOHF4dG1RbmV2NTFndEdJRmVpRVRudUFv?oc=5": "2026-12-30T19:50:45+00:00",
+  "https://nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html": "2026-12-30T19:50:45+00:00",
+  "https://support.withings.com/hc/en-us/community/posts/54581480694033": "2026-12-30T19:50:45+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss": "2026-12-30T19:50:45+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss": "2026-12-30T19:50:45+00:00",
+  "https://aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss": "2026-12-30T19:50:45+00:00",
+  "https://bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss": "2026-12-30T19:50:45+00:00",
+  "https://aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss": "2026-12-30T19:50:45+00:00"
  },
  "queue": [
   {
@@ -3860,6 +3860,40 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+   "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+   "summary": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed. The post Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents appeared first on MarkTechPost .",
+   "published": "2026-12-30T18:15:29+00:00",
+   "source_name": "MarkTechPost",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-992881-1-scaled.png",
+   "sources": [
+    {
+     "name": "MarkTechPost",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+     "post_url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "گوگل SpannerCG را برای بهبود عملکرد ایجنت‌های برنامه‌نویس متن‌باز کرد",
+   "summary_fa": "گوگل کلاود ابزار جدیدی به نام SpannerCG را منتشر کرده که در واقع یک گراف کد برای ایجنت‌های هوش مصنوعی است. این ابزار به جای جستجوی فایل‌های متنی، به ایجنت‌ها اجازه می‌دهد از طریق پروتکل MCP مستقیماً با ساختار کد ارتباط برقرار کنند.\n\nطبق ادعای گوگل، استفاده از این گراف می‌تواند مصرف توکن را تا ۵۰ درصد کاهش دهد که باعث افزایش سرعت و دقت در پروژه‌های برنامه‌نویسی می‌شود. این ابزار برای توسعه‌دهندگانی که از ایجنت‌های خودکار برای کدنویسی استفاده می‌کنند، بسیار کاربردی است و هم‌اکنون به صورت متن‌باز در دسترس قرار گرفته است.",
+   "emoji": "🛠",
+   "image_prompt": "A complex digital web of glowing code nodes and lines connecting in a dark 3D space, representing a graph structure. In the center, a stylized silhouette of a robotic hand is interacting with these nodes, pulling them together. The background is a deep void, and the central cluster of code nodes glows with a bright, intense accent color, illuminating the surrounding digital filaments and the silhouette's fingers.",
+   "added_at": "2026-12-30T19:50:45+00:00",
+   "queued_at": "2026-12-30T19:50:45+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [
@@ -4047,7 +4081,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 105,
+  "calls": 108,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -4055,7 +4089,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-30T18:05:35+00:00",
- "last_fetch_at": "2026-12-30T19:25:39+00:00",
+ "last_fetch_at": "2026-12-30T19:50:45+00:00",
  "next_gap_minutes": 149,
  "health": {
   "sources": {
@@ -4172,7 +4206,7 @@
     "alerted": false
    },
    "MIT Technology Review": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Ars Technica": {
@@ -4240,7 +4274,7 @@
     "alerted": false
    },
    "Digiato": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Trending": {
