@@ -3428,7 +3428,16 @@
   "https://threads.com/@hayaretro/post/DgrgGQxEhuW": "2026-12-30T05:50:43+00:00",
   "https://aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss": "2026-12-30T05:50:43+00:00",
   "https://aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss": "2026-12-30T05:50:43+00:00",
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5": "2026-12-30T05:50:43+00:00"
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5": "2026-12-30T05:50:43+00:00",
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5aExmeEU1RjFXdkVUeXhISzF1TjJQclVCYzEyM21uMXV6MkZjUVdQTGpSQnY0R0Q4WXYzSXdtV05rN0VnX3JGenc1OVZubEhOVHExVExZMDdXR1J6VWU2TC1JQnZhOEpxbV84aw?oc=5": "2026-12-30T06:15:55+00:00",
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5": "2026-12-30T06:15:55+00:00",
+  "https://digiato.com/artificial-intelligence/ai-ceos-congress-hearing-february-2027": "2026-12-30T06:15:55+00:00",
+  "https://zoomit.ir/gaming/474021-gta-vi-pc-port-recompiled-c": "2026-12-30T06:15:55+00:00",
+  "https://digiato.com/artificial-intelligence/fbi-investigates-google-gemini-4-code-hack": "2026-12-30T06:15:55+00:00",
+  "https://aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss": "2026-12-30T06:15:55+00:00",
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZWHJqVGFrR1hzNVFwNjI1VVNqbzhXaWE4SVI5VEFYTDlSWllnY19Ha3E2WEFkMXRqaXludDhvUXVQaTR2NC1WeWFWNWpZQ3cwcWc0RXNTM3QtOFFKTGRLaTBENUNMXzlfd1RFUg?oc=5": "2026-12-30T06:15:55+00:00",
+  "https://bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss": "2026-12-30T06:15:55+00:00",
+  "https://bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss": "2026-12-30T06:15:55+00:00"
  },
  "queue": [
   {
@@ -3814,6 +3823,40 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5",
+   "title": "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip",
+   "summary": "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip Tech in Asia",
+   "published": "2026-12-30T05:56:00+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "علی‌بابا مدل صوتی Qwen-Audio-4 را با پردازنده اختصاصی معرفی کرد",
+   "summary_fa": "شرکت علی‌بابا از مدل جدید هوش مصنوعی خود به نام Qwen-Audio-4 رونمایی کرده که به طور اختصاصی برای پردازش و درک صوت طراحی شده است. نکته مهم این خبر استفاده از تراشه‌های اختصاصی خود علی‌بابا برای اجرای این مدل است که نشان‌دهنده تلاش این شرکت برای کاهش وابستگی به سخت‌افزارهای خارجی در حوزه هوش مصنوعی است.\n\nاین مدل جدید در مقایسه با نسخه‌های قبلی، دقت بسیار بالاتری در تشخیص لهجه‌ها و تبدیل گفتار به متن دارد. علی‌بابا اعلام کرده که این مدل برای کاربردهای تجاری و دستیارهای صوتی هوشمند بهینه شده و به زودی در سرویس‌های ابری این شرکت در دسترس توسعه‌دهندگان قرار می‌گیرد.",
+   "emoji": "🤖",
+   "image_prompt": "A high-tech server room interior with rows of sleek, dark metallic racks. In the center, a stylized glowing silicon chip floats above a pedestal, emitting soft light streaks that connect to various audio wave patterns projected in the air. A silhouette of a person stands in the background observing the data flow. The central chip glows with an intense accent color, illuminating the surrounding metallic surfaces and complex circuitry patterns on the floor.",
+   "added_at": "2026-12-30T06:15:55+00:00",
+   "queued_at": "2026-12-30T06:15:55+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [
@@ -4000,7 +4043,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 23,
+  "calls": 25,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -4008,7 +4051,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-29T19:50:49+00:00",
- "last_fetch_at": "2026-12-30T05:50:43+00:00",
+ "last_fetch_at": "2026-12-30T06:15:55+00:00",
  "next_gap_minutes": 122,
  "health": {
   "sources": {
@@ -4073,23 +4116,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 3,
+    "failures": 4,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "The Verge": {
@@ -4141,7 +4184,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4233,7 +4276,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
