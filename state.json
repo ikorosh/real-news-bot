@@ -3442,7 +3442,19 @@
   "https://zoomit.ir/fundamental-science/473645-diamond-projectile-impact-graphite-transformation": "2026-12-30T11:31:01+00:00",
   "https://aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss": "2026-12-30T11:31:01+00:00",
   "https://aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss": "2026-12-30T11:31:01+00:00",
-  "https://aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss": "2026-12-30T11:31:01+00:00"
+  "https://aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss": "2026-12-30T11:31:01+00:00",
+  "https://theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic": "2026-12-30T12:01:00+00:00",
+  "https://tomshardware.com/pc-components/gpus/modder-uses-two-rtx-5090-cards-in-sli-to-nearly-top-the-3dmark-fire-strike-extreme-leaderboards-modded-setup-leverages-a-pair-of-gpus-for-a-world-first": "2026-12-30T12:01:00+00:00",
+  "https://theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036": "2026-12-30T12:01:00+00:00",
+  "https://interestingengineering.com/science/flexible-light-sensor-images-hand-veins": "2026-12-30T12:01:00+00:00",
+  "https://wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy": "2026-12-30T12:01:00+00:00",
+  "https://wired.com/story/best-pet-hair-vacuums": "2026-12-30T12:01:00+00:00",
+  "https://zoomit.ir/iran-news/474124-shad-platform-regulations-implementation-rate": "2026-12-30T12:01:00+00:00",
+  "https://digiato.com/artificial-intelligence/mustafa-suleyman-ai-predictions-2027": "2026-12-30T12:01:00+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss": "2026-12-30T12:01:00+00:00",
+  "https://bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss": "2026-12-30T12:01:00+00:00",
+  "https://bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss": "2026-12-30T12:01:00+00:00",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjdodTducVZhckNUcXhnT3BBVGtjM2poUWU4c09QSVkzWVRuS05kRHg5MGhXX1c4TG1uN1lOSE1LRHd4NnVDalFKdmhwRk1fbXVxSllXb3FzY3daLXpid2dpS21MMUhWS1IyVUxLLTBaWWFiRWkyWWgxYnRUMGdWMHVjamItaVo0VS1jdkRwVnNVRVk?oc=5": "2026-12-30T12:01:00+00:00"
  },
  "queue": [
   {
@@ -4023,7 +4035,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 55,
+  "calls": 57,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -4031,7 +4043,7 @@
   "count": 3
  },
  "last_post_at": "2026-12-30T10:35:37+00:00",
- "last_fetch_at": "2026-12-30T11:31:01+00:00",
+ "last_fetch_at": "2026-12-30T12:01:00+00:00",
  "next_gap_minutes": 112,
  "health": {
   "sources": {
@@ -4204,7 +4216,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -4256,7 +4268,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "AP": {
