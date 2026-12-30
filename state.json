@@ -3415,7 +3415,11 @@
   "https://aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss": "2026-12-30T03:01:19+00:00",
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbW5ZTm1RZXplTEN2RFI5aVlaSlRpbWdRMmlETnNjQWVHRFVxUUJMUmJLY01QTW8td1AtQ3djYjVnbzV4UnFaYWtxWGc2emtCd3ZpbmxWUHhpY1c1czBMVGI0OVdTM2Y3SzlaLXdFZGRYZ2ZVOU1VTjd3THllNVFhRE84dzRaWHFUaGJ4bURJRFJDckNDdnZjNGtIYjgwR1FR?oc=5": "2026-12-30T03:01:19+00:00",
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVmVvdjlzVFNDMEluVHd1d0VvczFfLWNfdGxoRGFZTHNSemxXdndkUmxHc2hGdXUxQVNJWk1HQUExTWN0RUNfTnhYV1BuclhQV2txQXd3V3VxcFZybWxCOHFGdE1aQnF4MnlBQVpFY3hxazFxZ0hPczRPMUoyUG1ETVZ5Z0toQnMtazNBTWtLUGRVTXhZRV9zeXliZEN2WEU?oc=5": "2026-12-30T03:01:19+00:00",
-  "https://aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss": "2026-12-30T03:01:19+00:00"
+  "https://aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss": "2026-12-30T03:01:19+00:00",
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HRlJZMXRoMmw1VU9VSllHRWxPX3ZYWjZadkliak14SVFpRjZJcmRzTkxfWGs5SnNkaEZ6Y2NRcHh3ejcyVHRxOHVFbHpOZnk5MGFZTURJOU1pc3FCNS1JcEg0S0dBU29LLVo2S3RKVTZQS3ZVZkFSQQ?oc=5": "2026-12-30T03:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxObVVqUS04eDhtOEFLUndCNWtvYVVyQ3k1X2tfdkU5UGpMcGpOdDFLMUNPT0lNNzdYaWdZb1pJcVpyLXNhbE11QkJTdFFSNDllTDVhZWxJVW5oMXZBMWdrdzl3VUVqa010c25samNlZ3R1dVlzMXhMWUl5ZW1JOWtmSkVBX2l6Q3FGLVJBVGlxT3NTeUtnMG91T1N1SDNNU213WlhCd3BEVHg0QnhjeUJvQjhqTQ?oc=5": "2026-12-30T03:30:48+00:00",
+  "https://newatlas.com/medical-devices/fda-rsafety-concerns-home-led-face-masks": "2026-12-30T03:30:48+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss": "2026-12-30T03:30:48+00:00"
  },
  "queue": [
   {
@@ -3638,9 +3642,19 @@
      "type": "feed",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNGZhMTducnNuWjI5a3l1ZkpJbUViaS1jWk82UjE5amJLeC1XVHg2X1pnMWVJYVo2MEtYaHFXbl9vNUFzWm5EMWRzT18zZzVuRi1mZG1YQ0xEajhad294aXpud3ZLUndMQXoxNHAwWnZTY1J4MV9qMlNLd1FULVdQb291LVVjTFJaVE83TF96dWg3Z21YTzRBVGZMMWgxRjhDUmpvWHVCdURBSUZJeU9PTVNqS1U1Q3JUNVcwY3JxaTMydkhXYk9GeHowX282LXpFMl9ZdUtSTVRTX3A0bkJKN251dw?oc=5",
      "post_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNGZhMTducnNuWjI5a3l1ZkpJbUViaS1jWk82UjE5amJLeC1XVHg2X1pnMWVJYVo2MEtYaHFXbl9vNUFzWm5EMWRzT18zZzVuRi1mZG1YQ0xEajhad294aXpud3ZLUndMQXoxNHAwWnZTY1J4MV9qMlNLd1FULVdQb291LVVjTFJaVE83TF96dWg3Z21YTzRBVGZMMWgxRjhDUmpvWHVCdURBSUZJeU9PTVNqS1U1Q3JUNVcwY3JxaTMydkhXYk9GeHowX282LXpFMl9ZdUtSTVRTX3A0bkJKN251dw?oc=5"
+    },
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObVVqUS04eDhtOEFLUndCNWtvYVVyQ3k1X2tfdkU5UGpMcGpOdDFLMUNPT0lNNzdYaWdZb1pJcVpyLXNhbE11QkJTdFFSNDllTDVhZWxJVW5oMXZBMWdrdzl3VUVqa010c25samNlZ3R1dVlzMXhMWUl5ZW1JOWtmSkVBX2l6Q3FGLVJBVGlxT3NTeUtnMG91T1N1SDNNU213WlhCd3BEVHg0QnhjeUJvQjhqTQ?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObVVqUS04eDhtOEFLUndCNWtvYVVyQ3k1X2tfdkU5UGpMcGpOdDFLMUNPT0lNNzdYaWdZb1pJcVpyLXNhbE11QkJTdFFSNDllTDVhZWxJVW5oMXZBMWdrdzl3VUVqa010c25samNlZ3R1dVlzMXhMWUl5ZW1JOWtmSkVBX2l6Q3FGLVJBVGlxT3NTeUtnMG91T1N1SDNNU213WlhCd3BEVHg0QnhjeUJvQjhqTQ?oc=5"
     }
    ],
-   "alias_urls": [],
+   "alias_urls": [
+    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNGZhMTducnNuWjI5a3l1ZkpJbUViaS1jWk82UjE5amJLeC1XVHg2X1pnMWVJYVo2MEtYaHFXbl9vNUFzWm5EMWRzT18zZzVuRi1mZG1YQ0xEajhad294aXpud3ZLUndMQXoxNHAwWnZTY1J4MV9qMlNLd1FULVdQb291LVVjTFJaVE83TF96dWg3Z21YTzRBVGZMMWgxRjhDUmpvWHVCdURBSUZJeU9PTVNqS1U1Q3JUNVcwY3JxaTMydkhXYk9GeHowX282LXpFMl9ZdUtSTVRTX3A0bkJKN251dw?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxObVVqUS04eDhtOEFLUndCNWtvYVVyQ3k1X2tfdkU5UGpMcGpOdDFLMUNPT0lNNzdYaWdZb1pJcVpyLXNhbE11QkJTdFFSNDllTDVhZWxJVW5oMXZBMWdrdzl3VUVqa010c25samNlZ3R1dVlzMXhMWUl5ZW1JOWtmSkVBX2l6Q3FGLVJBVGlxT3NTeUtnMG91T1N1SDNNU213WlhCd3BEVHg0QnhjeUJvQjhqTQ?oc=5"
+   ],
    "importance": 8,
    "topic": "ai_tech",
    "category": "ai",
@@ -3684,6 +3698,40 @@
    "image_prompt": "A conceptual 16:9 scene showing a complex network of glowing data nodes connected by thin lines, converging into a central, highly polished crystalline core that glows with a bright accent color. Surrounding the core are abstract representations of currency symbols and mathematical formulas floating in a dark space. A silhouette of a person stands in the background, observing the flow of information. The composition is clean and technical, emphasizing the efficiency and structure of the reasoning process.",
    "added_at": "2026-12-30T02:30:50+00:00",
    "queued_at": "2026-12-30T02:30:50+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HRlJZMXRoMmw1VU9VSllHRWxPX3ZYWjZadkliak14SVFpRjZJcmRzTkxfWGs5SnNkaEZ6Y2NRcHh3ejcyVHRxOHVFbHpOZnk5MGFZTURJOU1pc3FCNS1JcEg0S0dBU29LLVo2S3RKVTZQS3ZVZkFSQQ?oc=5",
+   "title": "Higgsfield wants to turn your Claude chat into a creative studio",
+   "summary": "Higgsfield wants to turn your Claude chat into a creative studio Digital Trends",
+   "published": "2026-12-30T03:20:46+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HRlJZMXRoMmw1VU9VSllHRWxPX3ZYWjZadkliak14SVFpRjZJcmRzTkxfWGs5SnNkaEZ6Y2NRcHh3ejcyVHRxOHVFbHpOZnk5MGFZTURJOU1pc3FCNS1JcEg0S0dBU29LLVo2S3RKVTZQS3ZVZkFSQQ?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HRlJZMXRoMmw1VU9VSllHRWxPX3ZYWjZadkliak14SVFpRjZJcmRzTkxfWGs5SnNkaEZ6Y2NRcHh3ejcyVHRxOHVFbHpOZnk5MGFZTURJOU1pc3FCNS1JcEg0S0dBU29LLVo2S3RKVTZQS3ZVZkFSQQ?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "تبدیل چت‌های Claude به استودیوی خلاق با ابزار جدید Higgsfield",
+   "summary_fa": "شرکت Higgsfield ابزار جدیدی معرفی کرده که به کاربران اجازه می‌ده تا چت‌های خودشون در Claude رو به یک استودیوی تولید محتوای خلاقانه تبدیل کنن. این ابزار با اتصال به مدل‌های زبانی، فرآیند تبدیل ایده‌های متنی به خروجی‌های بصری رو ساده‌تر می‌کنه.\n\nاین سرویس برای کسانی که می‌خوان بدون دانش فنی پیچیده، محتوای ویدئویی یا گرافیکی از دل گفتگوهاشون بیرون بکشن، طراحی شده. کاربران می‌تونن با استفاده از این پلتفرم، دستورات متنی رو به پروژه‌های بصری تبدیل کنن و خروجی‌های باکیفیتی بگیرن که مستقیماً از دل تعامل با هوش مصنوعی استخراج شده.",
+   "emoji": "🎬",
+   "image_prompt": "A digital workspace scene in a 16:9 frame showing a glowing, translucent interface floating above a desk. On one side, a classical marble bust silhouette is looking at a series of abstract, colorful video frames emerging from a chat bubble. The interface features intricate nodes and lines connecting text to visual art. A single, bright glowing core at the center of the interface represents the creative engine, casting soft light on the surrounding tools and a pair of hands resting on the desk.",
+   "added_at": "2026-12-30T03:30:48+00:00",
+   "queued_at": "2026-12-30T03:30:48+00:00",
    "attempts": 0,
    "photo_sent": false,
    "reviewed": false,
@@ -3840,7 +3888,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 11,
+  "calls": 13,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3848,7 +3896,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-29T19:50:49+00:00",
- "last_fetch_at": "2026-12-30T03:01:19+00:00",
+ "last_fetch_at": "2026-12-30T03:30:48+00:00",
  "next_gap_minutes": 122,
  "health": {
   "sources": {
@@ -3913,23 +3961,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 0,
-    "alerted": false
-   },
-   "DeepMind YouTube": {
-    "failures": 0,
-    "alerted": false
-   },
-   "NVIDIA YouTube": {
-    "failures": 0,
-    "alerted": false
-   },
-   "Tesla YouTube": {
     "failures": 1,
     "alerted": false
    },
+   "DeepMind YouTube": {
+    "failures": 1,
+    "alerted": false
+   },
+   "NVIDIA YouTube": {
+    "failures": 1,
+    "alerted": false
+   },
+   "Tesla YouTube": {
+    "failures": 2,
+    "alerted": false
+   },
    "Boston Dynamics YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "The Verge": {
@@ -3981,7 +4029,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4041,7 +4089,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Product Hunt": {
