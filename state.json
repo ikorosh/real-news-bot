@@ -1,32 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13666": "2026-12-23T17:01:00+00:00",
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13665": "2026-12-23T17:01:00+00:00",
-  "https://theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration": "2026-12-23T17:01:00+00:00",
-  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off": "2026-12-23T17:01:00+00:00",
-  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ3RBTURSWWVEOGVkTHltTHJDaEw2V21kQmRIaXFobWxfRjJLcGdxYmZFN21uSHFBaXp0dm1OQkt0YXI0U25jZFhJaURBRFZHTEVsNmhVZV95eU9XZ05YVkZTTmp2T2I3bV81eURpR2RVTHhPdXJaVndYTmZKby03M1JfMUZ2d3U5dUhJNHZadWhQd3liMk5ycTRUSGVEcUhld3VWdE9JLVhUV0R2bTRXQnliTEZ2WS0tRHpQTHBPVUfSAcYBQVVfeXFMUGlNdjlMWklrVHBqV1J6cE1BNXF6Q2FMbTJWc29QVDhwa2pYZkUxck01U0dNVnRrUjFlbjlYeGV1ckxlbnRwNGlrdGw5cEhyVXR4YjJWd2VKcVRUUUFua25iTlotWXEyUkdFcktmVUlKWlU2dHlUV2l4OFNaX21VbXl5c085WG9aU1RaUmxlVkdSbXRxT2x3WGZRbGpJYzAzOTVYc1kwcy02VGk3SlV3V2pnRDBVT29iVWFqTENZTm9rTjl0VDlB?oc=5": "2026-12-23T17:01:00+00:00",
-  "https://tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls": "2026-12-23T17:01:00+00:00",
-  "https://electrek.co/2026/12/23/ev-maker-free-e-bike-with-40k-suv": "2026-12-23T17:01:00+00:00",
-  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdU0tQWhYaEMyNi0wR0FTcG9qR1pqekRQcFlZMVRHWG9uTWYwNjJtSjlfY3A3N2owVlhNeWw1Q1poSlV4eE9MVkV1dXRQRU1YQ3BqazFmLW1pSkhoeXF4bWZkUWpFZVlKWmtpZW42Y19yUUNLZmM5bU5idkVhY2RlU0ZadUkyMVNXOUpv?oc=5": "2026-12-23T17:01:00+00:00",
-  "https://interestingengineering.com/military/us-army-high-cut-helmet-headsets": "2026-12-23T17:01:00+00:00",
-  "https://tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity": "2026-12-23T17:01:00+00:00",
-  "https://engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again": "2026-12-23T17:01:00+00:00",
-  "https://interestingengineering.com/transportation/siemens-dual-mode-locomotive": "2026-12-23T17:01:00+00:00",
-  "https://theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": "2026-12-23T17:01:00+00:00",
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbExORFprNEVfSlVPcU5tNkx5Yl82U3B3Qkx4M2RxNUZqWnBUbUNKTDc4V0JzNWx1dW5ndlVyUncyaXBQY2FLX1JTYlZPWTNXSlRFd0FWR2lPMXVXSkRlRGtpX01XZXFMQnI2RWo0b25feG00Uy1YYzdHb1YwY19fY2hyYUJHZGtKQXFfN0FLMWpuc0xVcnVvS0x4c0JjNWdPRUIzT25SQmM2X0l4TlB3YVhMdnVjTUtYNmNDcU4wOA?oc=5": "2026-12-23T17:01:00+00:00",
-  "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action": "2026-12-23T17:01:00+00:00",
-  "https://engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest": "2026-12-23T17:01:00+00:00",
-  "https://theverge.com/verge-product-updates/1060629/2026-shipped": "2026-12-23T17:01:00+00:00",
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdHVsTWNma1BqUk1JaDlRZWdlMXd1WFNDemdwb2dWY2k5ZGxxa2k4SElWYmJjMlVrRnB6OFpjb1VPRnU1TW1mMU9RZjRJbDFkNktKNVF0czBxWUg0YXRpbmxiLWNqaTFZOUZjdno0aVJabU1KNTN0ZmdIdFVjdV9CN3AyQW1tSUxhaHQyWnVUeS15YWgyT0toSE5SUnNXaTNEUkhLaEVpYWdsRDZlc0g4Nk5pRzJhZw?oc=5": "2026-12-23T17:01:00+00:00",
-  "https://zoomit.ir/tablet/473690-samsung-cancels-foldable-tablet-project": "2026-12-23T17:01:00+00:00",
-  "https://zoomit.ir/zoomplus/473682-400-year-old-shipwreck-lock-ct-scan": "2026-12-23T17:01:00+00:00",
-  "https://zoomit.ir/biology/473600-new-land-mammal-discovered-colorado": "2026-12-23T17:01:00+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss": "2026-12-23T17:01:00+00:00",
-  "https://aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss": "2026-12-23T17:01:00+00:00",
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5": "2026-12-23T17:01:00+00:00",
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3RydV9EckZIc2dOa0xuTnpNMWszbTRvSWJRdWx3WGZkd09mWnk0SkVqdW5aWVdMdWJ5YlIxMjNwbWg1bkc2dWU4MFdqem0wS09qdnBwZFVPUWM0TXpwVVc5X1gwYzFEak1tSjFZOW16WEl6Wm1lR3hpelBiRmIyc3ZJeTBNWDdVSXMzMGM3R1RtUWVnbEE?oc=5": "2026-12-23T17:01:00+00:00",
-  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5": "2026-12-23T17:01:00+00:00",
   "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war": "2026-12-23T17:30:50+00:00",
   "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab": "2026-12-23T17:30:50+00:00",
   "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition": "2026-12-23T17:30:50+00:00",
@@ -3464,7 +3438,20 @@
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQm03S2VzT3VvTVRPN3lYN0lfNTgzVnhDVFhMMEZuY1FWRmJPakplMWE4ejdUNkdaYU9yZ0Z6VHBZZEU2eFZxQWp0Qng3UlJDakcxWm1lZ2lxX2NLQUVYZGFUZUJRZWxjb1VFZ0dxQ3FlM3ltVVdXRTgwUDZwd0p5VFFEZVdDWkNVR2VGMnROZzJqNWMwbFZ1UXhzMm1nZnV2X1E?oc=5": "2026-12-30T16:31:05+00:00",
   "https://aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss": "2026-12-30T16:31:05+00:00",
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXFJRC0yN2ZDVVUxamZLTGxsN2hjaXpzWXpobG5NelUxSDNUQzUtTWZwZWp3aHJtTjBWQ0lIcUljYUV6TVlRdVpDTVJHV3BBOWl6djJhMzY4MG9XNmtBR3VraEEyMzBzVW5uSEs5SzJTWWFiN1FUeFhVRFRDR2N4ZzBCZU5fcV9HYU1ZcXI5MGd3YnJ3LUNfaGdLSnFMNklCVmMxR3NB?oc=5": "2026-12-30T16:31:05+00:00",
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSHE5Si0xWjM5SnJpNWpMT2YyX1lHVjZRbFhoVkI1X2JpeHAzVThmYWo2R3lRcnAzNU5nak9NMnhwYmZYZTI3UGNIZXIxT01OcVItYVcyOFp4bmZjREtsb2NpZ3B3MHdlSS1jV0ZpWjdlb1dwaUtyX3ExUW0zd0dfbFRhRDVCamk5ODVXcFE0cTJpSWlQWmhmN2NCY1d1S3JkaDBiWC1wa055dXI2dk5Xb3lhR016Y2NBWVBZ?oc=5": "2026-12-30T16:31:05+00:00"
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSHE5Si0xWjM5SnJpNWpMT2YyX1lHVjZRbFhoVkI1X2JpeHAzVThmYWo2R3lRcnAzNU5nak9NMnhwYmZYZTI3UGNIZXIxT01OcVItYVcyOFp4bmZjREtsb2NpZ3B3MHdlSS1jV0ZpWjdlb1dwaUtyX3ExUW0zd0dfbFRhRDVCamk5ODVXcFE0cTJpSWlQWmhmN2NCY1d1S3JkaDBiWC1wa055dXI2dk5Xb3lhR016Y2NBWVBZ?oc=5": "2026-12-30T16:31:05+00:00",
+  "https://insideevs.com/news/820363/top-ev-battery-trends-2026": "2026-12-30T17:01:04+00:00",
+  "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027": "2026-12-30T17:01:04+00:00",
+  "https://tomshardware.com/monitors/gaming-monitors/get-usd220-off-this-32-inch-samsung-4-5-star-4k-qd-oled-gaming-monitor-240-hz-odyssey-oled-g8-g80sh-drops-to-usd679-at-woot": "2026-12-30T17:01:04+00:00",
+  "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up": "2026-12-30T17:01:04+00:00",
+  "https://interestingengineering.com/science/microwave-experiment-four-consumer-quadcopters": "2026-12-30T17:01:04+00:00",
+  "https://interestingengineering.com/science/ornl-polymer-cloudy-stretched-us": "2026-12-30T17:01:04+00:00",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHE5SEJ5S242b1hHUzRUMFJkNlcyYTNpeU92bmFOQURjRVZQbHlRZmZReUQwTlBBRFNDZzJ1Qk1hVTBMWmlZRUJRT2NOOVdKVnpTMTY2Ui1aSjZoV1JXWVVETUhlenI5RXV0SlVubmVZd1hxTThFMkk1XzA4RlBILUs1OUNLdUR2NFlBN2JxbkhuMzNhWm81aDQtdXg2UkV5YVJOYU9HYW8tNUdP0gGOA0FVX3lxTE1xajYzdUtFXy1oN1NwM2ZDcWJjSGZ2cXlxUUtqZEpVSEZLc1RGWF8zTS1kSkxfN1ZpRWZtMU80T2Z3enZXWllYNDc2MFZyOWt3cmFqRXM3TDE1QkhiYVh6SFRya2o1Sy1wTHoxRWNMekhlR1d3MnNPem90Y05HNGhKZ1dESG1IdzhUdUhFUGRicWNBcHMwaVJMQ3B2OGV1QVVSMnJPVEdZUXRaN0V4bVhrM1FuSS05eldGaHBMZG1sNllVUDFFbDMtRG1Sa256SFpnd3FEUDAyZ0hVREsxeEtQYXBiVl9pd3V4M0NONTc3S1U1WUh0N3NFMTAtaW9JckM5RzQ2aEtXYW9JbDR4NUNPTTBrM1QxQzlpWmprNEVLMzNiZ04xYTV1cng1d2FDYUY3Skcxb0hqVTFGZERobHA4bUhqaTNITkZDWEtuV3otdWtXZGhRX2NGRTJtbllEYXNWSXNyMi0yU0NuSC01T3JPU1VvOTlzeEpuemlZQkdDa0NiQUF2eXRldzR6Q0d3?oc=5": "2026-12-30T17:01:04+00:00",
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxObkhReVdhTkNhX3JSUEREcnV2bXRkblJMSE9yeURSaHBiMndyZzd6TFV6QWQ0T0k2dVg5aWZMQkpFNS1wa2R6dDh2REZ4eEx1VlA3TTVHM1ZZNDFOcWNWOVdjb2JrVEFqWUVZdkFTaDZYU0ppYmNNRFY5ZzRSVm1oMWx1dnFjbVFoYzVrVTY3eHAzT01od08ydzFZanlwVEN2TE5qbE5kWXlqa0JXZ0ZiTUh3ZGU5elc0U0pweUNKa2ZKUkJQNzYxNmVia1VqQdIB0wFBVV95cUxQSWNCd1NjcWR6OHF0REQtLXI1Zm1pWEJZQnRLS25YbktTYUs5aXlfRjJLaS12cFpxLTZYSWczcmJNbFJQa1VrWHZfLUo0UUs1Q3pyR1AwQTdnME1QWEhBbUUtTUdSeW5NLXI3djJxNlBOcFBfeFQ1ZUJJMVNYZmRGWC1TN0NGTllHZS1YLTlpVUZTYkthVnRwa0VVR2IycjR3UHZYdkUzNXN3cVpINTE3ZV96VE9jejJoZDNzWUR4SlJSdWpDdTl6dnl3TTVnZDZFNnIw?oc=5": "2026-12-30T17:01:04+00:00",
+  "https://zoomit.ir/mobile/474140-blackview-fort-90-rugged-phone": "2026-12-30T17:01:04+00:00",
+  "https://zoomit.ir/iran-news/474139-kipa-bnpl-fmcg-campaign-iran": "2026-12-30T17:01:04+00:00",
+  "https://zoomit.ir/car/474113-toyota-land-cruiser-japan-production-line": "2026-12-30T17:01:04+00:00",
+  "https://digiato.com/health/ai-detects-heart-inflammation-before-heart-attack": "2026-12-30T17:01:04+00:00",
+  "https://washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human": "2026-12-30T17:01:04+00:00"
  },
  "queue": [
   {
@@ -3647,6 +3634,13 @@
      "type": "feed",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNazRzR1J0ZGVTVzJQMF9jMngzcDQ1SDRWR3ZsMGlaR0oxOURtN3VsbFNlLVFRS0VKQ05CYXVjaHowUHBSaVdQMk9xaVExUnAwMTdVSzZyS1VpcjZ3TENhRjAtczhYeHJaa0Y5dTM4czF4ZEpJRnpaNUwzUUxVS19LZkFZcTYyakxENDFWY0FSVU1DQXU2MVVIdTVXZElvY0Z4ZFVpdU9DaGVLU3pFSFhRSU44UlBWOHhmUkFWT0RFM1E?oc=5",
      "post_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNazRzR1J0ZGVTVzJQMF9jMngzcDQ1SDRWR3ZsMGlaR0oxOURtN3VsbFNlLVFRS0VKQ05CYXVjaHowUHBSaVdQMk9xaVExUnAwMTdVSzZyS1VpcjZ3TENhRjAtczhYeHJaa0Y5dTM4czF4ZEpJRnpaNUwzUUxVS19LZkFZcTYyakxENDFWY0FSVU1DQXU2MVVIdTVXZElvY0Z4ZFVpdU9DaGVLU3pFSFhRSU44UlBWOHhmUkFWT0RFM1E?oc=5"
+    },
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObkhReVdhTkNhX3JSUEREcnV2bXRkblJMSE9yeURSaHBiMndyZzd6TFV6QWQ0T0k2dVg5aWZMQkpFNS1wa2R6dDh2REZ4eEx1VlA3TTVHM1ZZNDFOcWNWOVdjb2JrVEFqWUVZdkFTaDZYU0ppYmNNRFY5ZzRSVm1oMWx1dnFjbVFoYzVrVTY3eHAzT01od08ydzFZanlwVEN2TE5qbE5kWXlqa0JXZ0ZiTUh3ZGU5elc0U0pweUNKa2ZKUkJQNzYxNmVia1VqQdIB0wFBVV95cUxQSWNCd1NjcWR6OHF0REQtLXI1Zm1pWEJZQnRLS25YbktTYUs5aXlfRjJLaS12cFpxLTZYSWczcmJNbFJQa1VrWHZfLUo0UUs1Q3pyR1AwQTdnME1QWEhBbUUtTUdSeW5NLXI3djJxNlBOcFBfeFQ1ZUJJMVNYZmRGWC1TN0NGTllHZS1YLTlpVUZTYkthVnRwa0VVR2IycjR3UHZYdkUzNXN3cVpINTE3ZV96VE9jejJoZDNzWUR4SlJSdWpDdTl6dnl3TTVnZDZFNnIw?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObkhReVdhTkNhX3JSUEREcnV2bXRkblJMSE9yeURSaHBiMndyZzd6TFV6QWQ0T0k2dVg5aWZMQkpFNS1wa2R6dDh2REZ4eEx1VlA3TTVHM1ZZNDFOcWNWOVdjb2JrVEFqWUVZdkFTaDZYU0ppYmNNRFY5ZzRSVm1oMWx1dnFjbVFoYzVrVTY3eHAzT01od08ydzFZanlwVEN2TE5qbE5kWXlqa0JXZ0ZiTUh3ZGU5elc0U0pweUNKa2ZKUkJQNzYxNmVia1VqQdIB0wFBVV95cUxQSWNCd1NjcWR6OHF0REQtLXI1Zm1pWEJZQnRLS25YbktTYUs5aXlfRjJLaS12cFpxLTZYSWczcmJNbFJQa1VrWHZfLUo0UUs1Q3pyR1AwQTdnME1QWEhBbUUtTUdSeW5NLXI3djJxNlBOcFBfeFQ1ZUJJMVNYZmRGWC1TN0NGTllHZS1YLTlpVUZTYkthVnRwa0VVR2IycjR3UHZYdkUzNXN3cVpINTE3ZV96VE9jejJoZDNzWUR4SlJSdWpDdTl6dnl3TTVnZDZFNnIw?oc=5"
     }
    ],
    "alias_urls": [
@@ -3659,6 +3653,7 @@
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVBrd3NGMlU2cDNaRVdwRzFVQXEyNHVnQllLRkt5cjdSdlU2eGJtNVp3blVYY0t5YlA3dURFTWhYTkpISFVUUmpvSm9KYXBYbmRXOG12NFJ1M1Nsc3JZYVV2X1cyalBHTmlGQ1pOWlJURnhaT282OHJOcTJDY2dPeWVGbjIxTVdvWERDUk1BMmRWWTJo?oc=5",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNazRzR1J0ZGVTVzJQMF9jMngzcDQ1SDRWR3ZsMGlaR0oxOURtN3VsbFNlLVFRS0VKQ05CYXVjaHowUHBSaVdQMk9xaVExUnAwMTdVSzZyS1VpcjZ3TENhRjAtczhYeHJaa0Y5dTM4czF4ZEpJRnpaNUwzUUxVS19LZkFZcTYyakxENDFWY0FSVU1DQXU2MVVIdTVXZElvY0Z4ZFVpdU9DaGVLU3pFSFhRSU44UlBWOHhmUkFWT0RFM1E?oc=5",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb0RqWmU3M0NnbGFmbThoajl6djhhT1FhN3dLTFJfZ3V2SFdlRnZhOHZfWUs0a2pReE9qN1htZ2NkYzByOU9ldTQ4LTJQeG5VQmR5ZERucXFITFhFMm5RbkxScGhnMVYtNWx4c3diVzV0S3hlckdaU0ltb3FrTk8wOXRZSmtON2ZpYzlMTTgwOW0yb1VpWTJKejVISGJnREpDd2JNQTZ5VkMyWFJqYURvUFFzWjJZTWRSUThxb1lYa25WU1EtbWc?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxObkhReVdhTkNhX3JSUEREcnV2bXRkblJMSE9yeURSaHBiMndyZzd6TFV6QWQ0T0k2dVg5aWZMQkpFNS1wa2R6dDh2REZ4eEx1VlA3TTVHM1ZZNDFOcWNWOVdjb2JrVEFqWUVZdkFTaDZYU0ppYmNNRFY5ZzRSVm1oMWx1dnFjbVFoYzVrVTY3eHAzT01od08ydzFZanlwVEN2TE5qbE5kWXlqa0JXZ0ZiTUh3ZGU5elc0U0pweUNKa2ZKUkJQNzYxNmVia1VqQdIB0wFBVV95cUxQSWNCd1NjcWR6OHF0REQtLXI1Zm1pWEJZQnRLS25YbktTYUs5aXlfRjJLaS12cFpxLTZYSWczcmJNbFJQa1VrWHZfLUo0UUs1Q3pyR1AwQTdnME1QWEhBbUUtTUdSeW5NLXI3djJxNlBOcFBfeFQ1ZUJJMVNYZmRGWC1TN0NGTllHZS1YLTlpVUZTYkthVnRwa0VVR2IycjR3UHZYdkUzNXN3cVpINTE3ZV96VE9jejJoZDNzWUR4SlJSdWpDdTl6dnl3TTVnZDZFNnIw?oc=5",
     "https://qwen.ai/blog?id=qwen-image-3.5",
     "https://t.me/hiaimediaen/3053",
     "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits"
@@ -3881,6 +3876,74 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHE5SEJ5S242b1hHUzRUMFJkNlcyYTNpeU92bmFOQURjRVZQbHlRZmZReUQwTlBBRFNDZzJ1Qk1hVTBMWmlZRUJRT2NOOVdKVnpTMTY2Ui1aSjZoV1JXWVVETUhlenI5RXV0SlVubmVZd1hxTThFMkk1XzA4RlBILUs1OUNLdUR2NFlBN2JxbkhuMzNhWm81aDQtdXg2UkV5YVJOYU9HYW8tNUdP0gGOA0FVX3lxTE1xajYzdUtFXy1oN1NwM2ZDcWJjSGZ2cXlxUUtqZEpVSEZLc1RGWF8zTS1kSkxfN1ZpRWZtMU80T2Z3enZXWllYNDc2MFZyOWt3cmFqRXM3TDE1QkhiYVh6SFRya2o1Sy1wTHoxRWNMekhlR1d3MnNPem90Y05HNGhKZ1dESG1IdzhUdUhFUGRicWNBcHMwaVJMQ3B2OGV1QVVSMnJPVEdZUXRaN0V4bVhrM1FuSS05eldGaHBMZG1sNllVUDFFbDMtRG1Sa256SFpnd3FEUDAyZ0hVREsxeEtQYXBiVl9pd3V4M0NONTc3S1U1WUh0N3NFMTAtaW9JckM5RzQ2aEtXYW9JbDR4NUNPTTBrM1QxQzlpWmprNEVLMzNiZ04xYTV1cng1d2FDYUY3Skcxb0hqVTFGZERobHA4bUhqaTNITkZDWEtuV3otdWtXZGhRX2NGRTJtbllEYXNWSXNyMi0yU0NuSC01T3JPU1VvOTlzeEpuemlZQkdDa0NiQUF2eXRldzR6Q0d3?oc=5",
+   "title": "Alibaba’s New AI Can Edit the Same Image 500 Times Without Losing Details",
+   "summary": "Alibaba’s New AI Can Edit the Same Image 500 Times Without Losing Details ProPakistani",
+   "published": "2026-12-30T16:03:25+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHE5SEJ5S242b1hHUzRUMFJkNlcyYTNpeU92bmFOQURjRVZQbHlRZmZReUQwTlBBRFNDZzJ1Qk1hVTBMWmlZRUJRT2NOOVdKVnpTMTY2Ui1aSjZoV1JXWVVETUhlenI5RXV0SlVubmVZd1hxTThFMkk1XzA4RlBILUs1OUNLdUR2NFlBN2JxbkhuMzNhWm81aDQtdXg2UkV5YVJOYU9HYW8tNUdP0gGOA0FVX3lxTE1xajYzdUtFXy1oN1NwM2ZDcWJjSGZ2cXlxUUtqZEpVSEZLc1RGWF8zTS1kSkxfN1ZpRWZtMU80T2Z3enZXWllYNDc2MFZyOWt3cmFqRXM3TDE1QkhiYVh6SFRya2o1Sy1wTHoxRWNMekhlR1d3MnNPem90Y05HNGhKZ1dESG1IdzhUdUhFUGRicWNBcHMwaVJMQ3B2OGV1QVVSMnJPVEdZUXRaN0V4bVhrM1FuSS05eldGaHBMZG1sNllVUDFFbDMtRG1Sa256SFpnd3FEUDAyZ0hVREsxeEtQYXBiVl9pd3V4M0NONTc3S1U1WUh0N3NFMTAtaW9JckM5RzQ2aEtXYW9JbDR4NUNPTTBrM1QxQzlpWmprNEVLMzNiZ04xYTV1cng1d2FDYUY3Skcxb0hqVTFGZERobHA4bUhqaTNITkZDWEtuV3otdWtXZGhRX2NGRTJtbllEYXNWSXNyMi0yU0NuSC01T3JPU1VvOTlzeEpuemlZQkdDa0NiQUF2eXRldzR6Q0d3?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHE5SEJ5S242b1hHUzRUMFJkNlcyYTNpeU92bmFOQURjRVZQbHlRZmZReUQwTlBBRFNDZzJ1Qk1hVTBMWmlZRUJRT2NOOVdKVnpTMTY2Ui1aSjZoV1JXWVVETUhlenI5RXV0SlVubmVZd1hxTThFMkk1XzA4RlBILUs1OUNLdUR2NFlBN2JxbkhuMzNhWm81aDQtdXg2UkV5YVJOYU9HYW8tNUdP0gGOA0FVX3lxTE1xajYzdUtFXy1oN1NwM2ZDcWJjSGZ2cXlxUUtqZEpVSEZLc1RGWF8zTS1kSkxfN1ZpRWZtMU80T2Z3enZXWllYNDc2MFZyOWt3cmFqRXM3TDE1QkhiYVh6SFRya2o1Sy1wTHoxRWNMekhlR1d3MnNPem90Y05HNGhKZ1dESG1IdzhUdUhFUGRicWNBcHMwaVJMQ3B2OGV1QVVSMnJPVEdZUXRaN0V4bVhrM1FuSS05eldGaHBMZG1sNllVUDFFbDMtRG1Sa256SFpnd3FEUDAyZ0hVREsxeEtQYXBiVl9pd3V4M0NONTc3S1U1WUh0N3NFMTAtaW9JckM5RzQ2aEtXYW9JbDR4NUNPTTBrM1QxQzlpWmprNEVLMzNiZ04xYTV1cng1d2FDYUY3Skcxb0hqVTFGZERobHA4bUhqaTNITkZDWEtuV3otdWtXZGhRX2NGRTJtbllEYXNWSXNyMi0yU0NuSC01T3JPU1VvOTlzeEpuemlZQkdDa0NiQUF2eXRldzR6Q0d3?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "هوش مصنوعی جدید علی‌بابا؛ ویرایش ۵۰۰ باره تصاویر بدون افت کیفیت",
+   "summary_fa": "تیم تحقیقاتی علی‌بابا مدل هوش مصنوعی جدیدی معرفی کرده که اجازه می‌دهد یک تصویر را تا ۵۰۰ بار ویرایش کنید بدون اینکه جزئیات یا کیفیت آن از بین برود. این مدل مشکل رایج مدل‌های قبلی که با هر بار ویرایش باعث تار شدن یا تغییر ناخواسته بافت تصویر می‌شدند را حل کرده است.\n\nاین فناوری برای طراحان و گرافیست‌هایی که نیاز به تغییرات متوالی روی یک سوژه دارند بسیار کاربردی است. با این مدل، ثبات ساختاری تصویر در تمام مراحل ویرایش حفظ می‌شود و خروجی نهایی همچنان شارپ و دقیق باقی می‌ماند.",
+   "emoji": "🎬",
+   "image_prompt": "A digital canvas in a 16:9 frame showing a single portrait being transformed into multiple variations simultaneously. The image is layered like a stack of translucent glass sheets, each showing a slightly different edit of the same subject. A classical statue head is the central subject, appearing consistent across all layers. One specific layer in the middle glows with a vibrant golden accent light, highlighting the precision of the AI editing process.",
+   "added_at": "2026-12-30T17:01:04+00:00",
+   "queued_at": "2026-12-30T17:01:04+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
+  {
+   "url": "https://digiato.com/health/ai-detects-heart-inflammation-before-heart-attack",
+   "title": "هوش مصنوعی جدید دانشمندان می‌تواند التهاب خطرناک قلب را سال‌ها زودتر از حمله قلبی تشخیص دهد",
+   "summary": "پژوهشگران دانشگاه آکسفورد ابزار هوش مصنوعی جدیدی توسعه داده‌اند که می‌تواند التهاب پنهان عروق قلب را از اسکن‌های معمولی شناسایی کند. The post هوش مصنوعی جدید دانشمندان می‌تواند التهاب خطرناک قلب را سال‌ها زودتر از حمله قلبی تشخیص دهد appeared first on دیجیاتو .",
+   "published": "2026-12-30T16:30:00+00:00",
+   "source_name": "Digiato",
+   "tier": "persian",
+   "topic_hint": "iran_internet",
+   "image_url": "https://static.digiato.com/digiato/2026/12/AI-Powered-Coronary-Inflammation-Analysis.jpg.webp",
+   "sources": [
+    {
+     "name": "Digiato",
+     "tier": "persian",
+     "type": "feed",
+     "url": "https://digiato.com/health/ai-detects-heart-inflammation-before-heart-attack",
+     "post_url": "https://digiato.com/health/ai-detects-heart-inflammation-before-heart-attack"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 8,
+   "topic": "ai_tech",
+   "category": "health",
+   "title_fa": "تشخیص زودهنگام التهاب قلبی با هوش مصنوعی جدید دانشگاه آکسفورد",
+   "summary_fa": "پژوهشگران دانشگاه آکسفورد یک ابزار هوش مصنوعی طراحی کردن که می‌تونه التهاب‌های پنهان عروق قلب رو سال‌ها قبل از اینکه به حمله قلبی منجر بشه، از روی اسکن‌های معمولی تشخیص بده. این سیستم با تحلیل دقیق تصاویر پزشکی، الگوهایی رو پیدا می‌کنه که چشم انسان قادر به دیدن‌شون نیست.\n\nاین فناوری به پزشک‌ها کمک می‌کنه تا خیلی زودتر از روش‌های سنتی، ریسک بیماری‌های قلبی رو در افراد شناسایی کنن و درمان‌های پیشگیرانه رو شروع کنن. این مدل هوش مصنوعی روی داده‌های گسترده‌ای آموزش دیده و دقت بالایی در شناسایی نشانه‌های اولیه التهاب داره که می‌تونه تحولی در حوزه تشخیص بیماری‌های قلبی ایجاد کنه.",
+   "emoji": "🔬",
+   "image_prompt": "A high-tech medical scan of a human heart displayed on a large glass screen in a dark laboratory. A silhouette of a doctor stands in front of the screen, pointing at a glowing, pulsating network of blood vessels highlighted in the scan. The glowing core of the heart model emits a soft light, illuminating the surrounding medical equipment and the doctor's hands. The scene is set in a wide 16:9 frame with a clean, clinical atmosphere.",
+   "added_at": "2026-12-30T17:01:04+00:00",
+   "queued_at": "2026-12-30T17:01:04+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [
@@ -4068,7 +4131,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 87,
+  "calls": 90,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -4076,7 +4139,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-30T16:05:38+00:00",
- "last_fetch_at": "2026-12-30T16:31:05+00:00",
+ "last_fetch_at": "2026-12-30T17:01:04+00:00",
  "next_gap_minutes": 140,
  "health": {
   "sources": {
@@ -4209,7 +4272,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4249,7 +4312,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
@@ -4301,11 +4364,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
