@@ -1,19 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13654": "2026-12-23T11:01:02+00:00",
-  "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yLTJ0NW5VV21neEtTTTU0SVN4bWVLeDF5N0JGN1VKUkhJS0o3dUpWX1NQQmhGdWF1VGxDMm1HdE1oS1Eyajl2cldRNkdNRzhtWXlNX0h5cF83clhfZk1ob01kcE5kaFdjb00yYnEzU1RZZzQ?oc=5": "2026-12-23T11:01:02+00:00",
-  "https://interestingengineering.com/energy/bwxt-bets-big-on-advanced-nuclear-reactors": "2026-12-23T11:01:02+00:00",
-  "https://wired.com/review/bose-lifestyle-ultra-speaker": "2026-12-23T11:01:02+00:00",
-  "https://theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os": "2026-12-23T11:01:02+00:00",
-  "https://theregister.com/databases/2026/12/23/naughty-or-nice-acid-compliance-how-nobody-on-the-xmas-list-gets-double-checked-twice/5317666": "2026-12-23T11:01:02+00:00",
-  "https://wired.com/story/best-dell-laptops-and-monitors": "2026-12-23T11:01:02+00:00",
-  "https://wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai": "2026-12-23T11:01:02+00:00",
-  "https://simonwillison.net/2026/Dec/23/boris-cherny": "2026-12-23T11:01:02+00:00",
-  "https://zoomit.ir/energy-environment/473656-rare-okapi-calf-born-london-zoo": "2026-12-23T11:01:02+00:00",
-  "https://aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss": "2026-12-23T11:01:02+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss": "2026-12-23T11:01:02+00:00",
-  "https://aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss": "2026-12-23T11:01:02+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13655": "2026-12-23T11:30:52+00:00",
   "https://wired.com/story/expired-tired-wired-uber-robotaxi": "2026-12-23T11:30:52+00:00",
   "https://wired.com/story/expired-tired-wired-clockwork-orange-internet": "2026-12-23T11:30:52+00:00",
@@ -3836,12 +3823,6 @@
   }
  ],
  "recent_published": [
-  {
-   "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-   "title_fa": "ادعای OpenAI: هوش مصنوعی موفق به حل مسئله ریاضی Millennium Prize شد",
-   "at": "2026-12-27T11:00:57+00:00",
-   "message_id": 92
-  },
   {
    "title": "این مدل جدید ۲۶ میلیارد پارامتری روی مک‌بوک ایر یا کارت گرافیک ۸ گیگابایتی اجرا می‌شود",
    "title_fa": "مدل هوش مصنوعی Neutrino-2 با ۲۶ میلیارد پارامتر روی سیستم‌های معمولی اجرا می‌شه",
