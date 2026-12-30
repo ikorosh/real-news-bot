@@ -1,14 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data": "2026-12-23T17:55:52+00:00",
-  "https://engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k": "2026-12-23T17:55:52+00:00",
-  "https://interestingengineering.com/space/sensor-fengyun-3h-satellite-gases-earth": "2026-12-23T17:55:52+00:00",
-  "https://tomshardware.com/monitors/acer-prodesigner-pe270x-27-inch-5k-professional-monitor-review": "2026-12-23T17:55:52+00:00",
-  "https://eieio.games/shellvetica": "2026-12-23T17:55:52+00:00",
-  "https://aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss": "2026-12-23T17:55:52+00:00",
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlVRZkR0RnAwU0FheHZZRVM5ZVJtdE1OQkthbW14LXNnOG9RVXhuYlBFdkFHa1JIblBvSkFySjJjMGotUDZDVVR1TEJfbDZ4WjBhTGp6WDBrSFZnZkU4ZFhTS3Y3b1loWmNVRXVvLUFrdzUzc2EzTXpDZ2FWaVdFWWViTnBQa0RPQThGSEN2eEdUdXI1RWllU0Q5Q1NOZmY3WkZ6cmNRUERTd2wwUmZQMlVKX1F0NXhETkRV?oc=5": "2026-12-23T17:55:52+00:00",
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5": "2026-12-23T17:55:52+00:00",
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE13S19Ca1ZSUWkyNFdNTEVkdDhNMEMzNVlsbFQ4OXB6amt5aktZOUZDOUZURjdCS3lobGJhVFFhdjJ2X05YNTJBeXYwOFhrTzJtRVF3NGlocXZxb2Q3VGhxbVpEWm10SjRjTUFjbEwxcWVPZjg?oc=5": "2026-12-23T18:25:53+00:00",
   "https://electrek.co/2026/12/23/bmws-new-evs-meet-byds-5-minute-charging-tech-video": "2026-12-23T18:25:53+00:00",
   "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats": "2026-12-23T18:25:53+00:00",
@@ -3454,7 +3446,22 @@
   "https://aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss": "2026-12-30T17:30:55+00:00",
   "https://aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss": "2026-12-30T17:30:55+00:00",
   "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHdOMTJnQ204bEt5WTc0XzRGUXRoaV93NjBOckMtMGlwcFcxOTFJWmw1c3lpSjRkejRCamloa3FiRkZ1MzhJbDdwUkZRZWNGZEdTOUZjcldFNkY2WGNWX1dDblYxQTZORE9WVkJJRDFvTDBHSEpZSzJwSW5oRXgtWm9VVlRwblVFSVNFOEM0X2VQZF85cVpDWE5qWFcwaE1KQml1ZjUyYVJ5ejZsckxERGIyaXFEQmxyY05fMlNVSi1DLWxzZVo2WnU4MHBaOW8?oc=5": "2026-12-30T17:30:55+00:00",
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN1dUdHRIUWZQWlZ6bW9NNXpSVm8xWm1xbl9YREpzcWh6ZEJMS2dDWUpvUjZtSTJNYXNqcVlWR3pOR0hJOS1oMl9HaEJrVk0zaEFIMWpzLTRVZHhNMnZhSDBrT2ZPLWpjUFRDNV9CT3E1VkZwVm9xMXA4RHNVU0ZUMXhLUzBMM3VXN3Y0ZnY2bmNnazRRMG5RdFYwV2NZZWdVdWFFZWJLYTdidG1qUkhhYw?oc=5": "2026-12-30T17:30:55+00:00"
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN1dUdHRIUWZQWlZ6bW9NNXpSVm8xWm1xbl9YREpzcWh6ZEJMS2dDWUpvUjZtSTJNYXNqcVlWR3pOR0hJOS1oMl9HaEJrVk0zaEFIMWpzLTRVZHhNMnZhSDBrT2ZPLWpjUFRDNV9CT3E1VkZwVm9xMXA4RHNVU0ZUMXhLUzBMM3VXN3Y0ZnY2bmNnazRRMG5RdFYwV2NZZWdVdWFFZWJLYTdidG1qUkhhYw?oc=5": "2026-12-30T17:30:55+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13838": "2026-12-30T18:01:00+00:00",
+  "https://youtube.com/shorts/ctSHsEoSdTc": "2026-12-30T18:01:00+00:00",
+  "https://electrek.co/2026/12/30/fords-fiesta-st-comeback-electric-hot-hatch": "2026-12-30T18:01:00+00:00",
+  "https://engadget.com/2356098/kindle-scribe-vs-onyx-boox-note-writing-tablet-comparison": "2026-12-30T18:01:00+00:00",
+  "https://tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips": "2026-12-30T18:01:00+00:00",
+  "https://interestingengineering.com/military/us-army-taps-teradar-for-terahertz-sensors": "2026-12-30T18:01:00+00:00",
+  "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers": "2026-12-30T18:01:00+00:00",
+  "https://engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction": "2026-12-30T18:01:00+00:00",
+  "https://zoomit.ir/accessories/474097-cuktech-cp25-power-bank-launch": "2026-12-30T18:01:00+00:00",
+  "https://digiato.com/techdrive/techdrive-episode-05": "2026-12-30T18:01:00+00:00",
+  "https://zoomit.ir/report/474117-digikala-mehr-laptop-donation-campaign": "2026-12-30T18:01:00+00:00",
+  "https://jonathanlhuang.com/llms": "2026-12-30T18:01:00+00:00",
+  "https://bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss": "2026-12-30T18:01:00+00:00",
+  "https://bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss": "2026-12-30T18:01:00+00:00",
+  "https://aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss": "2026-12-30T18:01:00+00:00"
  },
  "queue": [
   {
@@ -4142,7 +4149,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 93,
+  "calls": 95,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -4150,7 +4157,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-30T16:05:38+00:00",
- "last_fetch_at": "2026-12-30T17:30:55+00:00",
+ "last_fetch_at": "2026-12-30T18:01:00+00:00",
  "next_gap_minutes": 140,
  "health": {
   "sources": {
@@ -4183,7 +4190,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -4375,11 +4382,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
