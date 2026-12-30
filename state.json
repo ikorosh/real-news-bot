@@ -3997,6 +3997,11 @@
    "title_fa": "عرضه مجموعه ابزارهای تخصصی Kimi برای علوم زیستی توسط Moonshot AI",
    "at": "2026-12-30T10:35:37+00:00",
    "message_id": 112
+  },
+  {
+   "title": "شایعه افزایش ۴۰ درصدی تعرفه‌های اینترنت در ایران",
+   "title_fa": "شایعه افزایش ۴۰ درصدی تعرفه‌های اینترنت در ایران",
+   "at": "2026-12-30T11:32:39+00:00"
   }
  ],
  "posted": {
@@ -4008,42 +4013,8 @@
   "edu": 0
  },
  "inbox": {
-  "offset": 946222562,
-  "drafts": {
-   "30": {
-    "url": "admin:30",
-    "title": "شایعه افزایش ۴۰ درصدی تعرفه‌های اینترنت در ایران",
-    "summary": "",
-    "published": "",
-    "source_name": "",
-    "tier": "media",
-    "topic_hint": "",
-    "image_url": "",
-    "sources": [],
-    "alias_urls": [],
-    "importance": 8,
-    "topic": "admin",
-    "category": "technology",
-    "title_fa": "شایعه افزایش ۴۰ درصدی تعرفه‌های اینترنت در ایران",
-    "summary_fa": "خبری در فضای مجازی دست‌به‌دست می‌شود که ادعا می‌کند تعرفه‌های اینترنت همراه، ADSL، فیبر نوری و تلفن ثابت از روز شنبه با افزایش ۴۰ درصدی محاسبه خواهند شد.\n\nتا این لحظه هیچ منبع رسمی این خبر را تأیید نکرده است و این موضوع در حد یک ادعا باقی مانده است.",
-    "emoji": "",
-    "image_prompt": "A conceptual representation of internet connectivity represented by glowing fiber optic cables and digital network nodes spreading across a map. The scene focuses on the infrastructure of data transmission, showing interconnected lines and nodes that symbolize global communication and information flow. The composition is clean and abstract, emphasizing the complexity of network systems without any human presence or specific branding.",
-    "added_at": "",
-    "queued_at": "",
-    "attempts": 0,
-    "photo_sent": false,
-    "reviewed": false,
-    "reply_to": 0,
-    "message_id": 0,
-    "media": [
-     {
-      "type": "photo",
-      "id": "AgACAgQAAxkDAAMfazTrdUvVA7NH1kYd0d8yzlXRXaMAAsAQaxskw6lRGJ7dPVZIShkBAAMCAAN5AAM9BA"
-     }
-    ],
-    "created": "2026-12-30T11:30:54+00:00"
-   }
-  }
+  "offset": 946222563,
+  "drafts": {}
  },
  "edu": {
   "used": [
