@@ -1,8 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS2pzdm9FVTI1V0h3c0F1dm96aTVHRC1fejQxdG9XdlltNjlMSE9nMDBDQnFqd0NaTVV5eW9xNlVHUFNoV0pSa0RJY0puSHhzWW9pVnhHU3JYVzFabktRUmtxby1Hem0wT1lCcEdPZjRFdW5qelctMzJCaXVudlpmSWRKTGVUV2NDVG9tZkR6eE4?oc=5": "2026-12-23T13:40:45+00:00",
-  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVW1QMEwzSjFtX2Eyd1hwOC1TLWhqZmpVYzJqUy1BQUpiRDlKWXRrSGY2RmswLVBEQ0Q0eFFwX01tODNFV2tPQVBrT0hJZ0ducE9UVGd6N0JYZU45eDVidFRibTJiS2JJUzk2UFMzcDhwek9Vcy03Y3pvSWxrMEh5c2hNR2owamJVWHNONTc5ZXpUcDlzbFJodXBDUERzZmFsWGpsR2VjUVE?oc=5": "2026-12-23T13:40:45+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13660": "2026-12-23T14:10:46+00:00",
   "https://theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999": "2026-12-23T14:10:46+00:00",
   "https://spectrum.ieee.org/guarding-from-solar-storms": "2026-12-23T14:10:46+00:00",
@@ -3538,40 +3536,6 @@
    "message_id": 0
   },
   {
-   "url": "https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-first-delivery",
-   "title": "1X’s NEO humanoid robot finally leaves the factory floor for first home deliveries",
-   "summary": "Humanoid robots are finally reaching people’s homes. 1X has started shipping its NEO robot, though...",
-   "published": "2026-12-30T04:40:15+00:00",
-   "source_name": "Interesting Engineering",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/neo-humanoi-robot-delivery.jpg",
-   "sources": [
-    {
-     "name": "Interesting Engineering",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-first-delivery",
-     "post_url": "https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-first-delivery"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "ربات انسان‌نمای NEO شرکت 1X راهی خانه‌ها شد",
-   "summary_fa": "شرکت 1X بالاخره تحویل ربات‌های انسان‌نمای NEO خودش رو به مشتریان خانگی شروع کرد. این ربات که برای کمک در کارهای روزمره طراحی شده، حالا از محیط کارخونه خارج شده و وارد فضای زندگی واقعی شده تا به عنوان یه دستیار هوشمند عمل کنه.\n\nاین ربات با تمرکز بر ایمنی و تعامل با انسان ساخته شده و می‌تونه کارهای فیزیکی سبک رو انجام بده. شروع عرضه این محصول نشون‌دهنده ورود جدی ربات‌های انسان‌نما به بازار مصرف‌کننده و تغییر سبک زندگی با کمک هوش مصنوعی و سخت‌افزارهای پیشرفته‌ست.",
-   "emoji": "🦾",
-   "image_prompt": "A sleek, modern humanoid robot standing in a bright, minimalist living room. The robot has a friendly, non-threatening design with soft curves and a neutral finish. It is interacting with a household object, like a chair or a table. Through a large window in the background, a soft daylight illuminates the scene. The robot's chest core glows with a steady, vibrant accent color, representing its active AI processor and internal power source.",
-   "added_at": "2026-12-30T04:55:57+00:00",
-   "queued_at": "2026-12-30T04:55:57+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMFdmZlpLZ1JTaS04T1JhTVpsdGFCN0hhd3BOOEFrVi14RURCQ1FEVXZRSGtxa0VsaVFjbG4xQXBDYmFtem5xSmlwZk44SDJDMmJ2TkRscjRfejhxY1NRY0RLaG91WkRPSGhTRkRFOHJjb1NCUGl0N2c3a2JWOVJBeVFid1ZKWkp3MXVfbUZSckhUNnFVc2Y0cjRHWkxRb3VSdXNXS2tQejV1QWFKVkhVSnlPbTQxQ3ZCNHMxa0c0eGc?oc=5",
    "title": "Moonshot launches Kimi research toolkit with more than 10 biomedical database connections",
    "summary": "Moonshot launches Kimi research toolkit with more than 10 biomedical database connections Superpower Daily",
@@ -3958,12 +3922,6 @@
  ],
  "recent_published": [
   {
-   "title": "این مدل جدید ۲۶ میلیارد پارامتری روی مک‌بوک ایر یا کارت گرافیک ۸ گیگابایتی اجرا می‌شود",
-   "title_fa": "مدل هوش مصنوعی Neutrino-2 با ۲۶ میلیارد پارامتر روی سیستم‌های معمولی اجرا می‌شه",
-   "at": "2026-12-27T13:40:45+00:00",
-   "message_id": 93
-  },
-  {
    "title": "South Korea’s SK hynix mass-produces 16-Gbps memory to feed power-hungry AI",
    "title_fa": "تولید انبوه حافظه‌های HBM4E توسط SK hynix برای پردازش‌های سنگین هوش مصنوعی",
    "at": "2026-12-27T16:05:35+00:00",
@@ -4075,13 +4033,19 @@
    "title": "شایعه افزایش ۴۰ درصدی تعرفه‌های اینترنت در ایران",
    "title_fa": "شایعه افزایش ۴۰ درصدی تعرفه‌های اینترنت در ایران",
    "at": "2026-12-30T11:32:39+00:00"
+  },
+  {
+   "title": "1X’s NEO humanoid robot finally leaves the factory floor for first home deliveries",
+   "title_fa": "ربات انسان‌نمای NEO شرکت 1X راهی خانه‌ها شد",
+   "at": "2026-12-30T13:40:51+00:00",
+   "message_id": 114
   }
  ],
  "posted": {
   "date": "2026-12-30",
-  "total": 2,
+  "total": 3,
   "topics": {
-   "ai_tech": 2
+   "ai_tech": 3
   },
   "edu": 0
  },
@@ -4105,16 +4069,16 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 67,
+  "calls": 68,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-30",
-  "count": 3
+  "count": 7
  },
- "last_post_at": "2026-12-30T10:35:37+00:00",
+ "last_post_at": "2026-12-30T13:40:51+00:00",
  "last_fetch_at": "2026-12-30T13:30:52+00:00",
- "next_gap_minutes": 112,
+ "next_gap_minutes": 103,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4352,6 +4316,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
