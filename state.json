@@ -3415,7 +3415,10 @@
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMllHUXBid3I2dUJEbjFGU3VRNUFVRVYzOEo4WlBZWW1ZbkNVcnFVWndOUjlSVkliN3M3M0dGNjhOZWpBYVlZMGVjUExUcW9Cek9mRDBzbFFGUzZ2anp5OWo5Y29vQUVlSGx3bUZLUDRXWkhFWXIwQkZUbmQ4UTlBSktLUHN4TXpTT05QY21aVDJoN19yb3U3Z0NZX2Y0QmMtTVdSWUgzRl83clhnVzhiRA?oc=5": "2026-12-30T02:01:12+00:00",
   "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com": "2026-12-30T02:01:12+00:00",
   "https://bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss": "2026-12-30T02:01:12+00:00",
-  "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcURSZlhSdjYwZExPRzF3bEwzMmVCWU42NTViSzJPLVI4TlFRdXRRY3RzNjd1ZGtScXhxTmdKb0F5MGJYTGY1THhsNHhOVl9WWElGdlRnXzJtMFc0N0g2ak50TGlFTi1RQlhndnEwYk1SZ2dWOG5xdmZJaS0wVmd3bDgxMXE4WVo5OTdSbGRvN1lkdw?oc=5": "2026-12-30T02:01:12+00:00"
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcURSZlhSdjYwZExPRzF3bEwzMmVCWU42NTViSzJPLVI4TlFRdXRRY3RzNjd1ZGtScXhxTmdKb0F5MGJYTGY1THhsNHhOVl9WWElGdlRnXzJtMFc0N0g2ak50TGlFTi1RQlhndnEwYk1SZ2dWOG5xdmZJaS0wVmd3bDgxMXE4WVo5OTdSbGRvN1lkdw?oc=5": "2026-12-30T02:01:12+00:00",
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tdUlfa2puQ241YmlOMVBzQjNMZEV0Z3RBUkR0Vy1pdDFWcUpqTFRfV1BhUV9qQTF2LWJVRmI3Wi1TMHpfWk1INDRiOFN2MUVhNmliWWphMGVVcmJnQnhuT3FxbFVKSFREMGFrUlFpblpUNld5?oc=5": "2026-12-30T02:30:50+00:00",
+  "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBzWFdycGtneDdBWHZ0M0pFeDNyVGcxUGJNd2trR2YxejR4NC1kcnItU080S3ZpUks0S19ETUFEQ2VxbGxqVVE?oc=5": "2026-12-30T02:30:50+00:00",
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5": "2026-12-30T02:30:50+00:00"
  },
  "queue": [
   {
@@ -3691,6 +3694,40 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBzWFdycGtneDdBWHZ0M0pFeDNyVGcxUGJNd2trR2YxejR4NC1kcnItU080S3ZpUks0S19ETUFEQ2VxbGxqVVE?oc=5",
+   "title": "DeepSeek AI - The economics of reasoning",
+   "summary": "DeepSeek AI - The economics of reasoning yespress.io",
+   "published": "2026-12-30T00:38:22+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBzWFdycGtneDdBWHZ0M0pFeDNyVGcxUGJNd2trR2YxejR4NC1kcnItU080S3ZpUks0S19ETUFEQ2VxbGxqVVE?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBzWFdycGtneDdBWHZ0M0pFeDNyVGcxUGJNd2trR2YxejR4NC1kcnItU080S3ZpUks0S19ETUFEQ2VxbGxqVVE?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "بررسی اقتصادی مدل‌های استدلالی DeepSeek و آینده هزینه‌های هوش مصنوعی",
+   "summary_fa": "تیم DeepSeek در گزارش جدیدی به تحلیل هزینه‌های عملیاتی مدل‌های استدلالی (Reasoning Models) پرداخته است. این گزارش نشان می‌دهد که چگونه با بهینه‌سازی معماری مدل‌ها و استفاده از روش‌های آموزشی خاص، می‌توان هزینه‌های سنگین استنتاج در مدل‌های هوش مصنوعی را به شکل قابل توجهی کاهش داد.\n\nاین تحلیل بر اهمیت تعادل بین قدرت پردازشی و هزینه‌های زیرساختی تمرکز دارد. DeepSeek توضیح داده که چطور با کاهش نیاز به محاسبات اضافه در حین پاسخ‌دهی، مدل‌های آن‌ها می‌توانند با کسری از هزینه مدل‌های مشابه، خروجی‌های دقیق‌تری ارائه دهند. این موضوع برای توسعه‌دهندگانی که به دنبال پیاده‌سازی هوش مصنوعی در مقیاس بزرگ هستند، یک گام مهم در جهت اقتصادی‌تر کردن سرویس‌های هوشمند محسوب می‌شود.",
+   "emoji": "📊",
+   "image_prompt": "A conceptual 16:9 scene showing a complex network of glowing data nodes connected by thin lines, converging into a central, highly polished crystalline core that glows with a bright accent color. Surrounding the core are abstract representations of currency symbols and mathematical formulas floating in a dark space. A silhouette of a person stands in the background, observing the flow of information. The composition is clean and technical, emphasizing the efficiency and structure of the reasoning process.",
+   "added_at": "2026-12-30T02:30:50+00:00",
+   "queued_at": "2026-12-30T02:30:50+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [],
@@ -3842,7 +3879,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 8,
+  "calls": 10,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3850,7 +3887,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-29T19:50:49+00:00",
- "last_fetch_at": "2026-12-30T02:01:12+00:00",
+ "last_fetch_at": "2026-12-30T02:30:50+00:00",
  "next_gap_minutes": 122,
  "health": {
   "sources": {
@@ -3983,7 +4020,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4011,7 +4048,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
