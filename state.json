@@ -3457,139 +3457,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVBrd3NGMlU2cDNaRVdwRzFVQXEyNHVnQllLRkt5cjdSdlU2eGJtNVp3blVYY0t5YlA3dURFTWhYTkpISFVUUmpvSm9KYXBYbmRXOG12NFJ1M1Nsc3JZYVV2X1cyalBHTmlGQ1pOWlJURnhaT282OHJOcTJDY2dPeWVGbjIxTVdvWERDUk1BMmRWWTJo?oc=5",
-   "title": "Alibaba Launches Qwen-Image-3.5 for Long Chains of Edits",
-   "summary": "Alibaba Launches Qwen-Image-3.5 for Long Chains of Edits The Defiant",
-   "published": "2026-12-30T08:13:42+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://www.youtube.com/embed/qyXYZVHlVHY",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVBrd3NGMlU2cDNaRVdwRzFVQXEyNHVnQllLRkt5cjdSdlU2eGJtNVp3blVYY0t5YlA3dURFTWhYTkpISFVUUmpvSm9KYXBYbmRXOG12NFJ1M1Nsc3JZYVV2X1cyalBHTmlGQ1pOWlJURnhaT282OHJOcTJDY2dPeWVGbjIxTVdvWERDUk1BMmRWWTJo?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVBrd3NGMlU2cDNaRVdwRzFVQXEyNHVnQllLRkt5cjdSdlU2eGJtNVp3blVYY0t5YlA3dURFTWhYTkpISFVUUmpvSm9KYXBYbmRXOG12NFJ1M1Nsc3JZYVV2X1cyalBHTmlGQ1pOWlJURnhaT282OHJOcTJDY2dPeWVGbjIxTVdvWERDUk1BMmRWWTJo?oc=5"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOenFQN3VkRlRka0RFaVFSSFczSWYxTjhqSjlOLV9nRERSVzBrM1k4R3VoSEQ4RFZ3NWVicEZ2WjI4WUZuekFVRW9HQ1g4OTl0X1U0MnQ2WkJsVHhOSGpCdmhoYjlmTEFZY2R0QlR5X0FSWkVpQkFHTk1yUmVibVRJZTJ4Zm1Kd05qTzQyQ1gtbw?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOenFQN3VkRlRka0RFaVFSSFczSWYxTjhqSjlOLV9nRERSVzBrM1k4R3VoSEQ4RFZ3NWVicEZ2WjI4WUZuekFVRW9HQ1g4OTl0X1U0MnQ2WkJsVHhOSGpCdmhoYjlmTEFZY2R0QlR5X0FSWkVpQkFHTk1yUmVibVRJZTJ4Zm1Kd05qTzQyQ1gtbw?oc=5"
-    },
-    {
-     "name": "MarkTechPost",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
-     "post_url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTN5TDJfem15OEI2N3dZeHJRY1RrWFdsUU05U0ZvOGhOWDJmVDlrdkhjWVFfZ1VfWW5wV2pJUWE4ak9Gb0Zwanp5LUJqUDVWNkczX21SVGJiaGdMSlRnY1NMT0czZ3IxR1FWWDFtUFZTQzJXRmc1WndrSEwxVm5pNG1jU0tuakdRWHQ00gGLAUFVX3lxTE0tM3lMMl96bXk4QjY3d1l4clFjVGtYV2xRTTlTRm84aE5YMmZUOWt2SGNZUV9nVV9ZbnBXaklRYThqT0ZvRnBqenktQmpQNVY2RzNfbVJUYmJoZ0xKVGdjU0xPRzNncjFHUVZYMW1QVlNDMldGZzVad2tITDFWbmk0bWNTS25qR1FYdDQ?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTN5TDJfem15OEI2N3dZeHJRY1RrWFdsUU05U0ZvOGhOWDJmVDlrdkhjWVFfZ1VfWW5wV2pJUWE4ak9Gb0Zwanp5LUJqUDVWNkczX21SVGJiaGdMSlRnY1NMT0czZ3IxR1FWWDFtUFZTQzJXRmc1WndrSEwxVm5pNG1jU0tuakdRWHQ00gGLAUFVX3lxTE0tM3lMMl96bXk4QjY3d1l4clFjVGtYV2xRTTlTRm84aE5YMmZUOWt2SGNZUV9nVV9ZbnBXaklRYThqT0ZvRnBqenktQmpQNVY2RzNfbVJUYmJoZ0xKVGdjU0xPRzNncjFHUVZYMW1QVlNDMldGZzVad2tITDFWbmk0bWNTS25qR1FYdDQ?oc=5"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb0RqWmU3M0NnbGFmbThoajl6djhhT1FhN3dLTFJfZ3V2SFdlRnZhOHZfWUs0a2pReE9qN1htZ2NkYzByOU9ldTQ4LTJQeG5VQmR5ZERucXFITFhFMm5RbkxScGhnMVYtNWx4c3diVzV0S3hlckdaU0ltb3FrTk8wOXRZSmtON2ZpYzlMTTgwOW0yb1VpWTJKejVISGJnREpDd2JNQTZ5VkMyWFJqYURvUFFzWjJZTWRSUThxb1lYa25WU1EtbWc?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb0RqWmU3M0NnbGFmbThoajl6djhhT1FhN3dLTFJfZ3V2SFdlRnZhOHZfWUs0a2pReE9qN1htZ2NkYzByOU9ldTQ4LTJQeG5VQmR5ZERucXFITFhFMm5RbkxScGhnMVYtNWx4c3diVzV0S3hlckdaU0ltb3FrTk8wOXRZSmtON2ZpYzlMTTgwOW0yb1VpWTJKejVISGJnREpDd2JNQTZ5VkMyWFJqYURvUFFzWjJZTWRSUThxb1lYa25WU1EtbWc?oc=5"
-    },
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
-     "post_url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM0RyTHRqeFhNa2VPQWxxZFZ5LWFLMDN1Q1ZNMkpuSUVfMWxpU1JNQThGRE15Y1BKSk5Bdm5JYnM1WVRMYmRjdkpqSjJtMEUtX3N1YTl0aHRraTh0WUdSTHQ2Z3JKNW8?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM0RyTHRqeFhNa2VPQWxxZFZ5LWFLMDN1Q1ZNMkpuSUVfMWxpU1JNQThGRE15Y1BKSk5Bdm5JYnM1WVRMYmRjdkpqSjJtMEUtX3N1YTl0aHRraTh0WUdSTHQ2Z3JKNW8?oc=5"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWtSREtiTE5EOUlZM2VaN3dlWGh4WGpVZzF2TTEzWFhpTHNFRUt1b0NzY0dNOXVyVVNHbzZyZThaV3g1SE85bHFMUWFuUXJCVVZXU3FpTU5NVFN3ZFE4Um5YZFR0Ym52TVloTGNoOFNDMDB1Y0hsdXM2ek40U2tCT205RUFwbFBNbUE?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWtSREtiTE5EOUlZM2VaN3dlWGh4WGpVZzF2TTEzWFhpTHNFRUt1b0NzY0dNOXVyVVNHbzZyZThaV3g1SE85bHFMUWFuUXJCVVZXU3FpTU5NVFN3ZFE4Um5YZFR0Ym52TVloTGNoOFNDMDB1Y0hsdXM2ek40U2tCT205RUFwbFBNbUE?oc=5"
-    },
-    {
-     "name": "Telegram hiaimediaen",
-     "tier": "signal",
-     "type": "telegram",
-     "url": "https://qwen.ai/blog?id=qwen-image-3.5",
-     "post_url": "https://t.me/hiaimediaen/3053"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3ktN1R1QjFHOUtScXFjV2JDQU9OOE9Wb21rVUlYTS01bER0UFIwSDRqMEdzRUMtSTlaRzBhaTRiVkNfRVpRbEF4NUtzZVROeHd2N3lXdHVHUWdrcUNTemFVZlBac1N6bk1rTjlVUVdPRk1FOFFVVUpQaXVVSU5XTmRFMXA3TGM?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3ktN1R1QjFHOUtScXFjV2JDQU9OOE9Wb21rVUlYTS01bER0UFIwSDRqMEdzRUMtSTlaRzBhaTRiVkNfRVpRbEF4NUtzZVROeHd2N3lXdHVHUWdrcUNTemFVZlBac1N6bk1rTjlVUVdPRk1FOFFVVUpQaXVVSU5XTmRFMXA3TGM?oc=5"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNazRzR1J0ZGVTVzJQMF9jMngzcDQ1SDRWR3ZsMGlaR0oxOURtN3VsbFNlLVFRS0VKQ05CYXVjaHowUHBSaVdQMk9xaVExUnAwMTdVSzZyS1VpcjZ3TENhRjAtczhYeHJaa0Y5dTM4czF4ZEpJRnpaNUwzUUxVS19LZkFZcTYyakxENDFWY0FSVU1DQXU2MVVIdTVXZElvY0Z4ZFVpdU9DaGVLU3pFSFhRSU44UlBWOHhmUkFWT0RFM1E?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNazRzR1J0ZGVTVzJQMF9jMngzcDQ1SDRWR3ZsMGlaR0oxOURtN3VsbFNlLVFRS0VKQ05CYXVjaHowUHBSaVdQMk9xaVExUnAwMTdVSzZyS1VpcjZ3TENhRjAtczhYeHJaa0Y5dTM4czF4ZEpJRnpaNUwzUUxVS19LZkFZcTYyakxENDFWY0FSVU1DQXU2MVVIdTVXZElvY0Z4ZFVpdU9DaGVLU3pFSFhRSU44UlBWOHhmUkFWT0RFM1E?oc=5"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObkhReVdhTkNhX3JSUEREcnV2bXRkblJMSE9yeURSaHBiMndyZzd6TFV6QWQ0T0k2dVg5aWZMQkpFNS1wa2R6dDh2REZ4eEx1VlA3TTVHM1ZZNDFOcWNWOVdjb2JrVEFqWUVZdkFTaDZYU0ppYmNNRFY5ZzRSVm1oMWx1dnFjbVFoYzVrVTY3eHAzT01od08ydzFZanlwVEN2TE5qbE5kWXlqa0JXZ0ZiTUh3ZGU5elc0U0pweUNKa2ZKUkJQNzYxNmVia1VqQdIB0wFBVV95cUxQSWNCd1NjcWR6OHF0REQtLXI1Zm1pWEJZQnRLS25YbktTYUs5aXlfRjJLaS12cFpxLTZYSWczcmJNbFJQa1VrWHZfLUo0UUs1Q3pyR1AwQTdnME1QWEhBbUUtTUdSeW5NLXI3djJxNlBOcFBfeFQ1ZUJJMVNYZmRGWC1TN0NGTllHZS1YLTlpVUZTYkthVnRwa0VVR2IycjR3UHZYdkUzNXN3cVpINTE3ZV96VE9jejJoZDNzWUR4SlJSdWpDdTl6dnl3TTVnZDZFNnIw?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObkhReVdhTkNhX3JSUEREcnV2bXRkblJMSE9yeURSaHBiMndyZzd6TFV6QWQ0T0k2dVg5aWZMQkpFNS1wa2R6dDh2REZ4eEx1VlA3TTVHM1ZZNDFOcWNWOVdjb2JrVEFqWUVZdkFTaDZYU0ppYmNNRFY5ZzRSVm1oMWx1dnFjbVFoYzVrVTY3eHAzT01od08ydzFZanlwVEN2TE5qbE5kWXlqa0JXZ0ZiTUh3ZGU5elc0U0pweUNKa2ZKUkJQNzYxNmVia1VqQdIB0wFBVV95cUxQSWNCd1NjcWR6OHF0REQtLXI1Zm1pWEJZQnRLS25YbktTYUs5aXlfRjJLaS12cFpxLTZYSWczcmJNbFJQa1VrWHZfLUo0UUs1Q3pyR1AwQTdnME1QWEhBbUUtTUdSeW5NLXI3djJxNlBOcFBfeFQ1ZUJJMVNYZmRGWC1TN0NGTllHZS1YLTlpVUZTYkthVnRwa0VVR2IycjR3UHZYdkUzNXN3cVpINTE3ZV96VE9jejJoZDNzWUR4SlJSdWpDdTl6dnl3TTVnZDZFNnIw?oc=5"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa0NOS09NUjlzMktiZVdoSmNsSHQ0TDU1MHEwVWNobmp0QjJfcVg5cFk3bkwxRGVZcjdXZ2FyYXM1TlFFUjd1U2ppREF4ZGEyRFlfLWpacjdweXFPMXJqck91M3Z4Z0gtNVBzUFg4Y2ZZWmFvMFNrTTZKdHNPSlFacFQ3aE50ZkpQUlN4Q1U5VTFZMTNFdzZuRmh3eGdyeWZ3dHp4d2JpblI2WDdieGIyT0FkZ0pZN1F4LXgtSk9LamxtTWhjUTJvdXZCVl95ZjV0dlBsSGRIWXA?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa0NOS09NUjlzMktiZVdoSmNsSHQ0TDU1MHEwVWNobmp0QjJfcVg5cFk3bkwxRGVZcjdXZ2FyYXM1TlFFUjd1U2ppREF4ZGEyRFlfLWpacjdweXFPMXJqck91M3Z4Z0gtNVBzUFg4Y2ZZWmFvMFNrTTZKdHNPSlFacFQ3aE50ZkpQUlN4Q1U5VTFZMTNFdzZuRmh3eGdyeWZ3dHp4d2JpblI2WDdieGIyT0FkZ0pZN1F4LXgtSk9LamxtTWhjUTJvdXZCVl95ZjV0dlBsSGRIWXA?oc=5"
-    }
-   ],
-   "alias_urls": [
-    "https://marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model",
-    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa0NOS09NUjlzMktiZVdoSmNsSHQ0TDU1MHEwVWNobmp0QjJfcVg5cFk3bkwxRGVZcjdXZ2FyYXM1TlFFUjd1U2ppREF4ZGEyRFlfLWpacjdweXFPMXJqck91M3Z4Z0gtNVBzUFg4Y2ZZWmFvMFNrTTZKdHNPSlFacFQ3aE50ZkpQUlN4Q1U5VTFZMTNFdzZuRmh3eGdyeWZ3dHp4d2JpblI2WDdieGIyT0FkZ0pZN1F4LXgtSk9LamxtTWhjUTJvdXZCVl95ZjV0dlBsSGRIWXA?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM0RyTHRqeFhNa2VPQWxxZFZ5LWFLMDN1Q1ZNMkpuSUVfMWxpU1JNQThGRE15Y1BKSk5Bdm5JYnM1WVRMYmRjdkpqSjJtMEUtX3N1YTl0aHRraTh0WUdSTHQ2Z3JKNW8?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3ktN1R1QjFHOUtScXFjV2JDQU9OOE9Wb21rVUlYTS01bER0UFIwSDRqMEdzRUMtSTlaRzBhaTRiVkNfRVpRbEF4NUtzZVROeHd2N3lXdHVHUWdrcUNTemFVZlBac1N6bk1rTjlVUVdPRk1FOFFVVUpQaXVVSU5XTmRFMXA3TGM?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWtSREtiTE5EOUlZM2VaN3dlWGh4WGpVZzF2TTEzWFhpTHNFRUt1b0NzY0dNOXVyVVNHbzZyZThaV3g1SE85bHFMUWFuUXJCVVZXU3FpTU5NVFN3ZFE4Um5YZFR0Ym52TVloTGNoOFNDMDB1Y0hsdXM2ek40U2tCT205RUFwbFBNbUE?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTN5TDJfem15OEI2N3dZeHJRY1RrWFdsUU05U0ZvOGhOWDJmVDlrdkhjWVFfZ1VfWW5wV2pJUWE4ak9Gb0Zwanp5LUJqUDVWNkczX21SVGJiaGdMSlRnY1NMT0czZ3IxR1FWWDFtUFZTQzJXRmc1WndrSEwxVm5pNG1jU0tuakdRWHQ00gGLAUFVX3lxTE0tM3lMMl96bXk4QjY3d1l4clFjVGtYV2xRTTlTRm84aE5YMmZUOWt2SGNZUV9nVV9ZbnBXaklRYThqT0ZvRnBqenktQmpQNVY2RzNfbVJUYmJoZ0xKVGdjU0xPRzNncjFHUVZYMW1QVlNDMldGZzVad2tITDFWbmk0bWNTS25qR1FYdDQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOenFQN3VkRlRka0RFaVFSSFczSWYxTjhqSjlOLV9nRERSVzBrM1k4R3VoSEQ4RFZ3NWVicEZ2WjI4WUZuekFVRW9HQ1g4OTl0X1U0MnQ2WkJsVHhOSGpCdmhoYjlmTEFZY2R0QlR5X0FSWkVpQkFHTk1yUmVibVRJZTJ4Zm1Kd05qTzQyQ1gtbw?oc=5",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVBrd3NGMlU2cDNaRVdwRzFVQXEyNHVnQllLRkt5cjdSdlU2eGJtNVp3blVYY0t5YlA3dURFTWhYTkpISFVUUmpvSm9KYXBYbmRXOG12NFJ1M1Nsc3JZYVV2X1cyalBHTmlGQ1pOWlJURnhaT282OHJOcTJDY2dPeWVGbjIxTVdvWERDUk1BMmRWWTJo?oc=5",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNazRzR1J0ZGVTVzJQMF9jMngzcDQ1SDRWR3ZsMGlaR0oxOURtN3VsbFNlLVFRS0VKQ05CYXVjaHowUHBSaVdQMk9xaVExUnAwMTdVSzZyS1VpcjZ3TENhRjAtczhYeHJaa0Y5dTM4czF4ZEpJRnpaNUwzUUxVS19LZkFZcTYyakxENDFWY0FSVU1DQXU2MVVIdTVXZElvY0Z4ZFVpdU9DaGVLU3pFSFhRSU44UlBWOHhmUkFWT0RFM1E?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb0RqWmU3M0NnbGFmbThoajl6djhhT1FhN3dLTFJfZ3V2SFdlRnZhOHZfWUs0a2pReE9qN1htZ2NkYzByOU9ldTQ4LTJQeG5VQmR5ZERucXFITFhFMm5RbkxScGhnMVYtNWx4c3diVzV0S3hlckdaU0ltb3FrTk8wOXRZSmtON2ZpYzlMTTgwOW0yb1VpWTJKejVISGJnREpDd2JNQTZ5VkMyWFJqYURvUFFzWjJZTWRSUThxb1lYa25WU1EtbWc?oc=5",
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxObkhReVdhTkNhX3JSUEREcnV2bXRkblJMSE9yeURSaHBiMndyZzd6TFV6QWQ0T0k2dVg5aWZMQkpFNS1wa2R6dDh2REZ4eEx1VlA3TTVHM1ZZNDFOcWNWOVdjb2JrVEFqWUVZdkFTaDZYU0ppYmNNRFY5ZzRSVm1oMWx1dnFjbVFoYzVrVTY3eHAzT01od08ydzFZanlwVEN2TE5qbE5kWXlqa0JXZ0ZiTUh3ZGU5elc0U0pweUNKa2ZKUkJQNzYxNmVia1VqQdIB0wFBVV95cUxQSWNCd1NjcWR6OHF0REQtLXI1Zm1pWEJZQnRLS25YbktTYUs5aXlfRjJLaS12cFpxLTZYSWczcmJNbFJQa1VrWHZfLUo0UUs1Q3pyR1AwQTdnME1QWEhBbUUtTUdSeW5NLXI3djJxNlBOcFBfeFQ1ZUJJMVNYZmRGWC1TN0NGTllHZS1YLTlpVUZTYkthVnRwa0VVR2IycjR3UHZYdkUzNXN3cVpINTE3ZV96VE9jejJoZDNzWUR4SlJSdWpDdTl6dnl3TTVnZDZFNnIw?oc=5",
-    "https://qwen.ai/blog?id=qwen-image-3.5",
-    "https://t.me/hiaimediaen/3053",
-    "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "معرفی مدل Qwen-Image-3.5 برای ویرایش‌های دقیق تصاویر",
-   "summary_fa": "علی‌بابا مدل جدید Qwen-Image-3.5 رو معرفی کرده که تمرکز اصلیش روی انجام زنجیره‌های طولانی و پیچیده ویرایش تصویره. این مدل به کاربر اجازه می‌ده تغییرات متوالی و دقیقی رو روی عکس‌ها اعمال کنه.\n\nاین ابزار با درک بهتر دستورات متنی، می‌تونه ویرایش‌های چندمرحله‌ای رو با حفظ جزئیات و کیفیت بصری انجام بده. این مدل برای طراحان و کسانی که نیاز به تغییرات دقیق در تصاویر دارند، کاربردیه و می‌تونه جایگزین روش‌های سنتی ویرایش بشه.",
-   "emoji": "🎬",
-   "image_prompt": "A digital canvas floating in a dark studio space, displaying a series of layered image edits. A robotic arm with a fine-tipped stylus is touching the canvas, creating glowing ripples of light. Various abstract shapes and textures are being transformed in real-time. The point of contact between the stylus and the canvas glows with a brilliant, warm gold light, highlighting the precision and creative power of the AI model.",
-   "added_at": "2026-12-30T09:10:45+00:00",
-   "queued_at": "2026-12-30T09:10:45+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
    "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
    "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks. The article Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too appeared first on The Decoder .",
@@ -4051,13 +3918,19 @@
    "title_fa": "تشخیص زودهنگام التهاب قلبی با هوش مصنوعی جدید دانشگاه آکسفورد",
    "at": "2026-12-30T18:05:35+00:00",
    "message_id": 116
+  },
+  {
+   "title": "Alibaba Launches Qwen-Image-3.5 for Long Chains of Edits",
+   "title_fa": "معرفی مدل Qwen-Image-3.5 برای ویرایش‌های دقیق تصاویر",
+   "at": "2026-12-30T20:00:55+00:00",
+   "message_id": 117
   }
  ],
  "posted": {
   "date": "2026-12-30",
-  "total": 5,
+  "total": 6,
   "topics": {
-   "ai_tech": 5
+   "ai_tech": 6
   },
   "edu": 0
  },
@@ -4081,16 +3954,16 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 108,
+  "calls": 109,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-30",
   "count": 7
  },
- "last_post_at": "2026-12-30T18:05:35+00:00",
+ "last_post_at": "2026-12-30T20:00:55+00:00",
  "last_fetch_at": "2026-12-30T19:50:45+00:00",
- "next_gap_minutes": 149,
+ "next_gap_minutes": 125,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4328,6 +4201,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
