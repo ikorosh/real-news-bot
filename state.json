@@ -3928,40 +3928,6 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
-  },
-  {
-   "url": "https://digiato.com/health/ai-detects-heart-inflammation-before-heart-attack",
-   "title": "هوش مصنوعی جدید دانشمندان می‌تواند التهاب خطرناک قلب را سال‌ها زودتر از حمله قلبی تشخیص دهد",
-   "summary": "پژوهشگران دانشگاه آکسفورد ابزار هوش مصنوعی جدیدی توسعه داده‌اند که می‌تواند التهاب پنهان عروق قلب را از اسکن‌های معمولی شناسایی کند. The post هوش مصنوعی جدید دانشمندان می‌تواند التهاب خطرناک قلب را سال‌ها زودتر از حمله قلبی تشخیص دهد appeared first on دیجیاتو .",
-   "published": "2026-12-30T16:30:00+00:00",
-   "source_name": "Digiato",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://static.digiato.com/digiato/2026/12/AI-Powered-Coronary-Inflammation-Analysis.jpg.webp",
-   "sources": [
-    {
-     "name": "Digiato",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://digiato.com/health/ai-detects-heart-inflammation-before-heart-attack",
-     "post_url": "https://digiato.com/health/ai-detects-heart-inflammation-before-heart-attack"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "health",
-   "title_fa": "تشخیص زودهنگام التهاب قلبی با هوش مصنوعی جدید دانشگاه آکسفورد",
-   "summary_fa": "پژوهشگران دانشگاه آکسفورد یک ابزار هوش مصنوعی طراحی کردن که می‌تونه التهاب‌های پنهان عروق قلب رو سال‌ها قبل از اینکه به حمله قلبی منجر بشه، از روی اسکن‌های معمولی تشخیص بده. این سیستم با تحلیل دقیق تصاویر پزشکی، الگوهایی رو پیدا می‌کنه که چشم انسان قادر به دیدن‌شون نیست.\n\nاین فناوری به پزشک‌ها کمک می‌کنه تا خیلی زودتر از روش‌های سنتی، ریسک بیماری‌های قلبی رو در افراد شناسایی کنن و درمان‌های پیشگیرانه رو شروع کنن. این مدل هوش مصنوعی روی داده‌های گسترده‌ای آموزش دیده و دقت بالایی در شناسایی نشانه‌های اولیه التهاب داره که می‌تونه تحولی در حوزه تشخیص بیماری‌های قلبی ایجاد کنه.",
-   "emoji": "🔬",
-   "image_prompt": "A high-tech medical scan of a human heart displayed on a large glass screen in a dark laboratory. A silhouette of a doctor stands in front of the screen, pointing at a glowing, pulsating network of blood vessels highlighted in the scan. The glowing core of the heart model emits a soft light, illuminating the surrounding medical equipment and the doctor's hands. The scene is set in a wide 16:9 frame with a clean, clinical atmosphere.",
-   "added_at": "2026-12-30T17:01:04+00:00",
-   "queued_at": "2026-12-30T17:01:04+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
   }
  ],
  "waiting": [
@@ -4001,12 +3967,6 @@
   }
  ],
  "recent_published": [
-  {
-   "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
-   "title_fa": "تغییر استراتژی انویدیا؛ ورود به بازار مدل‌های هوش مصنوعی و اجاره زیرساخت",
-   "at": "2026-12-27T18:05:34+00:00",
-   "message_id": 95
-  },
   {
    "title": "[edu tip] Claude prompting best practices",
    "title_fa": "استفاده از تگ‌های XML برای دسته‌بندی دقیق دستورات و محتوا در پرامپت",
@@ -4119,13 +4079,19 @@
    "title_fa": "ابزار تحقیقاتی جدید Moonshot برای دسترسی به پایگاه‌های داده زیست‌پزشکی",
    "at": "2026-12-30T16:05:38+00:00",
    "message_id": 115
+  },
+  {
+   "title": "هوش مصنوعی جدید دانشمندان می‌تواند التهاب خطرناک قلب را سال‌ها زودتر از حمله قلبی تشخیص دهد",
+   "title_fa": "تشخیص زودهنگام التهاب قلبی با هوش مصنوعی جدید دانشگاه آکسفورد",
+   "at": "2026-12-30T18:05:35+00:00",
+   "message_id": 116
   }
  ],
  "posted": {
   "date": "2026-12-30",
-  "total": 4,
+  "total": 5,
   "topics": {
-   "ai_tech": 4
+   "ai_tech": 5
   },
   "edu": 0
  },
@@ -4149,16 +4115,16 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 95,
+  "calls": 96,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-30",
   "count": 7
  },
- "last_post_at": "2026-12-30T16:05:38+00:00",
+ "last_post_at": "2026-12-30T18:05:35+00:00",
  "last_fetch_at": "2026-12-30T18:01:00+00:00",
- "next_gap_minutes": 140,
+ "next_gap_minutes": 149,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4396,6 +4362,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
