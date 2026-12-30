@@ -3918,42 +3918,7 @@
    "message_id": 0
   }
  ],
- "waiting": [
-  {
-   "url": "https://www.producthunt.com/products/minicpm-4-0",
-   "title": "CPM-o Desktop",
-   "summary": "Talk to your AI agent while it works Discussion | Link",
-   "published": "2026-12-30T02:56:05+00:00",
-   "source_name": "Product Hunt",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Product Hunt",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://www.producthunt.com/products/minicpm-4-0",
-     "post_url": "https://www.producthunt.com/products/minicpm-4-0"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "معرفی CPM-o Desktop؛ دستیار هوش مصنوعی که حین کار با شما حرف می‌زنه",
-   "summary_fa": "ابزار جدید CPM-o Desktop اومده که به کاربرها اجازه می‌ده حین انجام کارهای مختلف، با یک ایجنت هوش مصنوعی تعامل صوتی داشته باشن. این ابزار طوری طراحی شده که به جای محدود شدن به چت متنی، به صورت زنده و در لحظه، فعالیت‌های شما رو دنبال می‌کنه و می‌تونه در حین کار، راهنمایی‌های لازم رو بهتون بده.\n\nاین نرم‌افزار برای کسانی که می‌خوان بهره‌وری خودشون رو بالا ببرن و تعامل طبیعی‌تری با سیستم داشته باشن، خیلی کاربردیه. می‌تونید همین الان اون رو روی سیستم خودتون نصب کنید و از قابلیت‌های پردازش صوتی و بصری اون برای مدیریت تسک‌های روزمره استفاده کنید.",
-   "emoji": "🤖",
-   "image_prompt": "A clean, minimalist desktop workspace featuring a sleek computer monitor displaying a glowing, abstract neural network interface. A pair of modern headphones rests on the desk next to a mechanical keyboard. A silhouette of a person sits in front of the screen, interacting with a floating, translucent digital orb that represents the AI agent. The scene is set in a bright, modern office with soft natural light. The central digital orb glows with a vibrant, pulsating accent color, casting light onto the surrounding desk surface.",
-   "added_at": "2026-12-30T08:10:41+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  }
- ],
+ "waiting": [],
  "recent_published": [
   {
    "title": "South Korea’s SK hynix mass-produces 16-Gbps memory to feed power-hungry AI",
