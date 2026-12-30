@@ -1,21 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13667": "2026-12-23T20:15:42+00:00",
-  "https://electrek.co/2026/12/23/rivian-r2-with-point-to-point-autonomy-is-electreks-2026-vehicle-of-the-year-and-a-real-model-y-threat": "2026-12-23T20:15:42+00:00",
-  "https://newatlas.com/photography/flat-liquid-lens-nanoparticles": "2026-12-23T20:15:42+00:00",
-  "https://tomshardware.com/video-games/pc-gaming/youtuber-plays-gta-6-on-a-pregnancy-test-before-rockstar-announces-the-pc-version-custom-software-sends-xbox-gameplay-to-a-160-x-80-screen": "2026-12-23T20:15:42+00:00",
-  "https://engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027": "2026-12-23T20:15:42+00:00",
-  "https://theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310": "2026-12-23T20:15:42+00:00",
-  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEtNU0xDQkxIdWQxbS1qbHpTcHJhcFJBa1FqNVlIRzBQQmZBZTVmM2dLYWxSMlE3YzdEdFVJbXNFa0IxX1NickdrZmxvZzg1dlpxR0dDQ1A5dTlaTnRaVmQzNlNISEJ0MTBzdjZrVl9yN2JQM0kzUGpGYjEtdk9ONkM4TnAzRzE4dmpr?oc=5": "2026-12-23T20:15:42+00:00",
-  "https://zoomit.ir/monitor/473669-msi-qd-oled-750hz-monitors": "2026-12-23T20:15:42+00:00",
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTRtdTZmaEh2MEFaRUJ3NXMzYXFLZ3liNVdNQUVJUjVESXJob0IwVzVNZjA0akFFUUJlUnpUODBDUk9fdG5BOW1tTHR6ZmM2Rm5QdHdRLVY4ODhPY1BVTkZrWVlCWVRtb2xhQmduTHpFbW9oRGw1SV9MZXVLNTRvTlBGLXpES2RURHFsSXBiZmVzSmhGb09yWTMxaURBa1NaQ1E?oc=5": "2026-12-23T20:15:42+00:00",
-  "https://aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss": "2026-12-23T20:15:42+00:00",
-  "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOWU4M2QwUFJoNjJhV0g5VE16NEtNYzA2Q196Tmhub280S2xJZm9KcTFReHJlMjhWak4zLXVqTWk0MXJDcWZOT3l4UjU3SHExME1Rb2U0Z0ZGTExoUE9UdjVjRFl1V2MzN3RyTzZCRlA0Qjd2T1RGckE0dFZ1SGh6cHhvVkRTb1JXQmVmaW9DY2MwZExsRVJnb1JmMkZoNGIyZFQ3VW1zSjF0Q21NNkRua1ZGaWFTOXJVZ1FMRnZ4RVJBcmVpTU9GbkpSU2ZNdw?oc=5": "2026-12-23T20:15:42+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss": "2026-12-23T20:15:42+00:00",
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdWk2a3h6T2FfLUVOMlVrOGpqY0VRSWVQMkFINXBaZm54bFFmUzZsc0JtOVV0Qi1PNXBocVVxOERIVjVpang4NlNYRDhqMWhmdGh1N0IwWkl3eWlOdjl4Mm9mUDB4bkY1bXpKdlRLam9BVURtZHVEeWJIbGtwcHk3alQzd0dCR2d5X0NlSjR5dEFhSVRMUTUwNEhBOG9Md21YWV9MOC1R?oc=5": "2026-12-23T20:15:42+00:00",
-  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5": "2026-12-23T20:15:42+00:00",
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTdOT2pwWG5tYTI3Z0VMZ1U1LWR6NTd5OVdkWVBqaXVqdzBPVkxKSUNXZ3dWQ1k2bkdabHozMkJtZWVoTG1mbzRBblFfeGRIZmNCVWJZMG5RMm9oZEs2SDZtZVVrci0zaTdSdDU0MVA4TVJEemFlOXFPNk8wdDUxQ3J0TkY4aWlYR1lXTWJsTXZNaWdUNXZUNzFTQzJhZExwbWxnUmZFWXZ4NTg?oc=5": "2026-12-23T20:15:42+00:00",
   "https://youtube.com/watch?v=wEkJ3qe5adM": "2026-12-23T20:40:42+00:00",
   "https://interestingengineering.com/culture/mistletoe-guinness-world-records": "2026-12-23T20:40:42+00:00",
   "https://electrek.co/2026/12/23/podcast-electrek-car-of-the-year-2026-in-the-ev-world-and-more": "2026-12-23T20:40:42+00:00",
@@ -3453,7 +3438,13 @@
   "https://aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss": "2026-12-30T19:50:45+00:00",
   "https://aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss": "2026-12-30T19:50:45+00:00",
   "https://bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss": "2026-12-30T19:50:45+00:00",
-  "https://aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss": "2026-12-30T19:50:45+00:00"
+  "https://aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss": "2026-12-30T19:50:45+00:00",
+  "https://electrek.co/2026/12/30/toyotas-next-yaris-affordable-ev": "2026-12-30T20:15:47+00:00",
+  "https://newatlas.com/medical-tech/smart-glasses-facial-paralysis": "2026-12-30T20:15:47+00:00",
+  "https://zoomit.ir/appliances/474099-xiaomi-mijia-electric-cleaning-brush": "2026-12-30T20:15:47+00:00",
+  "https://digiato.com/astronomy/why-night-sky-is-dark": "2026-12-30T20:15:47+00:00",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5": "2026-12-30T20:15:47+00:00",
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLXFNR1BrOUVSV0tYWTBWRW5rSW8tbEw2enhHem9PcFhpSlk3eEFYLTJKeXBoUEN5YmhDNnhNM3ZpYkRqWUp0VzhFSFA4RDNINmVOalJ3a1RyYUxNWlY3aDc5UElpYWpid2xFOWctaVczYUFfOWE1TVdtQUVPZWhRWHlOdmxwbFI3MUhpQmRXckZLSGtVMmlyY2dHZklFMWN3UlE?oc=5": "2026-12-30T20:15:47+00:00"
  },
  "queue": [
   {
@@ -3761,6 +3752,40 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://newatlas.com/medical-tech/smart-glasses-facial-paralysis/",
+   "title": "Sound-powered smart glasses could help treat facial paralysis",
+   "summary": "Winking, smiling at a baby, and even frowning are abilities most of us take for granted. However, for people living with facial paralysis, even these simple expressions can be difficult or impossible. Researchers at Cornell University, in collaboration with doctors from the University of Pennsylvania and Harvard Medical School, have developed a pair of smart glasses that could one day help restore these abilities. Continue Reading Category: Medical Innovations , Body and Mind Tags: Smart Glasses , Paralysis , Facial , Cornell University , University of Pennsylvania , Harvard , Sound , Artifici",
+   "published": "2026-12-30T19:51:52+00:00",
+   "source_name": "New Atlas",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://assets.newatlas.com/dims4/default/3638390/2147483647/strip/true/crop/2364x1576+0+0/resize/1440x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F07%2F05%2F0a32962145f79027908506993262%2Fscreenshot-2026-12-24-at-11-06-43-am.jpeg",
+   "sources": [
+    {
+     "name": "New Atlas",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://newatlas.com/medical-tech/smart-glasses-facial-paralysis/",
+     "post_url": "https://newatlas.com/medical-tech/smart-glasses-facial-paralysis/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "health",
+   "title_fa": "عینک هوشمند جدید برای کمک به درمان فلج صورت با استفاده از انرژی صدا",
+   "summary_fa": "محققان دانشگاه کورنل با همکاری پزشکان هاروارد و پنسیلوانیا، عینک هوشمندی ساختند که به افراد مبتلا به فلج صورت کمک می‌کند تا دوباره بتوانند حالات چهره مثل لبخند زدن یا اخم کردن را شبیه‌سازی کنند. این دستگاه با استفاده از انرژی صدا کار می‌کند و نیازی به باتری‌های سنگین ندارد.\n\nاین عینک با تشخیص حرکات ظریف عضلات صورت، سیگنال‌هایی را برای تحریک یا کمک به بازسازی حرکات چهره ارسال می‌کند. این تکنولوژی می‌تواند کیفیت زندگی افرادی که به دلیل بیماری‌های مختلف دچار فلج عضلات صورت شده‌اند را به شکل چشمگیری بهبود ببخشد. این پروژه در حال حاضر در مراحل تحقیقاتی قرار دارد.\n\nالبته این محصول هنوز به مرحله تولید انبوه نرسیده و برای استفاده عمومی در دسترس نیست.",
+   "emoji": "🔬",
+   "image_prompt": "A pair of sophisticated, lightweight smart glasses resting on a wooden table. The frame features intricate, thin sensors integrated into the temples. Beside the glasses, a classical marble bust of a human face is shown in profile, with subtle, glowing light streaks connecting the glasses to the facial muscles. The background is a clean, laboratory-like environment with soft focus. The glowing light streaks are the accent element, pulsing with energy.",
+   "added_at": "2026-12-30T20:15:47+00:00",
+   "queued_at": "2026-12-30T20:15:47+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [
@@ -3948,7 +3973,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 109,
+  "calls": 111,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3956,7 +3981,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-30T20:00:55+00:00",
- "last_fetch_at": "2026-12-30T19:50:45+00:00",
+ "last_fetch_at": "2026-12-30T20:15:47+00:00",
  "next_gap_minutes": 125,
  "health": {
   "sources": {
@@ -4073,7 +4098,7 @@
     "alerted": false
    },
    "MIT Technology Review": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Ars Technica": {
@@ -4141,7 +4166,7 @@
     "alerted": false
    },
    "Digiato": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Trending": {
@@ -4195,6 +4220,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
