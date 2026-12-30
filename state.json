@@ -3411,7 +3411,15 @@
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcURSZlhSdjYwZExPRzF3bEwzMmVCWU42NTViSzJPLVI4TlFRdXRRY3RzNjd1ZGtScXhxTmdKb0F5MGJYTGY1THhsNHhOVl9WWElGdlRnXzJtMFc0N0g2ak50TGlFTi1RQlhndnEwYk1SZ2dWOG5xdmZJaS0wVmd3bDgxMXE4WVo5OTdSbGRvN1lkdw?oc=5": "2026-12-30T02:01:12+00:00",
   "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tdUlfa2puQ241YmlOMVBzQjNMZEV0Z3RBUkR0Vy1pdDFWcUpqTFRfV1BhUV9qQTF2LWJVRmI3Wi1TMHpfWk1INDRiOFN2MUVhNmliWWphMGVVcmJnQnhuT3FxbFVKSFREMGFrUlFpblpUNld5?oc=5": "2026-12-30T02:30:50+00:00",
   "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBzWFdycGtneDdBWHZ0M0pFeDNyVGcxUGJNd2trR2YxejR4NC1kcnItU080S3ZpUks0S19ETUFEQ2VxbGxqVVE?oc=5": "2026-12-30T02:30:50+00:00",
-  "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5": "2026-12-30T02:30:50+00:00"
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5": "2026-12-30T02:30:50+00:00",
+  "https://interestingengineering.com/science/anonymous-researcher-18m-lines-math-code-mit-checks": "2026-12-30T03:01:19+00:00",
+  "https://newatlas.com/rvs-motorhomes/14-best-tiny-campers-2026": "2026-12-30T03:01:19+00:00",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxObC0ycmFyVzhoT0FVSlZQZHRFOXdwMW0tWTNkeW41YkpIQWQ5N0lNem9IOXRrbVo3a1NldEQ5dFFVVF9IYWd3dkRJYlhJRnMzWDFrOGFGZTYwWUdvX21aYmNQaW9SU0xRcVpDWDVXQk1xa2N3Nkw5ME44S1dTaWJ5Q3B2Y0hsWVBwRzN1VFA5SzNhNEI5OE44?oc=5": "2026-12-30T03:01:19+00:00",
+  "https://zoomit.ir/car/473987-chevy-blazer-ev-future-uncertain": "2026-12-30T03:01:19+00:00",
+  "https://aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss": "2026-12-30T03:01:19+00:00",
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbW5ZTm1RZXplTEN2RFI5aVlaSlRpbWdRMmlETnNjQWVHRFVxUUJMUmJLY01QTW8td1AtQ3djYjVnbzV4UnFaYWtxWGc2emtCd3ZpbmxWUHhpY1c1czBMVGI0OVdTM2Y3SzlaLXdFZGRYZ2ZVOU1VTjd3THllNVFhRE84dzRaWHFUaGJ4bURJRFJDckNDdnZjNGtIYjgwR1FR?oc=5": "2026-12-30T03:01:19+00:00",
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVmVvdjlzVFNDMEluVHd1d0VvczFfLWNfdGxoRGFZTHNSemxXdndkUmxHc2hGdXUxQVNJWk1HQUExTWN0RUNfTnhYV1BuclhQV2txQXd3V3VxcFZybWxCOHFGdE1aQnF4MnlBQVpFY3hxazFxZ0hPczRPMUoyUG1ETVZ5Z0toQnMtazNBTWtLUGRVTXhZRV9zeXliZEN2WEU?oc=5": "2026-12-30T03:01:19+00:00",
+  "https://aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss": "2026-12-30T03:01:19+00:00"
  },
  "queue": [
   {
@@ -3836,7 +3844,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 10,
+  "calls": 11,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3844,7 +3852,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-29T19:50:49+00:00",
- "last_fetch_at": "2026-12-30T02:30:50+00:00",
+ "last_fetch_at": "2026-12-30T03:01:19+00:00",
  "next_gap_minutes": 122,
  "health": {
   "sources": {
@@ -3921,7 +3929,7 @@
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
@@ -3977,7 +3985,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4037,7 +4045,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Product Hunt": {
