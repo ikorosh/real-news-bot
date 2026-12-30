@@ -1,8 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss": "2026-12-23T16:01:06+00:00",
-  "https://bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss": "2026-12-23T16:01:06+00:00",
   "https://interestingengineering.com/military/us-copper-resistance-bacteria-marine-surfaces": "2026-12-23T16:30:52+00:00",
   "https://interestingengineering.com/military/boeing-australia-us-poseidon-aircraft": "2026-12-23T16:30:52+00:00",
   "https://tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet": "2026-12-23T16:30:52+00:00",
@@ -3480,40 +3478,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMFdmZlpLZ1JTaS04T1JhTVpsdGFCN0hhd3BOOEFrVi14RURCQ1FEVXZRSGtxa0VsaVFjbG4xQXBDYmFtem5xSmlwZk44SDJDMmJ2TkRscjRfejhxY1NRY0RLaG91WkRPSGhTRkRFOHJjb1NCUGl0N2c3a2JWOVJBeVFid1ZKWkp3MXVfbUZSckhUNnFVc2Y0cjRHWkxRb3VSdXNXS2tQejV1QWFKVkhVSnlPbTQxQ3ZCNHMxa0c0eGc?oc=5",
-   "title": "Moonshot launches Kimi research toolkit with more than 10 biomedical database connections",
-   "summary": "Moonshot launches Kimi research toolkit with more than 10 biomedical database connections Superpower Daily",
-   "published": "2026-12-30T04:05:00+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMFdmZlpLZ1JTaS04T1JhTVpsdGFCN0hhd3BOOEFrVi14RURCQ1FEVXZRSGtxa0VsaVFjbG4xQXBDYmFtem5xSmlwZk44SDJDMmJ2TkRscjRfejhxY1NRY0RLaG91WkRPSGhTRkRFOHJjb1NCUGl0N2c3a2JWOVJBeVFid1ZKWkp3MXVfbUZSckhUNnFVc2Y0cjRHWkxRb3VSdXNXS2tQejV1QWFKVkhVSnlPbTQxQ3ZCNHMxa0c0eGc?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMFdmZlpLZ1JTaS04T1JhTVpsdGFCN0hhd3BOOEFrVi14RURCQ1FEVXZRSGtxa0VsaVFjbG4xQXBDYmFtem5xSmlwZk44SDJDMmJ2TkRscjRfejhxY1NRY0RLaG91WkRPSGhTRkRFOHJjb1NCUGl0N2c3a2JWOVJBeVFid1ZKWkp3MXVfbUZSckhUNnFVc2Y0cjRHWkxRb3VSdXNXS2tQejV1QWFKVkhVSnlPbTQxQ3ZCNHMxa0c0eGc?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "ابزار تحقیقاتی جدید Moonshot برای دسترسی به پایگاه‌های داده زیست‌پزشکی",
-   "summary_fa": "شرکت Moonshot ابزار تحقیقاتی جدیدی برای مدل Kimi معرفی کرده که به بیش از ۱۰ پایگاه داده تخصصی زیست‌پزشکی متصل می‌شود. این ابزار به محققان کمک می‌کند تا اطلاعات علمی پیچیده را سریع‌تر تحلیل کنند.\n\nاین قابلیت به مدل اجازه می‌دهد تا با دسترسی مستقیم به منابع معتبر علمی، پاسخ‌های دقیق‌تری در حوزه پزشکی و بیولوژی ارائه دهد. این ابزار برای متخصصان و پژوهشگرانی که با داده‌های حجیم زیستی سر و کار دارند، بسیار کاربردی است.",
-   "emoji": "🤖",
-   "image_prompt": "A clean, minimalist laboratory desk with a holographic interface floating above it. The interface displays complex molecular structures and DNA strands connected by glowing nodes. A silhouette of a researcher stands in front of the display, interacting with the data. The background is a soft-focus library of digital documents. A central node in the molecular structure glows with a bright, intense cyan light, acting as the focal point of the scene.",
-   "added_at": "2026-12-30T05:50:43+00:00",
-   "queued_at": "2026-12-30T05:50:43+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5",
    "title": "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip",
    "summary": "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip Tech in Asia",
@@ -3967,12 +3931,6 @@
  ],
  "recent_published": [
   {
-   "title": "South Korea’s SK hynix mass-produces 16-Gbps memory to feed power-hungry AI",
-   "title_fa": "تولید انبوه حافظه‌های HBM4E توسط SK hynix برای پردازش‌های سنگین هوش مصنوعی",
-   "at": "2026-12-27T16:05:35+00:00",
-   "message_id": 94
-  },
-  {
    "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
    "title_fa": "تغییر استراتژی انویدیا؛ ورود به بازار مدل‌های هوش مصنوعی و اجاره زیرساخت",
    "at": "2026-12-27T18:05:34+00:00",
@@ -4084,13 +4042,19 @@
    "title_fa": "ربات انسان‌نمای NEO شرکت 1X راهی خانه‌ها شد",
    "at": "2026-12-30T13:40:51+00:00",
    "message_id": 114
+  },
+  {
+   "title": "Moonshot launches Kimi research toolkit with more than 10 biomedical database connections",
+   "title_fa": "ابزار تحقیقاتی جدید Moonshot برای دسترسی به پایگاه‌های داده زیست‌پزشکی",
+   "at": "2026-12-30T16:05:38+00:00",
+   "message_id": 115
   }
  ],
  "posted": {
   "date": "2026-12-30",
-  "total": 3,
+  "total": 4,
   "topics": {
-   "ai_tech": 3
+   "ai_tech": 4
   },
   "edu": 0
  },
@@ -4114,16 +4078,16 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 84,
+  "calls": 85,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-30",
   "count": 7
  },
- "last_post_at": "2026-12-30T13:40:51+00:00",
+ "last_post_at": "2026-12-30T16:05:38+00:00",
  "last_fetch_at": "2026-12-30T16:01:04+00:00",
- "next_gap_minutes": 103,
+ "next_gap_minutes": 140,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4361,6 +4325,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
