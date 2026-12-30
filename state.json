@@ -1,29 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://interestingengineering.com/military/us-copper-resistance-bacteria-marine-surfaces": "2026-12-23T16:30:52+00:00",
-  "https://interestingengineering.com/military/boeing-australia-us-poseidon-aircraft": "2026-12-23T16:30:52+00:00",
-  "https://tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet": "2026-12-23T16:30:52+00:00",
-  "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio": "2026-12-23T16:30:52+00:00",
-  "https://engadget.com/2348211/tsa-tricks-tsa-faster-holiday-season": "2026-12-23T16:30:52+00:00",
-  "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too": "2026-12-23T16:30:52+00:00",
-  "https://insideevs.com/news/819884/sc01-ev-sports-car-europe": "2026-12-23T16:30:52+00:00",
-  "https://zoomit.ir/ai-articles/473618-google-gnm-3d-human-model": "2026-12-23T16:30:52+00:00",
-  "https://zoomit.ir/zoomplus/473681-dubai-historic-floods-april-2024": "2026-12-23T16:30:52+00:00",
-  "https://zoomit.ir/energy-environment/473640-ai-global-carbon-emissions-2040": "2026-12-23T16:30:52+00:00",
-  "https://digiato.com/health/chinese-doctors-report-birth-of-baby-using-immature-sperm": "2026-12-23T16:30:52+00:00",
-  "https://huggingface.co/zai-org/GLM-5.4": "2026-12-23T16:30:52+00:00",
-  "https://github.com/erfanzar/inferrex": "2026-12-23T16:30:52+00:00",
-  "https://news.ycombinator.com/item?id=51021542": "2026-12-23T16:30:52+00:00",
-  "https://aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss": "2026-12-23T16:30:52+00:00",
-  "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVjVMNGdjcUR2aXM1LXVwdTNnVWhHZzFEajFnc2wxNGNDUmYxQk45SDRrTUJxZEM5bFJqS2I1bU9FdWVWcEp4WElIRXVLTm1zN0NfSTBELVo2cG1NOHdOOWZZcHZ2ZXFIMVpCaG1lY01VSy1ib1B3aXdybXZuWjZKbm5rZ3NFM1dXNnlYYjZ3TDdBVVFjelFKUXJWeXVGNk5BZC1PTEo3VENlbWZYaEJWV0xtSjRid1phV0E?oc=5": "2026-12-23T16:30:52+00:00",
-  "https://aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss": "2026-12-23T16:30:52+00:00",
-  "https://aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss": "2026-12-23T16:30:52+00:00",
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWVR2dHZCSTlINEFTNG44UXczNm1TUHlqTm01RF9DdmNpTFdwWmpraTNJalIwNTliNVA3V1VVdnA0WTh3R251NUFDMnBySjRJQTNtVTh3Yl9pZmlWZ2UyYUJjVHlGekRSMEMxcWFDZjhzY25KdFJzNEw1b1ZDUzJYbTVUYk54ZG1CYWhWdHlLOXJUWEE?oc=5": "2026-12-23T16:30:52+00:00",
-  "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUhNS3JIeFJsSGowVE1qaU12YnRlQkJnZ3k4emJSR294U292TnBxV1A1U0NjaUJka2xheU1BaDhSVUU0eWRsRUlfMjJRTmRXMjFvZjdpUGw1Q01uUDFyTXVwTWE2SC14aDBkUmE2aG5yVzBTd2FpSm9iczBqd09IeTZaZzRLVDRGLVpFejk4WmJBcEVYQUUzSWhia1h6RDRaYkphMTVFOFdpT1I2UC1Vc1Y3RVNpb3I1TEdrZjRn?oc=5": "2026-12-23T16:30:52+00:00",
-  "https://aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss": "2026-12-23T16:30:52+00:00",
-  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWHVLVjFoeEJON21ZR1JVeFY3LVFtVktDNW5seWlwZFNnLTVtRld5WWdncXc5TTc0MWtOSVZFOEg1dDFDM0V4QjRwcXFPTDZwSU1mOWpnUHpMeHdRLXRac0JfTjJVZGN6c2FST1pIa3YwVzBab0dmcEF4SW40XzZ5SmdsZ0xSZUsyMmw0?oc=5": "2026-12-23T16:30:52+00:00",
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZy1DeENfSUVadFp5MGtMVFdpRlpDdGJybzVSbmdpQVFzRWg3cU5Oa1RRcTlBUi1EUkI4WmpNdzF1Ymc5VlcySldoekY3Q18wYlZoYjNjU1NNQmFDTmxYUEEyNUtoXzVrX2R4VEd6V3NoektyQnhYeG9TVnJNdDBPVVRvbG9SQ0JGalJkZXRYMEIxczNaTUh2R01FanhhVWx0MmViQlhncmxLWVJTU0g4?oc=5": "2026-12-23T16:30:52+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13666": "2026-12-23T17:01:00+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13665": "2026-12-23T17:01:00+00:00",
   "https://theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration": "2026-12-23T17:01:00+00:00",
@@ -3474,7 +3451,20 @@
   "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5": "2026-12-30T16:01:04+00:00",
   "https://aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss": "2026-12-30T16:01:04+00:00",
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQamdPcTZrZUxwLVFrMmxFd2tHT21HaVBNTTd6WG9vWkJnN1VFU1ZWYmVIVUlIalhwUjFfTUpPMnFTVVN6cUdGYm9scFFPY3gtOUI2ZFFCQnNCMGZKWlkzYTh1Z0o0d3BTdkdhcUV3STVCV3dncDY0cnVXNHMtbXFfUXNYX25QZUtQWFNGdm9JUXB2V1FrejV6NTFfWDlLY3Q0NlcxX3BRbFFXdDdZLXRNRFpXOWVTdw?oc=5": "2026-12-30T16:01:04+00:00",
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLUg3Vy1hVm0zLTFhcHBIWk54N0xYb3pkRmw4WnZiOFdidF9FN0dLZlNHTFViRWstOV84U1d1OWUwY2l1enk5Z3NoMlJKZU52TDEyQ3g4dUhnam1CTXVFR0ZHaVFiZFA0WHRSX21aRzJLR3VXaEZsWFdDd3FGQWhUTDJ6Um0xR3YxN3NucFpYVDE3MVdqd3ZDVG1ILUVRZFh6eWdRVg?oc=5": "2026-12-30T16:01:04+00:00"
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLUg3Vy1hVm0zLTFhcHBIWk54N0xYb3pkRmw4WnZiOFdidF9FN0dLZlNHTFViRWstOV84U1d1OWUwY2l1enk5Z3NoMlJKZU52TDEyQ3g4dUhnam1CTXVFR0ZHaVFiZFA0WHRSX21aRzJLR3VXaEZsWFdDd3FGQWhUTDJ6Um0xR3YxN3NucFpYVDE3MVdqd3ZDVG1ILUVRZFh6eWdRVg?oc=5": "2026-12-30T16:01:04+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13837": "2026-12-30T16:31:05+00:00",
+  "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": "2026-12-30T16:31:05+00:00",
+  "https://insideevs.com/news/820497/mercedes-amg-gt-suv-charging": "2026-12-30T16:31:05+00:00",
+  "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training": "2026-12-30T16:31:05+00:00",
+  "https://tomshardware.com/peripherals/docking-stations-hubs/wavlink-wl-utd62m-15-port-thunderbolt-5-dock-review": "2026-12-30T16:31:05+00:00",
+  "https://zoomit.ir/zoomplus/474115-record-breaking-burmese-python-florida": "2026-12-30T16:31:05+00:00",
+  "https://zoomit.ir/energy-environment/474096-trump-strikes-cuba-energy-routes": "2026-12-30T16:31:05+00:00",
+  "https://aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss": "2026-12-30T16:31:05+00:00",
+  "https://bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss": "2026-12-30T16:31:05+00:00",
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQm03S2VzT3VvTVRPN3lYN0lfNTgzVnhDVFhMMEZuY1FWRmJPakplMWE4ejdUNkdaYU9yZ0Z6VHBZZEU2eFZxQWp0Qng3UlJDakcxWm1lZ2lxX2NLQUVYZGFUZUJRZWxjb1VFZ0dxQ3FlM3ltVVdXRTgwUDZwd0p5VFFEZVdDWkNVR2VGMnROZzJqNWMwbFZ1UXhzMm1nZnV2X1E?oc=5": "2026-12-30T16:31:05+00:00",
+  "https://aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss": "2026-12-30T16:31:05+00:00",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXFJRC0yN2ZDVVUxamZLTGxsN2hjaXpzWXpobG5NelUxSDNUQzUtTWZwZWp3aHJtTjBWQ0lIcUljYUV6TVlRdVpDTVJHV3BBOWl6djJhMzY4MG9XNmtBR3VraEEyMzBzVW5uSEs5SzJTWWFiN1FUeFhVRFRDR2N4ZzBCZU5fcV9HYU1ZcXI5MGd3YnJ3LUNfaGdLSnFMNklCVmMxR3NB?oc=5": "2026-12-30T16:31:05+00:00",
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSHE5Si0xWjM5SnJpNWpMT2YyX1lHVjZRbFhoVkI1X2JpeHAzVThmYWo2R3lRcnAzNU5nak9NMnhwYmZYZTI3UGNIZXIxT01OcVItYVcyOFp4bmZjREtsb2NpZ3B3MHdlSS1jV0ZpWjdlb1dwaUtyX3ExUW0zd0dfbFRhRDVCamk5ODVXcFE0cTJpSWlQWmhmN2NCY1d1S3JkaDBiWC1wa055dXI2dk5Xb3lhR016Y2NBWVBZ?oc=5": "2026-12-30T16:31:05+00:00"
  },
  "queue": [
   {
@@ -4078,7 +4068,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 85,
+  "calls": 87,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -4086,7 +4076,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-30T16:05:38+00:00",
- "last_fetch_at": "2026-12-30T16:01:04+00:00",
+ "last_fetch_at": "2026-12-30T16:31:05+00:00",
  "next_gap_minutes": 140,
  "health": {
   "sources": {
@@ -4119,7 +4109,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -4219,7 +4209,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4259,7 +4249,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -4325,6 +4315,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
