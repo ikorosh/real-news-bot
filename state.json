@@ -3416,7 +3416,9 @@
   "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HRlJZMXRoMmw1VU9VSllHRWxPX3ZYWjZadkliak14SVFpRjZJcmRzTkxfWGs5SnNkaEZ6Y2NRcHh3ejcyVHRxOHVFbHpOZnk5MGFZTURJOU1pc3FCNS1JcEg0S0dBU29LLVo2S3RKVTZQS3ZVZkFSQQ?oc=5": "2026-12-30T03:30:48+00:00",
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxObVVqUS04eDhtOEFLUndCNWtvYVVyQ3k1X2tfdkU5UGpMcGpOdDFLMUNPT0lNNzdYaWdZb1pJcVpyLXNhbE11QkJTdFFSNDllTDVhZWxJVW5oMXZBMWdrdzl3VUVqa010c25samNlZ3R1dVlzMXhMWUl5ZW1JOWtmSkVBX2l6Q3FGLVJBVGlxT3NTeUtnMG91T1N1SDNNU213WlhCd3BEVHg0QnhjeUJvQjhqTQ?oc=5": "2026-12-30T03:30:48+00:00",
   "https://newatlas.com/medical-devices/fda-rsafety-concerns-home-led-face-masks": "2026-12-30T03:30:48+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss": "2026-12-30T03:30:48+00:00"
+  "https://aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss": "2026-12-30T03:30:48+00:00",
+  "https://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html": "2026-12-30T04:00:54+00:00",
+  "https://bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss": "2026-12-30T04:00:54+00:00"
  },
  "queue": [
   {
@@ -3885,7 +3887,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 13,
+  "calls": 14,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3893,7 +3895,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-29T19:50:49+00:00",
- "last_fetch_at": "2026-12-30T03:30:48+00:00",
+ "last_fetch_at": "2026-12-30T04:00:54+00:00",
  "next_gap_minutes": 122,
  "health": {
   "sources": {
@@ -3958,23 +3960,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 1,
-    "alerted": false
-   },
-   "DeepMind YouTube": {
-    "failures": 1,
-    "alerted": false
-   },
-   "NVIDIA YouTube": {
-    "failures": 1,
-    "alerted": false
-   },
-   "Tesla YouTube": {
     "failures": 2,
     "alerted": false
    },
+   "DeepMind YouTube": {
+    "failures": 2,
+    "alerted": false
+   },
+   "NVIDIA YouTube": {
+    "failures": 2,
+    "alerted": false
+   },
+   "Tesla YouTube": {
+    "failures": 3,
+    "alerted": false
+   },
    "Boston Dynamics YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "The Verge": {
@@ -4066,7 +4068,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
