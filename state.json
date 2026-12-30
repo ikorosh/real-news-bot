@@ -3417,7 +3417,13 @@
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5": "2026-12-30T01:30:53+00:00",
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkV4TktHS19oWnlVS0pOTFV2OVBwQUF4cG1GTXFJRXdGandCUnVxVTBLTDZQdzMtcEpJYlgxb05VWEZ5NkVhMkJEaS1ESmVoQTlDNVA3TndocGNiRVktclVISEtUN3pCYXFXeEJVMGJ4STlvV0dfVXVjRm44WkdzR3htdkpKclU3QWpUR2M4SDlQSW0wT3RVbXVXVzZYd2tvTXp2RQ?oc=5": "2026-12-30T01:30:53+00:00",
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ?oc=5": "2026-12-30T01:30:53+00:00",
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdzdZOEZRZktMNWpKaVpsWFVHSDRuSG9hejhDa1N6QkhjT1ZGM2oxei1hMTBJRU9Id3V6TldoSEZFU0ZUbU10MHVSeGVmVW9xcVZVYnRvdkp0TWZWbXBkUG9nLXkyR2pUMk81RlBCaVd3b0hfMGxjb2lVQm9EUk9Idk9GZFNwSEQyMTFSMG9lbHRZVDVZZkE?oc=5": "2026-12-30T01:30:53+00:00"
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdzdZOEZRZktMNWpKaVpsWFVHSDRuSG9hejhDa1N6QkhjT1ZGM2oxei1hMTBJRU9Id3V6TldoSEZFU0ZUbU10MHVSeGVmVW9xcVZVYnRvdkp0TWZWbXBkUG9nLXkyR2pUMk81RlBCaVd3b0hfMGxjb2lVQm9EUk9Idk9GZFNwSEQyMTFSMG9lbHRZVDVZZkE?oc=5": "2026-12-30T01:30:53+00:00",
+  "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work": "2026-12-30T02:01:12+00:00",
+  "https://interestingengineering.com/military/israel-fourth-military-branch-autonomous-robots": "2026-12-30T02:01:12+00:00",
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMllHUXBid3I2dUJEbjFGU3VRNUFVRVYzOEo4WlBZWW1ZbkNVcnFVWndOUjlSVkliN3M3M0dGNjhOZWpBYVlZMGVjUExUcW9Cek9mRDBzbFFGUzZ2anp5OWo5Y29vQUVlSGx3bUZLUDRXWkhFWXIwQkZUbmQ4UTlBSktLUHN4TXpTT05QY21aVDJoN19yb3U3Z0NZX2Y0QmMtTVdSWUgzRl83clhnVzhiRA?oc=5": "2026-12-30T02:01:12+00:00",
+  "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com": "2026-12-30T02:01:12+00:00",
+  "https://bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss": "2026-12-30T02:01:12+00:00",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcURSZlhSdjYwZExPRzF3bEwzMmVCWU42NTViSzJPLVI4TlFRdXRRY3RzNjd1ZGtScXhxTmdKb0F5MGJYTGY1THhsNHhOVl9WWElGdlRnXzJtMFc0N0g2ak50TGlFTi1RQlhndnEwYk1SZ2dWOG5xdmZJaS0wVmd3bDgxMXE4WVo5OTdSbGRvN1lkdw?oc=5": "2026-12-30T02:01:12+00:00"
  },
  "queue": [
   {
@@ -3844,7 +3850,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 7,
+  "calls": 8,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3852,7 +3858,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-29T19:50:49+00:00",
- "last_fetch_at": "2026-12-30T01:30:53+00:00",
+ "last_fetch_at": "2026-12-30T02:01:12+00:00",
  "next_gap_minutes": 122,
  "health": {
   "sources": {
@@ -3985,7 +3991,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4013,7 +4019,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
@@ -4025,7 +4031,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
