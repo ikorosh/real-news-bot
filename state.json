@@ -3889,40 +3889,6 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
-  },
-  {
-   "url": "https://arxiv.org/abs/2612.45543",
-   "title": "FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL",
-   "summary": "arXiv:2612.45543v1 Announce Type: new Abstract: Generalist humanoid whole-body tracking seeks one onboard controller for hundred-thousand-clip motion libraries. Differentiable world-model reinforcement learning (MBRL) has compressed such training from week-long GPU clusters to a single GPU, but learned dynamics surrogates trade fidelity for speed: prediction errors can compound into closed-loop global drift, and discontinuous contacts, strong domain randomization, non-flat terrain, and new morphologies strain surrogate accuracy. We ask whether off-policy model-free RL (MFRL), trained directly ",
-   "published": "2026-12-30T05:00:00+00:00",
-   "source_name": "arXiv Robotics",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "arXiv Robotics",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://arxiv.org/abs/2612.45543",
-     "post_url": "https://arxiv.org/abs/2612.45543"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "FlashMimic؛ یادگیری سریع حرکات بدن برای ربات‌های انسان‌نما",
-   "summary_fa": "سیستم FlashMimic یک راهکار جدید برای آموزش حرکات بدن به ربات‌های انسان‌نماست که از یادگیری تقویتی بدون مدل استفاده می‌کند. این سیستم می‌تواند یک کنترل‌کننده واحد را برای اجرای صدها هزار حرکت مختلف آموزش دهد، آن هم تنها با استفاده از یک کارت گرافیک.\n\nپیش از این، چنین آموزشی هفته‌ها زمان نیاز داشت و به خوشه‌های پردازشی بزرگ وابسته بود. FlashMimic با فشرده‌سازی فرآیند یادگیری و حفظ دقت حرکات، سرعت توسعه ربات‌های انسان‌نما را به شدت افزایش می‌دهد. این ابزار برای کسانی که روی کنترل حرکتی ربات‌ها کار می‌کنند، یک جهش بزرگ محسوب می‌شود.",
-   "emoji": "🤖",
-   "image_prompt": "A humanoid robot standing in a bright, minimalist studio, performing a complex dance move. Multiple motion-blur trails follow the robot's limbs, showing the path of the movement. A single, powerful GPU chip is visible in the foreground, glowing with a intense purple light, symbolizing the processing power. The background is a wide, clean space with soft lighting. Silhouettes of engineers are watching from the side, observing the robot's precise and fluid motion.",
-   "added_at": "2026-12-30T05:25:34+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
   }
  ],
  "recent_published": [
