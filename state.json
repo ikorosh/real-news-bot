@@ -1,16 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://engadget.com/2347938/one-ui-9-best-privacy-feature-buried": "2026-12-23T00:25:50+00:00",
-  "https://simonwillison.net/2026/Dec/22/datasette-export-database": "2026-12-23T00:25:50+00:00",
-  "https://simonwillison.net/2026/Dec/22/llm-anthropic": "2026-12-23T00:25:50+00:00",
-  "https://simonwillison.net/2026/Dec/22/asgi-gzip": "2026-12-23T00:25:50+00:00",
-  "https://engadget.com/2354889/google-home-christmas-update-what-is-different": "2026-12-23T00:25:50+00:00",
-  "https://engadget.com/2347935/why-important-regularly-clean-fitbit": "2026-12-23T00:25:50+00:00",
-  "https://theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208": "2026-12-23T00:25:50+00:00",
-  "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations": "2026-12-23T00:25:50+00:00",
-  "https://aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss": "2026-12-23T00:25:50+00:00",
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5": "2026-12-23T00:25:50+00:00",
   "https://electrek.co/2026/12/22/us-clean-energy-investment-plans-blew-past-2025s-total-in-just-9-months": "2026-12-23T00:55:38+00:00",
   "https://mistral.ai/pricing": "2026-12-23T00:55:38+00:00",
   "https://aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss": "2026-12-23T00:55:38+00:00",
@@ -3411,7 +3401,23 @@
   "https://theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581": "2026-12-30T00:01:02+00:00",
   "https://hkattelu.com/blog/why-is-everyone-making-the-same-game": "2026-12-30T00:01:02+00:00",
   "https://aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss": "2026-12-30T00:01:02+00:00",
-  "https://aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss": "2026-12-30T00:01:02+00:00"
+  "https://aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss": "2026-12-30T00:01:02+00:00",
+  "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0": "2026-12-30T00:30:53+00:00",
+  "https://newatlas.com/science/lego-combinations-mathematics": "2026-12-30T00:30:53+00:00",
+  "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture": "2026-12-30T00:30:53+00:00",
+  "https://engadget.com/2354142/reason-why-usb-ports-white": "2026-12-30T00:30:53+00:00",
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUhFRFpLXy1oTGU3QnJ0Qm9QZWVYX2hkQk13b204MS1lT3A5dXpUY1JrcnBaWVp0LXpFaWNDTUtoTS1PWDZ5djJPSUZzYkVDNmFhckVnRWh4UjBkRUtubVdKVTI3clc0b2w0UWlKRmNFV3JReUowNWNiU2thR3hhMHJfeV9fMmZncnFMTnhtZ0hKQ0pwUDNzYnNVd3NCTEVaX2FF?oc=5": "2026-12-30T00:30:53+00:00",
+  "https://aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss": "2026-12-30T00:30:53+00:00",
+  "https://aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss": "2026-12-30T00:30:53+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss": "2026-12-30T00:30:53+00:00",
+  "https://aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss": "2026-12-30T00:30:53+00:00",
+  "https://aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss": "2026-12-30T00:30:53+00:00",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTGRTUWlzM3l5Uk9aYmxqMTdmdlZLLUs0aENtaFE1ZXV5ZzdWdjB0cU9sWnRkYVpXWTUzbF95eFFiZnpudHdYaHhFVUtmamsyeGNELWxGWWN0Q0pBTjBkdmdOSWVqRzZjdlNjcWRCWkdDT1E3TE55R3pSQjl1dng5RW9nYk9wUnN0MXhPdU9CSEFCNVk0N1VNQXBQWnY?oc=5": "2026-12-30T00:30:53+00:00",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVzEwbDZnUjlhN21GaTVGdW85U2FlY1poNjNsQUJHa1ZJYmRsLUl2LUlpSXdkTF9CNWJCdV84aHI5VEVJZERoYmdRR1YwZlJEUEhmRnYteEs5UXhTd19qc2szenlpWC01dlFydHMtSlpiMEVzT1FUbV9BY281TXNYRUFhbmxDSGlLZTBrUzJVN0RSX3lUV2Y2TnAwVkIyWU9vUmk0aXZhOA?oc=5": "2026-12-30T00:30:53+00:00",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVUkzSjFkaFZGV1NzSGFReFJBU29walg2dGFlTk5SNnVTX3F4Mk02NDBnUnRlZjVvQWYxQlN0ZGRQQXNhSU95UW5RajdYZFNIX29pQ1VmUW9FMzdUOFFTVHlDRWdBSmloc1lxb2hxdnJlYm9KOEF2MWRVRnZwcGVQdUxiQkswd1QyZklEX0RNUXB3YjhPcW0xV1dqTk5Td2lqR3NvYjl1TU5TdFdpanQwZVJNeVJpQVk?oc=5": "2026-12-30T00:30:53+00:00",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXNXNnExSTVLejA2NFNpaHFiTF84ZkZOdVY5b2Z3UktaRll1WHYxampHaGI2UVRhLUw4czFUTDlzRXZFUGFBa0RYYXV0OWRYZTdYblFzVmFtdkwyQ1lhRUpvWTlRQWExZ09fTXdTakVLS0NBcTJ6emthaFZPZ3A4UTlVZmlYdGJwTVRUU2xOcVl1TEFYZE5lOTl4Rlo?oc=5": "2026-12-30T00:30:53+00:00",
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnptMDFja1FrNzBCRVdka2RWMi1MdV9udU03bUctcWw5amFSTEE3NXp1SUJ4RG9yXzRPRXhmSE1iWGF0REN1Nl9XQ2l5TEJPZEpwV2hfOThRdnI2bnNTWElNTmxidW5ZWWVTNTNGRkVHTE1aX3JlS0I5eWdlVEZXTm9FaUp0ODZrTGhWVTEzZGVvT3RfekljMVNibER5dzVWalppSkdYN3MxdkdyeEpJQ2N3eTRBX1VaS1dwa2NjenZDQmlMXzBFdnVLMA?oc=5": "2026-12-30T00:30:53+00:00",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVhuRkVvc0tXT0dtY0pPT1ZhX21fbkd4cnp0ZzhnWG1nd0ZNMEpEcXJ3T1NhSFExODlVWHdIYjBvbTdvb010c2NWa0ZpM2VxbzQ0NEF6b1BOWjVsNnVOdjhIWGVYYmFiODN5R2xhdUZ1bnJuTV8xeTNCN0RXYmh0VjhlYWsxdFNjV0ptamotbV91UTdSWmpNRWJ4VDdGV2JpZ0JoYWFmUG5HZVFVMTRvc0FVXy1jdw?oc=5": "2026-12-30T00:30:53+00:00"
  },
  "queue": [
   {
@@ -3838,7 +3844,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 1,
+  "calls": 3,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3846,7 +3852,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-29T19:50:49+00:00",
- "last_fetch_at": "2026-12-30T00:01:02+00:00",
+ "last_fetch_at": "2026-12-30T00:30:53+00:00",
  "next_gap_minutes": 122,
  "health": {
   "sources": {
@@ -4019,7 +4025,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
@@ -4075,7 +4081,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    }
   },
