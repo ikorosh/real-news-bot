@@ -3436,7 +3436,12 @@
   "https://zoomit.ir/accessories/474036-lenovo-legion-k7-98-mkb-launched": "2026-12-30T22:10:43+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss": "2026-12-30T22:10:43+00:00",
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxPamZNb1VQazNCRFhSUUlNUXo2MDJ4WDZtWEY4b0k3c2RaQ1ZiRFd6aGQzMFZjdkV2bmF0UmdDOFk3alZad0VyODFLT3BOTjVCM1htckd1ekNFbjJYM0x1Q0dmUUVJZWJBV01ub2hCZkU1a2todnFhLUloVzQ5cjYyMU94R0xxbFB6TkFpaUdBMjIxMFk2andsUWRjVUJYMW15ZHRXOQ?oc=5": "2026-12-30T22:10:43+00:00",
-  "https://bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss": "2026-12-30T22:10:43+00:00"
+  "https://bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss": "2026-12-30T22:10:43+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13843": "2026-12-30T22:41:05+00:00",
+  "https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028": "2026-12-30T22:41:05+00:00",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2x4RUZ5V3Z2TXAta3ZXU1JSeWRCdXlOdTVkQWMtMm83ZTBfeEk4T2RRVEFOVlo0ZDJ3cVlhSVY2Y1AzaGxqY2U5WnJDM0lIU1NGcjVvT3pWQ2tmaFNCX25hdXpTV18xc1FUektnaEZlZlVYeEdQckxVQ1BLOE45THpZS0Vxa1Vhb0Z5Mkx5MW1sS0dsWWpPNW9WNmRPbDRTMTlCSl9R?oc=5": "2026-12-30T22:41:05+00:00",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZW1XTkgxcHpiQjBuVlA4LVdvXzRqS1BMZWVhSzh0VG1FRjA1RHhISm9Xa3BuanJFX2lUMFg2dmZfUHJDNktqZjA2c3FIVkFmelhYaTN3Y0llWnR6YmNTdUxtQTYtcUF6Z3c2S1hGNzNOUnBrMWs5WUtHMVB3Q3NaREhFVkFCTUpXcG5iNVIzUEpMVFlMLURwZzVKbUtMYlYxT0FrcjRvbnVnZWM?oc=5": "2026-12-30T22:41:05+00:00",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWDVlR2JtTFdqSERpMlVLbkUwVjI2bDIyWEk0aWxlWGt6Mzd3T1h5QWFfLVVnQTdTaEtsUVV3N1A0bWpMV3ZYMW9KdjlCdl9Lam9HSzlrUndrSFM5YjFIX18xTTY1clI5QkNHSThZMXR2RzlHWUF6ZmhQQ2VjcHpOaTRRWEFPV1lRNmt1UWw3MkxkSzBHNHJ1eWVtbkdZZy1OWVB4dVZVWjN6SFc5ZjBlVEExQUE?oc=5": "2026-12-30T22:41:05+00:00"
  },
  "queue": [
   {
@@ -3964,7 +3969,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 119,
+  "calls": 120,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3972,7 +3977,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-30T20:00:55+00:00",
- "last_fetch_at": "2026-12-30T22:10:43+00:00",
+ "last_fetch_at": "2026-12-30T22:41:05+00:00",
  "next_gap_minutes": 125,
  "health": {
   "sources": {
