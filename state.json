@@ -1,19 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war": "2026-12-23T17:30:50+00:00",
-  "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab": "2026-12-23T17:30:50+00:00",
-  "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition": "2026-12-23T17:30:50+00:00",
-  "https://technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf": "2026-12-23T17:30:50+00:00",
-  "https://technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border": "2026-12-23T17:30:50+00:00",
-  "https://technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out": "2026-12-23T17:30:50+00:00",
-  "https://tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks": "2026-12-23T17:30:50+00:00",
-  "https://digiato.com/interdisciplinary/will-ai-replace-scientists-five-challenges-facing-modern-research": "2026-12-23T17:30:50+00:00",
-  "https://yle.fi/a/74-20263893": "2026-12-23T17:30:50+00:00",
-  "https://aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss": "2026-12-23T17:30:50+00:00",
-  "https://bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss": "2026-12-23T17:30:50+00:00",
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdUN0OEpseFg1YTBBTUJ0N1pDMHppVUNqblUzRWZRNmNtY29yN2gxWmVNcnR2S2JKTlpMcUU3dXNoRl93d1JwQ3ZRbEx2cnV2TmxKRTlCWlg0UFBpNVg3QUNsR0k2X3hTemFCNlQxQ29ZbEc3R2p3c0FPdnNDbi0xbUpabWlVSkpWLXROSzZGU1hZMnZOZk1YcG5EYWxvLXluN0Y3MGtGck8wOHhL?oc=5": "2026-12-23T17:30:50+00:00",
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVElydGQ0VkZZUmtIU18xSmU3YkRMNTROVzM1WVBtMHh1ZldadlRpcFZfZHVHYXFMOEZLZHVuZFdseVlLX0NmREg5VnRjMmRxZjZLYmxyRUhYXzhNSDNLNEROV0d3bmJZQ3FPTHVEYlNaTmFoM3hZaVBfTEhOR3F0NGJmVTg3QTFtOXpoREVGa2o0eV92M25EVVd3RGw3a0JqWUE?oc=5": "2026-12-23T17:30:50+00:00",
   "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data": "2026-12-23T17:55:52+00:00",
   "https://engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k": "2026-12-23T17:55:52+00:00",
   "https://interestingengineering.com/space/sensor-fengyun-3h-satellite-gases-earth": "2026-12-23T17:55:52+00:00",
@@ -3451,7 +3438,23 @@
   "https://zoomit.ir/iran-news/474139-kipa-bnpl-fmcg-campaign-iran": "2026-12-30T17:01:04+00:00",
   "https://zoomit.ir/car/474113-toyota-land-cruiser-japan-production-line": "2026-12-30T17:01:04+00:00",
   "https://digiato.com/health/ai-detects-heart-inflammation-before-heart-attack": "2026-12-30T17:01:04+00:00",
-  "https://washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human": "2026-12-30T17:01:04+00:00"
+  "https://washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human": "2026-12-30T17:01:04+00:00",
+  "https://interestingengineering.com/energy/china-builds-massive-25-mw-sea-wind-turbine": "2026-12-30T17:30:55+00:00",
+  "https://tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design": "2026-12-30T17:30:55+00:00",
+  "https://interestingengineering.com/military/gbu-39-small-diameter-bomb-us-strikes-havana": "2026-12-30T17:30:55+00:00",
+  "https://newatlas.com/knives-multitools/titaner-ratchet-card-pocket-screwdriver": "2026-12-30T17:30:55+00:00",
+  "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026": "2026-12-30T17:30:55+00:00",
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa0NOS09NUjlzMktiZVdoSmNsSHQ0TDU1MHEwVWNobmp0QjJfcVg5cFk3bkwxRGVZcjdXZ2FyYXM1TlFFUjd1U2ppREF4ZGEyRFlfLWpacjdweXFPMXJqck91M3Z4Z0gtNVBzUFg4Y2ZZWmFvMFNrTTZKdHNPSlFacFQ3aE50ZkpQUlN4Q1U5VTFZMTNFdzZuRmh3eGdyeWZ3dHp4d2JpblI2WDdieGIyT0FkZ0pZN1F4LXgtSk9LamxtTWhjUTJvdXZCVl95ZjV0dlBsSGRIWXA?oc=5": "2026-12-30T17:30:55+00:00",
+  "https://zoomit.ir/mobile/474128-redmi-wide-screen-oled-phone": "2026-12-30T17:30:55+00:00",
+  "https://ladybird.org/posts/windows-alpha": "2026-12-30T17:30:55+00:00",
+  "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color": "2026-12-30T17:30:55+00:00",
+  "https://bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss": "2026-12-30T17:30:55+00:00",
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5": "2026-12-30T17:30:55+00:00",
+  "https://aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss": "2026-12-30T17:30:55+00:00",
+  "https://aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss": "2026-12-30T17:30:55+00:00",
+  "https://aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss": "2026-12-30T17:30:55+00:00",
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHdOMTJnQ204bEt5WTc0XzRGUXRoaV93NjBOckMtMGlwcFcxOTFJWmw1c3lpSjRkejRCamloa3FiRkZ1MzhJbDdwUkZRZWNGZEdTOUZjcldFNkY2WGNWX1dDblYxQTZORE9WVkJJRDFvTDBHSEpZSzJwSW5oRXgtWm9VVlRwblVFSVNFOEM0X2VQZF85cVpDWE5qWFcwaE1KQml1ZjUyYVJ5ejZsckxERGIyaXFEQmxyY05fMlNVSi1DLWxzZVo2WnU4MHBaOW8?oc=5": "2026-12-30T17:30:55+00:00",
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN1dUdHRIUWZQWlZ6bW9NNXpSVm8xWm1xbl9YREpzcWh6ZEJMS2dDWUpvUjZtSTJNYXNqcVlWR3pOR0hJOS1oMl9HaEJrVk0zaEFIMWpzLTRVZHhNMnZhSDBrT2ZPLWpjUFRDNV9CT3E1VkZwVm9xMXA4RHNVU0ZUMXhLUzBMM3VXN3Y0ZnY2bmNnazRRMG5RdFYwV2NZZWdVdWFFZWJLYTdidG1qUkhhYw?oc=5": "2026-12-30T17:30:55+00:00"
  },
  "queue": [
   {
@@ -3641,10 +3644,18 @@
      "type": "feed",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObkhReVdhTkNhX3JSUEREcnV2bXRkblJMSE9yeURSaHBiMndyZzd6TFV6QWQ0T0k2dVg5aWZMQkpFNS1wa2R6dDh2REZ4eEx1VlA3TTVHM1ZZNDFOcWNWOVdjb2JrVEFqWUVZdkFTaDZYU0ppYmNNRFY5ZzRSVm1oMWx1dnFjbVFoYzVrVTY3eHAzT01od08ydzFZanlwVEN2TE5qbE5kWXlqa0JXZ0ZiTUh3ZGU5elc0U0pweUNKa2ZKUkJQNzYxNmVia1VqQdIB0wFBVV95cUxQSWNCd1NjcWR6OHF0REQtLXI1Zm1pWEJZQnRLS25YbktTYUs5aXlfRjJLaS12cFpxLTZYSWczcmJNbFJQa1VrWHZfLUo0UUs1Q3pyR1AwQTdnME1QWEhBbUUtTUdSeW5NLXI3djJxNlBOcFBfeFQ1ZUJJMVNYZmRGWC1TN0NGTllHZS1YLTlpVUZTYkthVnRwa0VVR2IycjR3UHZYdkUzNXN3cVpINTE3ZV96VE9jejJoZDNzWUR4SlJSdWpDdTl6dnl3TTVnZDZFNnIw?oc=5",
      "post_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObkhReVdhTkNhX3JSUEREcnV2bXRkblJMSE9yeURSaHBiMndyZzd6TFV6QWQ0T0k2dVg5aWZMQkpFNS1wa2R6dDh2REZ4eEx1VlA3TTVHM1ZZNDFOcWNWOVdjb2JrVEFqWUVZdkFTaDZYU0ppYmNNRFY5ZzRSVm1oMWx1dnFjbVFoYzVrVTY3eHAzT01od08ydzFZanlwVEN2TE5qbE5kWXlqa0JXZ0ZiTUh3ZGU5elc0U0pweUNKa2ZKUkJQNzYxNmVia1VqQdIB0wFBVV95cUxQSWNCd1NjcWR6OHF0REQtLXI1Zm1pWEJZQnRLS25YbktTYUs5aXlfRjJLaS12cFpxLTZYSWczcmJNbFJQa1VrWHZfLUo0UUs1Q3pyR1AwQTdnME1QWEhBbUUtTUdSeW5NLXI3djJxNlBOcFBfeFQ1ZUJJMVNYZmRGWC1TN0NGTllHZS1YLTlpVUZTYkthVnRwa0VVR2IycjR3UHZYdkUzNXN3cVpINTE3ZV96VE9jejJoZDNzWUR4SlJSdWpDdTl6dnl3TTVnZDZFNnIw?oc=5"
+    },
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa0NOS09NUjlzMktiZVdoSmNsSHQ0TDU1MHEwVWNobmp0QjJfcVg5cFk3bkwxRGVZcjdXZ2FyYXM1TlFFUjd1U2ppREF4ZGEyRFlfLWpacjdweXFPMXJqck91M3Z4Z0gtNVBzUFg4Y2ZZWmFvMFNrTTZKdHNPSlFacFQ3aE50ZkpQUlN4Q1U5VTFZMTNFdzZuRmh3eGdyeWZ3dHp4d2JpblI2WDdieGIyT0FkZ0pZN1F4LXgtSk9LamxtTWhjUTJvdXZCVl95ZjV0dlBsSGRIWXA?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa0NOS09NUjlzMktiZVdoSmNsSHQ0TDU1MHEwVWNobmp0QjJfcVg5cFk3bkwxRGVZcjdXZ2FyYXM1TlFFUjd1U2ppREF4ZGEyRFlfLWpacjdweXFPMXJqck91M3Z4Z0gtNVBzUFg4Y2ZZWmFvMFNrTTZKdHNPSlFacFQ3aE50ZkpQUlN4Q1U5VTFZMTNFdzZuRmh3eGdyeWZ3dHp4d2JpblI2WDdieGIyT0FkZ0pZN1F4LXgtSk9LamxtTWhjUTJvdXZCVl95ZjV0dlBsSGRIWXA?oc=5"
     }
    ],
    "alias_urls": [
     "https://marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa0NOS09NUjlzMktiZVdoSmNsSHQ0TDU1MHEwVWNobmp0QjJfcVg5cFk3bkwxRGVZcjdXZ2FyYXM1TlFFUjd1U2ppREF4ZGEyRFlfLWpacjdweXFPMXJqck91M3Z4Z0gtNVBzUFg4Y2ZZWmFvMFNrTTZKdHNPSlFacFQ3aE50ZkpQUlN4Q1U5VTFZMTNFdzZuRmh3eGdyeWZ3dHp4d2JpblI2WDdieGIyT0FkZ0pZN1F4LXgtSk9LamxtTWhjUTJvdXZCVl95ZjV0dlBsSGRIWXA?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM0RyTHRqeFhNa2VPQWxxZFZ5LWFLMDN1Q1ZNMkpuSUVfMWxpU1JNQThGRE15Y1BKSk5Bdm5JYnM1WVRMYmRjdkpqSjJtMEUtX3N1YTl0aHRraTh0WUdSTHQ2Z3JKNW8?oc=5",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3ktN1R1QjFHOUtScXFjV2JDQU9OOE9Wb21rVUlYTS01bER0UFIwSDRqMEdzRUMtSTlaRzBhaTRiVkNfRVpRbEF4NUtzZVROeHd2N3lXdHVHUWdrcUNTemFVZlBac1N6bk1rTjlVUVdPRk1FOFFVVUpQaXVVSU5XTmRFMXA3TGM?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWtSREtiTE5EOUlZM2VaN3dlWGh4WGpVZzF2TTEzWFhpTHNFRUt1b0NzY0dNOXVyVVNHbzZyZThaV3g1SE85bHFMUWFuUXJCVVZXU3FpTU5NVFN3ZFE4Um5YZFR0Ym52TVloTGNoOFNDMDB1Y0hsdXM2ek40U2tCT205RUFwbFBNbUE?oc=5",
@@ -4131,7 +4142,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 90,
+  "calls": 93,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -4139,7 +4150,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-30T16:05:38+00:00",
- "last_fetch_at": "2026-12-30T17:01:04+00:00",
+ "last_fetch_at": "2026-12-30T17:30:55+00:00",
  "next_gap_minutes": 140,
  "health": {
   "sources": {
@@ -4364,11 +4375,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
