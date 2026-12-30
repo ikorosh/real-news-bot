@@ -1,11 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13642": "2026-12-23T04:30:53+00:00",
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13641": "2026-12-23T04:30:53+00:00",
-  "https://zoomit.ir/business/473607-congress-nvidia-chip-export-controls": "2026-12-23T04:30:53+00:00",
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxOV3hzc3RTZjhicFpfMFF1cUtoWmV5bGhWQ1VWRXVBYzgwa3hYY004aDNkQ1FqOGktZEZkeFcwdGFCNjRhXy1QTmZ4R3hLTW51VEY2TlE5NURIS181bXVtTFZ0cVFWRUtSa1hGLUtoY3JPbjFsYnNxX1c4U011a2Q5amhBbjRBeE5pd0ZodEd6SV9ocGptR3d6aHhXQ0kxZw?oc=5": "2026-12-23T04:30:53+00:00",
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcVk4X3owcllKbWRCMlBGQWlCZElLYldFQ3RqbEc2OU9tNU5kZFVGQjh3TS1sY1o1NkhZV1p4NlZNZ2Q5dTVza0NUY05RWjFtejJHcXhRMzlPekdHbGwzNHpROVJPMF96LTR3RXIwVF9uZU1HUnBncGtVZjFJOFpjZmc5WnYwQ2prLTJDNWxLQXA?oc=5": "2026-12-23T04:30:53+00:00",
   "https://interestingengineering.com/space/south-korea-12-gram-space-camera-earth-picture": "2026-12-23T05:01:01+00:00",
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWprdEZkT0tJWjVzMHAtbHhCSlAxVlluQWRxaWZ1VlNwXzdma2w3d2J5SnZXdFJtdEVxZDRaVHA2WnkzcGlsVm1tNG1WZGZwblYyLVJEZlBNdVlEbDZwRTB1b1BndWVHdVF4ZThnN21BelM4SjI1N25VOUp0LTZHdHVBU1F4RVBHcHZhQlNQN05wRjVwcnc?oc=5": "2026-12-23T05:01:01+00:00",
   "https://interestingengineering.com/innovation/cornell-aluminum-bonding-oxide-layer-strength": "2026-12-23T05:01:01+00:00",
@@ -3417,7 +3412,17 @@
   "https://newatlas.com/medical-devices/fda-rsafety-concerns-home-led-face-masks": "2026-12-30T03:30:48+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss": "2026-12-30T03:30:48+00:00",
   "https://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html": "2026-12-30T04:00:54+00:00",
-  "https://bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss": "2026-12-30T04:00:54+00:00"
+  "https://bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss": "2026-12-30T04:00:54+00:00",
+  "https://interestingengineering.com/innovation/stretchable-gold-electrodes-monitor-organ-signals": "2026-12-30T04:30:55+00:00",
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnRIcGl2Mm5LbDJtbHAxTzJOeEY1eVFhV1JXVXljRjA2NTNsLVNFVVJXZVN2NWhkYUR1VGNCcDN1cEhOU0hxWWExUTJkVC1RT1lXU1hsX0RGQ0poUXktdWd5d00yS0l6QUtUMUwyYzVUU2NCSjAwNXlucEpsLUVUOWg2b1N2Ym5CV0x6Ymd4NlBXWjFLaXEzM1hJUmdLbkUzVFpmbG5YcWxxS3B6Mnp1RF9mcHJuaFhTYnVN?oc=5": "2026-12-30T04:30:55+00:00",
+  "https://zoomit.ir/graphic/474087-moore-threads-mtt-s180-96gb-gpu": "2026-12-30T04:30:55+00:00",
+  "https://zoomit.ir/laptop/474027-samsung-android-laptops-ai-key": "2026-12-30T04:30:55+00:00",
+  "https://zoomit.ir/ai-articles/474086-meta-ai-chief-alexandr-wang-recording": "2026-12-30T04:30:55+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss": "2026-12-30T04:30:55+00:00",
+  "https://aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss": "2026-12-30T04:30:55+00:00",
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5": "2026-12-30T04:30:55+00:00",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUVFeDFTczJtSWNBcEt3cE9rSUV5TjhxMHJlY3dxY0dpRUFOTXB6WlpkcE1YR0UyZzE0MHhvRHdHbkZEWlRyV2NNRWRfZXV5eVU2MEx5MzZHNl81ektTa19heEVNSk5lMXBHcE1KYXJJTFBZdWRacEhMTE42LWZaU2xpWXlQOXd4SjN2MWRsZzZXWHBLVWl1QlkxT19weWZwN0QtQzFfUEdZMVZP?oc=5": "2026-12-30T04:30:55+00:00",
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHVNU3hrelRXS1RfWXFBOWF4UWtQaXZKVllYWkxWbkt5aGlnYXRZSVRsSkdXS0ZETHplMUlwaWRiWmlDbnlKZkExSUFHWE00QW54YWY2WngwOHY0U1lHV1FxU194UDdvUDhNUkdFLUtUMEZCd050SktxZG1hMTJybUtxUlUxUFlzVWVvbHJ1M3M1MmoweDd4bVFZUDh2UHdPbmFHbC0zcFo5U214TEU4c1BWUnpSRFUyYWUtWVAzVS1jRTJ5UjRZ?oc=5": "2026-12-30T04:30:55+00:00"
  },
  "queue": [
   {
@@ -3735,6 +3740,40 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnRIcGl2Mm5LbDJtbHAxTzJOeEY1eVFhV1JXVXljRjA2NTNsLVNFVVJXZVN2NWhkYUR1VGNCcDN1cEhOU0hxWWExUTJkVC1RT1lXU1hsX0RGQ0poUXktdWd5d00yS0l6QUtUMUwyYzVUU2NCSjAwNXlucEpsLUVUOWg2b1N2Ym5CV0x6Ymd4NlBXWjFLaXEzM1hJUmdLbkUzVFpmbG5YcWxxS3B6Mnp1RF9mcHJuaFhTYnVN?oc=5",
+   "title": "Moonshot AI launches a Kimi life sciences suite and keeps its model weights open",
+   "summary": "Moonshot AI launches a Kimi life sciences suite and keeps its model weights open Business Upturn",
+   "published": "2026-12-30T03:35:22+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnRIcGl2Mm5LbDJtbHAxTzJOeEY1eVFhV1JXVXljRjA2NTNsLVNFVVJXZVN2NWhkYUR1VGNCcDN1cEhOU0hxWWExUTJkVC1RT1lXU1hsX0RGQ0poUXktdWd5d00yS0l6QUtUMUwyYzVUU2NCSjAwNXlucEpsLUVUOWg2b1N2Ym5CV0x6Ymd4NlBXWjFLaXEzM1hJUmdLbkUzVFpmbG5YcWxxS3B6Mnp1RF9mcHJuaFhTYnVN?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnRIcGl2Mm5LbDJtbHAxTzJOeEY1eVFhV1JXVXljRjA2NTNsLVNFVVJXZVN2NWhkYUR1VGNCcDN1cEhOU0hxWWExUTJkVC1RT1lXU1hsX0RGQ0poUXktdWd5d00yS0l6QUtUMUwyYzVUU2NCSjAwNXlucEpsLUVUOWg2b1N2Ym5CV0x6Ymd4NlBXWjFLaXEzM1hJUmdLbkUzVFpmbG5YcWxxS3B6Mnp1RF9mcHJuaFhTYnVN?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 8,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "عرضه مجموعه ابزارهای تخصصی Kimi برای علوم زیستی توسط Moonshot AI",
+   "summary_fa": "شرکت Moonshot AI به تازگی مجموعه ابزارهای تخصصی Kimi را برای حوزه علوم زیستی معرفی کرده است. این ابزارها با هدف کمک به محققان و دانشمندان برای تحلیل داده‌های پیچیده زیستی و تسریع در فرآیندهای کشف دارو طراحی شده‌اند.\n\nنکته مهم این است که Moonshot AI تصمیم گرفته وزن‌های مدل خود را به صورت متن‌باز منتشر کند تا جامعه علمی بتواند از آن برای توسعه‌های بیشتر استفاده کند. این اقدام دسترسی به مدل‌های پیشرفته هوش مصنوعی در حوزه بیوتکنولوژی را برای پژوهشگران سراسر جهان تسهیل می‌کند.",
+   "emoji": "🤖",
+   "image_prompt": "A digital workspace showing a complex 3D molecular structure floating in the air, surrounded by holographic data streams and code snippets. A silhouette of a researcher stands in front of the display, interacting with the data. The scene is set in a modern, minimalist lab. The central molecular model glows with a vibrant blue light, representing the AI-driven analysis. The frame is wide, capturing the intersection of advanced computing and biological research, with clean lines and a high-tech atmosphere.",
+   "added_at": "2026-12-30T04:30:55+00:00",
+   "queued_at": "2026-12-30T04:30:55+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [],
@@ -3886,7 +3925,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 14,
+  "calls": 16,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3894,7 +3933,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-29T19:50:49+00:00",
- "last_fetch_at": "2026-12-30T04:00:54+00:00",
+ "last_fetch_at": "2026-12-30T04:30:55+00:00",
  "next_gap_minutes": 122,
  "health": {
   "sources": {
@@ -3959,23 +3998,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "The Verge": {
@@ -4067,7 +4106,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
