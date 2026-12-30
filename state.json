@@ -3431,7 +3431,19 @@
   "https://aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss": "2026-12-30T08:10:41+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/30/peru-deploys-helicopters-to-rescue-people-amid-record-el-nino-rains?traffic_source=rss": "2026-12-30T08:10:41+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss": "2026-12-30T08:10:41+00:00",
-  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMjBjN19WbXc5N1loUF9DSjlaQ0ZXeEotMFRyZm5rZFEwSWF6Qk1BNmE1dnJ3MGJLSjhKRTJ1Z19obTBuTDVUazIxWDNIemxrbWZYekhqTHoteUlwT0JCY0FuQmxzVDI5aDhYQ0dJTWdVMmNBeG1aRlluV1V2WkFGU0dmNFk1VjVEVk43U044c01qQ0hhM1hSbjR3Q0pDQk5ZOFd4YnpnWmRXbzVzTUNub2laQnppM0ViX3RndzVCT1pQZS14NUVsSmRn?oc=5": "2026-12-30T08:10:41+00:00"
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMjBjN19WbXc5N1loUF9DSjlaQ0ZXeEotMFRyZm5rZFEwSWF6Qk1BNmE1dnJ3MGJLSjhKRTJ1Z19obTBuTDVUazIxWDNIemxrbWZYekhqTHoteUlwT0JCY0FuQmxzVDI5aDhYQ0dJTWdVMmNBeG1aRlluV1V2WkFGU0dmNFk1VjVEVk43U044c01qQ0hhM1hSbjR3Q0pDQk5ZOFd4YnpnWmRXbzVzTUNub2laQnppM0ViX3RndzVCT1pQZS14NUVsSmRn?oc=5": "2026-12-30T08:10:41+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13812": "2026-12-30T08:40:55+00:00",
+  "https://newatlas.com/aging/anti-aging-breakthroughs-2026": "2026-12-30T08:40:55+00:00",
+  "https://zoomit.ir/iran-news/474118-iran-azar-1405-inflation-report": "2026-12-30T08:40:55+00:00",
+  "https://zoomit.ir/windows/474090-microsoft-support-uses-pirate-tool": "2026-12-30T08:40:55+00:00",
+  "https://zoomit.ir/iran-news/474122-snappmarket-expands-eight-new-cities": "2026-12-30T08:40:55+00:00",
+  "https://zoomit.ir/mobile/474094-iphone-20-pro-samsung-m17-display": "2026-12-30T08:40:55+00:00",
+  "https://digiato.com/astronomy/spacex-lunarlink-moon-satellite-network": "2026-12-30T08:40:55+00:00",
+  "https://bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss": "2026-12-30T08:40:55+00:00",
+  "https://aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss": "2026-12-30T08:40:55+00:00",
+  "https://aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss": "2026-12-30T08:40:55+00:00",
+  "https://aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss": "2026-12-30T08:40:55+00:00",
+  "https://aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss": "2026-12-30T08:40:55+00:00"
  },
  "queue": [
   {
@@ -3921,7 +3933,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 37,
+  "calls": 39,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3929,7 +3941,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-30T08:10:41+00:00",
- "last_fetch_at": "2026-12-30T08:10:41+00:00",
+ "last_fetch_at": "2026-12-30T08:40:55+00:00",
  "next_gap_minutes": 125,
  "health": {
   "sources": {
@@ -3962,7 +3974,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -4062,7 +4074,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4090,7 +4102,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
@@ -4102,7 +4114,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -4122,7 +4134,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Product Hunt": {
@@ -4154,11 +4166,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
@@ -4168,6 +4180,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
