@@ -3439,7 +3439,22 @@
   "https://aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss": "2026-12-30T12:01:00+00:00",
   "https://bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss": "2026-12-30T12:01:00+00:00",
   "https://bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss": "2026-12-30T12:01:00+00:00",
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjdodTducVZhckNUcXhnT3BBVGtjM2poUWU4c09QSVkzWVRuS05kRHg5MGhXX1c4TG1uN1lOSE1LRHd4NnVDalFKdmhwRk1fbXVxSllXb3FzY3daLXpid2dpS21MMUhWS1IyVUxLLTBaWWFiRWkyWWgxYnRUMGdWMHVjamItaVo0VS1jdkRwVnNVRVk?oc=5": "2026-12-30T12:01:00+00:00"
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjdodTducVZhckNUcXhnT3BBVGtjM2poUWU4c09QSVkzWVRuS05kRHg5MGhXX1c4TG1uN1lOSE1LRHd4NnVDalFKdmhwRk1fbXVxSllXb3FzY3daLXpid2dpS21MMUhWS1IyVUxLLTBaWWFiRWkyWWgxYnRUMGdWMHVjamItaVo0VS1jdkRwVnNVRVk?oc=5": "2026-12-30T12:01:00+00:00",
+  "https://tomshardware.com/pc-components/motherboards/developer-brings-legacy-bios-back-to-uefi-only-pcs-with-open-source-tool-rebios-lets-modern-machines-boot-windows-98-xp-and-other-legacy-operating-systems": "2026-12-30T12:30:58+00:00",
+  "https://electrek.co/2026/12/30/e-quipment-highlight-volvos-biggest-electric-excavator-is-built-to-move-mountains": "2026-12-30T12:30:58+00:00",
+  "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do": "2026-12-30T12:30:58+00:00",
+  "https://digiato.com/tech/fintech-association-elections-held-14-dey": "2026-12-30T12:30:58+00:00",
+  "https://digiato.com/mobile/galaxy-s27-ultra-design-vs-iphone-20-pro-3x-zoom-leak": "2026-12-30T12:30:58+00:00",
+  "https://zoomit.ir/biology/474076-giant-triceratops-willard-heavier-than-trex": "2026-12-30T12:30:58+00:00",
+  "https://digiato.com/iran-technology-news/hesam-armandehi-cloud-services-government-revenue-share": "2026-12-30T12:30:58+00:00",
+  "https://zoomit.ir/iran-news/474131-iran-fintech-association-election-regulation": "2026-12-30T12:30:58+00:00",
+  "https://digiato.com/mobile/samsung-razer-45-inch-oled-57-inch-odyssey-monitors": "2026-12-30T12:30:58+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss": "2026-12-30T12:30:58+00:00",
+  "https://bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss": "2026-12-30T12:30:58+00:00",
+  "https://aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss": "2026-12-30T12:30:58+00:00",
+  "https://bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss": "2026-12-30T12:30:58+00:00",
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNVNTdWViVmJIcUNET1pnS1pEWUQ2ZHNxZTlNRTFLUFdpRjFsLUlNY2RuSkhFT01teFk0NFVubXZpdk85cVY3dlNfWERVNFkwT2Q0WjNURVBOMnhnS2ptdVhKbWNBRHpobzBnTmgzX1VYTFVva1RpaEJ2bEQ5TVhHSDZrS1VQOFM5Y2EwNVpTNll3ZFptTkNkOQ?oc=5": "2026-12-30T12:30:58+00:00",
+  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVURXZkZ3RkJwUGtyaGR5cGpDVGQ0OTlLYmpVWG1kYXRkQjJ1eDltTFZsdlNHVTFPZnk4VHBsbk9tZGJPMG5vaDlfRHBrd2l3MWt1VktkRXlIdnctTmM5NEdQWnJ6T0s0cjUtZkVkdU8yRkJzbHJMai1rMEh3SUJ4U3o3NHVZTkMzT3pvUzVKdHJ2eXd6UTRvSlk0VDVBWHF5QXUzWkhwUzRZSkxMb3p2Zm1taldjWmx5WDhOZGxhNS1WSUJrRE5DZVV1UHZwcUxn?oc=5": "2026-12-30T12:30:58+00:00"
  },
  "queue": [
   {
@@ -4020,7 +4035,7 @@
  },
  "gemini": {
   "date": "2026-12-30",
-  "calls": 57,
+  "calls": 59,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -4028,7 +4043,7 @@
   "count": 3
  },
  "last_post_at": "2026-12-30T10:35:37+00:00",
- "last_fetch_at": "2026-12-30T12:01:00+00:00",
+ "last_fetch_at": "2026-12-30T12:30:58+00:00",
  "next_gap_minutes": 112,
  "health": {
   "sources": {
@@ -4201,7 +4216,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Simon Willison": {
@@ -4253,7 +4268,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
