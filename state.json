@@ -3434,7 +3434,14 @@
   "https://zoomit.ir/car/474039-bugatti-frank-heyl-custom-veyron": "2026-12-31T02:40:42+00:00",
   "https://arxiv.org/abs/2612.40127": "2026-12-31T02:40:42+00:00",
   "https://bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss": "2026-12-31T02:40:42+00:00",
-  "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkdGTjJ5R1pTLUpISFFLUGIydy12dlpGSktfT3VLUWt2VERIU25UWGVPTm1hMGN5QXp0M2p1dmRhRWt0R1lQYjhMdFBBYnVDVC1fNlh2dXlZVVFKTERGVGVfMmRQSWJRVURnemwwemZ5VkkyMXdlQXJjc0l4a3hycDd5VkhTYU9Sb3drRWswck9udXY4bHE3NjBGdWFoOUlDZ1Qyb1JWQmdjV08td3NzNDM5cnpPMmpONjJmai0wSUs3TUc1Zmc2THVR?oc=5": "2026-12-31T02:40:42+00:00"
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkdGTjJ5R1pTLUpISFFLUGIydy12dlpGSktfT3VLUWt2VERIU25UWGVPTm1hMGN5QXp0M2p1dmRhRWt0R1lQYjhMdFBBYnVDVC1fNlh2dXlZVVFKTERGVGVfMmRQSWJRVURnemwwemZ5VkkyMXdlQXJjc0l4a3hycDd5VkhTYU9Sb3drRWswck9udXY4bHE3NjBGdWFoOUlDZ1Qyb1JWQmdjV08td3NzNDM5cnpPMmpONjJmai0wSUs3TUc1Zmc2THVR?oc=5": "2026-12-31T02:40:42+00:00",
+  "https://newatlas.com/diet-nutrition-2026": "2026-12-31T03:11:05+00:00",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUC1CdVV0bGtMMWZvSGd0bnIxMUtRbXdGWTk0cVVPZmpHb0NkSHl3ZTdZZ0pXeTZVY2lLVUtaRmdlcFFkN0RmdkRqbktMd29pdHQxa19Mc2xhZm81U2RTVEtpQnNnX1VMQ2xZQTE2SWlkdExvSElpQWhDU2t6LThkTElFbGNZUFRBYjV1Z2tmMDg?oc=5": "2026-12-31T03:11:05+00:00",
+  "https://zoomit.ir/os/474106-windroid-windows-phone-on-android": "2026-12-31T03:11:05+00:00",
+  "https://aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss": "2026-12-31T03:11:05+00:00",
+  "https://aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss": "2026-12-31T03:11:05+00:00",
+  "https://aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss": "2026-12-31T03:11:05+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss": "2026-12-31T03:11:05+00:00"
  },
  "queue": [
   {
@@ -3935,7 +3942,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 10,
+  "calls": 11,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3943,7 +3950,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-31T00:01:22+00:00",
- "last_fetch_at": "2026-12-31T02:40:42+00:00",
+ "last_fetch_at": "2026-12-31T03:11:05+00:00",
  "next_gap_minutes": 112,
  "health": {
   "sources": {
@@ -4012,7 +4019,7 @@
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "NVIDIA YouTube": {
@@ -4060,7 +4067,7 @@
     "alerted": false
    },
    "MIT Technology Review": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Ars Technica": {
@@ -4076,7 +4083,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4168,11 +4175,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
