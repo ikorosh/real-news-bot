@@ -3433,7 +3433,14 @@
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXhiYWV2VWNKcDZmRkZDQjgxWm9VY1ZxZzBELTBkaVk1ZFVNR1JUQUlDejFUTXVqRUlUSFhGSHVfZGNZN0hUb1U0dGZ6cnZlWHUxSWpVNlZlTXhOcWtjQ194My1wRXFlZWwtTGx3YmRpRFNSYU4tSkhnbzBxRnZrTTM2VmhqcGI2Zm5qaWFHSjdUUTJZMXkxS0hDTHM1dDZES01hQUdpcWlFNDZNWFhHUkc1Qmp2cm8?oc=5": "2026-12-31T01:40:46+00:00",
   "https://newatlas.com/technology/floating-moon-car-reach-124-mph": "2026-12-31T02:10:58+00:00",
   "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html": "2026-12-31T02:10:58+00:00",
-  "https://aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss": "2026-12-31T02:10:58+00:00"
+  "https://aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss": "2026-12-31T02:10:58+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13845": "2026-12-31T02:40:42+00:00",
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWVVHbUdPUVFBUy00cE9NMGE4OXR5Vm9XUVQ3WWlsbm90aUtpWkVCaXlnZlV3VHc0eG1SeG5xVEVCS0dBdV9oeUUwSENMTmV4TkVEb0M2Z0hxWDJKUmhOTmhSaU9HWUZ6dm1NX1BhYnNHdEFrVEZTTDlreVI1VlBTSEE3VU8?oc=5": "2026-12-31T02:40:42+00:00",
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOanI1VEZoNzYtM3lKUDYxRGZhakFrdE4zSF9EVWs4WE9fRG1IUVB1ODBVaVFmWWV6QWdmYVFQTVNJZmpiMllxMVVDZldmS0VRMFZwOUYxOG1scExYQjBpZjhoMUJqXzU0d3BBUDM0aHQ3TmMtMktvaGFIMzZKclpVRWU1MjlzUEhkU0xxNFNRWk8wcFJzQUZscXI3TldlZWFvcWRsOUFSTmd5ZWJsZWRrYQ?oc=5": "2026-12-31T02:40:42+00:00",
+  "https://zoomit.ir/car/474039-bugatti-frank-heyl-custom-veyron": "2026-12-31T02:40:42+00:00",
+  "https://arxiv.org/abs/2612.40127": "2026-12-31T02:40:42+00:00",
+  "https://bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss": "2026-12-31T02:40:42+00:00",
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkdGTjJ5R1pTLUpISFFLUGIydy12dlpGSktfT3VLUWt2VERIU25UWGVPTm1hMGN5QXp0M2p1dmRhRWt0R1lQYjhMdFBBYnVDVC1fNlh2dXlZVVFKTERGVGVfMmRQSWJRVURnemwwemZ5VkkyMXdlQXJjc0l4a3hycDd5VkhTYU9Sb3drRWswck9udXY4bHE3NjBGdWFoOUlDZ1Qyb1JWQmdjV08td3NzNDM5cnpPMmpONjJmai0wSUs3TUc1Zmc2THVR?oc=5": "2026-12-31T02:40:42+00:00"
  },
  "queue": [
   {
@@ -3968,7 +3975,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 8,
+  "calls": 10,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3976,7 +3983,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-31T00:01:22+00:00",
- "last_fetch_at": "2026-12-31T02:10:58+00:00",
+ "last_fetch_at": "2026-12-31T02:40:42+00:00",
  "next_gap_minutes": 112,
  "health": {
   "sources": {
@@ -4109,7 +4116,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4137,7 +4144,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
@@ -4201,7 +4208,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
