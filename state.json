@@ -1,12 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13704": "2026-12-24T20:31:07+00:00",
-  "https://tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads": "2026-12-24T20:31:07+00:00",
-  "https://interestingengineering.com/ai-robotics/pentagon-new-offensive-cyber-strategy": "2026-12-24T20:31:07+00:00",
-  "https://newatlas.com/mobile-technology/ketibry-smartphone-bluetooth-keyboard": "2026-12-24T20:31:07+00:00",
-  "https://news.google.com/rss/articles/CBMieEFVX3lxTE02aTBWWWRET2d0QWhqdFF5eXNsYzBrbW96MFRSYWxQSTFGMk41Y05zdE45bjF3THV0RjlOUDJVdVZRWk9hcEJMZWtKcGtLQ0dPWV9QaFVUbmdzOWZLU2tlV0NmSTlneGRSMVVFcHZEbTBWWGl3OGs5OA?oc=5": "2026-12-24T20:31:07+00:00",
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGE0azJHVWZEeXZJTUtxa1pMbkdiZDFvSloyVVItcVVabktORDlHQzVDRjZPaWM0M0JDNVRiYTRmLXdEQmN4MVcwbXYwRjFzRjhDM18zX1AxRGI2ZzhOZ3NhY3Q3WjFvenlzMk1BVUVJdW81VzNELWNhaTJmX0NiQzZNM3c5VzdWSnJ2WVhNcUk?oc=5": "2026-12-24T20:31:07+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13705": "2026-12-24T21:00:53+00:00",
   "https://tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips": "2026-12-24T21:00:53+00:00",
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JbF9ISVlFbEF1ekd0RFNXV25QOHNQTG5qdXBac1FLTWJtSnB6NFBFekRocEowQ3NaSHFvSGhYMkpaVWtaaXowcUVzSjBWYTZDdWNMSjVMZmw3LUpqV0pSN2hxSno2QzN0QUlqNlc4Wm5udXFxNlkzTWtwUQ?oc=5": "2026-12-24T21:00:53+00:00",
@@ -3715,40 +3709,6 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
-   "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
-   "summary": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion Reuters",
-   "published": "2026-12-31T14:17:05+00:00",
-   "source_name": "Reuters",
-   "tier": "world",
-   "topic_hint": "world_major",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Reuters",
-     "tier": "world",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "economy",
-   "title_fa": "سرمایه‌گذاری ۸ میلیارد دلاری برای تأمین انرژی دیتاسنترهای هوش مصنوعی",
-   "summary_fa": "شرکت Xcel Energy قراردادی بزرگ برای تأمین برق مورد نیاز دیتاسنترهای هوش مصنوعی با یک شرکت بزرگ فناوری امضا کرده است. این پروژه شامل سرمایه‌گذاری ۸ میلیارد دلاری برای توسعه زیرساخت‌های انرژی است.\n\nبا توجه به مصرف بسیار بالای انرژی توسط مدل‌های هوش مصنوعی، تأمین برق پایدار به یکی از چالش‌های اصلی شرکت‌های بزرگ تبدیل شده است. این سرمایه‌گذاری قرار است ظرفیت شبکه برق را برای پاسخگویی به نیازهای پردازشی سنگین در سال‌های آینده افزایش دهد.",
-   "emoji": "⚡",
-   "image_prompt": "A sprawling landscape of futuristic data centers connected by glowing power lines that stretch across the horizon. In the center, a large, stylized transformer station stands as the focal point. A silhouette of a technician stands in the foreground, holding a digital tablet that displays energy consumption graphs. The power lines and the transformer station glow with a vibrant, electric blue light, symbolizing the massive energy flow required for AI infrastructure.",
-   "added_at": "2026-12-31T14:30:57+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
   }
  ],
  "recent_published": [
@@ -3870,6 +3830,12 @@
    "title_fa": "ربات انسان‌نمای Unitree G1 یاد گرفت بازی توپ و فنجان رو در کمتر از یک روز انجام بده",
    "at": "2026-12-31T18:05:35+00:00",
    "message_id": 123
+  },
+  {
+   "title": "[edu tip] OpenAI prompt engineering",
+   "title_fa": "استفاده از قابلیت Citation formatting برای افزایش دقت و اعتبار پاسخ‌های مدل",
+   "at": "2026-12-31T20:35:39+00:00",
+   "message_id": 124
   }
  ],
  "posted": {
@@ -3878,7 +3844,7 @@
   "topics": {
    "ai_tech": 6
   },
-  "edu": 0
+  "edu": 1
  },
  "inbox": {
   "offset": 946222563,
@@ -3893,23 +3859,24 @@
    "tip:few-shot-learning",
    "https://github.com/debpalash/VoiceStudio",
    "tip:xml-tag-structuring",
-   "https://github.com/lcy362/agnes-video-generator"
+   "https://github.com/lcy362/agnes-video-generator",
+   "tip:citation-formatting"
   ],
-  "last_kind": "tool",
-  "last_try_at": "2026-12-29T19:50:49+00:00"
+  "last_kind": "tip",
+  "last_try_at": "2026-12-31T20:35:39+00:00"
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 92,
-  "consecutive_failures": 1
+  "calls": 93,
+  "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-31",
-  "count": 6
+  "count": 7
  },
- "last_post_at": "2026-12-31T18:05:35+00:00",
+ "last_post_at": "2026-12-31T20:35:39+00:00",
  "last_fetch_at": "2026-12-31T20:10:41+00:00",
- "next_gap_minutes": 146,
+ "next_gap_minutes": 145,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4147,6 +4114,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
