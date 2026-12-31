@@ -1,10 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://digiato.com/mobile/oppo-a7-ultra-12000mah-battery-launch": "2026-12-24T14:30:50+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss": "2026-12-24T14:30:50+00:00",
-  "https://aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss": "2026-12-24T14:30:50+00:00",
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5": "2026-12-24T14:30:50+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13690": "2026-12-24T15:00:53+00:00",
   "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude": "2026-12-24T15:00:53+00:00",
   "https://insideevs.com/news/819939/rivian-r2-police-interceptor-upfitting": "2026-12-24T15:00:53+00:00",
@@ -3437,7 +3433,34 @@
   "https://aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss": "2026-12-31T14:01:02+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss": "2026-12-31T14:01:02+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss": "2026-12-31T14:01:02+00:00",
-  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRtajRyT3l0Tmg4X1VPWDE2ZmttSGFRdUxQV01hMldVaEFVMkU3N09xeVl4TjhnTmtMcFUzUVJuMElyU1dFcGMzamVibjRJUVBmY3BFeklON3BfdThtYTNlZ2loZnF5V29lZmk0Rm1KVXl5Yi1nY2NTRVktLUozelczekc?oc=5": "2026-12-31T14:01:02+00:00"
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRtajRyT3l0Tmg4X1VPWDE2ZmttSGFRdUxQV01hMldVaEFVMkU3N09xeVl4TjhnTmtMcFUzUVJuMElyU1dFcGMzamVibjRJUVBmY3BFeklON3BfdThtYTNlZ2loZnF5V29lZmk0Rm1KVXl5Yi1nY2NTRVktLUozelczekc?oc=5": "2026-12-31T14:01:02+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13863": "2026-12-31T14:30:57+00:00",
+  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTHE0NldwaTNQTS1xTkNqb0I1SThsSllMdU1TWGg0YURDRURkYmpESlkyb1RxbVVpYkppdmFrQThVMG43Yy1nVHJNYlFfYlpqVDVDVkMzblRTX2hRenFZNHBiUlllbVYtVjNUZFVnWGkzN1VWOHlSRkQ0WndsbnBHYngtS2UwbE45N0J6TWVrSVd6OGtUWVVvOFN4Z21ZSGhVMFc4QkFNVlJjZG1LaUFpU2lfamw3WnhwejZubTNwWU9RYUhaVUVuUVQtRWZGZl9hMGdvWjZsUEU4MG5RME5B?oc=5": "2026-12-31T14:30:57+00:00",
+  "https://interestingengineering.com/transportation/must-read-transportation-stories-2026": "2026-12-31T14:30:57+00:00",
+  "https://spectrum.ieee.org/weird-times-in-tech": "2026-12-31T14:30:57+00:00",
+  "https://tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers": "2026-12-31T14:30:57+00:00",
+  "https://newatlas.com/military/first-submarine-reactor-dismantling": "2026-12-31T14:30:57+00:00",
+  "https://engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027": "2026-12-31T14:30:57+00:00",
+  "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread": "2026-12-31T14:30:57+00:00",
+  "https://engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026": "2026-12-31T14:30:57+00:00",
+  "https://tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores": "2026-12-31T14:30:57+00:00",
+  "https://zoomit.ir/aviation-aerospace/474195-faa-boeing-757-wing-cracks-emergency-inspections-": "2026-12-31T14:30:57+00:00",
+  "https://zoomit.ir/ai-articles/474194-elon-musk-grok-5-beta-release-": "2026-12-31T14:30:57+00:00",
+  "https://zoomit.ir/fundamental-science/473930-sun-quantum-tunneling-fusion": "2026-12-31T14:30:57+00:00",
+  "https://zoomit.ir/car/474107-fiat-panda-4x4-p4nd4-restomod": "2026-12-31T14:30:57+00:00",
+  "https://digiato.com/mobile/iphone-20-pro-optical-trick-hide-bezels": "2026-12-31T14:30:57+00:00",
+  "https://digiato.com/artificial-intelligence/elon-musk-grok-5-beta-release-benchmarks": "2026-12-31T14:30:57+00:00",
+  "https://digiato.com/mobile/huawei-sets-a-new-battery-capacity-record-with-nova-17-super-edition": "2026-12-31T14:30:57+00:00",
+  "https://zoomit.ir/mobile/474159-vivo-y700-pro-max-durability-specs": "2026-12-31T14:30:57+00:00",
+  "https://news.ycombinator.com/item?id=51131916": "2026-12-31T14:30:57+00:00",
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5": "2026-12-31T14:30:57+00:00",
+  "https://aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss": "2026-12-31T14:30:57+00:00",
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT25wQU9WczMyZ2Y1U0NPaGJLeDNiNzdRdTJQRmZfQUpFdmJ4Nk9LUnFmTFlha29iQkxKaUJ2b09oN2VtUkZUSGRUYk03aDEyQXc3aHJMSEpOY1dkengwSVZOTGJiRWptaWtxenJhUUdPOUFkdnJ4MHJWR1hxSlRIWDA2T3NMVTJPZF9DdXV3?oc=5": "2026-12-31T14:30:57+00:00",
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5": "2026-12-31T14:30:57+00:00",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5": "2026-12-31T14:30:57+00:00",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5": "2026-12-31T14:30:57+00:00",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSXozUlh3RkZhZ0E4MVM2Wko0ZGxWOFM5OXNwM2cwaXktT2pVMFRIUENka3I3Z3A1MXhhcjZ0dm02LU5hYnlMRDJBcGlsWDlwdnJqVGM2SVJIVUVDY2puTmtKNUg0ZGMyeWFFY1JGc2IzSlVqMGNRaTJpSDFudUxXMVRYSjR2Zm9BcmFPSUc2RTNjZkUtV2hwVDVJNE0wYkJFN0phUUdxTHhaWjNKRVV5YlVoZw?oc=5": "2026-12-31T14:30:57+00:00",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWjE2Tnl5TDBnc3E4bHZKT1lITHBJSzZLYk5UdS1BVTNhVkNhSnJISWQzZXFsU29lUzRJLVVSbzhlWUFYY1lURTh3N29hbUxiYnphRkpFRDNjU1pLdTFFTFpsOHBiTk9jYmZ5cWVwNWRSWms3Q3ZjZzVScjlydVRtNlJLNVpGRHRJRzNrcF82ZTVuM0pVZFp6T0pzREdJcHZQQkFvYm92REtkRDZzOERzWEhFRkpad0Y0?oc=5": "2026-12-31T14:30:57+00:00"
  },
  "queue": [
   {
@@ -3507,36 +3530,104 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
-  }
- ],
- "waiting": [
+  },
   {
-   "url": "https://www.producthunt.com/products/unsloth",
-   "title": "Unsloth Creative Studio",
-   "summary": "Create images, video and audio with local AI Discussion | Link",
-   "published": "2026-12-31T04:02:02+00:00",
-   "source_name": "Product Hunt",
-   "tier": "signal",
+   "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
+   "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool — salvaged TU106 GPU hits up to 3.5X the performance in Cyberpunk 2077 with DLSS, 1.4X without",
+   "summary": "A GeForce GTX 1650 owner has used the free nv-uefi-unlocker tool to enable 2,304 CUDA cores and dormant Tensor Cores on their card's salvaged Nvidia TU106 GPU, matching the core count of the RTX 2070 using the same chip.",
+   "published": "2026-12-31T13:00:00+00:00",
+   "source_name": "Tom's Hardware",
+   "tier": "media",
    "topic_hint": "ai_tech",
-   "image_url": "",
+   "image_url": "https://cdn.mos.cms.futurecdn.net/LFAr7WHXf2XkXoGHBbZ5a8-1920-80.jpg",
    "sources": [
     {
-     "name": "Product Hunt",
-     "tier": "signal",
+     "name": "Tom's Hardware",
+     "tier": "media",
      "type": "feed",
-     "url": "https://www.producthunt.com/products/unsloth",
-     "post_url": "https://www.producthunt.com/products/unsloth"
+     "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
+     "post_url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores"
     }
    ],
    "alias_urls": [],
    "importance": 7,
    "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "آنلاک کردن هسته‌های مخفی کارت گرافیک GTX 1650 با ابزار جدید",
+   "summary_fa": "یک کاربر موفق شده با استفاده از ابزار رایگان nv-uefi-unlocker، هسته‌های غیرفعال کارت گرافیک GTX 1650 خودش رو فعال کنه. این کارت گرافیک از تراشه TU106 استفاده می‌کنه که در اصل برای مدل‌های قوی‌تر مثل RTX 2070 طراحی شده بود.\n\nبا این کار، تعداد هسته‌های CUDA به ۲۳۰۴ عدد رسیده و هسته‌های Tensor هم فعال شدن که باعث شده عملکرد کارت در بازی‌هایی مثل Cyberpunk 2077 تا ۳.۵ برابر بهبود پیدا کنه. این یک دستاورد فنی جالب برای کسانی هست که به دنبال استخراج حداکثر توان از سخت‌افزارهای قدیمی‌تر خودشون هستن.",
+   "emoji": "⚡",
+   "image_prompt": "A close-up of a computer graphics card circuit board, with a glowing golden light tracing the path of the newly unlocked CUDA cores. The board is intricate, with metallic textures and tiny components visible. A digital overlay shows a graph rising sharply, representing the performance boost. The scene is set in a dark, industrial workshop, with the glowing core of the GPU as the main accent point, emphasizing the hardware modification and the surge of raw power.",
+   "added_at": "2026-12-31T14:30:57+00:00",
+   "queued_at": "2026-12-31T14:30:57+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
+  {
+   "url": "https://www.zoomit.ir/ai-articles/474194-elon-musk-grok-5-beta-release-/",
+   "title": "هوش مصنوعی «گراک ۵» ایلان ماسک با ادعایی شگفت‌انگیز در دسترس کاربران منتخب قرار گرفت",
+   "summary": "ایلان ماسک از عرضه‌ی آزمایشی گراک ۵ خبر داد و مدعی شد که این مدل هوش مصنوعی در برخی از آزمون‌های مهندسی، تمام رقبایش را شکست داده است.",
+   "published": "2026-12-31T14:14:24+00:00",
+   "source_name": "Zoomit",
+   "tier": "persian",
+   "topic_hint": "iran_internet",
+   "image_url": "https://api2.zoomit.ir/media/grok-ai-logo-two-new-shots-679c73ca017fd128760ddc9e?w=1920&q=75",
+   "sources": [
+    {
+     "name": "Zoomit",
+     "tier": "persian",
+     "type": "feed",
+     "url": "https://www.zoomit.ir/ai-articles/474194-elon-musk-grok-5-beta-release-/",
+     "post_url": "https://www.zoomit.ir/ai-articles/474194-elon-musk-grok-5-beta-release-/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 8,
+   "topic": "ai_tech",
    "category": "ai",
-   "title_fa": "ابزار Unsloth Creative Studio برای تولید محتوای چندرسانه‌ای با هوش مصنوعی",
-   "summary_fa": "ابزار جدید Unsloth Creative Studio به تازگی عرضه شده که به کاربرها اجازه می‌ده به صورت محلی و با استفاده از قدرت پردازشی سیستم خودشون، محتوای چندرسانه‌ای مثل تصویر، ویدئو و صدا تولید کنن. این یعنی برای پردازش‌ها نیازی به آپلود فایل‌ها در سرورهای ابری نیست و حریم خصوصی بهتر حفظ می‌شه.\n\nاین ابزار برای کسانی که می‌خوان بدون درگیری با پیچیدگی‌های فنی مدل‌های هوش مصنوعی، خروجی‌های خلاقانه بگیرن طراحی شده. برای استفاده از اون می‌تونید به وب‌سایت یا مخزن گیت‌هاب پروژه مراجعه کنید و با نصب پیش‌نیازهای لازم، اون رو روی سیستم شخصی خودتون اجرا کنید.",
-   "emoji": "🛠",
-   "image_prompt": "A creative workspace featuring a high-end computer monitor displaying abstract digital art, with various icons for audio, video, and image files floating around it. A glowing, vibrant orange core sits at the center of the screen, representing the local AI processing power. The surrounding environment is a clean, minimalist studio with silhouettes of creative tools like a microphone and a camera lens, all captured in a wide 16:9 composition with sharp focus on the glowing central hub.",
-   "added_at": "2026-12-31T08:30:48+00:00",
+   "title_fa": "مدل هوش مصنوعی Grok 5 معرفی شد؛ ادعای شکست رقبا در آزمون‌های مهندسی",
+   "summary_fa": "ایلان ماسک از عرضه آزمایشی مدل جدید هوش مصنوعی Grok 5 خبر داده که طبق ادعای او، در برخی آزمون‌های تخصصی مهندسی عملکردی بهتر از تمام مدل‌های هوش مصنوعی موجود در بازار داشته است.\n\nاین مدل که فعلاً برای گروهی از کاربران منتخب در دسترس قرار گرفته، در بنچمارک‌های داخلی تسلا و اسپیس‌ایکس توانسته نتایج قابل‌توجهی ثبت کند. ماسک می‌گوید این مدل برای حل مسائل پیچیده مهندسی بهینه شده و در این زمینه‌ها از رقبای اصلی خود پیشی گرفته است.",
+   "emoji": "🤖",
+   "image_prompt": "A sleek, minimalist server rack standing in a dark, high-tech laboratory. In front of it, a classical marble bust of a thinker is positioned, with its back to the viewer. Floating in the air around the bust are complex geometric wireframe diagrams and mathematical equations representing engineering problems. A single, intense glowing core of light pulses from the center of the server rack, casting long, sharp shadows across the floor, symbolizing the raw processing power of the new AI model.",
+   "added_at": "2026-12-31T14:30:57+00:00",
+   "queued_at": "2026-12-31T14:30:57+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  }
+ ],
+ "waiting": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
+   "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+   "summary": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion Reuters",
+   "published": "2026-12-31T14:17:05+00:00",
+   "source_name": "Reuters",
+   "tier": "world",
+   "topic_hint": "world_major",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Reuters",
+     "tier": "world",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "economy",
+   "title_fa": "سرمایه‌گذاری ۸ میلیارد دلاری برای تأمین انرژی دیتاسنترهای هوش مصنوعی",
+   "summary_fa": "شرکت Xcel Energy قراردادی بزرگ برای تأمین برق مورد نیاز دیتاسنترهای هوش مصنوعی با یک شرکت بزرگ فناوری امضا کرده است. این پروژه شامل سرمایه‌گذاری ۸ میلیارد دلاری برای توسعه زیرساخت‌های انرژی است.\n\nبا توجه به مصرف بسیار بالای انرژی توسط مدل‌های هوش مصنوعی، تأمین برق پایدار به یکی از چالش‌های اصلی شرکت‌های بزرگ تبدیل شده است. این سرمایه‌گذاری قرار است ظرفیت شبکه برق را برای پاسخگویی به نیازهای پردازشی سنگین در سال‌های آینده افزایش دهد.",
+   "emoji": "⚡",
+   "image_prompt": "A sprawling landscape of futuristic data centers connected by glowing power lines that stretch across the horizon. In the center, a large, stylized transformer station stands as the focal point. A silhouette of a technician stands in the foreground, holding a digital tablet that displays energy consumption graphs. The power lines and the transformer station glow with a vibrant, electric blue light, symbolizing the massive energy flow required for AI infrastructure.",
+   "added_at": "2026-12-31T14:30:57+00:00",
    "queued_at": "",
    "attempts": 0,
    "photo_sent": false,
@@ -3700,7 +3791,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 64,
+  "calls": 68,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3708,7 +3799,7 @@
   "count": 4
  },
  "last_post_at": "2026-12-31T13:40:42+00:00",
- "last_fetch_at": "2026-12-31T14:01:02+00:00",
+ "last_fetch_at": "2026-12-31T14:30:57+00:00",
  "next_gap_minutes": 112,
  "health": {
   "sources": {
@@ -3741,7 +3832,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3933,7 +4024,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
