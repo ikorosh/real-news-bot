@@ -3457,40 +3457,6 @@
  },
  "queue": [
   {
-   "url": "https://newatlas.com/medical-tech/smart-glasses-facial-paralysis/",
-   "title": "Sound-powered smart glasses could help treat facial paralysis",
-   "summary": "Winking, smiling at a baby, and even frowning are abilities most of us take for granted. However, for people living with facial paralysis, even these simple expressions can be difficult or impossible. Researchers at Cornell University, in collaboration with doctors from the University of Pennsylvania and Harvard Medical School, have developed a pair of smart glasses that could one day help restore these abilities. Continue Reading Category: Medical Innovations , Body and Mind Tags: Smart Glasses , Paralysis , Facial , Cornell University , University of Pennsylvania , Harvard , Sound , Artifici",
-   "published": "2026-12-30T19:51:52+00:00",
-   "source_name": "New Atlas",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://assets.newatlas.com/dims4/default/3638390/2147483647/strip/true/crop/2364x1576+0+0/resize/1440x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F07%2F05%2F0a32962145f79027908506993262%2Fscreenshot-2026-12-24-at-11-06-43-am.jpeg",
-   "sources": [
-    {
-     "name": "New Atlas",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://newatlas.com/medical-tech/smart-glasses-facial-paralysis/",
-     "post_url": "https://newatlas.com/medical-tech/smart-glasses-facial-paralysis/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "health",
-   "title_fa": "عینک هوشمند جدید برای کمک به درمان فلج صورت با استفاده از انرژی صدا",
-   "summary_fa": "محققان دانشگاه کورنل با همکاری پزشکان هاروارد و پنسیلوانیا، عینک هوشمندی ساختند که به افراد مبتلا به فلج صورت کمک می‌کند تا دوباره بتوانند حالات چهره مثل لبخند زدن یا اخم کردن را شبیه‌سازی کنند. این دستگاه با استفاده از انرژی صدا کار می‌کند و نیازی به باتری‌های سنگین ندارد.\n\nاین عینک با تشخیص حرکات ظریف عضلات صورت، سیگنال‌هایی را برای تحریک یا کمک به بازسازی حرکات چهره ارسال می‌کند. این تکنولوژی می‌تواند کیفیت زندگی افرادی که به دلیل بیماری‌های مختلف دچار فلج عضلات صورت شده‌اند را به شکل چشمگیری بهبود ببخشد. این پروژه در حال حاضر در مراحل تحقیقاتی قرار دارد.\n\nالبته این محصول هنوز به مرحله تولید انبوه نرسیده و برای استفاده عمومی در دسترس نیست.",
-   "emoji": "🔬",
-   "image_prompt": "A pair of sophisticated, lightweight smart glasses resting on a wooden table. The frame features intricate, thin sensors integrated into the temples. Beside the glasses, a classical marble bust of a human face is shown in profile, with subtle, glowing light streaks connecting the glasses to the facial muscles. The background is a clean, laboratory-like environment with soft focus. The glowing light streaks are the accent element, pulsing with energy.",
-   "added_at": "2026-12-30T20:15:47+00:00",
-   "queued_at": "2026-12-30T20:15:47+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGRhYXNFdDNaR1N6VWppUUVhVklrQnB2RzVYa1Q3a25QQ0pldldDT0hqOVdVb3hEWGdodmUwLWZKVkxuTXhXYzBXWE45emFzeS03eWVpNDJBVXEzUUtpM1lzdGU5TmhkR1YwamZLczZoTHFVczJIam8ta2JmSm1OYnJROA?oc=5",
    "title": "Fireworks AI Opens Serverless Access to Kimi K3.2 Flash",
    "summary": "Fireworks AI Opens Serverless Access to Kimi K3.2 Flash Unite.AI",
@@ -3822,13 +3788,19 @@
    "title_fa": "امکان ساخت و پیش‌نمایش اپلیکیشن‌های iOS در محیط ابری Codex",
    "at": "2026-12-31T00:01:22+00:00",
    "message_id": 118
+  },
+  {
+   "title": "Sound-powered smart glasses could help treat facial paralysis",
+   "title_fa": "عینک هوشمند جدید برای کمک به درمان فلج صورت با استفاده از انرژی صدا",
+   "at": "2026-12-31T08:10:40+00:00",
+   "message_id": 119
   }
  ],
  "posted": {
   "date": "2026-12-31",
-  "total": 1,
+  "total": 2,
   "topics": {
-   "ai_tech": 1
+   "ai_tech": 2
   },
   "edu": 0
  },
@@ -3852,16 +3824,16 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 29,
+  "calls": 30,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-31",
-  "count": 1
+  "count": 2
  },
- "last_post_at": "2026-12-31T00:01:22+00:00",
+ "last_post_at": "2026-12-31T08:10:40+00:00",
  "last_fetch_at": "2026-12-31T08:01:00+00:00",
- "next_gap_minutes": 112,
+ "next_gap_minutes": 137,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4099,6 +4071,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
