@@ -3445,7 +3445,11 @@
   "https://tgk.dev": "2026-12-31T01:10:56+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss": "2026-12-31T01:10:56+00:00",
   "https://aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss": "2026-12-31T01:10:56+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss": "2026-12-31T01:10:56+00:00"
+  "https://aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss": "2026-12-31T01:10:56+00:00",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3pDV3Mxa0stdUVaR3k2ZFlSczYwVWRHdVV6ZklhRFA0RzZqRFVxLV83djdHdDRHeVU3T3o4VUdlbDJDVlVvYjA0Y3J1dWhhMnFYNkdJM01yX1R5anlrVlpENEJBb19wSm5PUjlISndUblB4TDQ2QnBIOW91RmJqbmZmR3BnWHV4TGc?oc=5": "2026-12-31T01:40:46+00:00",
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN0V4cUhHVUE4emVsU2V6RTBxLU9KR2tIclZBa3JOcUNVeGh6U1QydFVJYlBHM1VBQ2lKb294WTR0Z21YUktyYzlwbzlqRDctOUlucVIzSU8yOGRUWExicG9zMHBLNzBaemVQd2pYdXdHYmRHbGRNeVFkaVhLTkhPSThKOWs?oc=5": "2026-12-31T01:40:46+00:00",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNDZ4SUZuNVJpdktKR3BHbEFOc3Y4dWFMeGJ4cFFKWVp3dWpVbGdGdlEyenpKSkZleTFMcDBCdWY3REtqNXByMjg4MF9CalAxejYxZUVaV1d2cXQzaVFSeDBFYzJZMy1rc2hhZmNtWDR3bFRkVDduMm11Tmx5TUR1UUpxTGw0SVFfbGJOMnoxb1o1X0FCUGUyZV9KMU8wTWVUbzY3Nm9yRkFveFo1NG5VOEV1LVRvd0VKR2c?oc=5": "2026-12-31T01:40:46+00:00",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXhiYWV2VWNKcDZmRkZDQjgxWm9VY1ZxZzBELTBkaVk1ZFVNR1JUQUlDejFUTXVqRUlUSFhGSHVfZGNZN0hUb1U0dGZ6cnZlWHUxSWpVNlZlTXhOcWtjQ194My1wRXFlZWwtTGx3YmRpRFNSYU4tSkhnbzBxRnZrTTM2VmhqcGI2Zm5qaWFHSjdUUTJZMXkxS0hDTHM1dDZES01hQUdpcWlFNDZNWFhHUkc1Qmp2cm8?oc=5": "2026-12-31T01:40:46+00:00"
  },
  "queue": [
   {
@@ -3980,7 +3984,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 6,
+  "calls": 7,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3988,7 +3992,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-31T00:01:22+00:00",
- "last_fetch_at": "2026-12-31T01:10:56+00:00",
+ "last_fetch_at": "2026-12-31T01:40:46+00:00",
  "next_gap_minutes": 112,
  "health": {
   "sources": {
@@ -4149,7 +4153,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
