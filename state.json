@@ -1,12 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13681": "2026-12-24T03:01:00+00:00",
-  "https://newatlas.com/medical-devices/noodles-tapeworms-shrink-medical-implants": "2026-12-24T03:01:00+00:00",
-  "https://zoomit.ir/accessories/473671-xiaomi-power-bank-10000-55w-global": "2026-12-24T03:01:00+00:00",
-  "https://devin.ai/blog/neon-vs-opus": "2026-12-24T03:01:00+00:00",
-  "https://lithowar.com/stand-with-asml": "2026-12-24T03:01:00+00:00",
-  "https://aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss": "2026-12-24T03:01:00+00:00",
   "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0": "2026-12-24T03:30:53+00:00",
   "https://interestingengineering.com/space/nasa-moonfall-lunar-drones-moon-south-pole": "2026-12-24T03:30:53+00:00",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPQkJrY0lRYU4xMFpMV3NtQWZqQVpLWVlQbTZ4aVF2OHJ2WjlzX3VXRmI1UGZNaWl4WXJ3SThBOEE4SVR6Uk1lbmRNZ3FCckhHMmhQUGNWV2ZPZHo4TVJaRWUyNnljb1lwQkFLcEpn?oc=5": "2026-12-24T03:30:53+00:00",
@@ -3443,40 +3437,6 @@
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkdGTjJ5R1pTLUpISFFLUGIydy12dlpGSktfT3VLUWt2VERIU25UWGVPTm1hMGN5QXp0M2p1dmRhRWt0R1lQYjhMdFBBYnVDVC1fNlh2dXlZVVFKTERGVGVfMmRQSWJRVURnemwwemZ5VkkyMXdlQXJjc0l4a3hycDd5VkhTYU9Sb3drRWswck9udXY4bHE3NjBGdWFoOUlDZ1Qyb1JWQmdjV08td3NzNDM5cnpPMmpONjJmai0wSUs3TUc1Zmc2THVR?oc=5": "2026-12-31T02:40:42+00:00"
  },
  "queue": [
-  {
-   "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
-   "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
-   "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even helped real-world robots complete tasks more often. For now, SeedWorld 1.0 Preview is available to select corporate partners by invitation only. The article Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds appeared first on The Decoder .",
-   "published": "2026-12-30T14:46:24+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/seedance_table_demo_screenshot-1200x675.png",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
-     "post_url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "معرفی SeedWorld؛ مدل هوش مصنوعی بایت‌دنس برای ساخت دنیاهای تعاملی",
-   "summary_fa": "بایت‌دنس از مدل جدیدی به اسم SeedWorld رونمایی کرده که بهش می‌گن یک مدل دنیای قابل برنامه‌ریزی. این هوش مصنوعی می‌تونه محیط‌های چهاربعدی با فیزیک واقعی، حافظه بلندمدت و صدا تولید کنه که کاربرها می‌تونن با کیبورد، موس یا حتی دستورات صوتی باهاش تعامل داشته باشن.\n\nنکته جالب اینه که توسعه‌دهنده‌ها می‌گن آموزش ربات‌ها در این محیط شبیه‌سازی شده، باعث شده اون‌ها در دنیای واقعی هم عملکرد بهتری داشته باشن. این ابزار فعلاً در مرحله پیش‌نمایش نسخه ۱.۰ هست.",
-   "emoji": "🤖",
-   "image_prompt": "A vast, wireframe 3D landscape expanding into a horizon, with various interactive objects like cubes and spheres floating in mid-air. A silhouette of a person stands in the foreground, interacting with the environment through a holographic interface. The scene captures a sense of physics and depth, with light streaks emanating from the center of the world, representing the AI's generative power. The background is a deep, neutral space, emphasizing the glowing interactive elements within the 4D simulation.",
-   "added_at": "2026-12-30T15:01:00+00:00",
-   "queued_at": "2026-12-30T15:01:00+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
   {
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype",
    "title": "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings",
