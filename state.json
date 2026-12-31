@@ -3767,15 +3767,15 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 52,
-  "consecutive_failures": 0
+  "calls": 54,
+  "consecutive_failures": 2
  },
  "ai_images": {
   "date": "2026-12-31",
   "count": 3
  },
  "last_post_at": "2026-12-31T10:35:58+00:00",
- "last_fetch_at": "2026-12-31T12:01:20+00:00",
+ "last_fetch_at": "2026-12-31T12:30:51+00:00",
  "next_gap_minutes": 106,
  "health": {
   "sources": {
@@ -3808,7 +3808,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3948,7 +3948,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
@@ -4000,11 +4000,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
