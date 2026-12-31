@@ -3462,40 +3462,6 @@
  },
  "queue": [
   {
-   "url": "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model",
-   "title": "Xiaomi robots fold 3,294 boxes in 20-hour factory run powered by new foundation model",
-   "summary": "Chinese tech giant Xiaomi has unveiled Xiaomi-Robotics-2, its new generalist robot foundation model, designed to...",
-   "published": "2026-12-30T22:53:36+00:00",
-   "source_name": "Interesting Engineering",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/xiaomi-robotics-2.jpg",
-   "sources": [
-    {
-     "name": "Interesting Engineering",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model",
-     "post_url": "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل جدید شیائومی برای کنترل ربات‌ها؛ تا کردن ۳۰۰۰ جعبه در ۲۰ ساعت",
-   "summary_fa": "شیائومی از مدل بنیادی جدیدی به اسم Xiaomi-Robotics-2 رونمایی کرده که به ربات‌ها اجازه می‌ده کارهای فیزیکی پیچیده رو با دقت بالا انجام بدن. این مدل تونسته تو یک تست عملیاتی، ۳۲۹۴ جعبه رو در مدت ۲۰ ساعت بدون وقفه تا کنه که نشون‌دهنده پیشرفت هوش مصنوعی در کنترل حرکات فیزیکی ربات‌هاست.\n\nاین مدل به ربات‌ها کمک می‌کنه تا محیط اطرافشون رو بهتر درک کنن و کارهای تکراری رو با هماهنگی بیشتری انجام بدن. این دستاورد گام مهمی برای استفاده از هوش مصنوعی در خطوط تولید و اتوماسیون صنعتی محسوب می‌شه.",
-   "emoji": "🦾",
-   "image_prompt": "A wide 16:9 shot of a robotic arm in a brightly lit industrial factory setting, precisely folding a cardboard box. In the background, rows of identical boxes are neatly stacked. The robot arm is made of polished metal and carbon fiber. A glowing light streak runs along the joints of the robotic arm, highlighting its movement. The scene is captured from a low angle, emphasizing the scale of the machinery and the precision of the task.",
-   "added_at": "2026-12-30T23:10:41+00:00",
-   "queued_at": "2026-12-30T23:10:41+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://interestingengineering.com/ai-robotics/nsa-encryption-algorithms-quantum-threats",
    "title": "NSA flags four encryption algorithms for urgent post-quantum security upgrades",
    "summary": "At a time when more and more major technology players are accelerating their post-quantum security...",
