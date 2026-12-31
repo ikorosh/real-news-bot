@@ -3444,50 +3444,6 @@
  },
  "queue": [
   {
-   "url": "https://interestingengineering.com/ai-robotics/nsa-encryption-algorithms-quantum-threats",
-   "title": "NSA flags four encryption algorithms for urgent post-quantum security upgrades",
-   "summary": "At a time when more and more major technology players are accelerating their post-quantum security...",
-   "published": "2026-12-31T00:31:28+00:00",
-   "source_name": "Interesting Engineering",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/digital-encryption-key.jpg",
-   "sources": [
-    {
-     "name": "Interesting Engineering",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://interestingengineering.com/ai-robotics/nsa-encryption-algorithms-quantum-threats",
-     "post_url": "https://interestingengineering.com/ai-robotics/nsa-encryption-algorithms-quantum-threats"
-    },
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
-     "post_url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/"
-    }
-   ],
-   "alias_urls": [
-    "https://interestingengineering.com/ai-robotics/nsa-encryption-algorithms-quantum-threats",
-    "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "هشدار فوری NSA برای ارتقای امنیت رمزنگاری در برابر کامپیوترهای کوانتومی",
-   "summary_fa": "سازمان امنیت ملی آمریکا (NSA) به تازگی چهار الگوریتم رمزنگاری جدید رو معرفی کرده که باید برای مقابله با تهدیدات آینده کامپیوترهای کوانتومی به کار گرفته بشن. این اقدام به این خاطره که کامپیوترهای کوانتومی در آینده نزدیک می‌تونن رمزنگاری‌های فعلی رو به راحتی بشکنن.\n\nاین دستورالعمل شامل استانداردهای جدیدی برای محافظت از داده‌های حساس در برابر حملات کوانتومی هست. شرکت‌های بزرگ تکنولوژی و سازمان‌های دولتی باید هرچه سریع‌تر سیستم‌های خودشون رو با این چهار الگوریتم جدید به‌روزرسانی کنن تا امنیت اطلاعات در سال‌های پیش رو تضمین بشه.",
-   "emoji": "🛡",
-   "image_prompt": "A high-tech digital landscape featuring a massive, glowing crystalline structure representing quantum computing power, standing against a backdrop of complex, fading binary code patterns. In the foreground, four distinct, glowing geometric shields are arranged in a protective formation, symbolizing the new encryption algorithms. A silhouette of a person stands in the distance, observing the transition from old, crumbling data blocks to the new, secure architecture. The central crystalline core glows with a bright, intense cyan light, casting sharp shadows across the scene.",
-   "added_at": "2026-12-31T00:40:45+00:00",
-   "queued_at": "2026-12-31T00:40:45+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://interestingengineering.com/ai-robotics/unitree-g1-humanoid-learns-ball-in-cup-trick",
    "title": "Video: Unitree humanoid learns ball-in-cup trick in under 24 hours, makes 100 catches",
    "summary": "A Unitree G1 humanoid robot has learned to swing a ball on a string and...",
