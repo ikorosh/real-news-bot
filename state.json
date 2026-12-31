@@ -1,13 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0": "2026-12-24T03:30:53+00:00",
-  "https://interestingengineering.com/space/nasa-moonfall-lunar-drones-moon-south-pole": "2026-12-24T03:30:53+00:00",
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPQkJrY0lRYU4xMFpMV3NtQWZqQVpLWVlQbTZ4aVF2OHJ2WjlzX3VXRmI1UGZNaWl4WXJ3SThBOEE4SVR6Uk1lbmRNZ3FCckhHMmhQUGNWV2ZPZHo4TVJaRWUyNnljb1lwQkFLcEpn?oc=5": "2026-12-24T03:30:53+00:00",
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Vb1Q2SEFlMW9nUlhZM0twNUUtb0t0ZTA5UngteGJWdWVKd2VHQ250YVliWUVGU1Z5VHhyUkdfQ3pNbkFIWWdUNnh6ZXozaEd4VHI5RE10NjRGUlppd0VKcm1ZMkc4aUtQeUNDWmhiTmZRMF9xeEE?oc=5": "2026-12-24T03:30:53+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss": "2026-12-24T03:30:53+00:00",
-  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZE1rek9NcnJkQWRES3hvamhIN0NHUUNhSW4zZkN0N2N5TXBtb1AySHlTNXUyUVNJSzE0WFdjeEtObDZ5bkFNYjBiLU1VeW5xWVhqNEZHVlE0UnRBZjg0aWctSWNyeE84WGlpa21Md0dCbFpISkozZXhaTHJsbUdzc3FDUEVKaVIzNERBM24yUGsyQnd4MUVRYUNRT0doOTY2MldqcUhLVmlhV1lVM3BUWXJUX3hpWmNfNUgxaWtPc1dlZFk?oc=5": "2026-12-24T03:30:53+00:00",
-  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ?oc=5": "2026-12-24T03:30:53+00:00",
   "https://interestingengineering.com/transportation/lucid-gravity-robotaxi-uber-nuro-fleet": "2026-12-24T04:01:01+00:00",
   "https://interestingengineering.com/military/strydent-autonomous-underwater-drone-test": "2026-12-24T04:01:01+00:00",
   "https://openai.com/index/surprising-agent-behavior-in-eim1": "2026-12-24T04:01:01+00:00",
@@ -3444,40 +3437,6 @@
   "https://aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss": "2026-12-31T03:11:05+00:00"
  },
  "queue": [
-  {
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype",
-   "title": "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings",
-   "summary": "LastKV cuts a test model’s KV cache from 36 GiB to 3.75 GiB at 128K tokens by having its layers share one copy.",
-   "published": "2026-12-30T15:08:53+00:00",
-   "source_name": "Tom's Hardware",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.mos.cms.futurecdn.net/TF4DPpDVX5bns4iujj6mtS-1920-80.jpg",
-   "sources": [
-    {
-     "name": "Tom's Hardware",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype",
-     "post_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "معرفی LastKV؛ راهکاری برای کاهش ۱۰ برابری حافظه کش در مدل‌های زبانی",
-   "summary_fa": "یک محقق هوش مصنوعی تکنیکی به اسم LastKV رو معرفی کرده که ادعا می‌شه مشکل حافظه کش KV در مدل‌های زبانی بزرگ رو تا حد زیادی حل می‌کنه. این روش با اشتراک‌گذاری یک نسخه از کش بین لایه‌های مختلف مدل، مصرف حافظه رو به شدت کاهش می‌ده.\n\nدر آزمایش‌های انجام شده، این روش تونسته حافظه مورد نیاز برای یک مدل در طول ۱۲۸ هزار توکن رو از ۳۶ گیگابایت به ۳.۷۵ گیگابایت برسونه. این یعنی مدل‌ها می‌تونن با سخت‌افزار ضعیف‌تر، متن‌های بسیار طولانی‌تری رو پردازش کنن که برای اجرای مدل‌های محلی روی سیستم‌های شخصی یک پیشرفت بزرگ محسوب می‌شه.",
-   "emoji": "⚡",
-   "image_prompt": "A wide 16:9 conceptual visualization of a massive data structure being compressed. On one side, a large, heavy, glowing block of data represents the traditional KV cache, and on the other side, a much smaller, compact, and highly efficient glowing core represents the optimized version. Thin, luminous data streams connect the two, showing the transformation process. The background is a dark, abstract grid representing memory architecture, with the small core emitting a bright, intense pulse of light.",
-   "added_at": "2026-12-30T15:30:55+00:00",
-   "queued_at": "2026-12-30T15:30:55+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
   {
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHE5SEJ5S242b1hHUzRUMFJkNlcyYTNpeU92bmFOQURjRVZQbHlRZmZReUQwTlBBRFNDZzJ1Qk1hVTBMWmlZRUJRT2NOOVdKVnpTMTY2Ui1aSjZoV1JXWVVETUhlenI5RXV0SlVubmVZd1hxTThFMkk1XzA4RlBILUs1OUNLdUR2NFlBN2JxbkhuMzNhWm81aDQtdXg2UkV5YVJOYU9HYW8tNUdP0gGOA0FVX3lxTE1xajYzdUtFXy1oN1NwM2ZDcWJjSGZ2cXlxUUtqZEpVSEZLc1RGWF8zTS1kSkxfN1ZpRWZtMU80T2Z3enZXWllYNDc2MFZyOWt3cmFqRXM3TDE1QkhiYVh6SFRya2o1Sy1wTHoxRWNMekhlR1d3MnNPem90Y05HNGhKZ1dESG1IdzhUdUhFUGRicWNBcHMwaVJMQ3B2OGV1QVVSMnJPVEdZUXRaN0V4bVhrM1FuSS05eldGaHBMZG1sNllVUDFFbDMtRG1Sa256SFpnd3FEUDAyZ0hVREsxeEtQYXBiVl9pd3V4M0NONTc3S1U1WUh0N3NFMTAtaW9JckM5RzQ2aEtXYW9JbDR4NUNPTTBrM1QxQzlpWmprNEVLMzNiZ04xYTV1cng1d2FDYUY3Skcxb0hqVTFGZERobHA4bUhqaTNITkZDWEtuV3otdWtXZGhRX2NGRTJtbllEYXNWSXNyMi0yU0NuSC01T3JPU1VvOTlzeEpuemlZQkdDa0NiQUF2eXRldzR6Q0d3?oc=5",
    "title": "Alibaba’s New AI Can Edit the Same Image 500 Times Without Losing Details",
