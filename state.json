@@ -3754,40 +3754,6 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
-  },
-  {
-   "url": "https://www.tgk.dev/",
-   "title": "Terminal Graphics Kit",
-   "summary": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 100 # Comments: 54",
-   "published": "2026-12-30T19:51:05+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://www.tgk.dev/",
-     "post_url": "https://www.tgk.dev/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "معرفی Terminal Graphics Kit برای نمایش گرافیک در محیط ترمینال",
-   "summary_fa": "ابزار جدید Terminal Graphics Kit منتشر شده که به توسعه‌دهندگان اجازه می‌ده خروجی‌های گرافیکی و تصاویر رو مستقیماً داخل محیط ترمینال نمایش بدن. این ابزار برای کسانی که با محیط‌های خط فرمان کار می‌کنن و می‌خوان بدون باز کردن پنجره‌های اضافی، داده‌های بصری رو ببینن، خیلی کاربردیه.\n\nاین کیت از پروتکل‌های مختلف گرافیکی پشتیبانی می‌کنه و با اکثر ترمینال‌های مدرن سازگاره. برای استفاده از اون می‌تونید به مستندات پروژه در وب‌سایت رسمی مراجعه کنید و با نصب کتابخانه‌های مربوطه، اون رو در پروژه‌های خودتون به کار بگیرید.",
-   "emoji": "🛠",
-   "image_prompt": "A wide 16:9 frame showing a sleek, minimalist computer terminal screen floating in a dark digital void. Inside the terminal window, complex geometric shapes and data visualizations are rendered in high-contrast monochrome lines. A pair of hands, seen from behind, is typing on a mechanical keyboard in the foreground. The central geometric structure inside the terminal screen glows with a bright, intense accent color, casting soft light onto the surrounding dark space, symbolizing the integration of visual graphics into command-line interfaces.",
-   "added_at": "2026-12-31T01:10:56+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
   }
  ],
  "recent_published": [
