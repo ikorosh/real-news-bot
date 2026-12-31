@@ -3424,7 +3424,12 @@
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFFqM0RSVkJtN1lzaE96UE91QVBwd1BScWUyRE9XR09NNkhsUlpnZElzWmFBa3NwcHpUUzMzd0hUZDRiSmx6RHVidEkzMXpqSmk0NVVTQkdHUHp6empVeTVFeHZnTi1UX3BST1FtTnpxaV9aR05uSEZ2VGFFWVpjSmNEU3dXRldqUHk3R2dJNlJuUkE1MzRIUkI4R0lWNUV4LXc?oc=5": "2026-12-31T21:40:46+00:00",
   "https://bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss": "2026-12-31T21:40:46+00:00",
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ0o4V2NUNDBlVUpmYWZCeldTZ00yemNDWnNWTm5DaVA1bGxsdGhfdDZPWWhIWTB0M1NXUkhWN25zcmdSQ2dmYkVyd1U4UXZNX2YxdkZ6WFhzc3MxcjVfdWR0S01yNXVsLTdTSEFZbFFtM24xLW91eHlfNG9JSk1RQ3F0MU4wUQ?oc=5": "2026-12-31T21:40:46+00:00",
-  "https://bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss": "2026-12-31T21:40:46+00:00"
+  "https://bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss": "2026-12-31T21:40:46+00:00",
+  "https://interestingengineering.com/energy/china-seawater-hydrogen-production-megawatt-sea-trial": "2026-12-31T22:10:40+00:00",
+  "https://zoomit.ir/ai-articles/474161-gemini-live-android-screen-control": "2026-12-31T22:10:40+00:00",
+  "https://bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss": "2026-12-31T22:10:40+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss": "2026-12-31T22:10:40+00:00",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiclRXTGdGRmhNSVBZOEhVMjdaWTFWdXIwOFA4UTd6T0plQTJ0UmZlSUE2WEMwQmYzQ0NJam1KcWhVLVZXY1cwYWNKTU9GRjY4MXJacTlKX3BUdnlCYW1TdnVVX3pHcTQ?oc=5": "2026-12-31T22:10:40+00:00"
  },
  "queue": [
   {
@@ -3946,7 +3951,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 99,
+  "calls": 100,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3954,7 +3959,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-31T20:35:39+00:00",
- "last_fetch_at": "2026-12-31T21:40:46+00:00",
+ "last_fetch_at": "2026-12-31T22:10:40+00:00",
  "next_gap_minutes": 145,
  "health": {
   "sources": {
