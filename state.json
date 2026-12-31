@@ -3455,40 +3455,6 @@
  },
  "queue": [
   {
-   "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
-   "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
-   "summary": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed. The post Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents appeared first on MarkTechPost .",
-   "published": "2026-12-30T18:15:29+00:00",
-   "source_name": "MarkTechPost",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-992881-1-scaled.png",
-   "sources": [
-    {
-     "name": "MarkTechPost",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
-     "post_url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "گوگل SpannerCG را برای بهبود عملکرد ایجنت‌های برنامه‌نویس متن‌باز کرد",
-   "summary_fa": "گوگل کلاود ابزار جدیدی به نام SpannerCG را منتشر کرده که در واقع یک گراف کد برای ایجنت‌های هوش مصنوعی است. این ابزار به جای جستجوی فایل‌های متنی، به ایجنت‌ها اجازه می‌دهد از طریق پروتکل MCP مستقیماً با ساختار کد ارتباط برقرار کنند.\n\nطبق ادعای گوگل، استفاده از این گراف می‌تواند مصرف توکن را تا ۵۰ درصد کاهش دهد که باعث افزایش سرعت و دقت در پروژه‌های برنامه‌نویسی می‌شود. این ابزار برای توسعه‌دهندگانی که از ایجنت‌های خودکار برای کدنویسی استفاده می‌کنند، بسیار کاربردی است و هم‌اکنون به صورت متن‌باز در دسترس قرار گرفته است.",
-   "emoji": "🛠",
-   "image_prompt": "A complex digital web of glowing code nodes and lines connecting in a dark 3D space, representing a graph structure. In the center, a stylized silhouette of a robotic hand is interacting with these nodes, pulling them together. The background is a deep void, and the central cluster of code nodes glows with a bright, intense accent color, illuminating the surrounding digital filaments and the silhouette's fingers.",
-   "added_at": "2026-12-30T19:50:45+00:00",
-   "queued_at": "2026-12-30T19:50:45+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://newatlas.com/medical-tech/smart-glasses-facial-paralysis/",
    "title": "Sound-powered smart glasses could help treat facial paralysis",
    "summary": "Winking, smiling at a baby, and even frowning are abilities most of us take for granted. However, for people living with facial paralysis, even these simple expressions can be difficult or impossible. Researchers at Cornell University, in collaboration with doctors from the University of Pennsylvania and Harvard Medical School, have developed a pair of smart glasses that could one day help restore these abilities. Continue Reading Category: Medical Innovations , Body and Mind Tags: Smart Glasses , Paralysis , Facial , Cornell University , University of Pennsylvania , Harvard , Sound , Artifici",
