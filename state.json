@@ -1,16 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://interestingengineering.com/transportation/lucid-gravity-robotaxi-uber-nuro-fleet": "2026-12-24T04:01:01+00:00",
-  "https://interestingengineering.com/military/strydent-autonomous-underwater-drone-test": "2026-12-24T04:01:01+00:00",
-  "https://openai.com/index/surprising-agent-behavior-in-eim1": "2026-12-24T04:01:01+00:00",
-  "https://bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss": "2026-12-24T04:01:01+00:00",
-  "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5": "2026-12-24T04:01:01+00:00",
-  "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5": "2026-12-24T04:01:01+00:00",
-  "https://bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss": "2026-12-24T04:01:01+00:00",
-  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU1lVX0owRU91U1dwZDVOZ0RnTXg5anZDdnZGVjdrVTQxTXNiUExOaE5GNTQwZzhpUmZMbDhqMi00dmxnZU92dFg1OXJOMms5N2N2VXk1ZGRFaGFOVW1fQVhGS0RpSm1iWmZNN1V3VEc4NjZVZDJMWjJBSGZlTVBRRjlaYUhiNDI0OXBseENPSm1ISjd4Sld4aXRaRE41LU5fR09FR3FiYnhNZENheVNmdDFuSQ?oc=5": "2026-12-24T04:01:01+00:00",
-  "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTlpCYm52RVJpb3hrOXNic3BJLUxPOVRvWFVNa2h1M2VZOGgxQnF4QV8zS2hEVF9mUmNEbkJoNzRhTERYYjNhZjR4eWFtWUg0SC1nRE1mS3JJa3ZVeGg3YlprdHFfX28wZ2pmWkNSMHJULXJNVFpJY2pNYjVBcmlOdXc2a283dFBTcEo1T25vcExlNGhlcFViU04tYXBKdngwOVFNalE4eW5qbVFBU2FpQnNjZW9yeUtVYmczV1VJbGF6SjBrQkE?oc=5": "2026-12-24T04:01:01+00:00",
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGMzUDJCVE1zWjRlRkE0RTlGRG5hNmlSeFVaNDRSSVdDeVMyTnFZTzJlYjI1NXpHc2NEd0FkTzdnZ205TzFOSE5DdG5LVFNYcFd0bHNxbUtfQVJ3ZWt3ZDU0cW1NZ3NDeXJYQWstY1E2el9wQlYwSjRPUkFIdUlpcERWN1ZUUTRhQXhqZklCSjdyVDY1VlpoZWtoNmRyRHpRWVR2WE9CZU1uU0NPb1VNTTBRS0pCdw?oc=5": "2026-12-24T04:01:01+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13682": "2026-12-24T04:30:53+00:00",
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdHB2dTF5YjZrdFM5YjE2T01tY1gwUjg1N3U4WFBYM1dta2w4Q25JVFQzSkJBWFU5SjJSNGZheXRaX3lHYlc0VEdvZlpheWMyVTc3MUY5V1Q2YWljLUVGODBzTm1HdUlIZ09fbHhQWWpvdk1hRlBRQ3FaRW8?oc=5": "2026-12-24T04:30:53+00:00",
   "https://zoomit.ir/business/473673-grammarly-settles-ai-expert-lawsuit": "2026-12-24T04:30:53+00:00",
@@ -3443,7 +3433,10 @@
   "https://aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss": "2026-12-31T03:40:41+00:00",
   "https://aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss": "2026-12-31T03:40:41+00:00",
   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5": "2026-12-31T03:40:41+00:00",
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSnZBcGxhRFA0QTA3SG9LUFcxUGlfWU9wajFweE1KOWIwdnpLRmt2SHk5REU3Y0VOZ1NPdnlKbG1sRWVvXzNHbWQwRlRMTWdzdkZzeGRyUE5LNU1FZFRIWC0tY0xUeHFmWnJUc3JuZ3VnTlBtUGZBTU00Ykl1eXd0N3pfYzFBMi1ROXZrRHNVb1ZzZnFLRDd1UDF3?oc=5": "2026-12-31T03:40:41+00:00"
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSnZBcGxhRFA0QTA3SG9LUFcxUGlfWU9wajFweE1KOWIwdnpLRmt2SHk5REU3Y0VOZ1NPdnlKbG1sRWVvXzNHbWQwRlRMTWdzdkZzeGRyUE5LNU1FZFRIWC0tY0xUeHFmWnJUc3JuZ3VnTlBtUGZBTU00Ykl1eXd0N3pfYzFBMi1ROXZrRHNVb1ZzZnFLRDd1UDF3?oc=5": "2026-12-31T03:40:41+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13847": "2026-12-31T04:05:51+00:00",
+  "https://newatlas.com/materials/borate-assisted-fractionation-lignin-wood": "2026-12-31T04:05:51+00:00",
+  "https://interestingengineering.com/military/australia-buy-200-tomahawk-cruise-missiles": "2026-12-31T04:05:51+00:00"
  },
  "queue": [
   {
@@ -3910,7 +3903,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 12,
+  "calls": 13,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3918,7 +3911,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-31T00:01:22+00:00",
- "last_fetch_at": "2026-12-31T03:40:41+00:00",
+ "last_fetch_at": "2026-12-31T04:05:51+00:00",
  "next_gap_minutes": 112,
  "health": {
   "sources": {
@@ -3987,19 +3980,19 @@
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "The Verge": {
@@ -4051,7 +4044,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4079,7 +4072,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
