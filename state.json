@@ -1,21 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky": "2026-12-24T12:01:00+00:00",
-  "https://interestingengineering.com/science/bacteria-turn-plastic-waste-into-nutrients": "2026-12-24T12:01:00+00:00",
-  "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense": "2026-12-24T12:01:00+00:00",
-  "https://interestingengineering.com/military/starlink-speed-limit-ukraine-spacex-drones": "2026-12-24T12:01:00+00:00",
-  "https://interestingengineering.com/innovation/chinas-ct-scanner-cuts-radiation-by-90": "2026-12-24T12:01:00+00:00",
-  "https://wired.com/gallery/best-prepaid-phone-plans": "2026-12-24T12:01:00+00:00",
-  "https://tomshardware.com/raspberry-pi/open-source-nomodem-turns-an-usd8-wi-fi-radio-into-a-4g-lte-radio-no-modem-or-sim-card-needed-passes-24-of-24-lab-tests": "2026-12-24T12:01:00+00:00",
-  "https://theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200": "2026-12-24T12:01:00+00:00",
-  "https://engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton": "2026-12-24T12:01:00+00:00",
-  "https://wired.com/review/ecoflow-titan-5000-plus": "2026-12-24T12:01:00+00:00",
-  "https://bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss": "2026-12-24T12:01:00+00:00",
-  "https://aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status?traffic_source=rss": "2026-12-24T12:01:00+00:00",
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5": "2026-12-24T12:01:00+00:00",
-  "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmxQZHRjZEJzTGs2dVpZTHlySXZrZ3JYalFOV2dXcEFYVVVTUDZSNFZKZkpXVlllRTNGdUY4R1pQbHB1NV9FdXhpQW4yYkFmaVVmaTVCcU56bGliejV3N25ldlMyMlN2azlXYlJOOEtPc19rMVY5X2owbTljcjV5R0dSOUlzV2t2ejl4VWppamtqLUdXVzJhLW5RODJ2V3pER19IWWZXME5rWjA0emd5eUpIUjdqWkFvVUZhbWZUaldVLThfTWc?oc=5": "2026-12-24T12:01:00+00:00",
-  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5": "2026-12-24T12:01:00+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13687": "2026-12-24T12:30:52+00:00",
   "https://interestingengineering.com/energy/floating-oil-vessel-targets-120000-barrels": "2026-12-24T12:30:52+00:00",
   "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do": "2026-12-24T12:30:52+00:00",
@@ -3462,7 +3447,20 @@
   "https://tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite": "2026-12-31T11:30:56+00:00",
   "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging": "2026-12-31T11:30:56+00:00",
   "https://bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss": "2026-12-31T11:30:56+00:00",
-  "https://aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss": "2026-12-31T11:30:56+00:00"
+  "https://aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss": "2026-12-31T11:30:56+00:00",
+  "https://theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids": "2026-12-31T12:01:20+00:00",
+  "https://theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas": "2026-12-31T12:01:20+00:00",
+  "https://engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids": "2026-12-31T12:01:20+00:00",
+  "https://theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847": "2026-12-31T12:01:20+00:00",
+  "https://wired.com/review/razer-basilisk-v4-pro": "2026-12-31T12:01:20+00:00",
+  "https://wired.com/story/best-air-purifiers": "2026-12-31T12:01:20+00:00",
+  "https://tomshardware.com/video-games/retro-gaming/streamer-stages-all-29-440-words-of-hamlet-inside-an-unmodified-40kb-super-mario-bros-cartridge-ace-glitch-feeds-audio-and-visuals-through-controller-ports-at-15-700-checks-per-second": "2026-12-31T12:01:20+00:00",
+  "https://zoomit.ir/mobile/474105-galaxy-s27-ultra-camera-specs": "2026-12-31T12:01:20+00:00",
+  "https://news.ycombinator.com/item?id=51130763": "2026-12-31T12:01:20+00:00",
+  "https://aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss": "2026-12-31T12:01:20+00:00",
+  "https://aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss": "2026-12-31T12:01:20+00:00",
+  "https://aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss": "2026-12-31T12:01:20+00:00",
+  "https://aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss": "2026-12-31T12:01:20+00:00"
  },
  "queue": [
   {
@@ -3611,40 +3609,6 @@
    "photo_sent": false,
    "reviewed": false,
    "reply_to": 0,
-   "message_id": 0
-  },
-  {
-   "url": "https://declauding.org/",
-   "title": "Request Your Claude Data",
-   "summary": "Article URL: https://declauding.org/ Comments URL: https://news.ycombinator.com/item?id=51128612 Points: 127 # Comments: 9",
-   "published": "2026-12-31T04:22:03+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://declauding.org/",
-     "post_url": "https://declauding.org/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "ابزاری برای درخواست و دریافت داده‌های ذخیره شده در Claude",
-   "summary_fa": "سرویس جدیدی به نام Declauding راه‌اندازی شده که به کاربران کمک می‌کند تا به راحتی داده‌های خود را از پلتفرم Claude درخواست و دریافت کنند. این ابزار برای کسانی که می‌خواهند بدانند چه اطلاعاتی از چت‌ها یا تعاملاتشان در سرورهای این شرکت ذخیره شده، کاربردی است.\n\nبرای استفاده از این ابزار، کافی است به وب‌سایت مربوطه مراجعه کنید و مراحل احراز هویت و درخواست داده را طبق دستورالعمل‌های آن دنبال کنید. این یک گام مثبت برای شفافیت بیشتر در استفاده از مدل‌های زبانی بزرگ است.",
-   "emoji": "🛠",
-   "image_prompt": "A digital interface screen showing a stylized, glowing folder icon being extracted from a complex, layered cloud structure. The cloud is made of abstract, interconnected nodes and lines. A single, bright, glowing light emanates from the center of the folder, symbolizing the retrieved data. The background is a dark, minimalist workspace, emphasizing the clarity and simplicity of the data retrieval process in a wide 16:9 format.",
-   "added_at": "2026-12-31T06:00:53+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 104,
    "message_id": 0
   }
  ],
@@ -3803,7 +3767,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 50,
+  "calls": 52,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3811,7 +3775,7 @@
   "count": 3
  },
  "last_post_at": "2026-12-31T10:35:58+00:00",
- "last_fetch_at": "2026-12-31T11:30:56+00:00",
+ "last_fetch_at": "2026-12-31T12:01:20+00:00",
  "next_gap_minutes": 106,
  "health": {
   "sources": {
@@ -3844,7 +3808,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3984,7 +3948,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -4036,11 +4000,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
