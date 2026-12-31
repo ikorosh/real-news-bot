@@ -3900,15 +3900,15 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 91,
-  "consecutive_failures": 0
+  "calls": 92,
+  "consecutive_failures": 1
  },
  "ai_images": {
   "date": "2026-12-31",
   "count": 6
  },
  "last_post_at": "2026-12-31T18:05:35+00:00",
- "last_fetch_at": "2026-12-31T19:40:42+00:00",
+ "last_fetch_at": "2026-12-31T20:10:41+00:00",
  "next_gap_minutes": 146,
  "health": {
   "sources": {
@@ -4133,7 +4133,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
