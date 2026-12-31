@@ -3448,40 +3448,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUE9ZTW5KMUlscERDYjZKN21rQk5HRDlLWnRjUXhHeWsxVEdpaTJYUlR0UVNtc3ljRjVSZGZUUnBiaTM5V1pyU25ieXIxQndaRV94QzhRRWlCOTVGbjVNMW51UnZ0VmZ0UFdiMDYyVW9vRTFGMmFLczFSWGlmdDdBaHlBQWF3b1NmbVlyYmZTZ0JLUldXc2pNQjVHSkExOE9zZ0Fz?oc=5",
-   "title": "The latest DeepSeek model with open weights topped the hacking rating: the cost of a successful attack was 23 cents",
-   "summary": "The latest DeepSeek model with open weights topped the hacking rating: the cost of a successful attack was 23 cents dev.ua",
-   "published": "2026-12-30T12:04:00+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUE9ZTW5KMUlscERDYjZKN21rQk5HRDlLWnRjUXhHeWsxVEdpaTJYUlR0UVNtc3ljRjVSZGZUUnBiaTM5V1pyU25ieXIxQndaRV94QzhRRWlCOTVGbjVNMW51UnZ0VmZ0UFdiMDYyVW9vRTFGMmFLczFSWGlmdDdBaHlBQWF3b1NmbVlyYmZTZ0JLUldXc2pNQjVHSkExOE9zZ0Fz?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUE9ZTW5KMUlscERDYjZKN21rQk5HRDlLWnRjUXhHeWsxVEdpaTJYUlR0UVNtc3ljRjVSZGZUUnBiaTM5V1pyU25ieXIxQndaRV94QzhRRWlCOTVGbjVNMW51UnZ0VmZ0UFdiMDYyVW9vRTFGMmFLczFSWGlmdDdBaHlBQWF3b1NmbVlyYmZTZ0JLUldXc2pNQjVHSkExOE9zZ0Fz?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل جدید DeepSeek در صدر رتبه‌بندی امنیت سایبری با هزینه حمله ناچیز",
-   "summary_fa": "جدیدترین مدل هوش مصنوعی DeepSeek که وزن‌های اون به صورت متن‌باز منتشر شده، تونسته در تست‌های نفوذ و امنیت سایبری رتبه اول رو کسب کنه. نکته عجیب و نگران‌کننده اینجاست که هزینه انجام یک حمله موفق با استفاده از این مدل، تنها ۲۳ سنت گزارش شده که نشون‌دهنده قدرت بالای اون در شناسایی و بهره‌برداری از آسیب‌پذیری‌های نرم‌افزاریه.\n\nاین مدل با استفاده از توانایی‌های استدلالی خودش می‌تونه کدهای مخرب یا روش‌های نفوذ رو با دقت و سرعت بالایی تولید کنه. این موضوع بحث‌های زیادی رو درباره امنیت مدل‌های متن‌باز و احتمال سوءاستفاده از اون‌ها برای حملات سایبری خودکار به راه انداخته، چون حالا ابزارهای قدرتمند هک در دسترس عموم قرار گرفتن.",
-   "emoji": "🛡",
-   "image_prompt": "A digital representation of a glowing, complex neural network structure floating in a dark void. A small, glowing red cursor icon is hovering over a section of the network, which is unraveling into binary code streams. A silhouette of a hooded figure is seen from behind, watching the process. A single, bright, glowing white light streak cuts across the frame, symbolizing the speed and efficiency of the AI-driven cyber attack, set against a backdrop of abstract geometric shapes.",
-   "added_at": "2026-12-30T13:00:59+00:00",
-   "queued_at": "2026-12-30T13:00:59+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 111,
-   "message_id": 0
-  },
-  {
    "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
    "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
    "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even helped real-world robots complete tasks more often. For now, SeedWorld 1.0 Preview is available to select corporate partners by invitation only. The article Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds appeared first on The Decoder .",
