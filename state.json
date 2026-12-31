@@ -1,24 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13691": "2026-12-24T16:01:05+00:00",
-  "https://tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges": "2026-12-24T16:01:05+00:00",
-  "https://engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first": "2026-12-24T16:01:05+00:00",
-  "https://theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410": "2026-12-24T16:01:05+00:00",
-  "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit": "2026-12-24T16:01:05+00:00",
-  "https://theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale": "2026-12-24T16:01:05+00:00",
-  "https://interestingengineering.com/energy/400-mwh-battery-storage-plant": "2026-12-24T16:01:05+00:00",
-  "https://electrek.co/2026/12/24/juiced-scrambler-mini-review-this-is-the-e-bike-id-actually-recommend-for-your-teenager": "2026-12-24T16:01:05+00:00",
-  "https://tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver": "2026-12-24T16:01:05+00:00",
-  "https://newatlas.com/consumer-tech/jolla-smartpad-privacy-focused-tablet-ereader": "2026-12-24T16:01:05+00:00",
-  "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool": "2026-12-24T16:01:05+00:00",
-  "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets": "2026-12-24T16:01:05+00:00",
-  "https://tomshardware.com/pc-components/motherboards/asrock-z890m-riptide-motherboard-review": "2026-12-24T16:01:05+00:00",
-  "https://zoomit.ir/tv/473708-tcl-c12m-sqd-mini-led-tv": "2026-12-24T16:01:05+00:00",
-  "https://digiato.com/interdisciplinary/edible-noodle-battery-medical-implants": "2026-12-24T16:01:05+00:00",
-  "https://bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss": "2026-12-24T16:01:05+00:00",
-  "https://bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss": "2026-12-24T16:01:05+00:00",
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEJIalBXdkdSVjNiZXY5US1rUUpKSVVmdFl6RGZqTHN1QVFUZC1CV196UW5FX2dyOUJfYnBQaF9hYjhQVE9ZS1lxcjFGZGxrS3dpeWZoODRnSG9NNUxSSGxqY1hkdU9hM0pPTkVfVzJxNmxIT1BWVVJ0dFpwbHpyZFIxR2tmZ01raVJ6d1FuYTl4aHhrd2pCaVQ5SGpwUC1YQVVkakpJQnJwOUZCdDRzSWd3?oc=5": "2026-12-24T16:01:05+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13692": "2026-12-24T16:31:10+00:00",
   "https://interestingengineering.com/energy/sweden-vajatrack-solar-technology-sun-wind": "2026-12-24T16:31:10+00:00",
   "https://interestingengineering.com/military/finland-f18-first-air-to-air-kill-wwii": "2026-12-24T16:31:10+00:00",
@@ -3570,40 +3552,6 @@
    "message_id": 0
   },
   {
-   "url": "https://www.zoomit.ir/ai-articles/474194-elon-musk-grok-5-beta-release-/",
-   "title": "هوش مصنوعی «گراک ۵» ایلان ماسک با ادعایی شگفت‌انگیز در دسترس کاربران منتخب قرار گرفت",
-   "summary": "ایلان ماسک از عرضه‌ی آزمایشی گراک ۵ خبر داد و مدعی شد که این مدل هوش مصنوعی در برخی از آزمون‌های مهندسی، تمام رقبایش را شکست داده است.",
-   "published": "2026-12-31T14:14:24+00:00",
-   "source_name": "Zoomit",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://api2.zoomit.ir/media/grok-ai-logo-two-new-shots-679c73ca017fd128760ddc9e?w=1920&q=75",
-   "sources": [
-    {
-     "name": "Zoomit",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://www.zoomit.ir/ai-articles/474194-elon-musk-grok-5-beta-release-/",
-     "post_url": "https://www.zoomit.ir/ai-articles/474194-elon-musk-grok-5-beta-release-/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل هوش مصنوعی Grok 5 معرفی شد؛ ادعای شکست رقبا در آزمون‌های مهندسی",
-   "summary_fa": "ایلان ماسک از عرضه آزمایشی مدل جدید هوش مصنوعی Grok 5 خبر داده که طبق ادعای او، در برخی آزمون‌های تخصصی مهندسی عملکردی بهتر از تمام مدل‌های هوش مصنوعی موجود در بازار داشته است.\n\nاین مدل که فعلاً برای گروهی از کاربران منتخب در دسترس قرار گرفته، در بنچمارک‌های داخلی تسلا و اسپیس‌ایکس توانسته نتایج قابل‌توجهی ثبت کند. ماسک می‌گوید این مدل برای حل مسائل پیچیده مهندسی بهینه شده و در این زمینه‌ها از رقبای اصلی خود پیشی گرفته است.",
-   "emoji": "🤖",
-   "image_prompt": "A sleek, minimalist server rack standing in a dark, high-tech laboratory. In front of it, a classical marble bust of a thinker is positioned, with its back to the viewer. Floating in the air around the bust are complex geometric wireframe diagrams and mathematical equations representing engineering problems. A single, intense glowing core of light pulses from the center of the server rack, casting long, sharp shadows across the floor, symbolizing the raw processing power of the new AI model.",
-   "added_at": "2026-12-31T14:30:57+00:00",
-   "queued_at": "2026-12-31T14:30:57+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQzk3enZ1cEF1NjFsbjJLM21HSk1lVFpaR2RuVlNOQ0R0SXlLQzFFcE5SX3MtelpQN21BOE1sN1RvcjM3RmYwdTFkVFlVRVdCZ3hEQjBEM0dWeTJUS0ZlQnczTXcxSnVuZTZ4WFV3RjF5TVJBaW5iZVBqN2dFei1WTWF3?oc=5",
    "title": "Agnes 3.1 Pro launches with open weights, a Qwen base and 345 GB of GPU memory",
    "summary": "Agnes 3.1 Pro launches with open weights, a Qwen base and 345 GB of GPU memory Pasquale Pillitteri",
@@ -3675,12 +3623,6 @@
   }
  ],
  "recent_published": [
-  {
-   "title": "Higgsfield Launches Genkai Video-to-Anime Tool",
-   "title_fa": "ابزار Genkai برای تبدیل ویدیو به انیمه منتشر شد",
-   "at": "2026-12-28T16:05:35+00:00",
-   "message_id": 101
-  },
   {
    "title": "BYD Is Giving 3 Million Drivers Its Answer To Tesla FSD For Free",
    "title_fa": "ارائه رایگان سیستم رانندگی خودکار BYD به ۳ میلیون کاربر",
@@ -3799,13 +3741,19 @@
    "title_fa": "آموزش مدل هوش مصنوعی DeepSeek روی ترکیبی از سخت‌افزارهای Huawei و NVIDIA",
    "at": "2026-12-31T13:40:42+00:00",
    "message_id": 121
+  },
+  {
+   "title": "هوش مصنوعی «گراک ۵» ایلان ماسک با ادعایی شگفت‌انگیز در دسترس کاربران منتخب قرار گرفت",
+   "title_fa": "مدل هوش مصنوعی Grok 5 معرفی شد؛ ادعای شکست رقبا در آزمون‌های مهندسی",
+   "at": "2026-12-31T16:05:53+00:00",
+   "message_id": 122
   }
  ],
  "posted": {
   "date": "2026-12-31",
-  "total": 4,
+  "total": 5,
   "topics": {
-   "ai_tech": 4
+   "ai_tech": 5
   },
   "edu": 0
  },
@@ -3829,16 +3777,16 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 73,
+  "calls": 74,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-31",
-  "count": 4
+  "count": 5
  },
- "last_post_at": "2026-12-31T13:40:42+00:00",
+ "last_post_at": "2026-12-31T16:05:53+00:00",
  "last_fetch_at": "2026-12-31T15:58:08+00:00",
- "next_gap_minutes": 112,
+ "next_gap_minutes": 115,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4076,6 +4024,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
