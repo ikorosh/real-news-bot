@@ -3423,7 +3423,15 @@
   "https://aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss": "2026-12-31T20:41:02+00:00",
   "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5": "2026-12-31T20:41:02+00:00",
   "https://aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss": "2026-12-31T20:41:02+00:00",
-  "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdmE3eGRpZHFvWXVoNVUwam1mc0pyLTlyVjdjQ1FBbkJudXNZMHdHOG5SaVNyUlh1ZWcyQnJWT0QyTDdlVUVkRW5iSndTV25razdHOXY5TU5zcm1ZUHRNdld2Ym54UzMtRnBRUDRsaWZld3VhYnNUS3RCS25vUTdmR2tHcEN5T0NYN3FuWkV6R3U3bEFOZjB4VkdQNm8xSXk5NFlUZ0ZhemtSWDdMTW80UUYwd2Foc0Fjal9hSw?oc=5": "2026-12-31T20:41:02+00:00"
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdmE3eGRpZHFvWXVoNVUwam1mc0pyLTlyVjdjQ1FBbkJudXNZMHdHOG5SaVNyUlh1ZWcyQnJWT0QyTDdlVUVkRW5iSndTV25razdHOXY5TU5zcm1ZUHRNdld2Ym54UzMtRnBRUDRsaWZld3VhYnNUS3RCS25vUTdmR2tHcEN5T0NYN3FuWkV6R3U3bEFOZjB4VkdQNm8xSXk5NFlUZ0ZhemtSWDdMTW80UUYwd2Foc0Fjal9hSw?oc=5": "2026-12-31T20:41:02+00:00",
+  "https://engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop": "2026-12-31T21:10:43+00:00",
+  "https://interestingengineering.com/ai-robotics/tesla-optimus-gen-3-humanoid-robot-soccer": "2026-12-31T21:10:43+00:00",
+  "https://zoomit.ir/space/474204-exocomets-discovered-two-star-systems": "2026-12-31T21:10:43+00:00",
+  "https://spacexsi.com/news/grok-5": "2026-12-31T21:10:43+00:00",
+  "https://aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss": "2026-12-31T21:10:43+00:00",
+  "https://aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss": "2026-12-31T21:10:43+00:00",
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVVlEc1ZZTjBnZndfdF9mWFhUdnB6YV94cTJBQ3VLN1lLTlB4VXd6TzFVSERaVTMzRFdYZlNBQ2JzRGx5QWNobWIyLUR0UHU4TUNNZXpYTXNhd1VoQzRrR1FxWmZ4Z1FmelBLMDZKODc2VWF0N0ZQbU5DQnlTQU12TVRGbWJkUzJQcVRCc1czNUo2NFplVE90UzJ3X0otOWRNdGFfcFFpRURNa0VJMFBmTFlPbHJBSjhxWVJ0b3NSeU5TaWF5d0szTg?oc=5": "2026-12-31T21:10:43+00:00",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3RSc0M4Rk5TckdVT1M4MjV3clplWFpGVWRBMHFvZ2JvMTZ1cFpZYmFpY3hOaG1JMXBGU0JqTTlldF90cngwam1BVVljZnBsZTRfY1FNeXZ1dVl5YlFydzhobjFoRzJTTVJtYURjWnZRUXV0SWlwdDV6ajlVVEVRS0pIV1plb1ZYSmUtUA?oc=5": "2026-12-31T21:10:43+00:00"
  },
  "queue": [
   {
@@ -3536,7 +3544,7 @@
    "source_name": "Tesla YouTube",
    "tier": "official",
    "topic_hint": "ai_tech",
-   "image_url": "",
+   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/optimus-gen-3-1.jpg",
    "sources": [
     {
      "name": "Tesla YouTube",
@@ -3544,9 +3552,19 @@
      "type": "feed",
      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
      "post_url": "https://www.youtube.com/watch?v=QdqXwaX1sqg"
+    },
+    {
+     "name": "Interesting Engineering",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://interestingengineering.com/ai-robotics/tesla-optimus-gen-3-humanoid-robot-soccer",
+     "post_url": "https://interestingengineering.com/ai-robotics/tesla-optimus-gen-3-humanoid-robot-soccer"
     }
    ],
-   "alias_urls": [],
+   "alias_urls": [
+    "https://interestingengineering.com/ai-robotics/tesla-optimus-gen-3-humanoid-robot-soccer",
+    "https://youtube.com/watch?v=QdqXwaX1sqg"
+   ],
    "importance": 8,
    "topic": "ai_tech",
    "category": "technology",
@@ -3935,7 +3953,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 96,
+  "calls": 98,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3943,7 +3961,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-31T20:35:39+00:00",
- "last_fetch_at": "2026-12-31T20:41:02+00:00",
+ "last_fetch_at": "2026-12-31T21:10:43+00:00",
  "next_gap_minutes": 145,
  "health": {
   "sources": {
@@ -3976,7 +3994,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -4116,7 +4134,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
@@ -4172,7 +4190,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
