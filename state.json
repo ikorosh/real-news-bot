@@ -3475,40 +3475,6 @@
    "message_id": 0
   },
   {
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9weWJ2cDItdWQ5dmhUT3kybXVDMktYSEdaRGw5cG10Um42cXBtUXY1Z0JjdHcyRXB2QWV4bkNqN2FiVUhmcXhyTEt3?oc=5",
-   "title": "DeepSeek trains frontier AI model on mixed Huawei–Nvidia hardware, bridging a two-decade software divide",
-   "summary": "DeepSeek trains frontier AI model on mixed Huawei–Nvidia hardware, bridging a two-decade software divide Daily Observer",
-   "published": "2026-12-31T09:52:04+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9weWJ2cDItdWQ5dmhUT3kybXVDMktYSEdaRGw5cG10Um42cXBtUXY1Z0JjdHcyRXB2QWV4bkNqN2FiVUhmcXhyTEt3?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9weWJ2cDItdWQ5dmhUT3kybXVDMktYSEdaRGw5cG10Um42cXBtUXY1Z0JjdHcyRXB2QWV4bkNqN2FiVUhmcXhyTEt3?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "آموزش مدل هوش مصنوعی DeepSeek روی ترکیبی از سخت‌افزارهای Huawei و NVIDIA",
-   "summary_fa": "تیم DeepSeek موفق شده یک مدل هوش مصنوعی پیشرفته را روی ترکیبی از پردازنده‌های گرافیکی NVIDIA و تراشه‌های هوش مصنوعی Huawei آموزش دهد. این دستاورد نشان می‌دهد که می‌توان محدودیت‌های سخت‌افزاری ناشی از تحریم‌ها را با بهینه‌سازی‌های نرم‌افزاری دور زد.\n\nاین کار عملاً شکاف نرم‌افزاری بیست‌ساله‌ای را که بین اکوسیستم‌های مختلف سخت‌افزاری وجود داشت، پر کرده است. با این روش، توسعه‌دهندگان می‌توانند بدون وابستگی مطلق به یک برند خاص، مدل‌های بزرگ خود را روی خوشه‌های سخت‌افزاری ناهمگون آموزش دهند.",
-   "emoji": "⚡",
-   "image_prompt": "A wide shot of a massive server room where two distinct types of hardware racks are connected by glowing fiber optic cables. On one side, racks with a metallic industrial look, and on the other, sleek modern server units. In the middle, a central glowing core of light connects the two systems, acting as a bridge. The scene is filled with floating abstract data particles, and the glowing core provides a bright, sharp accent color against the dark, technical environment.",
-   "added_at": "2026-12-31T10:30:47+00:00",
-   "queued_at": "2026-12-31T10:30:47+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://digiato.com/robotics/xiaomi-robotics-2-foundation-model-unveiled",
    "title": "ربات‌های شیائومی با مدل هوش مصنوعی جدید در ۲۰ ساعت ۳۲۹۴ جعبه تا کردند [تماشا کنید]",
    "summary": "این مدل می‌تواند وظایف جدید را بدون نیاز به آموزش دوباره در محیط‌های واقعی و ناآشنا انجام دهد. The post ربات‌های شیائومی با مدل هوش مصنوعی جدید در ۲۰ ساعت ۳۲۹۴ جعبه تا کردند [تماشا کنید] appeared first on دیجیاتو .",
@@ -3704,13 +3670,19 @@
    "title_fa": "علی‌بابا مدل‌های صوتی جدید Qwen-Audio-4 را برای مکالمه و ترجمه معرفی کرد",
    "at": "2026-12-31T10:35:58+00:00",
    "message_id": 120
+  },
+  {
+   "title": "DeepSeek trains frontier AI model on mixed Huawei–Nvidia hardware, bridging a two-decade software divide",
+   "title_fa": "آموزش مدل هوش مصنوعی DeepSeek روی ترکیبی از سخت‌افزارهای Huawei و NVIDIA",
+   "at": "2026-12-31T13:40:42+00:00",
+   "message_id": 121
   }
  ],
  "posted": {
   "date": "2026-12-31",
-  "total": 3,
+  "total": 4,
   "topics": {
-   "ai_tech": 3
+   "ai_tech": 4
   },
   "edu": 0
  },
@@ -3734,16 +3706,16 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 60,
+  "calls": 61,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-31",
-  "count": 3
+  "count": 4
  },
- "last_post_at": "2026-12-31T10:35:58+00:00",
+ "last_post_at": "2026-12-31T13:40:42+00:00",
  "last_fetch_at": "2026-12-31T13:30:52+00:00",
- "next_gap_minutes": 106,
+ "next_gap_minutes": 112,
  "health": {
   "sources": {
    "Apple ML": {
@@ -3981,6 +3953,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
