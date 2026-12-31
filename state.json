@@ -1,10 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602": "2026-12-24T13:01:03+00:00",
-  "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942": "2026-12-24T13:01:03+00:00",
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5": "2026-12-24T13:01:03+00:00",
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlNTbGtMREk3Ql84SHRSQkJHc09QeU12Tzh3alg3THE5R2ctdkRXQlJXcG9zX3E2bUxNSFlWOG0wQm5VVHYzcjNJV2UxcXk5TGhJTjNyVDM3Qnp4c0xOczdDdmNCVmlzZWtkQjdvM0hjdU1zWlJ0QlBSRFRXM2JBdW1oN2VpaHhGQ2JwUEt0MXM3bVd2NlhrcC1VMWNOZFpET25hZmphSFV1MlYzVVY0?oc=5": "2026-12-24T13:01:03+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13689": "2026-12-24T13:31:13+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13688": "2026-12-24T13:31:13+00:00",
   "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YcDZrNzdkTGwxdGxlSkd1cEhabWdENnJkVldfMjNBZExlOW44YjhiZ2JodVFpeVZYZHZ4LUVyNlBOSU4tTE5HQzJuZ2h6d1VJVVZUeEtSVG91WUFxRHoyTXBYSFRPWnBlcnVN?oc=5": "2026-12-24T13:31:13+00:00",
@@ -3440,7 +3436,30 @@
   "https://aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss": "2026-12-31T12:01:20+00:00",
   "https://aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss": "2026-12-31T12:01:20+00:00",
   "https://aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss": "2026-12-31T12:01:20+00:00",
-  "https://aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss": "2026-12-31T12:01:20+00:00"
+  "https://aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss": "2026-12-31T12:01:20+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13855": "2026-12-31T13:01:05+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13854": "2026-12-31T13:01:05+00:00",
+  "https://theverge.com/tech/1063368/art-2026-best": "2026-12-31T13:01:05+00:00",
+  "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make": "2026-12-31T13:01:05+00:00",
+  "https://tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail": "2026-12-31T13:01:05+00:00",
+  "https://tomshardware.com/tech-industry/semiconductors/silver-smuggling-seizures-surge-7x-in-hong-kong-semiconductor-and-electronics-industries-drive-demand-for-precious-metal": "2026-12-31T13:01:05+00:00",
+  "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human": "2026-12-31T13:01:05+00:00",
+  "https://theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658": "2026-12-31T13:01:05+00:00",
+  "https://tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock": "2026-12-31T13:01:05+00:00",
+  "https://interestingengineering.com/energy/chinas-geely-backtracks-on-nuclear-ev-job": "2026-12-31T13:01:05+00:00",
+  "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026": "2026-12-31T13:01:05+00:00",
+  "https://wired.com/story/6-app-settings-i-changed-for-a-better-new-year": "2026-12-31T13:01:05+00:00",
+  "https://tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored": "2026-12-31T13:01:05+00:00",
+  "https://digiato.com/security/iphone-p7-malware-hides-servers-brand-logos": "2026-12-31T13:01:05+00:00",
+  "https://zoomit.ir/engineering/474187-south-korea-recycled-plastic-building-blocks": "2026-12-31T13:01:05+00:00",
+  "https://digiato.com/robotics/xiaomi-robotics-2-foundation-model-unveiled": "2026-12-31T13:01:05+00:00",
+  "https://bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss": "2026-12-31T13:01:05+00:00",
+  "https://aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss": "2026-12-31T13:01:05+00:00",
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5": "2026-12-31T13:01:05+00:00",
+  "https://aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss": "2026-12-31T13:01:05+00:00",
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzVuc1JieGJKbnh1bDRyU0M4blUtSG1GcFNuN0JXak1fRDZUTTJLUjhqUHJ4bGZmTVB6NGVDbUdIOFlfLTZuSTRUakIyYU9zNEthWTRKTUs4THlkcmlmTk9BT1N2OEt3WnA3VVRITFpHTklqVThISTdPRmtBZ1d2N0NIRENKMUNuVTBLU09wTHpSMFNIb0lPYWZBQ3F4THVWZUZTM0ZESnFoUEl0Z1pCU0lrdU9ORTEweGF0RnpjRTc?oc=5": "2026-12-31T13:01:05+00:00",
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdkNnaEpuTWFVa29ndEUwVnFfRVJOcm9JcW5idVd0WWpaS2FsMEJRNHNLRXhfbHRtc1hiTmUyVklWU09HQWtXeHF4elM0U2pCN1BOOTRGRXdodHcycXVVdDdhZkg3WGpjZC05M0NPYzQwQ1FWeE9qQVFmMkVZNEZzX3BNbU91NUh4WEgzMEt2aHM2S2xiRGpTMnNrSVpJcFJLZkE?oc=5": "2026-12-31T13:01:05+00:00",
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3k3di14TkdvNXlzVF9WSThTMVA4eE81V0lGLVhqNkVLVGRCajFkaEdYRkhJb1QxZ1RJNEFROE5JZExTZ2VWVGFDSVlXbE1nU2tsZEd5VWd3Z05rRzlQZ1RpMGtjWVJEUDh6NnNiLWtQQVdRajlRQi1ucml2TW8wYm1tTDFrc241UmNueEloNjVBVjZHejlvZHlDYnIydzM1T3Zn?oc=5": "2026-12-31T13:01:05+00:00"
  },
  "queue": [
   {
@@ -3505,6 +3524,40 @@
    "image_prompt": "A wide shot of a massive server room where two distinct types of hardware racks are connected by glowing fiber optic cables. On one side, racks with a metallic industrial look, and on the other, sleek modern server units. In the middle, a central glowing core of light connects the two systems, acting as a bridge. The scene is filled with floating abstract data particles, and the glowing core provides a bright, sharp accent color against the dark, technical environment.",
    "added_at": "2026-12-31T10:30:47+00:00",
    "queued_at": "2026-12-31T10:30:47+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
+  {
+   "url": "https://digiato.com/robotics/xiaomi-robotics-2-foundation-model-unveiled",
+   "title": "ربات‌های شیائومی با مدل هوش مصنوعی جدید در ۲۰ ساعت ۳۲۹۴ جعبه تا کردند [تماشا کنید]",
+   "summary": "این مدل می‌تواند وظایف جدید را بدون نیاز به آموزش دوباره در محیط‌های واقعی و ناآشنا انجام دهد. The post ربات‌های شیائومی با مدل هوش مصنوعی جدید در ۲۰ ساعت ۳۲۹۴ جعبه تا کردند [تماشا کنید] appeared first on دیجیاتو .",
+   "published": "2026-12-31T11:30:00+00:00",
+   "source_name": "Digiato",
+   "tier": "persian",
+   "topic_hint": "iran_internet",
+   "image_url": "https://static.digiato.com/digiato/2026/12/Xiaomi-Robotics-2.webp",
+   "sources": [
+    {
+     "name": "Digiato",
+     "tier": "persian",
+     "type": "feed",
+     "url": "https://digiato.com/robotics/xiaomi-robotics-2-foundation-model-unveiled",
+     "post_url": "https://digiato.com/robotics/xiaomi-robotics-2-foundation-model-unveiled"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "ربات‌های شیائومی با هوش مصنوعی جدید؛ یادگیری سریع برای انجام کارهای فیزیکی",
+   "summary_fa": "شیائومی به تازگی مدل هوش مصنوعی جدیدی برای ربات‌هایش معرفی کرده که به آن‌ها اجازه می‌دهه بدون نیاز به آموزش‌های طولانی و مجدد، کارهای فیزیکی جدیدی رو یاد بگیرن. این ربات‌ها در یک تست عملیاتی موفق شدن در عرض ۲۰ ساعت، ۳۲۹۴ جعبه رو به صورت دقیق تا کنن.\n\nنکته مهم اینجاست که این مدل هوش مصنوعی به ربات کمک می‌کنه تا محیط‌های ناآشنا رو درک کنه و وظایفش رو با دقت بالا انجام بده. این پیشرفت می‌تونه سرعت ورود ربات‌های هوشمند به خطوط تولید و محیط‌های کاری رو خیلی بیشتر کنه.",
+   "emoji": "🦾",
+   "image_prompt": "A sleek, multi-jointed robotic arm in a brightly lit industrial workshop, precisely folding a cardboard box. The background features stacks of neatly folded boxes. The scene is captured in a wide 16:9 frame. The robotic arm is made of matte white composite material. A glowing core at the main joint of the robotic arm emits a soft, pulsating blue light, illuminating the surrounding metallic surfaces and the texture of the cardboard.",
+   "added_at": "2026-12-31T13:01:05+00:00",
+   "queued_at": "2026-12-31T13:01:05+00:00",
    "attempts": 0,
    "photo_sent": false,
    "reviewed": false,
@@ -3703,15 +3756,15 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 54,
-  "consecutive_failures": 2
+  "calls": 58,
+  "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2026-12-31",
   "count": 3
  },
  "last_post_at": "2026-12-31T10:35:58+00:00",
- "last_fetch_at": "2026-12-31T12:30:51+00:00",
+ "last_fetch_at": "2026-12-31T13:01:05+00:00",
  "next_gap_minutes": 106,
  "health": {
   "sources": {
