@@ -1,14 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release": "2026-12-24T06:30:48+00:00",
-  "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nUFZ1MjdYNWlYQUV2VjhpT0I1cWFxek14WHE4TXRMOEhzQUpWNUE5cEVWSFZsZThxSlFMbHVldndUbHZCVm9uR1FUOVprZ1dtOEQydVhuSG1STFJwVThEYk1yWHdqd2JiRlVnRGR6NGw3WjBkUWVWMGlLQQ?oc=5": "2026-12-24T06:30:48+00:00",
-  "https://zoomit.ir/mobile/473701-galaxy-s27-geekbench-exynos-2700": "2026-12-24T06:30:48+00:00",
-  "https://zoomit.ir/ai-articles/473675-intel-ai-chips-china-nvidia": "2026-12-24T06:30:48+00:00",
-  "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkZSN0pOaEVDelN3endpWGZRVjV3WlVneGg2N0REaUJzVDVsZDlrbFJxNE9rVGIwUC1SZno2VWM0RF9sNnk5RURqbTNlanQ2d0hTWVNpQWgxV0h5U0xOU19CLXZaS0g2WUlrRWhCREFIZnlnRDZ2VHlxdFoxM0VmUERVVDQ2b0FsRi1YSHg1dDJSb3NNZlQ0Wi1Gbw?oc=5": "2026-12-24T06:30:48+00:00",
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYS1aNjZTampkSXlkQURTbm9nOXhwN3p3dzBmSE5wM2ZFQXVIRWZ2aS15dEpDNDlCX1pHaEl6alhwNDlQZ3RLYlloQWJHalM5ZWctSTctdTBUMUVFc2pFamszeVBBZVU5cVgwYUZMZy03OTA5WVV3ajZycGRXTkJ4N3FqTVY3bGNpZWlxRGhrX1I?oc=5": "2026-12-24T06:30:48+00:00",
-  "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5": "2026-12-24T06:30:48+00:00",
-  "https://bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss": "2026-12-24T06:30:48+00:00",
   "https://marktechpost.com/2026/12/23/google-gemini-helium-release": "2026-12-24T07:01:00+00:00",
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01YzFlWDRQd09Va1lTOEhMZElQNDRVcTFEZHVUZC1qQV9nMHRyMUp6SFg2WTJZMWg4OXdOSGlkMmpHb1FlakJoWmhZMTFxUEx5enc?oc=5": "2026-12-24T07:01:00+00:00",
   "https://zoomit.ir/ai-articles/473720-openai-federal-agency-proposal": "2026-12-24T07:01:00+00:00",
@@ -3444,7 +3436,17 @@
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNVBTRDZscmhiVHhGbVp4dS10TktpY1E0VXppbEthQ0kwdlFNVjlSdTlDUnloak1XVzJpODQtRWZGSHVDTm5tOGdOMzUwVDEzWGJQQnNoaFdTMTgzNm5lbVBKa3I4RW04bjFqMmNOSHo1M2ptYmp2MDg1YlpGMGprWmN3elhBSmlTLU1BNWxfcV9zaWJzVTU4WWhzdGc5bjZINmRoVWJKb3VobzlHYjNVRQ?oc=5": "2026-12-31T06:00:53+00:00",
   "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckZYanM5R3A1MjZsRzdUQm5oZUJLa05LOEEwVTRLQU5hNTJ3eG5yMUFWSzhpNHM4eWJ4RjZnc2FDdnpOaGRlMlFRcWNoX2dtUTQ4c3o1NFl3VXZQdlJZRFJid2ZwTEJrTnRjNVVIeGcwVDhiZExPdTVIdm51d1pFRTJyNG1yZ1hsbXg0NTd3?oc=5": "2026-12-31T06:00:53+00:00",
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeF9pdHRsVEVKLTJxdFEtWU1KVlFqWk8yOThNV1hXQVNZbXRvYzJiMGZsMnA0UllUTGtUV2JZNmkwa1FjamVWNXVMejRXRzhBRnhLbzQxOGhxUmM4UWNfOWFpN0U3dXFoMDRjc0FWVUZVR19lZHFTUHBld2JFaTJDZkwxcThjOEZtaGc4VklpUk9OSW9BS2Faal9hOW9hR0lPalM3a2JQdnFKZw?oc=5": "2026-12-31T06:00:53+00:00",
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXpEOU1CdW9XYUpYZkpSRE1JaHVyLXhHNjVCY1R3eFB2ME53elpqY3FTVUZSOFJmQUNOMWRRR21aLUVKTDRUZlUtVUJDX3ZHM0RuUW9Ya2s5d19nSlc2MGMtUnRnWjlZZnJwV2o3OTFZa3UwWVcydC1rTDZDSF92ZzNhMlg1NTlvbURZQy1rTlJBb1RRX09adUtIRjdrSG83eTFPYWVaRjRDRXM3?oc=5": "2026-12-31T06:00:53+00:00"
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXpEOU1CdW9XYUpYZkpSRE1JaHVyLXhHNjVCY1R3eFB2ME53elpqY3FTVUZSOFJmQUNOMWRRR21aLUVKTDRUZlUtVUJDX3ZHM0RuUW9Ya2s5d19nSlc2MGMtUnRnWjlZZnJwV2o3OTFZa3UwWVcydC1rTDZDSF92ZzNhMlg1NTlvbURZQy1rTlJBb1RRX09adUtIRjdrSG83eTFPYWVaRjRDRXM3?oc=5": "2026-12-31T06:00:53+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13851": "2026-12-31T06:30:56+00:00",
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd3Q5SGtsalVFUXhzc2Y5YmpDQ3JabFBFZG9CMEZNZ3lzUGo1NnJoZndtcDhGUExnVXhpUUFFLVk2Qzl2eG1GY0JYeGNUU1ZHMmtFQjVkaU9FM0dFZ1ZpcWxkczlKX0o5bnNUNGhhSmxLSFNYeTVxXzNtc1pnampuS1dzOXBhMzNGdGdzV3RmdzhUclNxN0E?oc=5": "2026-12-31T06:30:56+00:00",
+  "https://digiato.com/iran-technology-news/tapsi-food-chatgpt-order-payment": "2026-12-31T06:30:56+00:00",
+  "https://zoomit.ir/cryptocurrency/474153-bitcoin-tops-51k-shorts-liquidated": "2026-12-31T06:30:56+00:00",
+  "https://digiato.com/artificial-intelligence/spacex-used-anthropic-ai-models-train-grok": "2026-12-31T06:30:56+00:00",
+  "https://zoomit.ir/economics/474101-argentina-bars-crypto-citizenship-program": "2026-12-31T06:30:56+00:00",
+  "https://aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss": "2026-12-31T06:30:56+00:00",
+  "https://aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss": "2026-12-31T06:30:56+00:00",
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5": "2026-12-31T06:30:56+00:00",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWVXRlZpdmlpUi1waFpwd3ZQTWYwdjBFTFpEVjJyTlpvVXR4WExBakt3cWNyZzdtN2tONllQOE9aWUlCb3A5WFVQaUo3TFdaRU9hODlnbER1bVpHdmhzRlBLbmM3ZXlmLUtUSTRjSjVpTHkyVUJlSmxpZ1I2MzQ1N25yZzVicmNXN21zVW1tTVZud1VKS0hncVlXZFE?oc=5": "2026-12-31T06:30:56+00:00"
  },
  "queue": [
   {
@@ -3945,7 +3947,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 22,
+  "calls": 23,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3953,7 +3955,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-31T00:01:22+00:00",
- "last_fetch_at": "2026-12-31T06:00:53+00:00",
+ "last_fetch_at": "2026-12-31T06:30:56+00:00",
  "next_gap_minutes": 112,
  "health": {
   "sources": {
@@ -4018,23 +4020,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 5,
+    "failures": 0,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "The Verge": {
@@ -4126,7 +4128,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
