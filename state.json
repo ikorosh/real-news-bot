@@ -3446,7 +3446,14 @@
   "https://zoomit.ir/engineering/474180-australia-ghost-shark-autonomous-submarine": "2026-12-31T16:25:35+00:00",
   "https://aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss": "2026-12-31T16:25:35+00:00",
   "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcW5uejZWYXFHcEhuaTZyaGZSQmxfeEVST0dtNjVJLTNxa0dSdW1JZUJMLW8yaEo4QWVnZ1lqMjNWdmducnhjYllzQXpwOWFzellVVVNnbGlMUmJKNzVod05Xa2tsczBCLXJOSzBIQWxsNks4MW12NEgtNm93dnFZOE1VZEZZYUowblBPekliQ253YzBsZ0RsdmIwTVlQbWxSRFAyYS05U0U3NEtKMTBtN2RmSlU3U2RDN3BCemFSOHN1amFxQmhCZDZIVlY?oc=5": "2026-12-31T16:25:35+00:00",
-  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM01jdXR0aXUxbGd2bVc2Z21sbG14RmZHM2dtNW9udFQxT1gyLUNYSm9PUUlob0NNS2ZkWTFhTGtFeGhxdXZDT0w3TVhHMzlPSkVqaHpfOTdZSkFCcWFCOVVxY3NQSVVSZ3V5eHdWd0FkR1VkRnlSWFY5blJfUl85UjJFeWRRQUpOZThvRk9GUlhXZG1sZm5uM2tPZzdBQTVIRm5iSzFrcVFSNHdBZzN4b3hMMmU2MURpZXlsTzBSemZsbnM?oc=5": "2026-12-31T16:25:35+00:00"
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM01jdXR0aXUxbGd2bVc2Z21sbG14RmZHM2dtNW9udFQxT1gyLUNYSm9PUUlob0NNS2ZkWTFhTGtFeGhxdXZDT0w3TVhHMzlPSkVqaHpfOTdZSkFCcWFCOVVxY3NQSVVSZ3V5eHdWd0FkR1VkRnlSWFY5blJfUl85UjJFeWRRQUpOZThvRk9GUlhXZG1sZm5uM2tPZzdBQTVIRm5iSzFrcVFSNHdBZzN4b3hMMmU2MURpZXlsTzBSemZsbnM?oc=5": "2026-12-31T16:25:35+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13870": "2026-12-31T16:50:39+00:00",
+  "https://tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu": "2026-12-31T16:50:39+00:00",
+  "https://theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738": "2026-12-31T16:50:39+00:00",
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE4ycGx4VjV1RVdVVHRTd2gxbmcxZFlNRjg2aE5nd2t3YXVxV3E1Yi1oaVVuRXFZNDNuSk85MHV1Q0UxRmlfcGxxQkZBWXl2VlgtZUFzTmhWeDJSQXhoQUlYcmJXam5RTElVZk45Y1dvX1pUeDJw?oc=5": "2026-12-31T16:50:39+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss": "2026-12-31T16:50:39+00:00",
+  "https://aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss": "2026-12-31T16:50:39+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss": "2026-12-31T16:50:39+00:00"
  },
  "queue": [
   {
@@ -3777,7 +3784,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 76,
+  "calls": 77,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3785,7 +3792,7 @@
   "count": 5
  },
  "last_post_at": "2026-12-31T16:05:53+00:00",
- "last_fetch_at": "2026-12-31T16:25:35+00:00",
+ "last_fetch_at": "2026-12-31T16:50:39+00:00",
  "next_gap_minutes": 115,
  "health": {
   "sources": {
