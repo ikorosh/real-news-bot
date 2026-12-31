@@ -3774,40 +3774,6 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
-  },
-  {
-   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-   "title": "\"Good Enough\" Local Inference on Mac",
-   "summary": "Article URL: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/ Comments URL: https://news.ycombinator.com/item?id=51132881 Points: 116 # Comments: 74",
-   "published": "2026-12-31T14:04:36+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-     "post_url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "بررسی عملکرد و کارایی اجرای مدل‌های هوش مصنوعی به صورت محلی روی مک",
-   "summary_fa": "اجرای مدل‌های هوش مصنوعی به صورت محلی روی سیستم‌های مک، موضوعی است که در گزارش جدیدی به آن پرداخته شده است. این بررسی نشان می‌دهد که با سخت‌افزارهای فعلی اپل، می‌توان به عملکردی «به‌اندازه کافی خوب» برای بسیاری از کاربردهای روزمره دست یافت.\n\nاین گزارش به کاربران کمک می‌کند تا بفهمند چگونه بدون نیاز به سرورهای ابری و با حفظ حریم خصوصی، مدل‌های زبانی را روی سیستم شخصی خود اجرا کنند. این راهکار برای توسعه‌دهندگان و کاربرانی که به دنبال استفاده آفلاین از هوش مصنوعی هستند، بسیار کاربردی است.",
-   "emoji": "💻",
-   "image_prompt": "A minimalist workspace featuring a modern laptop open on a wooden desk. On the screen, a terminal window displays lines of code and a progress bar for an AI model loading. Beside the laptop, a small, abstract sculpture of a brain made of geometric shapes sits on the desk. Soft natural light streams in from a window, casting long shadows. The laptop's trackpad area glows with a soft, pulsating white light, symbolizing the local processing power.",
-   "added_at": "2026-12-31T17:15:51+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
   }
  ],
  "recent_published": [
