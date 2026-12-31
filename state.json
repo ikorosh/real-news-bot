@@ -1,14 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13678": "2026-12-24T00:01:03+00:00",
-  "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0": "2026-12-24T00:01:03+00:00",
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13677": "2026-12-24T00:01:03+00:00",
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV2hrWWt4ZGtsWlprSzBkMTRpRks0aFhFNXNseFBGUm53SmVpN3QyWGl5SFlYT0lvRFNwMGtCaVNhU1Vid0tXbGxLamUyV05MWWpiZlFMaDJXX2JNb0xCY0hfOElQenRKYVlCaGRjR2tFaDBteUU4T3NycEk2OHg2enJfVFNSc3VqbkJlaS0tRFlITGtWdWMxcHlzMFlmbDc0b2Voag?oc=5": "2026-12-24T00:01:03+00:00",
-  "https://pagedout.institute/download/PagedOut_010.pdf": "2026-12-24T00:01:03+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss": "2026-12-24T00:01:03+00:00",
-  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5": "2026-12-24T00:01:03+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss": "2026-12-24T00:01:03+00:00",
   "https://simonwillison.net/2026/Dec/23/datasette-edit": "2026-12-24T00:30:53+00:00",
   "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": "2026-12-24T00:30:53+00:00",
   "https://aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss": "2026-12-24T00:30:53+00:00",
@@ -3754,40 +3746,6 @@
    "message_id": 0
   },
   {
-   "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
-   "title": "Preview iOS apps in Codex Cloud",
-   "summary": "You can now prototype and preview iPhone apps from your iPhone. On desktop or mobile, describe your iOS app idea in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required. Previews support iPhone and iPad app development. On ChatGPT Plus, Pro, or Business plans, select a cloud environment in Codex and start building.",
-   "published": "2026-12-30T22:48:47+00:00",
-   "source_name": "OpenAI YouTube",
-   "tier": "official",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "OpenAI YouTube",
-     "tier": "official",
-     "type": "feed",
-     "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
-     "post_url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 9,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "امکان ساخت و پیش‌نمایش اپلیکیشن‌های iOS در محیط ابری Codex",
-   "summary_fa": "اوپن‌ای‌آی قابلیت جدیدی به Codex Cloud اضافه کرده که اجازه می‌ده بدون نیاز به نصب Xcode، ایده‌های اپلیکیشن‌های آیفون و آیپد رو مستقیماً تو محیط ابری طراحی و پیش‌نمایش کنید. کافیه ایده خودتون رو تو چت بنویسید تا مدل اون رو براتون بسازه و همزمان بتونید باهاش تعامل کنید.\n\nاین ابزار برای مشترکین ChatGPT Plus، Pro و Business در دسترس قرار گرفته و اجازه می‌ده بدون درگیری با تنظیمات پیچیده برنامه‌نویسی، تغییرات رو لحظه‌ای اعمال کنید و خروجی رو ببینید. این قابلیت برای کسانی که می‌خوان سریع پروتوتایپ بسازن یا ایده‌های اپلیکیشن‌شون رو تست کنن، خیلی کاربردیه.",
-   "emoji": "🤖",
-   "image_prompt": "A minimalist workspace featuring a sleek smartphone floating in the center of a 16:9 frame, displaying a wireframe interface of an app. Surrounding the phone are holographic code snippets and floating UI elements like buttons and sliders. A pair of hands is visible from behind, interacting with the air as if manipulating the digital interface. The background is a clean, dark studio space. A glowing core of soft blue light emanates from the center of the smartphone screen, illuminating the surrounding floating elements.",
-   "added_at": "2026-12-30T23:10:41+00:00",
-   "queued_at": "2026-12-30T23:10:41+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model",
    "title": "Xiaomi robots fold 3,294 boxes in 20-hour factory run powered by new foundation model",
    "summary": "Chinese tech giant Xiaomi has unveiled Xiaomi-Robotics-2, its new generalist robot foundation model, designed to...",
@@ -3942,13 +3900,19 @@
    "title_fa": "معرفی مدل Qwen-Image-3.5 برای ویرایش‌های دقیق تصاویر",
    "at": "2026-12-30T20:00:55+00:00",
    "message_id": 117
+  },
+  {
+   "title": "Preview iOS apps in Codex Cloud",
+   "title_fa": "امکان ساخت و پیش‌نمایش اپلیکیشن‌های iOS در محیط ابری Codex",
+   "at": "2026-12-31T00:01:22+00:00",
+   "message_id": 118
   }
  ],
  "posted": {
-  "date": "2026-12-30",
-  "total": 6,
+  "date": "2026-12-31",
+  "total": 1,
   "topics": {
-   "ai_tech": 6
+   "ai_tech": 1
   },
   "edu": 0
  },
@@ -3971,17 +3935,17 @@
   "last_try_at": "2026-12-29T19:50:49+00:00"
  },
  "gemini": {
-  "date": "2026-12-30",
-  "calls": 123,
+  "date": "2026-12-31",
+  "calls": 1,
   "consecutive_failures": 0
  },
  "ai_images": {
-  "date": "2026-12-30",
-  "count": 7
+  "date": "2026-12-31",
+  "count": 1
  },
- "last_post_at": "2026-12-30T20:00:55+00:00",
+ "last_post_at": "2026-12-31T00:01:22+00:00",
  "last_fetch_at": "2026-12-30T23:40:45+00:00",
- "next_gap_minutes": 125,
+ "next_gap_minutes": 112,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4219,6 +4183,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
