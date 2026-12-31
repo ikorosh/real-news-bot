@@ -1,10 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1": "2026-12-24T05:01:17+00:00",
-  "https://zoomit.ir/internet-network/473699-spacex-starlink-ukraine-speed-restrictions-": "2026-12-24T05:01:17+00:00",
-  "https://zoomit.ir/car/473700-tesla-delivers-first-cybercab-buyer": "2026-12-24T05:01:17+00:00",
-  "https://aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss": "2026-12-24T05:01:17+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13683": "2026-12-24T05:30:50+00:00",
   "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DZ1lDdVA4WWtTRkdueEJHaTkyZEJjX2tnSmhXckxlR3VZTGN6ZVl3WGZJc3ZHazN1blJ1ZWpOU01vcThDNjQ3eVFCeDIwM1FrRlNyUGs5V1p4b1pzMmU2UDYzemJJQ0l5SXI3NGhZaDFiOTlJa3Nv?oc=5": "2026-12-24T05:30:50+00:00",
   "https://interestingengineering.com/science/atom-quantum-state-detection-without-light": "2026-12-24T05:30:50+00:00",
@@ -3446,40 +3442,6 @@
   "https://aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss": "2026-12-31T05:01:02+00:00"
  },
  "queue": [
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHE5SEJ5S242b1hHUzRUMFJkNlcyYTNpeU92bmFOQURjRVZQbHlRZmZReUQwTlBBRFNDZzJ1Qk1hVTBMWmlZRUJRT2NOOVdKVnpTMTY2Ui1aSjZoV1JXWVVETUhlenI5RXV0SlVubmVZd1hxTThFMkk1XzA4RlBILUs1OUNLdUR2NFlBN2JxbkhuMzNhWm81aDQtdXg2UkV5YVJOYU9HYW8tNUdP0gGOA0FVX3lxTE1xajYzdUtFXy1oN1NwM2ZDcWJjSGZ2cXlxUUtqZEpVSEZLc1RGWF8zTS1kSkxfN1ZpRWZtMU80T2Z3enZXWllYNDc2MFZyOWt3cmFqRXM3TDE1QkhiYVh6SFRya2o1Sy1wTHoxRWNMekhlR1d3MnNPem90Y05HNGhKZ1dESG1IdzhUdUhFUGRicWNBcHMwaVJMQ3B2OGV1QVVSMnJPVEdZUXRaN0V4bVhrM1FuSS05eldGaHBMZG1sNllVUDFFbDMtRG1Sa256SFpnd3FEUDAyZ0hVREsxeEtQYXBiVl9pd3V4M0NONTc3S1U1WUh0N3NFMTAtaW9JckM5RzQ2aEtXYW9JbDR4NUNPTTBrM1QxQzlpWmprNEVLMzNiZ04xYTV1cng1d2FDYUY3Skcxb0hqVTFGZERobHA4bUhqaTNITkZDWEtuV3otdWtXZGhRX2NGRTJtbllEYXNWSXNyMi0yU0NuSC01T3JPU1VvOTlzeEpuemlZQkdDa0NiQUF2eXRldzR6Q0d3?oc=5",
-   "title": "Alibaba’s New AI Can Edit the Same Image 500 Times Without Losing Details",
-   "summary": "Alibaba’s New AI Can Edit the Same Image 500 Times Without Losing Details ProPakistani",
-   "published": "2026-12-30T16:03:25+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHE5SEJ5S242b1hHUzRUMFJkNlcyYTNpeU92bmFOQURjRVZQbHlRZmZReUQwTlBBRFNDZzJ1Qk1hVTBMWmlZRUJRT2NOOVdKVnpTMTY2Ui1aSjZoV1JXWVVETUhlenI5RXV0SlVubmVZd1hxTThFMkk1XzA4RlBILUs1OUNLdUR2NFlBN2JxbkhuMzNhWm81aDQtdXg2UkV5YVJOYU9HYW8tNUdP0gGOA0FVX3lxTE1xajYzdUtFXy1oN1NwM2ZDcWJjSGZ2cXlxUUtqZEpVSEZLc1RGWF8zTS1kSkxfN1ZpRWZtMU80T2Z3enZXWllYNDc2MFZyOWt3cmFqRXM3TDE1QkhiYVh6SFRya2o1Sy1wTHoxRWNMekhlR1d3MnNPem90Y05HNGhKZ1dESG1IdzhUdUhFUGRicWNBcHMwaVJMQ3B2OGV1QVVSMnJPVEdZUXRaN0V4bVhrM1FuSS05eldGaHBMZG1sNllVUDFFbDMtRG1Sa256SFpnd3FEUDAyZ0hVREsxeEtQYXBiVl9pd3V4M0NONTc3S1U1WUh0N3NFMTAtaW9JckM5RzQ2aEtXYW9JbDR4NUNPTTBrM1QxQzlpWmprNEVLMzNiZ04xYTV1cng1d2FDYUY3Skcxb0hqVTFGZERobHA4bUhqaTNITkZDWEtuV3otdWtXZGhRX2NGRTJtbllEYXNWSXNyMi0yU0NuSC01T3JPU1VvOTlzeEpuemlZQkdDa0NiQUF2eXRldzR6Q0d3?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHE5SEJ5S242b1hHUzRUMFJkNlcyYTNpeU92bmFOQURjRVZQbHlRZmZReUQwTlBBRFNDZzJ1Qk1hVTBMWmlZRUJRT2NOOVdKVnpTMTY2Ui1aSjZoV1JXWVVETUhlenI5RXV0SlVubmVZd1hxTThFMkk1XzA4RlBILUs1OUNLdUR2NFlBN2JxbkhuMzNhWm81aDQtdXg2UkV5YVJOYU9HYW8tNUdP0gGOA0FVX3lxTE1xajYzdUtFXy1oN1NwM2ZDcWJjSGZ2cXlxUUtqZEpVSEZLc1RGWF8zTS1kSkxfN1ZpRWZtMU80T2Z3enZXWllYNDc2MFZyOWt3cmFqRXM3TDE1QkhiYVh6SFRya2o1Sy1wTHoxRWNMekhlR1d3MnNPem90Y05HNGhKZ1dESG1IdzhUdUhFUGRicWNBcHMwaVJMQ3B2OGV1QVVSMnJPVEdZUXRaN0V4bVhrM1FuSS05eldGaHBMZG1sNllVUDFFbDMtRG1Sa256SFpnd3FEUDAyZ0hVREsxeEtQYXBiVl9pd3V4M0NONTc3S1U1WUh0N3NFMTAtaW9JckM5RzQ2aEtXYW9JbDR4NUNPTTBrM1QxQzlpWmprNEVLMzNiZ04xYTV1cng1d2FDYUY3Skcxb0hqVTFGZERobHA4bUhqaTNITkZDWEtuV3otdWtXZGhRX2NGRTJtbllEYXNWSXNyMi0yU0NuSC01T3JPU1VvOTlzeEpuemlZQkdDa0NiQUF2eXRldzR6Q0d3?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "هوش مصنوعی جدید علی‌بابا؛ ویرایش ۵۰۰ باره تصاویر بدون افت کیفیت",
-   "summary_fa": "تیم تحقیقاتی علی‌بابا مدل هوش مصنوعی جدیدی معرفی کرده که اجازه می‌دهد یک تصویر را تا ۵۰۰ بار ویرایش کنید بدون اینکه جزئیات یا کیفیت آن از بین برود. این مدل مشکل رایج مدل‌های قبلی که با هر بار ویرایش باعث تار شدن یا تغییر ناخواسته بافت تصویر می‌شدند را حل کرده است.\n\nاین فناوری برای طراحان و گرافیست‌هایی که نیاز به تغییرات متوالی روی یک سوژه دارند بسیار کاربردی است. با این مدل، ثبات ساختاری تصویر در تمام مراحل ویرایش حفظ می‌شود و خروجی نهایی همچنان شارپ و دقیق باقی می‌ماند.",
-   "emoji": "🎬",
-   "image_prompt": "A digital canvas in a 16:9 frame showing a single portrait being transformed into multiple variations simultaneously. The image is layered like a stack of translucent glass sheets, each showing a slightly different edit of the same subject. A classical statue head is the central subject, appearing consistent across all layers. One specific layer in the middle glows with a vibrant golden accent light, highlighting the precision of the AI editing process.",
-   "added_at": "2026-12-30T17:01:04+00:00",
-   "queued_at": "2026-12-30T17:01:04+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
   {
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc1RlSHV3ZXExcDFvMWZ0b2xvUGdyYTJUeWZTZHJSQnpXeHhqY2xVb2VmaXJkNlV2ejVVVm1OTHRCUFJYc0pCTnJESTJwNWdza1RjeFoySmN2Q1ljaGozd0NRc1Jib2MxWjNnTG9xdHBSdzZObG9vc1NsdEZMTngtdw?oc=5",
    "title": "Kimi Life Science Plugin Enters Early Release",
