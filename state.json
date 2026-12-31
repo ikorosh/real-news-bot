@@ -1,12 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389": "2026-12-24T15:30:45+00:00",
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE14VnZlT1hQaXNEdThMTDBFWlFNekQxazNxQ21KU0ZFV1BxdUw4TEZNOVBCbGhJT3d3eGMwUHJ3VXVOaVVXV3o2NkFCajk5b2xvS01fWU5sTzZvVXJKZ0hmUTB4LXI0ZzByZkoxNWFFN1lFdjM4QWc?oc=5": "2026-12-24T15:30:45+00:00",
-  "https://zoomit.ir/tech/473707-apple-california-teen-account-rules": "2026-12-24T15:30:45+00:00",
-  "https://reddit.com/r/codex/s/Tgrc4tzo4a": "2026-12-24T15:30:45+00:00",
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5": "2026-12-24T15:30:45+00:00",
-  "https://aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss": "2026-12-24T15:30:45+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13691": "2026-12-24T16:01:05+00:00",
   "https://tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges": "2026-12-24T16:01:05+00:00",
   "https://engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first": "2026-12-24T16:01:05+00:00",
@@ -3445,7 +3439,16 @@
   "https://theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719": "2026-12-31T15:01:03+00:00",
   "https://theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713": "2026-12-31T15:01:03+00:00",
   "https://theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707": "2026-12-31T15:01:03+00:00",
-  "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5": "2026-12-31T15:01:03+00:00"
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5": "2026-12-31T15:01:03+00:00",
+  "https://interestingengineering.com/innovation/3d-printed-quadcopter-guiness-world-record": "2026-12-31T15:30:51+00:00",
+  "https://interestingengineering.com/military/us-navy-uss-john-f-kennedy-aircraft-carrier": "2026-12-31T15:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQzk3enZ1cEF1NjFsbjJLM21HSk1lVFpaR2RuVlNOQ0R0SXlLQzFFcE5SX3MtelpQN21BOE1sN1RvcjM3RmYwdTFkVFlVRVdCZ3hEQjBEM0dWeTJUS0ZlQnczTXcxSnVuZTZ4WFV3RjF5TVJBaW5iZVBqN2dFei1WTWF3?oc=5": "2026-12-31T15:30:51+00:00",
+  "https://zoomit.ir/car/474109-tuned-ford-mustang-gtd-1111hp": "2026-12-31T15:30:51+00:00",
+  "https://brendangregg.com/blog//2026-12-29/performance-prompts.html": "2026-12-31T15:30:51+00:00",
+  "https://stopartex.com/ttps": "2026-12-31T15:30:51+00:00",
+  "https://bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss": "2026-12-31T15:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5": "2026-12-31T15:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlhnWFpMSDZJS1NRcV9uMlNpVnN2dGFMaDlKS0xZY25ZNE50UEVhSGJ3TG5pdEluUHdxWkticWI3bGZMZC1GQjJBSV8xUVlyMFhJbTBlX0ZuY3UyaUR5ekFPdHp5Z3ZOWkFnWW82R0JVYWtKZjdzV3lPN1l0bmxYc2wyQ3RrNm9POFozbUVEenlqZHB4b2RTYjJkNUVZM1FQeEg3clhR?oc=5": "2026-12-31T15:30:51+00:00"
  },
  "queue": [
   {
@@ -3578,6 +3581,40 @@
    "image_prompt": "A sleek, minimalist server rack standing in a dark, high-tech laboratory. In front of it, a classical marble bust of a thinker is positioned, with its back to the viewer. Floating in the air around the bust are complex geometric wireframe diagrams and mathematical equations representing engineering problems. A single, intense glowing core of light pulses from the center of the server rack, casting long, sharp shadows across the floor, symbolizing the raw processing power of the new AI model.",
    "added_at": "2026-12-31T14:30:57+00:00",
    "queued_at": "2026-12-31T14:30:57+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQzk3enZ1cEF1NjFsbjJLM21HSk1lVFpaR2RuVlNOQ0R0SXlLQzFFcE5SX3MtelpQN21BOE1sN1RvcjM3RmYwdTFkVFlVRVdCZ3hEQjBEM0dWeTJUS0ZlQnczTXcxSnVuZTZ4WFV3RjF5TVJBaW5iZVBqN2dFei1WTWF3?oc=5",
+   "title": "Agnes 3.1 Pro launches with open weights, a Qwen base and 345 GB of GPU memory",
+   "summary": "Agnes 3.1 Pro launches with open weights, a Qwen base and 345 GB of GPU memory Pasquale Pillitteri",
+   "published": "2026-12-31T12:10:37+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQzk3enZ1cEF1NjFsbjJLM21HSk1lVFpaR2RuVlNOQ0R0SXlLQzFFcE5SX3MtelpQN21BOE1sN1RvcjM3RmYwdTFkVFlVRVdCZ3hEQjBEM0dWeTJUS0ZlQnczTXcxSnVuZTZ4WFV3RjF5TVJBaW5iZVBqN2dFei1WTWF3?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQzk3enZ1cEF1NjFsbjJLM21HSk1lVFpaR2RuVlNOQ0R0SXlLQzFFcE5SX3MtelpQN21BOE1sN1RvcjM3RmYwdTFkVFlVRVdCZ3hEQjBEM0dWeTJUS0ZlQnczTXcxSnVuZTZ4WFV3RjF5TVJBaW5iZVBqN2dFei1WTWF3?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "مدل هوش مصنوعی Agnes 3.1 Pro با وزن‌های باز منتشر شد",
+   "summary_fa": "مدل جدید Agnes 3.1 Pro معرفی شده که بر پایه معماری Qwen ساخته شده و به صورت متن‌باز در دسترس قرار گرفته. این مدل برای اجرا به ۳۴۵ گیگابایت حافظه گرافیکی نیاز داره که نشون می‌ده با یک مدل بسیار سنگین و قدرتمند طرف هستیم.\n\nاین مدل با وزن‌های باز (Open Weights) منتشر شده تا توسعه‌دهنده‌ها بتونن از اون در پروژه‌های خودشون استفاده کنن. با توجه به استفاده از پایه Qwen، انتظار می‌ره در پردازش متن و کارهای پیچیده عملکرد خیلی خوبی داشته باشه.",
+   "emoji": "🤖",
+   "image_prompt": "A massive, glowing digital brain structure floating in a dark, server-filled room. The brain is composed of intricate, interconnected golden neural pathways. In the foreground, a silhouette of a person sits at a desk with multiple monitors, their hands hovering over a keyboard. The central core of the digital brain glows with a bright, intense amber light, illuminating the surrounding server racks and cables. The composition is wide, emphasizing the scale of the hardware required to run the model.",
+   "added_at": "2026-12-31T15:30:51+00:00",
+   "queued_at": "2026-12-31T15:30:51+00:00",
    "attempts": 0,
    "photo_sent": false,
    "reviewed": false,
@@ -3776,7 +3813,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 69,
+  "calls": 71,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3784,7 +3821,7 @@
   "count": 4
  },
  "last_post_at": "2026-12-31T13:40:42+00:00",
- "last_fetch_at": "2026-12-31T15:01:03+00:00",
+ "last_fetch_at": "2026-12-31T15:30:51+00:00",
  "next_gap_minutes": 112,
  "health": {
   "sources": {
@@ -3957,7 +3994,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
@@ -4013,7 +4050,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
