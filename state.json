@@ -1,13 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13683": "2026-12-24T05:30:50+00:00",
-  "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DZ1lDdVA4WWtTRkdueEJHaTkyZEJjX2tnSmhXckxlR3VZTGN6ZVl3WGZJc3ZHazN1blJ1ZWpOU01vcThDNjQ3eVFCeDIwM1FrRlNyUGs5V1p4b1pzMmU2UDYzemJJQ0l5SXI3NGhZaDFiOTlJa3Nv?oc=5": "2026-12-24T05:30:50+00:00",
-  "https://interestingengineering.com/science/atom-quantum-state-detection-without-light": "2026-12-24T05:30:50+00:00",
-  "https://newatlas.com/technology/food-scraps-fungi-build-homes-martians": "2026-12-24T05:30:50+00:00",
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZenZna01EZGJ2Q2xBQmsyY2R5V2lXVnoyT1lTNzE5T2l2NXh5VFNKYUZEMU9nTmtJUUsyRjRfdDVEUVhQczF1T2xfT3NOOGpfTC11NzRmWHY?oc=5": "2026-12-24T05:30:50+00:00",
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5": "2026-12-24T05:30:50+00:00",
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGFfbVlCX2U5bXBBazRPRWFEbkl6TEo0UmRXNzBJM1NMUTZvZURWSHdUWlVXZUV0ejRYb1hHTno0VjdwLXoxbTcwU2hOdURvTmNTbklubVFKdFR4bWhUUkRMMl9xclF6QUtsYmc4S0t0ZFF4WkJSNmQ3bUZrQWtlXzdNcU94R0EwNkJ6eEE1TjFmanFQZDBDRjlpWXFXdw?oc=5": "2026-12-24T05:30:50+00:00",
   "https://interestingengineering.com/energy/edible-noodle-shaped-battery-medical-devices": "2026-12-24T06:01:04+00:00",
   "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xRzVyV19yaGdFLTVMdFlnS3dRSlN4ZTYtQXNHa1ROV2ZCOGpJR0YzWDg5MVFNNzh3ZEptZU9VSXBQOG5jcGdjWGZSclpVaUpqeVNVYWF2cjVYcjZ6Q2xkV0lkQ2RBcldrSllNTnBDdXV5eWFJUTNBTU9R0gGOAUFVX3lxTE0xam1KQ1pXc1N0VWNOZEJBRzhCdkxMZzQ2VTc1YlJhV3N2ZXItWHVJbVZvMUwzVkstbjhtTDQ3Z3VobDc3RzFRLUFOWFBfSXVrdVQ0RFFsR1hyWGdJeXVoTlp6THZHQlJ6aEw1NGhETGNNSVlFTnd0d1NhcnktN0w2OFRVVkFqMlk4cTRtR1E?oc=5": "2026-12-24T06:01:04+00:00",
   "https://digiato.com/car-news/tesla-delivers-first-cybercab-private-customer": "2026-12-24T06:01:04+00:00",
@@ -3439,7 +3432,19 @@
   "https://interestingengineering.com/military/us-air-force-c130j-crashworthy-seat-kits-procurement": "2026-12-31T05:01:02+00:00",
   "https://interestingengineering.com/innovation/graphite-patterns-atomic-scale-current-flow-kaist": "2026-12-31T05:01:02+00:00",
   "https://interestingengineering.com/military/vietnam-domestically-built-helicopter-first-flight": "2026-12-31T05:01:02+00:00",
-  "https://aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss": "2026-12-31T05:01:02+00:00"
+  "https://aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss": "2026-12-31T05:01:02+00:00",
+  "https://engadget.com/2360764/trump-signs-death-bets-act": "2026-12-31T05:30:52+00:00",
+  "https://zoomit.ir/zoomplus/474158-taiwan-f16-jets-collide-arizona-airport": "2026-12-31T05:30:52+00:00",
+  "https://digiato.com/car-news/trump-signs-chinese-car-ban-2042-copper-tariffs": "2026-12-31T05:30:52+00:00",
+  "https://computerplease.dev": "2026-12-31T05:30:52+00:00",
+  "https://bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss": "2026-12-31T05:30:52+00:00",
+  "https://aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss": "2026-12-31T05:30:52+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general?traffic_source=rss": "2026-12-31T05:30:52+00:00",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5": "2026-12-31T05:30:52+00:00",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUUJpaGI2aGFRcGxtZkpQVU02Zm9HUmx1dGZxaTlzX2E1dWduSDBCX2ZiWURxVUcycEV0b0txeFpGUlNJY1lRM0tyaHhBUlc3Q0Rlenc0WlhNcDJ1WXhlQjF0S2VINWEwdk43WEdnMTVCRFRycEo2eWhFMURFbjc1ZW1CWWhURzIyVFJEVEY4MA?oc=5": "2026-12-31T05:30:52+00:00",
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMFNST2R1V25CMWdRb3c2cXpBWkNmU0JlQW0zdlNRS20tNVZKb3hUVFhsblFYZV9KUVJoamVqd1FuS1F2aXZkZWhQZWdqOFBENXFxaGljcVBjaXEwbnpPa1FtNHBxZEx0T1AyZzI4ZHR6ejk5dllzckdtYjFEMHlnamZNYTh1WEVZWDdKNDVaU3dSZjI1dlE?oc=5": "2026-12-31T05:30:52+00:00",
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlAyczI1YzRJWUxseV9xdkt0VnlJX2I2cDhHNDlqc0hIZ0lzeTNEQU85ZjlNdGVpRWZZWTdaZWZfRFNtZ25iVkRuNThSZzlacFpheGJ2YkY5Wm1wNFFOLVlLZFlCWHlISmZMV05rdXA2Ni03SnV1X1QwcWJWbkhaT2psNUZvX3pPTHAyS1ptZk9xWDI4S2dvVEVBcVlibGNyakk0THpQUm1wcHdkWlh3NnZB?oc=5": "2026-12-31T05:30:52+00:00",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1kxZEU2Y3dhRHB0N0pvOUhITno0dE5ESzBjSHVib1AxRE1tc2NRaWZaUW15c09OLXdJX1RaOXNVUV9DS1hZZkJaQ09LdjdFRHVDaTEzV1ZuSzVVNmZBVU5QcFdKd0RkbHJfYkVHMEs0ZVBqWjdtdGl2R04wTlBReWZ3X2wtMEN3eWl4M1ZFa0tDS0R4akd1WldwVTlHR1ZDbFotcFcySmpXUHFhTU9zd2poZllTZw?oc=5": "2026-12-31T05:30:52+00:00"
  },
  "queue": [
   {
@@ -3683,6 +3688,40 @@
  ],
  "waiting": [
   {
+   "url": "https://computerplease.dev/",
+   "title": "Computer, Please",
+   "summary": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 106 # Comments: 39",
+   "published": "2026-12-31T01:19:32+00:00",
+   "source_name": "Hacker News",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://computerplease.dev/",
+     "post_url": "https://computerplease.dev/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "معرفی ابزار Computer Please برای کنترل هوشمند سیستم با دستورات صوتی",
+   "summary_fa": "پروژه جدید Computer Please ابزاری کاربردی برای تعامل مستقیم با سیستم‌عامل از طریق دستورات صوتی و متنی است. این ابزار به کاربران اجازه می‌دهد تا بدون نیاز به کلیک‌های دستی، کارهای مختلفی را در محیط دسکتاپ به هوش مصنوعی بسپارند تا سیستم به صورت خودکار آن‌ها را انجام دهد.\n\nاین پروژه که به صورت متن‌باز ارائه شده، برای کسانی که می‌خواهند فرآیندهای تکراری را خودکار کنند یا تعامل سریع‌تری با کامپیوتر داشته باشند، بسیار مناسب است. برای استفاده از آن می‌توانید به مخزن گیت‌هاب این پروژه مراجعه کنید و با نصب پیش‌نیازهای اعلام شده، آن را روی سیستم خود اجرا کنید.",
+   "emoji": "🛠",
+   "image_prompt": "A wide 16:9 shot of a clean, modern desk setup with a computer monitor displaying a terminal interface with glowing code lines. In front of the screen, a pair of hands is typing on a mechanical keyboard, while a sleek, minimalist microphone stands nearby. The scene is symbolic of human-computer interaction, with light streaks emanating from the center of the screen, representing the flow of commands. The monitor screen is the only element that glows with a soft, vibrant blue accent color.",
+   "added_at": "2026-12-31T05:30:52+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
+  {
    "url": "https://www.tgk.dev/",
    "title": "Terminal Graphics Kit",
    "summary": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 100 # Comments: 54",
@@ -3872,7 +3911,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 15,
+  "calls": 18,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3880,7 +3919,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-31T00:01:22+00:00",
- "last_fetch_at": "2026-12-31T05:01:02+00:00",
+ "last_fetch_at": "2026-12-31T05:30:52+00:00",
  "next_gap_minutes": 112,
  "health": {
   "sources": {
@@ -3945,15 +3984,15 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 2,
-    "alerted": false
-   },
-   "DeepMind YouTube": {
     "failures": 0,
     "alerted": false
    },
+   "DeepMind YouTube": {
+    "failures": 1,
+    "alerted": false
+   },
    "NVIDIA YouTube": {
-    "failures": 3,
+    "failures": 4,
     "alerted": false
    },
    "Tesla YouTube": {
@@ -3961,7 +4000,7 @@
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 4,
+    "failures": 0,
     "alerted": false
    },
    "The Verge": {
@@ -4109,7 +4148,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
