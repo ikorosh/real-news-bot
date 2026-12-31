@@ -3428,40 +3428,6 @@
  },
  "queue": [
   {
-   "url": "https://interestingengineering.com/ai-robotics/unitree-g1-humanoid-learns-ball-in-cup-trick",
-   "title": "Video: Unitree humanoid learns ball-in-cup trick in under 24 hours, makes 100 catches",
-   "summary": "A Unitree G1 humanoid robot has learned to swing a ball on a string and...",
-   "published": "2026-12-31T09:56:26+00:00",
-   "source_name": "Interesting Engineering",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Unitree-humanoid-robot.jpg",
-   "sources": [
-    {
-     "name": "Interesting Engineering",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://interestingengineering.com/ai-robotics/unitree-g1-humanoid-learns-ball-in-cup-trick",
-     "post_url": "https://interestingengineering.com/ai-robotics/unitree-g1-humanoid-learns-ball-in-cup-trick"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "ربات انسان‌نمای Unitree G1 یاد گرفت بازی توپ و فنجان رو در کمتر از یک روز انجام بده",
-   "summary_fa": "ربات انسان‌نمای G1 محصول شرکت Unitree تونسته در کمتر از ۲۴ ساعت یاد بگیره چطور بازی سخت توپ و فنجان رو انجام بده. این ربات با استفاده از الگوریتم‌های یادگیری تقویتی، حرکات دستش رو طوری تنظیم کرده که تونسته ۱۰۰ بار پشت سر هم توپ رو داخل فنجان بندازه.\n\nاین دستاورد نشون می‌ده که چطور ربات‌های انسان‌نما دارن در هماهنگی حرکات دست و چشم و یادگیری مهارت‌های فیزیکی پیچیده پیشرفت می‌کنن. این ربات با تکرار مداوم و اصلاح خطاها در محیط شبیه‌سازی و دنیای واقعی، به این سطح از دقت رسیده که برای کارهای ظریف آینده خیلی مهمه.",
-   "emoji": "🦾",
-   "image_prompt": "A sleek humanoid robot torso and arm standing in a bright laboratory setting, holding a small cup with a ball attached by a string. The robot's mechanical joints are visible, showing intricate wiring and metal plates. In the background, a blurred computer screen displays complex motion tracking graphs and data points. The robot's hand is frozen in a precise catching motion. The ball attached to the string glows with a soft, intense accent light, symbolizing the successful capture and the precision of the movement.",
-   "added_at": "2026-12-31T10:01:06+00:00",
-   "queued_at": "2026-12-31T10:01:06+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://digiato.com/robotics/xiaomi-robotics-2-foundation-model-unveiled",
    "title": "ربات‌های شیائومی با مدل هوش مصنوعی جدید در ۲۰ ساعت ۳۲۹۴ جعبه تا کردند [تماشا کنید]",
    "summary": "این مدل می‌تواند وظایف جدید را بدون نیاز به آموزش دوباره در محیط‌های واقعی و ناآشنا انجام دهد. The post ربات‌های شیائومی با مدل هوش مصنوعی جدید در ۲۰ ساعت ۳۲۹۴ جعبه تا کردند [تماشا کنید] appeared first on دیجیاتو .",
@@ -3759,13 +3725,19 @@
    "title_fa": "مدل هوش مصنوعی Grok 5 معرفی شد؛ ادعای شکست رقبا در آزمون‌های مهندسی",
    "at": "2026-12-31T16:05:53+00:00",
    "message_id": 122
+  },
+  {
+   "title": "Video: Unitree humanoid learns ball-in-cup trick in under 24 hours, makes 100 catches",
+   "title_fa": "ربات انسان‌نمای Unitree G1 یاد گرفت بازی توپ و فنجان رو در کمتر از یک روز انجام بده",
+   "at": "2026-12-31T18:05:35+00:00",
+   "message_id": 123
   }
  ],
  "posted": {
   "date": "2026-12-31",
-  "total": 5,
+  "total": 6,
   "topics": {
-   "ai_tech": 5
+   "ai_tech": 6
   },
   "edu": 0
  },
@@ -3789,16 +3761,16 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 80,
-  "consecutive_failures": 1
+  "calls": 81,
+  "consecutive_failures": 2
  },
  "ai_images": {
   "date": "2026-12-31",
-  "count": 5
+  "count": 6
  },
- "last_post_at": "2026-12-31T16:05:53+00:00",
+ "last_post_at": "2026-12-31T18:05:35+00:00",
  "last_fetch_at": "2026-12-31T17:40:54+00:00",
- "next_gap_minutes": 115,
+ "next_gap_minutes": 146,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4036,6 +4008,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
