@@ -1,10 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZXzZudnBmYVRWWFF0YU5DZDlhM1owMC1xM3plSU11UmVKaWN2NjhZYXZsdTJrc05reHRtTEhEcnpCNDJhbHlkYWRfWndmV0tOTl9sNjBHdkdUQ1IwUUlhRWR6SFR6WjFEbEZFS0hveHZQM3hSTVE?oc=5": "2026-12-24T08:00:55+00:00",
-  "https://digiato.com/security/cloudflare-3000-percent-jump-ai-cyberattacks": "2026-12-24T08:00:55+00:00",
-  "https://zoomit.ir/mobile/473703-why-apple-scaled-back-iphone-redesign": "2026-12-24T08:00:55+00:00",
-  "https://fermionresearch.com/research/neutrino-2": "2026-12-24T08:00:55+00:00",
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNek1UU2lURUF6T1lKbkFQZEdJdkVhdTRyN2h6ZERpZU02cWo4VEFZMlRZSFBMZjFYYmFZVnAwTUNQUVlNTXpmQlVyZG15aHYzU1luaXIwMThldEpTcUZmMzZ0TXNJcW9DUWJiX1lTaE05d0RsY05xYTcxRmdoNmRNS1AzWFVRd2ZUQlFIQTI5Wk5iZw?oc=5": "2026-12-24T08:30:49+00:00",
   "https://interestingengineering.com/energy/us-air-force-installs-70-kw-solar-system": "2026-12-24T08:30:49+00:00",
   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kOVl2U05wNG5UeG9BM3hlTFJUSG82Z1VHYzc4R3QzN3BhMC1wUXlTV2tEeWR1X19fMHN3T012em05VmZlTllpY285TG5BNGlPY0RQRWFnN2F1NWRydW92ZmtlcU1qR21lWkUxbklKOGFqYmRRWVE?oc=5": "2026-12-24T08:30:49+00:00",
@@ -3451,7 +3447,13 @@
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSDBQWkRIUkdESTdCLUJlQTJTdS1QS3hBRnRKMnZZRTAxZy1UM0ZDZy1PdjJUVXhqNHozbDdjSHhxZzJqZWFUVU5NRGx2clhwaGpKMUNUVG5WNWduaDdBbjRyeGVkci12V1k2SWV2S1lZT2lYZlE3YWRua1hKSTFBeVZLQ3ZBYUFYbHBjVnMyTC1jVWZWZmd6V09KbDREcTVJWVZCcmhGXzRTbEZmX0VZT213R2hPS2haSWc?oc=5": "2026-12-31T07:30:53+00:00",
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5": "2026-12-31T07:30:53+00:00",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxPTDhrd2JMY2NWeFFZRUstUkF1c0dLN0ZLVVdReE13c2gtV2J0d2FORTZqV3o3VVlkYVREdnE3MnRQRUVkTUx3V2xPUDcxMEdoeHJ0Vk5vMGtvSXRZVm9oclJPTlNkUXROSE9xbWhPNDJZWGdRam5MbVY3T0ppcERJNzVWR3lWeXFaNDM4WWhBMTE1dl9udVJyb0NxQVl4Zw?oc=5": "2026-12-31T07:30:53+00:00",
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxNQmVHMWFyZS1HMmNhU0FfVnlyOGdxbEp5SDRraGVsMmNRNUhnVnNURnVVMDExMzhOeTdzV2kySVNvWENGRWt4dW1WSEctWnEtckE4WVJWUEI1S0tnTFdpV1pya2QwbGRZbVBlMkJQY0hxSE54UmtVcFgzQ1R2Zm80OHFOQXNlbkYtQWxqNHRfZUxlQlptaWswSnJRcW8xdw?oc=5": "2026-12-31T07:30:53+00:00"
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxNQmVHMWFyZS1HMmNhU0FfVnlyOGdxbEp5SDRraGVsMmNRNUhnVnNURnVVMDExMzhOeTdzV2kySVNvWENGRWt4dW1WSEctWnEtckE4WVJWUEI1S0tnTFdpV1pya2QwbGRZbVBlMkJQY0hxSE54UmtVcFgzQ1R2Zm80OHFOQXNlbkYtQWxqNHRfZUxlQlptaWswSnJRcW8xdw?oc=5": "2026-12-31T07:30:53+00:00",
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdzJWTWdwbGZnemdfc0I5SC1BOXNKd2ptTm1IY1F0ck1kYmc1MjVwNHo2a1hIbENLVWJqWEJQcURJQ1REZmxyNUJPSXgzRTRiMEV3SjQ4R3RETFozOVZWSkJ3c29ibG0yRENGMlBBbnVrbE51NHFQSTNIalZOWDJoaTRFSm15ampGT0dGLWdrLUhoQ2dkX3J2LVNvVFJQQ0FVdXpSUHNYNjU0QQ?oc=5": "2026-12-31T08:01:00+00:00",
+  "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWt1clVZRjlXeTAtajFYbW1DZm15dk5QNkFRUzIzMUhvOTBYRk9jS0FfRWF3a1RiOWYzbVhlRDZKTlh1YUx3S3NDX29XVWlIS1E5Q3NZd1J2RUVJZGJMRnkweHAxRkxCeFR5U3BtTlg5N21zaGhsaDRoRTVFRmhtNHpoQUhwYTNzVWUxdHByd1M2Smh4Qk9GNjRkd01QaXJURXR2aHNBMjNSaXc4Z2ZXOXo5djRWQmNHYXl4dDRCVnZnVUk2VjZIZWdOYlI?oc=5": "2026-12-31T08:01:00+00:00",
+  "https://digiato.com/astronomy/earth-closest-point-sun-perihelion-january-2": "2026-12-31T08:01:00+00:00",
+  "https://digiato.com/mobile/honor-play-90-pro-specs-price": "2026-12-31T08:01:00+00:00",
+  "https://aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss": "2026-12-31T08:01:00+00:00",
+  "https://aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss": "2026-12-31T08:01:00+00:00"
  },
  "queue": [
   {
@@ -3850,7 +3852,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 27,
+  "calls": 29,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3858,7 +3860,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-31T00:01:22+00:00",
- "last_fetch_at": "2026-12-31T07:30:53+00:00",
+ "last_fetch_at": "2026-12-31T08:01:00+00:00",
  "next_gap_minutes": 112,
  "health": {
   "sources": {
@@ -3891,7 +3893,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3923,23 +3925,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 4,
+    "failures": 0,
     "alerted": false
    },
    "The Verge": {
@@ -4083,7 +4085,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
