@@ -3424,7 +3424,13 @@
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5": "2026-12-31T22:40:43+00:00",
   "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTk5LNFpMTXVnSjlTb3c1THc4YTRqOEJiTURleGMzWE1fVzFwaEhhUXdaX0hpY0lxc0c5ejFXcFdSdFJhdzJ5eXhHRDg4azZ6X3IydWJ1TzhjSWRLc3ItN1dOVXhRZHJTZGZVZE9iS29pb2tUWjYyQVVOXzFuN2JpZ25XakE0SThKRzZGWHpCYTRUWE43c1U0eGIxcWY2Y2lfU1lIeE5PYVJwRGdKN2VzcEMzdENSS3c1YXJKYlB0blNKNWh0SFp0el9FbnpMek5iYW50bDNhd2NuZmVHb0s5OUlXcHo4VHpFQ3VraEFhYVg1YTBXRXk2VEJkdVFiZDV3enRpLWF5bnNXOXNxWmc?oc=5": "2026-12-31T23:10:45+00:00",
   "https://zoomit.ir/zoomplus/474206-new-login-page-help": "2026-12-31T23:10:45+00:00",
-  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNFdycnRwWEFNQURtRFVqZFhRVG9aZHRybXA4N3hWdW5IZnd5Q0c3RzFIWlFYVkc1bjZtc0NqY0pCOHYxaE5kTGtyU2VYVkZRTlBGelEwN21hRFBtM3hqRmQ5QmRLcnkxNFNwWngydkFMa2c2eHZDNXVBSmFvLWw2YUxMSEg?oc=5": "2026-12-31T23:10:45+00:00"
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNFdycnRwWEFNQURtRFVqZFhRVG9aZHRybXA4N3hWdW5IZnd5Q0c3RzFIWlFYVkc1bjZtc0NqY0pCOHYxaE5kTGtyU2VYVkZRTlBGelEwN21hRFBtM3hqRmQ5QmRLcnkxNFNwWngydkFMa2c2eHZDNXVBSmFvLWw2YUxMSEg?oc=5": "2026-12-31T23:10:45+00:00",
+  "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2": "2026-12-31T23:40:41+00:00",
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CT1RmdVVpSVBQZl9HbjVuVHhGOTFIdW1SREdhVkFYbjVrTFdPZHB3NWl5a044OWowMHlOcHdORXRTS1NUME0zem55WUZTMTJhX0poc1BMbmc4dw?oc=5": "2026-12-31T23:40:41+00:00",
+  "https://zoomit.ir/ai-articles/474162-us-agencies-warn-cryptography-risks": "2026-12-31T23:40:41+00:00",
+  "https://bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss": "2026-12-31T23:40:41+00:00",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS1JFQ0tsSXdtMHRXaDdBM2MxeFkwZm16TGxmVi1saXhzZ0hBdV9NNEIzLV9Id2dhRnRtTERuRVFYWFBLaEcwYnZpYUpuRGxvNFVTZWY5ZEY3anRpRTNJc3E0WUNTQVl4aUxFV0U2XzQzRnNWRUFfZmcySFdiNldJVFBCNk9VZnFvcGc?oc=5": "2026-12-31T23:40:41+00:00",
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcGMzbExRYWJ5aFd4X2c3SWZBTHl0NEczRmpnM0Uxa0dyenllQ0Jncm1rU21IVXEzY0Z4bGc1aXd1YzF1YmdVMWE4Vi05LVBfZlVJUzJteU55Q25UbGlHLUtjdVM3cVhUQkRGT2h5a2JudTQyLWI5MG1MZU9OMjVHQWtCYWlHQjVzcGNQT0tDWm9EdFJGUGc?oc=5": "2026-12-31T23:40:41+00:00"
  },
  "queue": [
   {
@@ -3930,7 +3936,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 105,
+  "calls": 106,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3938,7 +3944,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-31T20:35:39+00:00",
- "last_fetch_at": "2026-12-31T23:10:45+00:00",
+ "last_fetch_at": "2026-12-31T23:40:41+00:00",
  "next_gap_minutes": 145,
  "health": {
   "sources": {
