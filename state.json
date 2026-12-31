@@ -3423,7 +3423,16 @@
   "https://aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss": "2026-12-31T21:10:43+00:00",
   "https://aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss": "2026-12-31T21:10:43+00:00",
   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVVlEc1ZZTjBnZndfdF9mWFhUdnB6YV94cTJBQ3VLN1lLTlB4VXd6TzFVSERaVTMzRFdYZlNBQ2JzRGx5QWNobWIyLUR0UHU4TUNNZXpYTXNhd1VoQzRrR1FxWmZ4Z1FmelBLMDZKODc2VWF0N0ZQbU5DQnlTQU12TVRGbWJkUzJQcVRCc1czNUo2NFplVE90UzJ3X0otOWRNdGFfcFFpRURNa0VJMFBmTFlPbHJBSjhxWVJ0b3NSeU5TaWF5d0szTg?oc=5": "2026-12-31T21:10:43+00:00",
-  "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3RSc0M4Rk5TckdVT1M4MjV3clplWFpGVWRBMHFvZ2JvMTZ1cFpZYmFpY3hOaG1JMXBGU0JqTTlldF90cngwam1BVVljZnBsZTRfY1FNeXZ1dVl5YlFydzhobjFoRzJTTVJtYURjWnZRUXV0SWlwdDV6ajlVVEVRS0pIV1plb1ZYSmUtUA?oc=5": "2026-12-31T21:10:43+00:00"
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3RSc0M4Rk5TckdVT1M4MjV3clplWFpGVWRBMHFvZ2JvMTZ1cFpZYmFpY3hOaG1JMXBGU0JqTTlldF90cngwam1BVVljZnBsZTRfY1FNeXZ1dVl5YlFydzhobjFoRzJTTVJtYURjWnZRUXV0SWlwdDV6ajlVVEVRS0pIV1plb1ZYSmUtUA?oc=5": "2026-12-31T21:10:43+00:00",
+  "https://youtube.com/shorts/vJE5E90adWM": "2026-12-31T21:40:46+00:00",
+  "https://therobotreport.com/is-your-organization-ready-for-robots": "2026-12-31T21:40:46+00:00",
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1MXJVUUVjZm9uQXY4ejRiWGRDWW1kcW4xakhCNjBtVkZnRTdGWEY4R3dPNGw0X2V2WE9sNXNhYTFIVm5weU1UdmQ2alFSMXJULVQzOHprTFU0STVidGFKbTN3VQ?oc=5": "2026-12-31T21:40:46+00:00",
+  "https://theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770": "2026-12-31T21:40:46+00:00",
+  "https://packages.ubuntu.com": "2026-12-31T21:40:46+00:00",
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFFqM0RSVkJtN1lzaE96UE91QVBwd1BScWUyRE9XR09NNkhsUlpnZElzWmFBa3NwcHpUUzMzd0hUZDRiSmx6RHVidEkzMXpqSmk0NVVTQkdHUHp6empVeTVFeHZnTi1UX3BST1FtTnpxaV9aR05uSEZ2VGFFWVpjSmNEU3dXRldqUHk3R2dJNlJuUkE1MzRIUkI4R0lWNUV4LXc?oc=5": "2026-12-31T21:40:46+00:00",
+  "https://bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss": "2026-12-31T21:40:46+00:00",
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ0o4V2NUNDBlVUpmYWZCeldTZ00yemNDWnNWTm5DaVA1bGxsdGhfdDZPWWhIWTB0M1NXUkhWN25zcmdSQ2dmYkVyd1U4UXZNX2YxdkZ6WFhzc3MxcjVfdWR0S01yNXVsLTdTSEFZbFFtM24xLW91eHlfNG9JSk1RQ3F0MU4wUQ?oc=5": "2026-12-31T21:40:46+00:00",
+  "https://bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss": "2026-12-31T21:40:46+00:00"
  },
  "queue": [
   {
@@ -3945,7 +3954,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 98,
+  "calls": 99,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3953,7 +3962,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-31T20:35:39+00:00",
- "last_fetch_at": "2026-12-31T21:10:43+00:00",
+ "last_fetch_at": "2026-12-31T21:40:46+00:00",
  "next_gap_minutes": 145,
  "health": {
   "sources": {
