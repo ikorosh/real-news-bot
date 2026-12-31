@@ -3444,7 +3444,11 @@
   "https://news.google.com/rss/articles/CBMimwFBVV95cUxORjZWVDlMV3B5Y0hnY2d3aVZZQTRuVEFvYnQ0czBpTU81TUJrRVpqSUlvcTc1elBxc2tRa2VBUFA0RHNwR2RHMU1sLVhHRjAtUUhVZi1YaC1kUXE1N2hnZm1SdG80MzNrb0VFaG4xWGpuSlZZZHBMdzRTeFNjWldDdU9BUlNzbEtwTmM1ZXVHeFRtSmh0VmpJZnNscw?oc=5": "2026-12-31T00:40:45+00:00",
   "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV3loM19OMl9xRkgtVmlTeXBwd0Y2bzB3b29oQXhVUS1WN29mTG41dXhXQW5HYzNoWkY2dkZ2dGM3aVRGRGg1c3JEXzlpdEVJVmRCQlEyR0t3d1ZwRWNrYlFKV0I0RUFZQU4xZVpEQ2hOU0lQNm50TnFuVEpMSkxreUwzTk5BcWNhZ0VOWDV4QQ?oc=5": "2026-12-31T00:40:45+00:00",
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV0JvaE44UWlwVl8wLTNNVlphbXRMdVVlRDUwak01UmdHX2VFZHdlSDI1OERNNFBDbjRKYW9HRTZiWDhCdnNVdUFqdWF5QzFKazFGNk1uZDRFWG9mQmpYOWRIQy1DM0liUzZpaDVPdmFQc2FsNzliUjZpMV9TSTU0OVF2OXBWdFpXZ055S0V6LVRfcld5VWRZ?oc=5": "2026-12-31T00:40:45+00:00",
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3IzTHlzNENHbDFYUy1PYV9iX29kS3hxdXlPQVlBTFMxWGdjWUxjT2haN3RSa01lcW1Ma3hFVGNnYkh4RVA4eDFTeTNSOE1JRG5paHRDeWM2dTQtdXdvU0M5Yzh1Z0xHRmFPVDBzUURfQzN5NHZiTFE5eVNTWHJQVF9NNGMzNDR5YnVDejhuMmgtWEhGMkNrVWdvVE1kZS14dFQtLWZsNzRDZw?oc=5": "2026-12-31T00:40:45+00:00"
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3IzTHlzNENHbDFYUy1PYV9iX29kS3hxdXlPQVlBTFMxWGdjWUxjT2haN3RSa01lcW1Ma3hFVGNnYkh4RVA4eDFTeTNSOE1JRG5paHRDeWM2dTQtdXdvU0M5Yzh1Z0xHRmFPVDBzUURfQzN5NHZiTFE5eVNTWHJQVF9NNGMzNDR5YnVDejhuMmgtWEhGMkNrVWdvVE1kZS14dFQtLWZsNzRDZw?oc=5": "2026-12-31T00:40:45+00:00",
+  "https://tgk.dev": "2026-12-31T01:10:56+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss": "2026-12-31T01:10:56+00:00",
+  "https://aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss": "2026-12-31T01:10:56+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss": "2026-12-31T01:10:56+00:00"
  },
  "queue": [
   {
@@ -3788,7 +3792,42 @@
    "message_id": 0
   }
  ],
- "waiting": [],
+ "waiting": [
+  {
+   "url": "https://www.tgk.dev/",
+   "title": "Terminal Graphics Kit",
+   "summary": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 100 # Comments: 54",
+   "published": "2026-12-30T19:51:05+00:00",
+   "source_name": "Hacker News",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://www.tgk.dev/",
+     "post_url": "https://www.tgk.dev/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "معرفی Terminal Graphics Kit برای نمایش گرافیک در محیط ترمینال",
+   "summary_fa": "ابزار جدید Terminal Graphics Kit منتشر شده که به توسعه‌دهندگان اجازه می‌ده خروجی‌های گرافیکی و تصاویر رو مستقیماً داخل محیط ترمینال نمایش بدن. این ابزار برای کسانی که با محیط‌های خط فرمان کار می‌کنن و می‌خوان بدون باز کردن پنجره‌های اضافی، داده‌های بصری رو ببینن، خیلی کاربردیه.\n\nاین کیت از پروتکل‌های مختلف گرافیکی پشتیبانی می‌کنه و با اکثر ترمینال‌های مدرن سازگاره. برای استفاده از اون می‌تونید به مستندات پروژه در وب‌سایت رسمی مراجعه کنید و با نصب کتابخانه‌های مربوطه، اون رو در پروژه‌های خودتون به کار بگیرید.",
+   "emoji": "🛠",
+   "image_prompt": "A wide 16:9 frame showing a sleek, minimalist computer terminal screen floating in a dark digital void. Inside the terminal window, complex geometric shapes and data visualizations are rendered in high-contrast monochrome lines. A pair of hands, seen from behind, is typing on a mechanical keyboard in the foreground. The central geometric structure inside the terminal screen glows with a bright, intense accent color, casting soft light onto the surrounding dark space, symbolizing the integration of visual graphics into command-line interfaces.",
+   "added_at": "2026-12-31T01:10:56+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  }
+ ],
  "recent_published": [
   {
    "title": "تلگرام مدل ۳۴ مگابایتی تبدیل گفتار به متن خود را با پشتیبانی از فارسی متن‌باز کرد",
@@ -3944,7 +3983,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 4,
+  "calls": 6,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3952,7 +3991,7 @@
   "count": 1
  },
  "last_post_at": "2026-12-31T00:01:22+00:00",
- "last_fetch_at": "2026-12-31T00:40:45+00:00",
+ "last_fetch_at": "2026-12-31T01:10:56+00:00",
  "next_gap_minutes": 112,
  "health": {
   "sources": {
@@ -4069,7 +4108,7 @@
     "alerted": false
    },
    "MIT Technology Review": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "Ars Technica": {
@@ -4113,7 +4152,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
