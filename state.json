@@ -1,13 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai": "2026-12-24T10:00:59+00:00",
-  "https://interestingengineering.com/military/us-marine-corps-narco-sub-cargo": "2026-12-24T10:00:59+00:00",
-  "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop": "2026-12-24T10:00:59+00:00",
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYjJTQzYxUVhXNVlwMmkweGRFdVRPVDNiV2JGbU9vUnpUZVpheE9nRTlwQUNJNEtZdFg5a0VHa0N4NjJTVWFKQ0tNSm53TU5xTVFzNGQzM3NlX3NOUjdMc28yZUpVanJnLU52VVVDZEVhRk15VkZJX1NUUkJ5TElpQ09CRDFTVHFmc2Y3RklrbUpjenc?oc=5": "2026-12-24T10:00:59+00:00",
-  "https://engadget.com/2356143/tesla-first-cybercab-delivery-external-customer": "2026-12-24T10:00:59+00:00",
-  "https://t.me/hiaimediaen/3036": "2026-12-24T10:00:59+00:00",
-  "https://linkedin.com/posts/cybercrimeermittlungen-ma%C3%9Fnahmen-gegen-share-7540703186450526209-lznT": "2026-12-24T10:00:59+00:00",
   "https://theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675": "2026-12-24T10:30:52+00:00",
   "https://interestingengineering.com/ai-robotics/michigan-robot-skin-sticky-note-strawberries": "2026-12-24T10:30:52+00:00",
   "https://theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844": "2026-12-24T10:30:52+00:00",
@@ -3452,7 +3445,11 @@
   "https://aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss": "2026-12-31T09:31:06+00:00",
   "https://aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss": "2026-12-31T09:31:06+00:00",
   "https://bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss": "2026-12-31T09:31:06+00:00",
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5": "2026-12-31T09:31:06+00:00"
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5": "2026-12-31T09:31:06+00:00",
+  "https://interestingengineering.com/ai-robotics/unitree-g1-humanoid-learns-ball-in-cup-trick": "2026-12-31T10:01:06+00:00",
+  "https://insideevs.com/news/820562/trump-signs-chinese-car-ban-2042": "2026-12-31T10:01:06+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss": "2026-12-31T10:01:06+00:00",
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5": "2026-12-31T10:01:06+00:00"
  },
  "queue": [
   {
@@ -3595,6 +3592,40 @@
    "image_prompt": "A sleek, minimalist studio setup featuring a high-end microphone floating in the center of a wide 16:9 frame. Surrounding the microphone are abstract, glowing sound wave patterns that ripple outwards like liquid light. In the background, a silhouette of a person wearing headphones sits at a desk, interacting with a holographic interface displaying language symbols. The central microphone core glows with a vibrant, pulsating accent color, symbolizing the real-time processing of voice data in a clean, futuristic digital environment.",
    "added_at": "2026-12-31T09:01:03+00:00",
    "queued_at": "2026-12-31T09:01:03+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
+  {
+   "url": "https://interestingengineering.com/ai-robotics/unitree-g1-humanoid-learns-ball-in-cup-trick",
+   "title": "Video: Unitree humanoid learns ball-in-cup trick in under 24 hours, makes 100 catches",
+   "summary": "A Unitree G1 humanoid robot has learned to swing a ball on a string and...",
+   "published": "2026-12-31T09:56:26+00:00",
+   "source_name": "Interesting Engineering",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Unitree-humanoid-robot.jpg",
+   "sources": [
+    {
+     "name": "Interesting Engineering",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://interestingengineering.com/ai-robotics/unitree-g1-humanoid-learns-ball-in-cup-trick",
+     "post_url": "https://interestingengineering.com/ai-robotics/unitree-g1-humanoid-learns-ball-in-cup-trick"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "ربات انسان‌نمای Unitree G1 یاد گرفت بازی توپ و فنجان رو در کمتر از یک روز انجام بده",
+   "summary_fa": "ربات انسان‌نمای G1 محصول شرکت Unitree تونسته در کمتر از ۲۴ ساعت یاد بگیره چطور بازی سخت توپ و فنجان رو انجام بده. این ربات با استفاده از الگوریتم‌های یادگیری تقویتی، حرکات دستش رو طوری تنظیم کرده که تونسته ۱۰۰ بار پشت سر هم توپ رو داخل فنجان بندازه.\n\nاین دستاورد نشون می‌ده که چطور ربات‌های انسان‌نما دارن در هماهنگی حرکات دست و چشم و یادگیری مهارت‌های فیزیکی پیچیده پیشرفت می‌کنن. این ربات با تکرار مداوم و اصلاح خطاها در محیط شبیه‌سازی و دنیای واقعی، به این سطح از دقت رسیده که برای کارهای ظریف آینده خیلی مهمه.",
+   "emoji": "🦾",
+   "image_prompt": "A sleek humanoid robot torso and arm standing in a bright laboratory setting, holding a small cup with a ball attached by a string. The robot's mechanical joints are visible, showing intricate wiring and metal plates. In the background, a blurred computer screen displays complex motion tracking graphs and data points. The robot's hand is frozen in a precise catching motion. The ball attached to the string glows with a soft, intense accent light, symbolizing the successful capture and the precision of the movement.",
+   "added_at": "2026-12-31T10:01:06+00:00",
+   "queued_at": "2026-12-31T10:01:06+00:00",
    "attempts": 0,
    "photo_sent": false,
    "reviewed": false,
@@ -3861,7 +3892,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 38,
+  "calls": 40,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3869,7 +3900,7 @@
   "count": 2
  },
  "last_post_at": "2026-12-31T08:10:40+00:00",
- "last_fetch_at": "2026-12-31T09:31:06+00:00",
+ "last_fetch_at": "2026-12-31T10:01:06+00:00",
  "next_gap_minutes": 137,
  "health": {
   "sources": {
@@ -4002,7 +4033,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4030,7 +4061,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "MarkTechPost": {
@@ -4042,7 +4073,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -4094,7 +4125,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "AP": {
