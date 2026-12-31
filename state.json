@@ -3453,7 +3453,18 @@
   "https://digiato.com/astronomy/earth-closest-point-sun-perihelion-january-2": "2026-12-31T08:01:00+00:00",
   "https://digiato.com/mobile/honor-play-90-pro-specs-price": "2026-12-31T08:01:00+00:00",
   "https://aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss": "2026-12-31T08:01:00+00:00",
-  "https://aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss": "2026-12-31T08:01:00+00:00"
+  "https://aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss": "2026-12-31T08:01:00+00:00",
+  "https://theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643": "2026-12-31T08:30:48+00:00",
+  "https://interestingengineering.com/military/turkey-attack-drone-rocket-launch-test": "2026-12-31T08:30:48+00:00",
+  "https://newatlas.com/motorcycles/lamborghini-design-90-sale": "2026-12-31T08:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTYnktVU1HWkJzdURlaHF1NTNmeG9qV3hIX1BXSDZfZXZmV0R4UG1vQlVQazhvT2Frd3kyd3FTX0xCYUFsSUVFbjdfUml5RUY4YVVSN1FzYw?oc=5": "2026-12-31T08:30:48+00:00",
+  "https://zoomit.ir/iran-news/474184-stolen-phone-sim-credit-fraud-warning": "2026-12-31T08:30:48+00:00",
+  "https://digiato.com/app/mozilla-firefox-gains-8-million-users-eu-dma": "2026-12-31T08:30:48+00:00",
+  "https://zoomit.ir/mobile/474156-honor-play-90-pro-launch": "2026-12-31T08:30:48+00:00",
+  "https://futurism.com/artificial-intelligence/cursed-new-app-fake-edit-history-ai-generated-documents": "2026-12-31T08:30:48+00:00",
+  "https://t.me/hiaimediaen/3054": "2026-12-31T08:30:48+00:00",
+  "https://producthunt.com/products/unsloth": "2026-12-31T08:30:48+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss": "2026-12-31T08:30:48+00:00"
  },
  "queue": [
   {
@@ -3594,6 +3605,40 @@
   }
  ],
  "waiting": [
+  {
+   "url": "https://www.producthunt.com/products/unsloth",
+   "title": "Unsloth Creative Studio",
+   "summary": "Create images, video and audio with local AI Discussion | Link",
+   "published": "2026-12-31T04:02:02+00:00",
+   "source_name": "Product Hunt",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Product Hunt",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://www.producthunt.com/products/unsloth",
+     "post_url": "https://www.producthunt.com/products/unsloth"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "ابزار Unsloth Creative Studio برای تولید محتوای چندرسانه‌ای با هوش مصنوعی",
+   "summary_fa": "ابزار جدید Unsloth Creative Studio به تازگی عرضه شده که به کاربرها اجازه می‌ده به صورت محلی و با استفاده از قدرت پردازشی سیستم خودشون، محتوای چندرسانه‌ای مثل تصویر، ویدئو و صدا تولید کنن. این یعنی برای پردازش‌ها نیازی به آپلود فایل‌ها در سرورهای ابری نیست و حریم خصوصی بهتر حفظ می‌شه.\n\nاین ابزار برای کسانی که می‌خوان بدون درگیری با پیچیدگی‌های فنی مدل‌های هوش مصنوعی، خروجی‌های خلاقانه بگیرن طراحی شده. برای استفاده از اون می‌تونید به وب‌سایت یا مخزن گیت‌هاب پروژه مراجعه کنید و با نصب پیش‌نیازهای لازم، اون رو روی سیستم شخصی خودتون اجرا کنید.",
+   "emoji": "🛠",
+   "image_prompt": "A creative workspace featuring a high-end computer monitor displaying abstract digital art, with various icons for audio, video, and image files floating around it. A glowing, vibrant orange core sits at the center of the screen, representing the local AI processing power. The surrounding environment is a clean, minimalist studio with silhouettes of creative tools like a microphone and a camera lens, all captured in a wide 16:9 composition with sharp focus on the glowing central hub.",
+   "added_at": "2026-12-31T08:30:48+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
   {
    "url": "https://declauding.org/",
    "title": "Request Your Claude Data",
@@ -3818,7 +3863,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 30,
+  "calls": 33,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3826,7 +3871,7 @@
   "count": 2
  },
  "last_post_at": "2026-12-31T08:10:40+00:00",
- "last_fetch_at": "2026-12-31T08:01:00+00:00",
+ "last_fetch_at": "2026-12-31T08:30:48+00:00",
  "next_gap_minutes": 137,
  "health": {
   "sources": {
@@ -3859,7 +3904,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -4051,7 +4096,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
@@ -4065,6 +4110,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
