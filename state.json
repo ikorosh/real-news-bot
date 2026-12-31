@@ -3453,7 +3453,17 @@
   "https://futurism.com/artificial-intelligence/cursed-new-app-fake-edit-history-ai-generated-documents": "2026-12-31T08:30:48+00:00",
   "https://t.me/hiaimediaen/3054": "2026-12-31T08:30:48+00:00",
   "https://producthunt.com/products/unsloth": "2026-12-31T08:30:48+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss": "2026-12-31T08:30:48+00:00"
+  "https://aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss": "2026-12-31T08:30:48+00:00",
+  "https://marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts": "2026-12-31T09:01:03+00:00",
+  "https://zoomit.ir/os/474102-windows-file-history-backup-failures": "2026-12-31T09:01:03+00:00",
+  "https://symbolic.software/blog/2026-12-30-whatsapp": "2026-12-31T09:01:03+00:00",
+  "https://bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss": "2026-12-31T09:01:03+00:00",
+  "https://bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss": "2026-12-31T09:01:03+00:00",
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5": "2026-12-31T09:01:03+00:00",
+  "https://aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss": "2026-12-31T09:01:03+00:00",
+  "https://aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss": "2026-12-31T09:01:03+00:00",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5": "2026-12-31T09:01:03+00:00",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0VxTnd1cHlqLTRJdWpmLVBqVVJJWUF0cXJxeXhJMlFORWVNaE5Kc0hHaXI3SDBXRlpaa3huNS0zSHh6TW9yTzJFR0FlUnVJMVQ0dzZLWGJGTDZWQy1lamlnUXU1XzlNSzM2bjFzeEZoTHV2RlNKTHVMUGVzbE9IOGtHNXZVUHlYenNYSg?oc=5": "2026-12-31T09:01:03+00:00"
  },
  "queue": [
   {
@@ -3557,6 +3567,40 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+   "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+   "summary": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control. The post Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models appeared first on MarkTechPost .",
+   "published": "2026-12-31T08:32:43+00:00",
+   "source_name": "MarkTechPost",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "MarkTechPost",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+     "post_url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 8,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "علی‌بابا مدل‌های صوتی جدید Qwen-Audio-4 را برای مکالمه و ترجمه معرفی کرد",
+   "summary_fa": "تیم Qwen از علی‌بابا سری جدید مدل‌های صوتی Qwen-Audio-4 رو منتشر کرده که شامل سه مدل مختلف برای پردازش صداست. مدل Live این مجموعه می‌تونه مکالمات دوطرفه و زنده رو با هزینه ۰.۰۳۹ دلار برای هر دقیقه فعال انجام بده.\n\nعلاوه بر این، مدل‌های ASR برای تشخیص گفتار از ۱۵۳ زبان و مدل‌های TTS برای تبدیل متن به گفتار از ۱۳۸ زبان پشتیبانی می‌کنن. این مدل‌ها امکان کنترل جداگانه روی لحن و سبک صدا رو هم به کاربر می‌دن که برای توسعه‌دهنده‌هایی که دنبال ابزارهای صوتی چندزبانه و باکیفیت هستن، گزینه خیلی کاربردی و قدرتمندی محسوب می‌شه.",
+   "emoji": "🎵",
+   "image_prompt": "A sleek, minimalist studio setup featuring a high-end microphone floating in the center of a wide 16:9 frame. Surrounding the microphone are abstract, glowing sound wave patterns that ripple outwards like liquid light. In the background, a silhouette of a person wearing headphones sits at a desk, interacting with a holographic interface displaying language symbols. The central microphone core glows with a vibrant, pulsating accent color, symbolizing the real-time processing of voice data in a clean, futuristic digital environment.",
+   "added_at": "2026-12-31T09:01:03+00:00",
+   "queued_at": "2026-12-31T09:01:03+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [
@@ -3625,7 +3669,7 @@
    "attempts": 0,
    "photo_sent": false,
    "reviewed": false,
-   "reply_to": 0,
+   "reply_to": 104,
    "message_id": 0
   },
   {
@@ -3818,7 +3862,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 33,
+  "calls": 35,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3826,7 +3870,7 @@
   "count": 2
  },
  "last_post_at": "2026-12-31T08:10:40+00:00",
- "last_fetch_at": "2026-12-31T08:30:48+00:00",
+ "last_fetch_at": "2026-12-31T09:01:03+00:00",
  "next_gap_minutes": 137,
  "health": {
   "sources": {
@@ -3859,7 +3903,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3999,7 +4043,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
