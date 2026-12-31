@@ -3457,40 +3457,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGRhYXNFdDNaR1N6VWppUUVhVklrQnB2RzVYa1Q3a25QQ0pldldDT0hqOVdVb3hEWGdodmUwLWZKVkxuTXhXYzBXWE45emFzeS03eWVpNDJBVXEzUUtpM1lzdGU5TmhkR1YwamZLczZoTHFVczJIam8ta2JmSm1OYnJROA?oc=5",
-   "title": "Fireworks AI Opens Serverless Access to Kimi K3.2 Flash",
-   "summary": "Fireworks AI Opens Serverless Access to Kimi K3.2 Flash Unite.AI",
-   "published": "2026-12-30T20:36:05+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGRhYXNFdDNaR1N6VWppUUVhVklrQnB2RzVYa1Q3a25QQ0pldldDT0hqOVdVb3hEWGdodmUwLWZKVkxuTXhXYzBXWE45emFzeS03eWVpNDJBVXEzUUtpM1lzdGU5TmhkR1YwamZLczZoTHFVczJIam8ta2JmSm1OYnJROA?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGRhYXNFdDNaR1N6VWppUUVhVklrQnB2RzVYa1Q3a25QQ0pldldDT0hqOVdVb3hEWGdodmUwLWZKVkxuTXhXYzBXWE45emFzeS03eWVpNDJBVXEzUUtpM1lzdGU5TmhkR1YwamZLczZoTHFVczJIam8ta2JmSm1OYnJROA?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "دسترسی به مدل Kimi K3.2 Flash از طریق پلتفرم Fireworks AI ممکن شد",
-   "summary_fa": "پلتفرم Fireworks AI حالا دسترسی به مدل هوش مصنوعی Kimi K3.2 Flash رو به صورت سرورلس (Serverless) فراهم کرده. این یعنی توسعه‌دهنده‌ها می‌تونن بدون درگیر شدن با پیچیدگی‌های زیرساختی، از قدرت این مدل در اپلیکیشن‌های خودشون استفاده کنن.\n\nمدل Kimi K3.2 Flash که توسط Moonshot AI توسعه داده شده، به خاطر سرعت بالا و کارایی خوب در پردازش متن شناخته می‌شه. با این ادغام، استفاده از این مدل برای پروژه‌هایی که نیاز به پاسخ‌دهی سریع دارن، خیلی راحت‌تر شده و می‌تونید همین الان از طریق API این پلتفرم ازش استفاده کنید.",
-   "emoji": "🤖",
-   "image_prompt": "A sleek, minimalist server rack glowing with a soft blue light in a dark, high-tech data center. In the foreground, a digital interface displays abstract neural network nodes connecting to a glowing central core. The scene is wide and cinematic, capturing the essence of cloud computing and AI infrastructure. A silhouette of a person stands in the distance, observing the data flow, with light streaks emanating from the central server unit, which is the only element that glows with a vibrant cyan accent color.",
-   "added_at": "2026-12-30T20:45:44+00:00",
-   "queued_at": "2026-12-30T20:45:44+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
    "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
    "summary": "Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9% industrial labor. The post Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI appeared first on The Robot Report .",
