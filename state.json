@@ -1,22 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": "2026-12-24T11:00:58+00:00",
-  "https://wired.com/review/klh-audio-model-four": "2026-12-24T11:00:58+00:00",
-  "https://wired.com/review/pebble-index-01": "2026-12-24T11:00:58+00:00",
-  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EelRXWnI3c2pYajAyT0h2NGk4blpUenRxdFdiVGNPRFZKcENMc1gyUFNXY1FTZmJSU09BUS1raVRUYmo4M3RwNlZlNVdRRm5CUlE?oc=5": "2026-12-24T11:00:58+00:00",
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CMk5IR2pzMWE5REZJWTdQbWViYjBEeC04a29kUlltbEFQMndJZkV6M016SWhFZVZkUUJjc2NLaVNNeVlNTjlIaEFqVjZXMlFNREl1Q3dSZUFRX2drM21POGNHOGhGQmgxWjRuQmJuR0xnem9D?oc=5": "2026-12-24T11:00:58+00:00",
-  "https://zoomit.ir/mobile/473705-apple-warns-iphone-duo-screen-protectors": "2026-12-24T11:00:58+00:00",
-  "https://zoomit.ir/ai-articles/473731-ai-hallucinated-100000-citations-scientific-papers-2025": "2026-12-24T11:00:58+00:00",
-  "https://digiato.com/growth-hacking/openai-meta-executives-reportedly-hiring-witches-astrologers": "2026-12-24T11:00:58+00:00",
-  "https://reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music": "2026-12-24T11:00:58+00:00",
-  "https://bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss": "2026-12-24T11:00:58+00:00",
-  "https://aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss": "2026-12-24T11:00:58+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss": "2026-12-24T11:00:58+00:00",
-  "https://aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss": "2026-12-24T11:00:58+00:00",
-  "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUzlSVnVYRjFmU0NqeWU5TnBNcHBnRzJQWkM0X3dRWnVyUWNSYXZqbjVhdG1idzVTYTlwMDRnQkRJQWhNdHlSa3pRYVBZckw1aWtlSE9MVThQU3l6cF9pRzBDWHUxeXNIYzBaMS1rQzMwNTJqdlM3cEE5NHpYUkhVaV9SRVVEZ2ZoS1dKRzBTX0MwZ0lqSGJyYm5iYkM5NXZIQTVibzVuOFRseEgyM0tyMG9USGVMejNWdUtZYTVuamJKT2ZtTXJr?oc=5": "2026-12-24T11:00:58+00:00",
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXlnT1NRN09yRTEtUk1KU041dlE2X0VEM29OOUhXaWl2QWM4azlKN3RfUGlCTGdCN1B2RHhTdzV1UTlHaURTSGJTLTBRTlkyN08tLWIyMUJZQWVYd2FsZXUwcmQxQTlhZHpXd253dnU3ZjFTYlJ1WnNiT1JadUNGYVB2dG9wMlc3ajdZZVA0cXN0ODFMSWdhOVI1OEJldw?oc=5": "2026-12-24T11:00:58+00:00",
-  "https://aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss": "2026-12-24T11:00:58+00:00",
   "https://theverge.com/gadgets/1062644/fcc-dji-white-label-ban": "2026-12-24T11:30:51+00:00",
   "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research": "2026-12-24T11:30:51+00:00",
   "https://tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls": "2026-12-24T11:30:51+00:00",
@@ -3462,7 +3446,19 @@
   "https://aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss": "2026-12-31T10:30:47+00:00",
   "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWWgzd2RoZmZUOTBwa203N3J0R0lWSmdiZnF0bGFsYmNWcVRIR2JUQ2pkYVBZUzV0NU9xMU9DaGZBT1NLTXpITXJBM2dJNkh6Y1V3bUdQTkx0TmMwRkp3SlBNSUQ0Zmw4eVpteFhkeGlncy1KTnNQaGRuNF9udks5WkJJNWtla29ZMWc1cmd0c3luZVVTTG11ZU03XzZCZkZzTGlvQTdIcXY0bXVGTWY0LUFUZkUyY1RBRFl6YVFEQXRiVnhjTGc?oc=5": "2026-12-31T10:30:47+00:00",
   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2pZTWlKUWFzeWQwVkp0aGlCUFV5OXRicDVTd3ZIQmdBR0RtbXBDWkpORFRISDJZSXYwQl9BbHBsWmpWQ2dnNEp1MHVYOEx1SEl3RHJKS3dUdnU2ZmJiUGdJaW1TSFpYOGNwdm53V3BTQnZOWXR5N3czNUFpMTF4QzNMRzFaeUdLc3dRcjBLWE1iaWJqaTROMV9fRGhnNHV4enNYZkV2X3VjcFVFYjlkNVhQcHd0VDNlOHVBMXRvNkZNNEk?oc=5": "2026-12-31T10:30:47+00:00",
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxORDJPQ1ZtQW5tbUN5MExKUTZBXzVaNXlocEVQUzNjTmRmdzQ1cGJreDBUV0FTM3hMYS0tMzVlbFdZMEpzOUZNdjUtQVd4OXNtM2NQRHJEd3N2Z1d3RW1VM1VkbFphMEdWd24tVjNKWXNQZVFWbVBCak84OW4xc1I5cDVtRjlDZldUaHI5WURVMnh0NlFORjFoMXZ3VTMxX0lLbTJBUFZhRVZxX0RReEc0NmZn?oc=5": "2026-12-31T10:30:47+00:00"
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxORDJPQ1ZtQW5tbUN5MExKUTZBXzVaNXlocEVQUzNjTmRmdzQ1cGJreDBUV0FTM3hMYS0tMzVlbFdZMEpzOUZNdjUtQVd4OXNtM2NQRHJEd3N2Z1d3RW1VM1VkbFphMEdWd24tVjNKWXNQZVFWbVBCak84OW4xc1I5cDVtRjlDZldUaHI5WURVMnh0NlFORjFoMXZ3VTMxX0lLbTJBUFZhRVZxX0RReEc0NmZn?oc=5": "2026-12-31T10:30:47+00:00",
+  "https://wired.com/story/expired-tired-wired-2026-news-quiz": "2026-12-31T11:01:06+00:00",
+  "https://wired.com/story/expired-tired-wired-prediction-markets-perps": "2026-12-31T11:01:06+00:00",
+  "https://interestingengineering.com/energy/decades-old-semiconductor-emits-light": "2026-12-31T11:01:06+00:00",
+  "https://engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk": "2026-12-31T11:01:06+00:00",
+  "https://marktechpost.com/2026/12/31/ai-in-2027": "2026-12-31T11:01:06+00:00",
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcHZWNnZJZURGY2l1aDJMT0lBdl9vWW5kNXNkZnFYOTNfMWdRanNSODVKaGc0a2pSVTV3VEZBYzFkaHY0U1JlOGdZalRkS3FuSmI0WWprWWxyQWhnV0VaX3JTOUNpUmVBYjB3Mjdab243eDdIdGMwM21FVnZFTW1EQXhn?oc=5": "2026-12-31T11:01:06+00:00",
+  "https://wired.com/story/nurse-advice-about-ai-medical-scribes": "2026-12-31T11:01:06+00:00",
+  "https://zoomit.ir/iran-news/474192-iran-central-bank-freezes-crypto-exchanges": "2026-12-31T11:01:06+00:00",
+  "https://digiato.com/artificial-intelligence/anthropic-class-action-lawsuit-claude-desktop-scan": "2026-12-31T11:01:06+00:00",
+  "https://digiato.com/artificial-intelligence/snowden-ai-mass-surveillance-warning": "2026-12-31T11:01:06+00:00",
+  "https://aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss": "2026-12-31T11:01:06+00:00",
+  "https://aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss": "2026-12-31T11:01:06+00:00"
  },
  "queue": [
   {
@@ -3871,7 +3867,7 @@
  },
  "gemini": {
   "date": "2026-12-31",
-  "calls": 45,
+  "calls": 47,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3879,7 +3875,7 @@
   "count": 3
  },
  "last_post_at": "2026-12-31T10:35:58+00:00",
- "last_fetch_at": "2026-12-31T10:30:47+00:00",
+ "last_fetch_at": "2026-12-31T11:01:06+00:00",
  "next_gap_minutes": 106,
  "health": {
   "sources": {
@@ -4072,7 +4068,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Product Hunt": {
@@ -4104,7 +4100,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
@@ -4118,6 +4114,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
