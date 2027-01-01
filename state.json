@@ -3439,7 +3439,16 @@
   "https://zoomit.ir/energy-environment/474189-kaust-cooling-coating-power-lines": "2027-01-01T10:15:39+00:00",
   "https://digiato.com/mobile/galaxy-z-fold9-s-pen-support": "2027-01-01T10:15:39+00:00",
   "https://digiato.com/health/type-5-diabetes-gains-recognition-after-decades-of-debate": "2027-01-01T10:15:39+00:00",
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55MXM5MlpRTTFlUTBkcGw2VnpuTERsQWdubVBLNDBiNmNveU5WVE1VU2hFbXhpZWpDSlh5Ujllb0tnazQwRnAzc3BQWHBhcXRDanRJ?oc=5": "2027-01-01T10:15:39+00:00"
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55MXM5MlpRTTFlUTBkcGw2VnpuTERsQWdubVBLNDBiNmNveU5WVE1VU2hFbXhpZWpDSlh5Ujllb0tnazQwRnAzc3BQWHBhcXRDanRJ?oc=5": "2027-01-01T10:15:39+00:00",
+  "https://interestingengineering.com/ai-robotics/china-smart-badge-employee-work-place-survellance": "2027-01-01T10:46:01+00:00",
+  "https://wired.com/story/best-evs-coming-in-2027": "2027-01-01T10:46:01+00:00",
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa3I2elpzLURqMEtoVlVheVF1V0hEME54VFlWRVp2b1h1U2dwV0lCVlZ2U3dIbDdPSmEwRk11YWV3bU1xMU96cHJya3RfM1RUX0l5cE9Yd3Z4VGVVN09FaXMxd2x1YmwtRFd5WTU1cW0zbUJDdTQ4OU9OZ00xX1F5NVlHZG8?oc=5": "2027-01-01T10:46:01+00:00",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdHNyU0hHeV9oOUZqbGl1ekktRUpiYkhIOElvbVVqcmZ4UnNnVzRQWDV0dnlPUnF2a2Q2VE5oSzZTSE01RHVISE4zdDlTNWxHQlFJVkx5SVRJNG9UMzlCUDJ3UDdpTnJoZUlab1pEdldwTTNoX1pPblY2SlZaeHJjbHJNZmtHdkVSd1gzNEZOSGUwUdIBlwFBVV95cUxOMzdtT1VXUmdKOGUyOTMtcnlfWFoyM2I2bEhLNFNHQ3dRYUxrZ19fTHczdVVvYjdGUFVoOFFLcENvaDR2UnJzeEJYRGdOQnFJR2pqN19Pb2ZEWDRIQlhUVl9WWDIzdEZIay1YSU1qQVFDMDFNblc3dWRFREFPOThMQnZsR01BYjBSQWNTWVpzRDZvZ29NX1Br?oc=5": "2027-01-01T10:46:01+00:00",
+  "https://zoomit.ir/iran-news/474236-azad-university-ai-phd-exams": "2027-01-01T10:46:01+00:00",
+  "https://zoomit.ir/mobile/474168-motorola-razr-27-press-images-leaked": "2027-01-01T10:46:01+00:00",
+  "https://aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss": "2027-01-01T10:46:01+00:00",
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5": "2027-01-01T10:46:01+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss": "2027-01-01T10:46:01+00:00"
  },
  "queue": [
   {
@@ -3849,7 +3858,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 37,
+  "calls": 38,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3857,7 +3866,7 @@
   "count": 2
  },
  "last_post_at": "2027-01-01T10:35:37+00:00",
- "last_fetch_at": "2027-01-01T10:15:39+00:00",
+ "last_fetch_at": "2027-01-01T10:46:01+00:00",
  "next_gap_minutes": 121,
  "health": {
   "sources": {
@@ -4086,7 +4095,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
@@ -4096,6 +4105,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
