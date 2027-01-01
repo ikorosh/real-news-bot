@@ -3444,7 +3444,14 @@
   "https://interestingengineering.com/ai-robotics/openai-55-papers-cosmic-censorship-navier-stokes-mathematics": "2027-01-01T03:01:19+00:00",
   "https://fil-c.org/forks": "2027-01-01T03:01:19+00:00",
   "https://bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss": "2027-01-01T03:01:19+00:00",
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5": "2027-01-01T03:01:19+00:00"
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5": "2027-01-01T03:01:19+00:00",
+  "https://interestingengineering.com/space/fcc-starcloud-88000-orbital-data-center-satellites": "2027-01-01T03:30:49+00:00",
+  "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are": "2027-01-01T03:30:49+00:00",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVTBlUW9UUEh5a0RqYkxXejloTnFGQTIxSmc4dHJFUkZ3enBiX282RTVHU3o0dHhZUVp0TC1qTjNocm5qb1N0RkRPdUllX25VRWpjS0RDRmRCcmIwd1JjeVNhNkJGQ0tpb0c4WVVETEdTaHA2aFJLTDZjdUtuclM3anY5TUZ3UnNDVjI3a0pzM2dXRTl5SHRQRWJCN0dQV0lUSmprMXJxdFpac3hmLWJ5RkVPenI5THp5bVpBag?oc=5": "2027-01-01T03:30:49+00:00",
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY1ZYcUhzZk40dkpIUFktcEdXQkZza1RISE1UTnJKVjRXNGExYnE0ZlVMWmJEcVZtUHExOTE2eVJqZnhUS0lLMF9zRWdoQjVlbmNTZkVVY0dRLWYxNkZsTW5pSnFOMVR1bFlMSzRXN1NPRUQ5Nlg2eGZHTlpTU0VMcnlFRGdlVjBaSWwyUTBOVHl0WHdRdGhJbUpUblZ2MGh5NnlF?oc=5": "2027-01-01T03:30:49+00:00",
+  "https://aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss": "2027-01-01T03:30:49+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss": "2027-01-01T03:30:49+00:00",
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbWd3TFRZYzBQN2h2c0lrSXF1QUp5X0pzNkRlRE9FQ0s5QUl3bXFsQ0ZJVnFVWmhVTDFsdWkwWFNoX3U2QTFpR0l5T3FBcmhCMkpHeU1EQTgtVG9oYVBBYmtzLW5zR1lOYzdQXzNWMlVHdVp1ZEdlMzZEM2dPQWMyODlNazdMUmFsMGFSTlZBNXRzSkhkbUxhQnhCem9GQ1I4VWxoaTRsRGNYTV8tZUppNg?oc=5": "2027-01-01T03:30:49+00:00"
  },
  "queue": [
   {
@@ -3688,6 +3695,40 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://interestingengineering.com/space/fcc-starcloud-88000-orbital-data-center-satellites",
+   "title": "NVIDIA-backed startup gets approval for 88,000 data center satellites in space",
+   "summary": "The Federal Communications Commission (FCC) has authorized Starcloud to operate a satellite constellation of up...",
+   "published": "2027-01-01T03:15:47+00:00",
+   "source_name": "Interesting Engineering",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/starcloud-hero-poster.jpeg",
+   "sources": [
+    {
+     "name": "Interesting Engineering",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://interestingengineering.com/space/fcc-starcloud-88000-orbital-data-center-satellites",
+     "post_url": "https://interestingengineering.com/space/fcc-starcloud-88000-orbital-data-center-satellites"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "مجوز پرتاب ۸۸ هزار ماهواره برای دیتاسنترهای فضایی استارکلاد صادر شد",
+   "summary_fa": "کمیسیون ارتباطات فدرال آمریکا به استارتاپ Starcloud مجوز داده تا شبکه عظیمی شامل ۸۸ هزار ماهواره را در مدار زمین مستقر کنه. هدف این پروژه ایجاد یک دیتاسنتر فضایی برای پردازش‌های سنگین هوش مصنوعی و انتقال داده با سرعت بالاست که از حمایت مالی NVIDIA هم بهره می‌بره.\n\nاین شبکه قراره با استفاده از زیرساخت‌های پیشرفته، نیاز به دیتاسنترهای زمینی رو برای پردازش‌های ابری کاهش بده. این تعداد ماهواره یکی از بزرگترین پروژه‌های فضایی تاریخ محسوب می‌شه که می‌تونه نحوه دسترسی به توان پردازشی هوش مصنوعی رو در نقاط دورافتاده زمین متحول کنه.",
+   "emoji": "🚀",
+   "image_prompt": "A vast orbital view of Earth from space, surrounded by a dense, organized grid of thousands of small, sleek satellites forming a glowing geometric web. In the center, a large, stylized data processing hub floats in orbit, emitting light streaks that connect to the satellite network. The background is the deep black of space with distant stars. The central data hub glows with a bright, intense accent color, symbolizing the core of the AI processing power, while the surrounding satellites remain metallic and reflective.",
+   "added_at": "2027-01-01T03:30:49+00:00",
+   "queued_at": "2027-01-01T03:30:49+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [
@@ -3880,7 +3921,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 10,
+  "calls": 12,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3888,7 +3929,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-31T20:35:39+00:00",
- "last_fetch_at": "2027-01-01T03:01:19+00:00",
+ "last_fetch_at": "2027-01-01T03:30:49+00:00",
  "next_gap_minutes": 145,
  "health": {
   "sources": {
@@ -3961,7 +4002,7 @@
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Tesla YouTube": {
@@ -3969,7 +4010,7 @@
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "The Verge": {
@@ -4021,7 +4062,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4049,7 +4090,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
