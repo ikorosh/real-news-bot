@@ -3455,40 +3455,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQzk3enZ1cEF1NjFsbjJLM21HSk1lVFpaR2RuVlNOQ0R0SXlLQzFFcE5SX3MtelpQN21BOE1sN1RvcjM3RmYwdTFkVFlVRVdCZ3hEQjBEM0dWeTJUS0ZlQnczTXcxSnVuZTZ4WFV3RjF5TVJBaW5iZVBqN2dFei1WTWF3?oc=5",
-   "title": "Agnes 3.1 Pro launches with open weights, a Qwen base and 345 GB of GPU memory",
-   "summary": "Agnes 3.1 Pro launches with open weights, a Qwen base and 345 GB of GPU memory Pasquale Pillitteri",
-   "published": "2026-12-31T12:10:37+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQzk3enZ1cEF1NjFsbjJLM21HSk1lVFpaR2RuVlNOQ0R0SXlLQzFFcE5SX3MtelpQN21BOE1sN1RvcjM3RmYwdTFkVFlVRVdCZ3hEQjBEM0dWeTJUS0ZlQnczTXcxSnVuZTZ4WFV3RjF5TVJBaW5iZVBqN2dFei1WTWF3?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQzk3enZ1cEF1NjFsbjJLM21HSk1lVFpaR2RuVlNOQ0R0SXlLQzFFcE5SX3MtelpQN21BOE1sN1RvcjM3RmYwdTFkVFlVRVdCZ3hEQjBEM0dWeTJUS0ZlQnczTXcxSnVuZTZ4WFV3RjF5TVJBaW5iZVBqN2dFei1WTWF3?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل هوش مصنوعی Agnes 3.1 Pro با وزن‌های باز منتشر شد",
-   "summary_fa": "مدل جدید Agnes 3.1 Pro معرفی شده که بر پایه معماری Qwen ساخته شده و به صورت متن‌باز در دسترس قرار گرفته. این مدل برای اجرا به ۳۴۵ گیگابایت حافظه گرافیکی نیاز داره که نشون می‌ده با یک مدل بسیار سنگین و قدرتمند طرف هستیم.\n\nاین مدل با وزن‌های باز (Open Weights) منتشر شده تا توسعه‌دهنده‌ها بتونن از اون در پروژه‌های خودشون استفاده کنن. با توجه به استفاده از پایه Qwen، انتظار می‌ره در پردازش متن و کارهای پیچیده عملکرد خیلی خوبی داشته باشه.",
-   "emoji": "🤖",
-   "image_prompt": "A massive, glowing digital brain structure floating in a dark, server-filled room. The brain is composed of intricate, interconnected golden neural pathways. In the foreground, a silhouette of a person sits at a desk with multiple monitors, their hands hovering over a keyboard. The central core of the digital brain glows with a bright, intense amber light, illuminating the surrounding server racks and cables. The composition is wide, emphasizing the scale of the hardware required to run the model.",
-   "added_at": "2026-12-31T15:30:51+00:00",
-   "queued_at": "2026-12-31T15:30:51+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
    "title": "Optimus Gen 3 | Tesla",
    "summary": "Everything you see is autonomous & no teleop, running fully based on the cameras & the AI compute on the bot itself. Join us - https://www.tesla.com/careers",
