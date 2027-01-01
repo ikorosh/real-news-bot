@@ -3480,7 +3480,16 @@
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5": "2027-01-01T18:00:57+00:00",
   "https://aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss": "2027-01-01T18:00:57+00:00",
   "https://aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss": "2027-01-01T18:00:57+00:00",
-  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjBxLWpZQlNiU0tSRHJFWDZuNnMyamdaWDBVWDNIejBtVERWMHNqNGZhakMyZDFpX092UG1na3hjVnpyS3BtMlhzMDBicEdZOEUwdU5JXzdueDItdFhjc0hPWEFaTVVRdC1KZk9zendYaVdsQmV1RTVjQ0FrcThLaE9sYnAwb202Y3Q0aHZMZ0Q3b052UEV0dy1fMWpaSE83d2x0cGFrSkJIVWRnZ1UzbURLWDZXSG1CUFY5bDFKYXc?oc=5": "2027-01-01T18:00:57+00:00"
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjBxLWpZQlNiU0tSRHJFWDZuNnMyamdaWDBVWDNIejBtVERWMHNqNGZhakMyZDFpX092UG1na3hjVnpyS3BtMlhzMDBicEdZOEUwdU5JXzdueDItdFhjc0hPWEFaTVVRdC1KZk9zendYaVdsQmV1RTVjQ0FrcThLaE9sYnAwb202Y3Q0aHZMZ0Q3b052UEV0dy1fMWpaSE83d2x0cGFrSkJIVWRnZ1UzbURLWDZXSG1CUFY5bDFKYXc?oc=5": "2027-01-01T18:00:57+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13888": "2027-01-01T18:30:50+00:00",
+  "https://tomshardware.com/pc-components/amds-ryzen-7-7800x3d-drops-to-usd329-at-amazon-hitting-the-lowest-price-since-november-get-usd120-off-one-of-the-best-gaming-cpus-on-am5": "2027-01-01T18:30:50+00:00",
+  "https://theverge.com/tech/1063999/google-pixel-11-price-hike": "2027-01-01T18:30:50+00:00",
+  "https://tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers": "2027-01-01T18:30:50+00:00",
+  "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yYnJOOVFQaVVHNGt4ejZIcEh6Y3lUMFFObndhaTBQVUFFZXJNUTEzSnl3WDFxLWt4ODdJcFc4bEVEMHJuSzdlWDlqRQ?oc=5": "2027-01-01T18:30:50+00:00",
+  "https://zoomit.ir/human-science/474234-beavers-climate-uralic-languages-europe": "2027-01-01T18:30:50+00:00",
+  "https://zoomit.ir/mobile/474214-samsung-galaxy-s27-price-hike": "2027-01-01T18:30:50+00:00",
+  "https://microsoft.github.io/TRELLIS.3": "2027-01-01T18:30:50+00:00",
+  "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply": "2027-01-01T18:30:50+00:00"
  },
  "queue": [
   {
@@ -3688,7 +3697,42 @@
    "message_id": 0
   }
  ],
- "waiting": [],
+ "waiting": [
+  {
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "title": "TRELLIS.3",
+   "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 131 # Comments: 47",
+   "published": "2027-01-01T17:06:58+00:00",
+   "source_name": "Hacker News",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://microsoft.github.io/TRELLIS.3/",
+     "post_url": "https://microsoft.github.io/TRELLIS.3/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "معرفی ابزار TRELLIS.3 برای تولید مدل‌های سه‌بعدی با هوش مصنوعی",
+   "summary_fa": "پروژه TRELLIS.3 که توسط مایکروسافت منتشر شده، ابزاری جدید برای تولید مدل‌های سه‌بعدی با استفاده از هوش مصنوعی است. این ابزار به کاربران اجازه می‌دهد با استفاده از مدل‌های یادگیری ماشین، اشیاء و ساختارهای سه‌بعدی با کیفیت بالا تولید کنند.\n\nاین پروژه به صورت متن‌باز در گیت‌هاب قرار گرفته و برای توسعه‌دهندگان و علاقه‌مندان به گرافیک سه‌بعدی و هوش مصنوعی طراحی شده است. می‌توانید با مراجعه به مخزن گیت‌هاب این پروژه، مستندات و نحوه اجرای آن را بررسی کنید.",
+   "emoji": "🤖",
+   "image_prompt": "A complex 3D wireframe of a geometric object floating in the center of a dark, digital void. A robotic hand reaches out towards the object, as if sculpting it from light. The background is filled with faint, glowing lines of code. The core of the 3D object glows with a vibrant, intense light, representing the generative power of the AI model.",
+   "added_at": "2027-01-01T18:30:50+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  }
+ ],
  "recent_published": [
   {
    "title": "[edu tool] agnes-video-generator",
@@ -3839,7 +3883,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 75,
+  "calls": 77,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3847,7 +3891,7 @@
   "count": 5
  },
  "last_post_at": "2027-01-01T18:05:43+00:00",
- "last_fetch_at": "2027-01-01T18:00:57+00:00",
+ "last_fetch_at": "2027-01-01T18:30:50+00:00",
  "next_gap_minutes": 132,
  "health": {
   "sources": {
@@ -3880,7 +3924,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -4076,7 +4120,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    }
   },
@@ -4086,6 +4130,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
