@@ -1,16 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://interestingengineering.com/culture/5-lost-cities-of-the-world": "2026-12-25T16:40:45+00:00",
-  "https://zoomit.ir/zoomplus/473780-india-2012-largest-power-blackout": "2026-12-25T16:40:45+00:00",
-  "https://zoomit.ir/biology/473736-scientists-cannot-bring-back-extinct-animals-iucn-expert": "2026-12-25T16:40:45+00:00",
-  "https://zoomit.ir/car/473785-peugeot-207-elit-specs-design": "2026-12-25T16:40:45+00:00",
-  "https://t.me/hiaimediaen/3039": "2026-12-25T16:40:45+00:00",
-  "https://deadline.com/2026/12/lionsgate-ai-dubbing-michael-third-act-junked-1237255585": "2026-12-25T16:40:45+00:00",
-  "https://crypto.news/coinbase-confirms-corporate-funds-theft": "2026-12-25T16:40:45+00:00",
-  "https://aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss": "2026-12-25T16:40:45+00:00",
-  "https://bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss": "2026-12-25T16:40:45+00:00",
-  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGplOC13WTlXRzV6RDM1WE14TlVSTUJvaHhHUFhadlZVbGVjMWhCX0xfV1gycWdLYV81cTRNLVhlZTAxLXNxNEF2Q2lDXzhBOVU3bnoycHE1aUhtU1BJMDJQaXI5MHFRTDFyLVhXWmhGWXpJWVV6YWlYWHNKUk51UGdFNGoxNWpxcHVLal9LaHA1UEt2TFBYQ2hrVGxYdW1Oems1Q196ZExWd1hrRG5UdkVwWlA?oc=5": "2026-12-25T16:40:45+00:00",
   "https://digiato.com/interdisciplinary/plastic-waste-construction-blocks": "2026-12-25T17:10:41+00:00",
   "https://bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss": "2026-12-25T17:10:41+00:00",
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1R6WVBpN1Z2a3RUYTdNZEFkZjVMY1BkdHZIdlRKRDJrUk9Ua3JyY1JxSk1UU3h5aklVaFdiR2o5cllJakEwbzA0b2pkUDBKT3IyY3Bib2xqbzl5VlpFc3F0OHdQYzYxc2ZXZ0l6X0pfaHoxUkcybEhvZW1YVEJmMFNCbVZOMUNzbGdwTGlqaVZudW1LaDdmdklB?oc=5": "2026-12-25T17:10:41+00:00",
@@ -3464,7 +3454,16 @@
   "https://aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss": "2027-01-01T16:10:41+00:00",
   "https://aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss": "2027-01-01T16:10:41+00:00",
   "https://news.google.com/rss/articles/CBMilAFBVV95cUxORkRSWE12NnZJQVpiWkFtcXdaU1UzZ0pzeXY2M1ZTZFk5UGhackVIREYxWk9Gejl2MXJhSS11YWpRajJKTFp3VHBsTkd0eVlEbW56TGVxSVdYVHBXZlEzamgyWFRobHZvaG55VmZTX1g5SkxFVHNtMUdsMFJ6UkVhWUFGd0phMlc5M2NBWkhZRGRzM0Z2?oc=5": "2027-01-01T16:10:41+00:00",
-  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5": "2027-01-01T16:10:41+00:00"
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5": "2027-01-01T16:10:41+00:00",
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWERjSml1MU5KVW1ZbEJLWWptdXUxUVd0V2tvdVYtTDZfbF8xX3U5R1JrWWNPTUpSbElEN3ZTLVVhWjZkOF84QTBGSXM5dTdtVWhySE9aR1lQOWcwWW0yUTI0MUFXLVhRWUlyM2V6ZDhwWWJ4anZYWm9WQnozd0hMMU9ncU5GSlNOYkFoRmNQZzNUdHBHSmZfZzQ3YWVja0h2?oc=5": "2027-01-01T16:40:58+00:00",
+  "https://theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776": "2027-01-01T16:40:58+00:00",
+  "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code": "2027-01-01T16:40:58+00:00",
+  "https://tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models": "2027-01-01T16:40:58+00:00",
+  "https://zoomit.ir/robotics-smart-machines/474231-china-norinco-humanoid-robot-soldier": "2027-01-01T16:40:58+00:00",
+  "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion": "2027-01-01T16:40:58+00:00",
+  "https://aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss": "2027-01-01T16:40:58+00:00",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5": "2027-01-01T16:40:58+00:00",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPenA2ZWFpbl9CdGVVMmwtRThvWHFvamxySTB1aExOZVBqVXFvakx3Rk1fN2dNaHVIM21pMzlDanZjNWhhM3MzdFlFU0s4MFZQeUVkc1RDdEEtbUMwaTV1Vm1CNmtfZ21BamxQcjRJSXVvRU44Q1U1OElYVmN1ZEFMSWZUUklZU3lSX0hGYg?oc=5": "2027-01-01T16:40:58+00:00"
  },
  "queue": [
   {
@@ -3670,6 +3669,40 @@
    "reviewed": false,
    "reply_to": 125,
    "message_id": 0
+  },
+  {
+   "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+   "title": "Meet Blood, an agent-first programming language coders actually enjoy",
+   "summary": "Anomaly's agent-first Blood draws 31k GitHub stars despite pre-alpha growing pains.",
+   "published": "2027-01-01T16:30:00+00:00",
+   "source_name": "The Register",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://image.theregister.com/?imageId=5318780&width=800",
+   "sources": [
+    {
+     "name": "The Register",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+     "post_url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "معرفی Blood؛ زبان برنامه‌نویسی جدید برای تعامل بهتر با ایجنت‌های هوش مصنوعی",
+   "summary_fa": "زبان برنامه‌نویسی Blood به تازگی معرفی شده که تمرکز اصلی‌اش روی ساختار ایجنت‌های هوش مصنوعی است. این زبان طوری طراحی شده که برنامه‌نویس‌ها بتونن خیلی راحت‌تر با مدل‌های هوش مصنوعی تعامل کنن و کدهای بهینه‌تری برای سیستم‌های خودمختار بنویسن.\n\nاین پروژه که در گیت‌هاب حسابی سر و صدا کرده و بیش از ۳۱ هزار ستاره گرفته، فعلاً در مرحله پیش‌تولید یا همان pre-alpha قرار داره. با وجود اینکه هنوز جای کار داره، اما به خاطر رویکرد متفاوتش در مدیریت ایجنت‌ها، توجه خیلی از توسعه‌دهنده‌ها رو به خودش جلب کرده.",
+   "emoji": "🛠",
+   "image_prompt": "A minimalist workspace featuring a glowing, abstract code structure floating above a sleek metallic keyboard. A silhouette of a programmer sits at the desk, hands hovering over the glowing code. The scene is set in a dark, high-tech studio with soft ambient light. The central code structure, representing the new programming language, glows with a vibrant, intense accent color, casting light on the surrounding tools and hardware components scattered on the desk.",
+   "added_at": "2027-01-01T16:40:58+00:00",
+   "queued_at": "2027-01-01T16:40:58+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [
@@ -3864,7 +3897,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 67,
+  "calls": 69,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3872,7 +3905,7 @@
   "count": 4
  },
  "last_post_at": "2027-01-01T16:05:33+00:00",
- "last_fetch_at": "2027-01-01T16:10:41+00:00",
+ "last_fetch_at": "2027-01-01T16:40:58+00:00",
  "next_gap_minutes": 110,
  "health": {
   "sources": {
@@ -4065,7 +4098,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Product Hunt": {
@@ -4097,7 +4130,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
