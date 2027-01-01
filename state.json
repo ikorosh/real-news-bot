@@ -3441,43 +3441,12 @@
   "https://aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss": "2027-01-01T02:10:38+00:00",
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxQemk4UDVMV09zS1U1d1lmRl9VNVZJQlotcFhPWDQyRUM2U3g0VUZsQW1hZ004TGxxbDdwVUJWMFQwanZqSkJhRXowNTVIeENKeVN6NktoZmRyVkRpMnVZR1Y3OHRwUlMycDBCZThheEVCOFVpUTJPSWlsSnZ3YkxGMEowS29WWkFlaEpnSjI4Y0h5aElVbVVvTDNQV3Ridm15dnhzOUFB?oc=5": "2027-01-01T02:10:38+00:00",
   "https://bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss": "2027-01-01T02:10:38+00:00",
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlB0SmZySTdkNFZDV01COHhGVzd5RTVncVhXb1pXb1NEZE1tYllrbmZTTEZvQXZNMlhnY0R6MnlMQ0FhOFU2RndEUmZ1d2pqdTlGbzkzeGdiakVvZVJUMVZmanBtMHd1SjJIcVlxLTRDMi1NdkFfbHZPWFNPV2hfRFFKMnNJUUU1Z2NkSVc2NGxsRVJuVUJ0S1RvN1paMVF2SHVRdXVjUXptVkRDOWtPVDVPQWd3WG1a?oc=5": "2027-01-01T02:10:38+00:00"
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlB0SmZySTdkNFZDV01COHhGVzd5RTVncVhXb1pXb1NEZE1tYllrbmZTTEZvQXZNMlhnY0R6MnlMQ0FhOFU2RndEUmZ1d2pqdTlGbzkzeGdiakVvZVJUMVZmanBtMHd1SjJIcVlxLTRDMi1NdkFfbHZPWFNPV2hfRFFKMnNJUUU1Z2NkSVc2NGxsRVJuVUJ0S1RvN1paMVF2SHVRdXVjUXptVkRDOWtPVDVPQWd3WG1a?oc=5": "2027-01-01T02:10:38+00:00",
+  "https://zoomit.ir/energy-environment/474163-epa-delays-web-archive-shutdown": "2027-01-01T02:35:40+00:00",
+  "https://aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss": "2027-01-01T02:35:40+00:00",
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ?oc=5": "2027-01-01T02:35:40+00:00"
  },
  "queue": [
-  {
-   "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
-   "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool — salvaged TU106 GPU hits up to 3.5X the performance in Cyberpunk 2077 with DLSS, 1.4X without",
-   "summary": "A GeForce GTX 1650 owner has used the free nv-uefi-unlocker tool to enable 2,304 CUDA cores and dormant Tensor Cores on their card's salvaged Nvidia TU106 GPU, matching the core count of the RTX 2070 using the same chip.",
-   "published": "2026-12-31T13:00:00+00:00",
-   "source_name": "Tom's Hardware",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.mos.cms.futurecdn.net/LFAr7WHXf2XkXoGHBbZ5a8-1920-80.jpg",
-   "sources": [
-    {
-     "name": "Tom's Hardware",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
-     "post_url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "آنلاک کردن هسته‌های مخفی کارت گرافیک GTX 1650 با ابزار جدید",
-   "summary_fa": "یک کاربر موفق شده با استفاده از ابزار رایگان nv-uefi-unlocker، هسته‌های غیرفعال کارت گرافیک GTX 1650 خودش رو فعال کنه. این کارت گرافیک از تراشه TU106 استفاده می‌کنه که در اصل برای مدل‌های قوی‌تر مثل RTX 2070 طراحی شده بود.\n\nبا این کار، تعداد هسته‌های CUDA به ۲۳۰۴ عدد رسیده و هسته‌های Tensor هم فعال شدن که باعث شده عملکرد کارت در بازی‌هایی مثل Cyberpunk 2077 تا ۳.۵ برابر بهبود پیدا کنه. این یک دستاورد فنی جالب برای کسانی هست که به دنبال استخراج حداکثر توان از سخت‌افزارهای قدیمی‌تر خودشون هستن.",
-   "emoji": "⚡",
-   "image_prompt": "A close-up of a computer graphics card circuit board, with a glowing golden light tracing the path of the newly unlocked CUDA cores. The board is intricate, with metallic textures and tiny components visible. A digital overlay shows a graph rising sharply, representing the performance boost. The scene is set in a dark, industrial workshop, with the glowing core of the GPU as the main accent point, emphasizing the hardware modification and the surge of raw power.",
-   "added_at": "2026-12-31T14:30:57+00:00",
-   "queued_at": "2026-12-31T14:30:57+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
   {
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQzk3enZ1cEF1NjFsbjJLM21HSk1lVFpaR2RuVlNOQ0R0SXlLQzFFcE5SX3MtelpQN21BOE1sN1RvcjM3RmYwdTFkVFlVRVdCZ3hEQjBEM0dWeTJUS0ZlQnczTXcxSnVuZTZ4WFV3RjF5TVJBaW5iZVBqN2dFei1WTWF3?oc=5",
    "title": "Agnes 3.1 Pro launches with open weights, a Qwen base and 345 GB of GPU memory",
@@ -3877,7 +3846,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 7,
+  "calls": 8,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3885,7 +3854,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-31T20:35:39+00:00",
- "last_fetch_at": "2027-01-01T02:10:38+00:00",
+ "last_fetch_at": "2027-01-01T02:35:40+00:00",
  "next_gap_minutes": 145,
  "health": {
   "sources": {
