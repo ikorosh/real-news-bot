@@ -3447,7 +3447,12 @@
   "https://aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss": "2027-01-01T07:30:48+00:00",
   "https://aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss": "2027-01-01T07:30:48+00:00",
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS29pVTBPVDdobnFqbHZWWTRQdG1JQkl3N19hNjIxLUd0ZktXT3hucDNDR1dGWjlRZFlxRHJ0VFYwWmxtRUdhNTBxZzBnbFlrdHR2UTBtQUxWeWt1XzgyNHktVDVnTzBOckZ1bHBHVEl1aGszSUFxOHBmeEtuU3drLTJfekxOeDA?oc=5": "2027-01-01T07:30:48+00:00",
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxONzJ0ZkxpWk83TVp0TVZNSkNFSU9Hb3RIelJ6UEFBS2NTWUZxVENpLWR2emxoMllDUWZoVmxRdGk4V2wtVHlhcmJzXzVKRHlUalVYeDZRRWFkdDZVNXNtSEdKVENRLWl1bDNMSGQ3d0hGWFpuRS1DakxGTm0xbkpJTFY2d1h1VUVGektpaXI0eWxNck56NFRDQXRxNUlXUXE3WGR6Z0tyUkNTOFZtRTBKcjN3?oc=5": "2027-01-01T07:30:48+00:00"
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxONzJ0ZkxpWk83TVp0TVZNSkNFSU9Hb3RIelJ6UEFBS2NTWUZxVENpLWR2emxoMllDUWZoVmxRdGk4V2wtVHlhcmJzXzVKRHlUalVYeDZRRWFkdDZVNXNtSEdKVENRLWl1bDNMSGQ3d0hGWFpuRS1DakxGTm0xbkpJTFY2d1h1VUVGektpaXI0eWxNck56NFRDQXRxNUlXUXE3WGR6Z0tyUkNTOFZtRTBKcjN3?oc=5": "2027-01-01T07:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVTc4ekpaU0Y1TjI5SlJqX1BWaEJ2OUk1U1VldEJIZDFhZmdGTEJpb3JDTUU1UzFIYWROWUIycF9jUnJJdDM1cTBSNVFRRHI5WTZia2F6YzNpX2lYaWRnSDFjN0RIUzVJano0YzNNbW9VTE56OGk1bk9udUota1NCQVptMHA?oc=5": "2027-01-01T08:00:57+00:00",
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUmFvZzZ2XzFxcnpsUi1PYXBUMEp6aGNOMEtVeVMycTJ4R251UGNoS1NEbW5RZXI2RTkwaS1LZWRWMXViRGZtU2FORXlaTTg5R0JJLXdoNTI0WDdPOUVlQWtQN3R6X2xMUjk3MmZkVkU4d25va09HWmRWamdKM0RORw?oc=5": "2027-01-01T08:00:57+00:00",
+  "https://digiato.com/interdisciplinary/elizabeth-holmes-still-fighting-her-conviction": "2027-01-01T08:00:57+00:00",
+  "https://x.com/elonmusk/status/1953515379688714697": "2027-01-01T08:00:57+00:00",
+  "https://t.me/perplexity/1363": "2027-01-01T08:00:57+00:00"
  },
  "queue": [
   {
@@ -3907,7 +3912,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 27,
+  "calls": 29,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3915,7 +3920,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-31T20:35:39+00:00",
- "last_fetch_at": "2027-01-01T07:30:48+00:00",
+ "last_fetch_at": "2027-01-01T08:00:57+00:00",
  "next_gap_minutes": 145,
  "health": {
   "sources": {
@@ -3980,23 +3985,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 6,
+    "failures": 0,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 8,
+    "failures": 0,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "The Verge": {
@@ -4108,7 +4113,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Product Hunt": {
@@ -4140,11 +4145,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
