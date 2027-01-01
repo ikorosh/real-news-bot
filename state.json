@@ -3466,50 +3466,6 @@
  },
  "queue": [
   {
-   "url": "https://interestingengineering.com/space/fcc-starcloud-88000-orbital-data-center-satellites",
-   "title": "NVIDIA-backed startup gets approval for 88,000 data center satellites in space",
-   "summary": "The Federal Communications Commission (FCC) has authorized Starcloud to operate a satellite constellation of up...",
-   "published": "2027-01-01T03:15:47+00:00",
-   "source_name": "Interesting Engineering",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/starcloud-hero-poster.jpeg",
-   "sources": [
-    {
-     "name": "Interesting Engineering",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://interestingengineering.com/space/fcc-starcloud-88000-orbital-data-center-satellites",
-     "post_url": "https://interestingengineering.com/space/fcc-starcloud-88000-orbital-data-center-satellites"
-    },
-    {
-     "name": "Engadget",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
-     "post_url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/"
-    }
-   ],
-   "alias_urls": [
-    "https://engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center",
-    "https://interestingengineering.com/space/fcc-starcloud-88000-orbital-data-center-satellites"
-   ],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "مجوز پرتاب ۸۸ هزار ماهواره برای دیتاسنترهای فضایی استارکلاد صادر شد",
-   "summary_fa": "کمیسیون ارتباطات فدرال آمریکا به استارتاپ Starcloud مجوز داده تا شبکه عظیمی شامل ۸۸ هزار ماهواره را در مدار زمین مستقر کنه. هدف این پروژه ایجاد یک دیتاسنتر فضایی برای پردازش‌های سنگین هوش مصنوعی و انتقال داده با سرعت بالاست که از حمایت مالی NVIDIA هم بهره می‌بره.\n\nاین شبکه قراره با استفاده از زیرساخت‌های پیشرفته، نیاز به دیتاسنترهای زمینی رو برای پردازش‌های ابری کاهش بده. این تعداد ماهواره یکی از بزرگترین پروژه‌های فضایی تاریخ محسوب می‌شه که می‌تونه نحوه دسترسی به توان پردازشی هوش مصنوعی رو در نقاط دورافتاده زمین متحول کنه.",
-   "emoji": "🚀",
-   "image_prompt": "A vast orbital view of Earth from space, surrounded by a dense, organized grid of thousands of small, sleek satellites forming a glowing geometric web. In the center, a large, stylized data processing hub floats in orbit, emitting light streaks that connect to the satellite network. The background is the deep black of space with distant stars. The central data hub glows with a bright, intense accent color, symbolizing the core of the AI processing power, while the surrounding satellites remain metallic and reflective.",
-   "added_at": "2027-01-01T03:30:49+00:00",
-   "queued_at": "2027-01-01T03:30:49+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sZTl2T2o3MHlVRXViUVAtY25JRTM1QUwtdV96MFYzenNheDFqOC1BSk8yWFplcW0wVkZCNFFlYmQ0TUZzM3NNVVpidTQxTTVMWVVxcXJWd2QyRHkwU2IzQmlLYWZqZ3IwQWdhWS1hN0E4endRWGVLSjZMSQ?oc=5",
    "title": "Kimi K3.2 Flash on Bedrock Expands Access",
    "summary": "Kimi K3.2 Flash on Bedrock Expands Access remio",
