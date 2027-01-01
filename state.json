@@ -3509,7 +3509,12 @@
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww?oc=5": "2027-01-01T23:30:47+00:00",
   "https://aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss": "2027-01-01T23:30:47+00:00",
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT1g4MjdPb3VNLTY2R2U1NDZLUFB5MlZ0RTExOHVEeXphVGJVZk9YdHRxczlSVGFtUERweDJ4RlF3VXNKWVJidm1uMldjTndETVpnNzNTeDFLOWRWQmh3TGg0ckVvZWptVU1jSGRaUmFROWZVQ3NuRTh2ang1N3dvNzFoTzJYWlJaMVN3RHFLUWlweEtkbjhESWNucmpvb1ZNbV9ydTVxOV9CZzVlU0dBeUtCbWVHZEtOVFBvZA?oc=5": "2027-01-01T23:30:47+00:00",
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5": "2027-01-01T23:30:47+00:00"
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5": "2027-01-01T23:30:47+00:00",
+  "https://zoomit.ir/iran-news/474253-schools-virtual-education-nationwide-announcement": "2027-01-01T23:56:59+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss": "2027-01-01T23:56:59+00:00",
+  "https://aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss": "2027-01-01T23:56:59+00:00",
+  "https://aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss": "2027-01-01T23:56:59+00:00",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZktGYUM1bVZ4R21jZFRqSUVtUG5oeXVUei1lNUZLbVBKRTJYYmpvWVZ0Mk12eGNoWDYzbVBKQWwtNktrRnVNSURQQTlTX0RjOWxzODJxV3JEQ1gyMkExTjlTZ012NHNRMUY3d1FyN3NVVVR4M2k3MTFYLTU2aGlvNElTMi1RN1o3dFBRdw?oc=5": "2027-01-01T23:56:59+00:00"
  },
  "queue": [
   {
@@ -3971,7 +3976,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 94,
+  "calls": 95,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3979,7 +3984,7 @@
   "count": 6
  },
  "last_post_at": "2027-01-01T20:00:56+00:00",
- "last_fetch_at": "2027-01-01T23:30:47+00:00",
+ "last_fetch_at": "2027-01-01T23:56:59+00:00",
  "next_gap_minutes": 146,
  "health": {
   "sources": {
