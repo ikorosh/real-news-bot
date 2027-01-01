@@ -3435,7 +3435,12 @@
   "https://aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss": "2027-01-01T01:10:39+00:00",
   "https://aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss": "2027-01-01T01:10:39+00:00",
   "https://aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss": "2027-01-01T01:10:39+00:00",
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5": "2027-01-01T01:10:39+00:00"
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5": "2027-01-01T01:10:39+00:00",
+  "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day": "2027-01-01T01:40:37+00:00",
+  "https://bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss": "2027-01-01T01:40:37+00:00",
+  "https://aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss": "2027-01-01T01:40:37+00:00",
+  "https://aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss": "2027-01-01T01:40:37+00:00",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSWI2XzBmYWI3LThpNF8xenhjRVRqWWcxRlBESkpDamQ3TWJzajNGa3lZNWI3eTNBNzIyUWZ2Z21DN0tBb1V3eUhMRnFhdG5XbG9FN1hRUmNsNWZJai1OQWRRUlNlbjhOOEI0TGw4WDJ4LXpDMTVyWDAydFA0dU9nSC1TeUxDb2JVMkp3TE9RaHdlME91Q2lVYWJiMDdvNGFINERGenN5R3g0TlZ0VThSZVNOVG5yOWtwb3hXeHIyRQ?oc=5": "2027-01-01T01:40:37+00:00"
  },
  "queue": [
   {
@@ -3871,7 +3876,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 5,
+  "calls": 6,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3879,7 +3884,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-31T20:35:39+00:00",
- "last_fetch_at": "2027-01-01T01:10:39+00:00",
+ "last_fetch_at": "2027-01-01T01:40:37+00:00",
  "next_gap_minutes": 145,
  "health": {
   "sources": {
