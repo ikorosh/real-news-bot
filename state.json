@@ -1,7 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbkxLdnBpbDhFMXdqUUwxTkdzX3ZlOXo3ckVHNFkzdHQtR0dkQ0FwaDJtemx5alJhWE1YbkNfN2Ezb2J1aDd1dEtaZVlfZlJTdXJIX0dGNU1jZzJQaFhQcE9PZW8xQWlvdU1GNUJrbGVhU05WcEMwcjNoQ0t5Rk9ZOTBwdXhoWnFjTFZCQmJzRQ?oc=5": "2026-12-25T04:00:58+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13709": "2026-12-25T04:30:54+00:00",
   "https://interestingengineering.com/military/us-army-mobile-air-defense-robotic-vehicles": "2026-12-25T04:30:54+00:00",
   "https://newatlas.com/automotive/oak-ridge-borgwarner-magnet-free-motor": "2026-12-25T04:30:54+00:00",
@@ -3451,7 +3450,15 @@
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY1ZYcUhzZk40dkpIUFktcEdXQkZza1RISE1UTnJKVjRXNGExYnE0ZlVMWmJEcVZtUHExOTE2eVJqZnhUS0lLMF9zRWdoQjVlbmNTZkVVY0dRLWYxNkZsTW5pSnFOMVR1bFlMSzRXN1NPRUQ5Nlg2eGZHTlpTU0VMcnlFRGdlVjBaSWwyUTBOVHl0WHdRdGhJbUpUblZ2MGh5NnlF?oc=5": "2027-01-01T03:30:49+00:00",
   "https://aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss": "2027-01-01T03:30:49+00:00",
   "https://aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss": "2027-01-01T03:30:49+00:00",
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbWd3TFRZYzBQN2h2c0lrSXF1QUp5X0pzNkRlRE9FQ0s5QUl3bXFsQ0ZJVnFVWmhVTDFsdWkwWFNoX3U2QTFpR0l5T3FBcmhCMkpHeU1EQTgtVG9oYVBBYmtzLW5zR1lOYzdQXzNWMlVHdVp1ZEdlMzZEM2dPQWMyODlNazdMUmFsMGFSTlZBNXRzSkhkbUxhQnhCem9GQ1I4VWxoaTRsRGNYTV8tZUppNg?oc=5": "2027-01-01T03:30:49+00:00"
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbWd3TFRZYzBQN2h2c0lrSXF1QUp5X0pzNkRlRE9FQ0s5QUl3bXFsQ0ZJVnFVWmhVTDFsdWkwWFNoX3U2QTFpR0l5T3FBcmhCMkpHeU1EQTgtVG9oYVBBYmtzLW5zR1lOYzdQXzNWMlVHdVp1ZEdlMzZEM2dPQWMyODlNazdMUmFsMGFSTlZBNXRzSkhkbUxhQnhCem9GQ1I4VWxoaTRsRGNYTV8tZUppNg?oc=5": "2027-01-01T03:30:49+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13880": "2027-01-01T04:00:58+00:00",
+  "https://theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731": "2027-01-01T04:00:58+00:00",
+  "https://interestingengineering.com/innovation/mit-reinforcement-learning-superconducting-magnets-fusion": "2027-01-01T04:00:58+00:00",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDQ4d1M5MVRFRFdhTWhRVTI5STlaLWhGYWozRUZNSEpjQktKWXRrcUlCb2RQc1F3TUVHRkJ2X0pUVDh0cVlKYmpPWUhNbHl4aDEwRDlCNHRqSjB1YzZCNExnNVRtNnpmVkd3cEpwVGVXLW02bS1lNXg0aU92dDNPVUZVVHptdDZqRVhUb25NcktFYVU?oc=5": "2027-01-01T04:00:58+00:00",
+  "https://engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center": "2027-01-01T04:00:58+00:00",
+  "https://interestingengineering.com/military/iron-dome-intercepts-rockets-missiles": "2027-01-01T04:00:58+00:00",
+  "https://historyproblems.com/about": "2027-01-01T04:00:58+00:00",
+  "https://news.google.com/rss/articles/CBMiNkFVX3lxTE1JRTBkY0d6emFJTklfMk1FZkEtdnc2dmtQVGhJQUcxb3cxdVZNajFoUnMxbGx1UQ?oc=5": "2027-01-01T04:00:58+00:00"
  },
  "queue": [
   {
@@ -3678,9 +3685,19 @@
      "type": "feed",
      "url": "https://interestingengineering.com/space/fcc-starcloud-88000-orbital-data-center-satellites",
      "post_url": "https://interestingengineering.com/space/fcc-starcloud-88000-orbital-data-center-satellites"
+    },
+    {
+     "name": "Engadget",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+     "post_url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/"
     }
    ],
-   "alias_urls": [],
+   "alias_urls": [
+    "https://engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center",
+    "https://interestingengineering.com/space/fcc-starcloud-88000-orbital-data-center-satellites"
+   ],
    "importance": 7,
    "topic": "ai_tech",
    "category": "technology",
@@ -3887,7 +3904,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 12,
+  "calls": 14,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3895,7 +3912,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-31T20:35:39+00:00",
- "last_fetch_at": "2027-01-01T03:30:49+00:00",
+ "last_fetch_at": "2027-01-01T04:00:58+00:00",
  "next_gap_minutes": 145,
  "health": {
   "sources": {
@@ -3964,19 +3981,19 @@
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "The Verge": {
