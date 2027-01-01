@@ -1,12 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://interestingengineering.com/military/us-navy-autonomous-underwater-drone-test": "2026-12-25T22:00:58+00:00",
-  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHlPdWZBenpvdUxrOC1RaFhDUnU1N09DUDNvaWgyMWdoSEdDel9STmdKbllIVG5uZ1NHZXJFdUQ2MFFsU3lXZnhDaHZCd2xUTHJMMk5zeDlSZ0pxU3BtS3BqSkZ0bjUzVnNWeF92N2htalQxS2hoNDRmVkhlTVNyZGF4cTI?oc=5": "2026-12-25T22:00:58+00:00",
-  "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DNy13UmNKWG9aU013ZURGb0NUX2VpRjRZZk1JOWJNSzZMLUIwbFZJQkpkcVBnNW5waHVwNXhtaXJTTThGWklxeHFVeUdydk80eE5qT2RNcG9rSDlBclBnQnlwV1NYTU1yWHZPTUdPYzg4YlhDeWZOVQ?oc=5": "2026-12-25T22:00:58+00:00",
-  "https://zoomit.ir/cryptocurrency/473767-butter-network-exploit-drains-millions": "2026-12-25T22:00:58+00:00",
-  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54RUlCdXduX1h5MWxfNW9BdEVTVkVLaENzQUFsUWZvVVNqTUpsbFRkMkdaUDEyeFhwUDJxaE9va25zYVRZeGJuc0hjUDN6ZThLbE1zem1ucXRkVWxwdkRXV3o1RGtsS1U?oc=5": "2026-12-25T22:00:58+00:00",
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5": "2026-12-25T22:00:58+00:00",
   "https://typesafe.ai/blog/jev-1-16": "2026-12-25T22:30:51+00:00",
   "https://aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss": "2026-12-25T22:30:51+00:00",
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTDkwTjBSc051dGVoS0NlSktrYlg2QUszdTFmLVJzNDRiQ1F1bzBLXy1hTkVxaVlPYUZhcjhyWGkxWWhYSjEyRVpndUJEMDhyV2lic3RwOHJuaE5WUVhZSzlDRlBUSTlVSlhPZ2lfeDkxQUxJdndacV9pM1FCbFc4TUxGb1FWdw?oc=5": "2026-12-25T22:30:51+00:00",
@@ -3493,7 +3487,20 @@
   "https://aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss": "2027-01-01T21:01:02+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13895": "2027-01-01T21:30:50+00:00",
   "https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": "2027-01-01T21:30:50+00:00",
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVnppX2VuZ0tCcjNLY1cyNFlpQlVxWjNEaVplNlpueEt2U1czLVdrMTZCcFNiWV9RU0Jfck81R2hwQkxoTUxwYjd1ajRFVGF6WUJqdXZ5RHNQV29VTGpHbUE3bldFWGZkZGFadkFOQzhCOEhSOW5uak1aVFBmMVVrZGp5N3JfYXFu0gGcAUFVX3lxTE50cFVEUXI4UXN2RUdub3loQkVMWm9DSjU3TWJ3TnpiekVVU3ZiZHhhNU5VWUlTZm0yYXJIOGlHUTBRRDY0Z0Z2OF9PMHBHQWVYZUwxVEpITUxwT01ZZG84OWVrM0diNS1TTFhnQjhnYzJHSFFaV0MzTWFaT04zTHN5aGdMbWVoaTBZLU5nS0hQMzBJbnlGdzM4WnJReQ?oc=5": "2027-01-01T21:30:50+00:00"
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVnppX2VuZ0tCcjNLY1cyNFlpQlVxWjNEaVplNlpueEt2U1czLVdrMTZCcFNiWV9RU0Jfck81R2hwQkxoTUxwYjd1ajRFVGF6WUJqdXZ5RHNQV29VTGpHbUE3bldFWGZkZGFadkFOQzhCOEhSOW5uak1aVFBmMVVrZGp5N3JfYXFu0gGcAUFVX3lxTE50cFVEUXI4UXN2RUdub3loQkVMWm9DSjU3TWJ3TnpiekVVU3ZiZHhhNU5VWUlTZm0yYXJIOGlHUTBRRDY0Z0Z2OF9PMHBHQWVYZUwxVEpITUxwT01ZZG84OWVrM0diNS1TTFhnQjhnYzJHSFFaV0MzTWFaT04zTHN5aGdMbWVoaTBZLU5nS0hQMzBJbnlGdzM4WnJReQ?oc=5": "2027-01-01T21:30:50+00:00",
+  "https://interestingengineering.com/space/nasa-venus-balloon-self-refilling": "2027-01-01T22:01:06+00:00",
+  "https://interestingengineering.com/science/euv-lithography-curved-metal-wiring": "2027-01-01T22:01:06+00:00",
+  "https://interestingengineering.com/space/communication-radio-frequencies-moon-shanghai": "2027-01-01T22:01:06+00:00",
+  "https://tomshardware.com/monitors/gaming-monitors/samsungs-massive-49-inch-odyssey-oled-g9-drops-to-an-all-time-low-of-usd745-at-amazon-save-usd554-on-this-qd-oled-ultrawide": "2027-01-01T22:01:06+00:00",
+  "https://interestingengineering.com/science/impact-resistant-hydrogel-material-eggs-sponge": "2027-01-01T22:01:06+00:00",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUnNnaEM3X1ZNVVZ0eVFLQTJldnZsYzR3V2piTzJDbDNmSmxUU0FvNEtYaXdLeEdsWi1kVEdJMTE3b1VEdUpUQzN1cExiOFJ6cWhwdEMyVXRmTkZNOFk1N0psVmljVVg1VzdMVDNucUF6cmZTZm55NWRQUUROZHNNbXlkazNjTmlRVXgtOGlBVWU?oc=5": "2027-01-01T22:01:06+00:00",
+  "https://interestingengineering.com/space/dark-matter-detector-solar-neutrinos-argon": "2027-01-01T22:01:06+00:00",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSWlPYWpsc0ZjRy1rQlpKdHhPd2t5a1VnUkVLUnRmUXk1dklVZHZSZTF6aFVZQ294NFNXWjI3X0JlSE5RUmUtM2Z5VXdBUDlSdkJuX3JTRWhVd29nTjlFSk5nZ1ZqakMzWjRKR1RDejJYdy1ocFE3cElwM2FZMVVZMGJHZWNKa25hZlF2bFpmUlQ?oc=5": "2027-01-01T22:01:06+00:00",
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3NW13VWl0cDBEOUFzMnU4Wkd4YTJRbS05dHRGWklKWDZkWFAyUTMtdmVfS1hRQm9XMHJFdjVrb1M3eV96aDhTVGJRb0tDYXpURlUwWlRlU2dIbnJQRC0w?oc=5": "2027-01-01T22:01:06+00:00",
+  "https://zoomit.ir/aviation-aerospace/474177-sri-lanka-autonomous-air-taxis": "2027-01-01T22:01:06+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss": "2027-01-01T22:01:06+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss": "2027-01-01T22:01:06+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss": "2027-01-01T22:01:06+00:00"
  },
  "queue": [
   {
@@ -3699,6 +3706,74 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUnNnaEM3X1ZNVVZ0eVFLQTJldnZsYzR3V2piTzJDbDNmSmxUU0FvNEtYaXdLeEdsWi1kVEdJMTE3b1VEdUpUQzN1cExiOFJ6cWhwdEMyVXRmTkZNOFk1N0psVmljVVg1VzdMVDNucUF6cmZTZm55NWRQUUROZHNNbXlkazNjTmlRVXgtOGlBVWU?oc=5",
+   "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: $1.20 vs $0.60",
+   "summary": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: $1.20 vs $0.60 shattered.io",
+   "published": "2027-01-01T21:40:13+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUnNnaEM3X1ZNVVZ0eVFLQTJldnZsYzR3V2piTzJDbDNmSmxUU0FvNEtYaXdLeEdsWi1kVEdJMTE3b1VEdUpUQzN1cExiOFJ6cWhwdEMyVXRmTkZNOFk1N0psVmljVVg1VzdMVDNucUF6cmZTZm55NWRQUUROZHNNbXlkazNjTmlRVXgtOGlBVWU?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUnNnaEM3X1ZNVVZ0eVFLQTJldnZsYzR3V2piTzJDbDNmSmxUU0FvNEtYaXdLeEdsWi1kVEdJMTE3b1VEdUpUQzN1cExiOFJ6cWhwdEMyVXRmTkZNOFk1N0psVmljVVg1VzdMVDNucUF6cmZTZm55NWRQUUROZHNNbXlkazNjTmlRVXgtOGlBVWU?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "رقابت مدل‌های ارزان‌قیمت Kimi و DeepSeek در بازار هوش مصنوعی",
+   "summary_fa": "مدل‌های جدید Kimi K3.2 Flash و DeepSeek V4.1 Flash با قیمت‌های بسیار رقابتی عرضه شدن. مدل Kimi با قیمت ۱.۲۰ دلار و DeepSeek با قیمت ۰.۶۰ دلار به ازای هر واحد مشخص، در دسترس توسعه‌دهندگان قرار گرفتن تا هزینه‌های استفاده از هوش مصنوعی رو به شدت کاهش بدن.\n\nاین مدل‌های Flash برای کارهای سریع و پردازش‌های حجیم طراحی شدن و نشون می‌دن که رقابت بین شرکت‌های آسیایی برای ارائه مدل‌های قدرتمند و در عین حال ارزان‌قیمت، وارد فاز جدیدی شده. این مدل‌ها برای اپلیکیشن‌هایی که نیاز به پاسخ‌دهی آنی دارن، گزینه‌های بسیار مناسبی هستن.",
+   "emoji": "🤖",
+   "image_prompt": "Two digital avatars representing AI models facing each other in a minimalist, high-tech space. One side is bathed in cool blue light, the other in warm orange. Between them, floating data streams and price tags are visible. A classical statue bust sits in the center, looking at both sides. The point where the two data streams meet glows with a brilliant, intense white light, symbolizing the competitive intersection of these two powerful AI technologies.",
+   "added_at": "2027-01-01T22:01:06+00:00",
+   "queued_at": "2027-01-01T22:01:06+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSWlPYWpsc0ZjRy1rQlpKdHhPd2t5a1VnUkVLUnRmUXk1dklVZHZSZTF6aFVZQ294NFNXWjI3X0JlSE5RUmUtM2Z5VXdBUDlSdkJuX3JTRWhVd29nTjlFSk5nZ1ZqakMzWjRKR1RDejJYdy1ocFE3cElwM2FZMVVZMGJHZWNKa25hZlF2bFpmUlQ?oc=5",
+   "title": "ReconViaGen-Agent pushes open-weight VLM scene depth to 84.54%",
+   "summary": "ReconViaGen-Agent pushes open-weight VLM scene depth to 84.54% AI Weekly",
+   "published": "2027-01-01T21:26:26+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSWlPYWpsc0ZjRy1rQlpKdHhPd2t5a1VnUkVLUnRmUXk1dklVZHZSZTF6aFVZQ294NFNXWjI3X0JlSE5RUmUtM2Z5VXdBUDlSdkJuX3JTRWhVd29nTjlFSk5nZ1ZqakMzWjRKR1RDejJYdy1ocFE3cElwM2FZMVVZMGJHZWNKa25hZlF2bFpmUlQ?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSWlPYWpsc0ZjRy1rQlpKdHhPd2t5a1VnUkVLUnRmUXk1dklVZHZSZTF6aFVZQ294NFNXWjI3X0JlSE5RUmUtM2Z5VXdBUDlSdkJuX3JTRWhVd29nTjlFSk5nZ1ZqakMzWjRKR1RDejJYdy1ocFE3cElwM2FZMVVZMGJHZWNKa25hZlF2bFpmUlQ?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "مدل ReconViaGen-Agent دقت درک عمق صحنه رو به ۸۴.۵ درصد رسوند",
+   "summary_fa": "مدل جدید ReconViaGen-Agent تونسته در زمینه درک عمق صحنه توسط مدل‌های زبانی-تصویری (VLM) به دقت ۸۴.۵۴ درصد برسه. این مدل که به صورت متن‌باز عرضه شده، در تحلیل فضایی تصاویر و تشخیص فاصله اشیاء عملکرد بسیار بهتری نسبت به نسخه‌های قبلی داره.\n\nاین پیشرفت برای رباتیک و خودروهای خودران که نیاز دارن محیط اطراف رو به صورت سه‌بعدی و دقیق درک کنن، بسیار حیاتیه. با این مدل، هوش مصنوعی می‌تونه جزئیات پیچیده عمق رو در تصاویر دوبعدی با دقت بالایی بازسازی کنه و درک بهتری از محیط فیزیکی داشته باشه.",
+   "emoji": "📊",
+   "image_prompt": "A 3D wireframe representation of a city street scene, where the depth is being mapped by a digital grid. The grid is being generated by an invisible AI agent. A classical statue of a person is walking through the wireframe, blending into the digital environment. The entire scene is monochromatic, except for the depth-mapping laser lines which glow with a sharp, neon green light, highlighting the precise spatial calculations being performed.",
+   "added_at": "2027-01-01T22:01:06+00:00",
+   "queued_at": "2027-01-01T22:01:06+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [
@@ -3887,7 +3962,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 87,
+  "calls": 90,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3895,7 +3970,7 @@
   "count": 6
  },
  "last_post_at": "2027-01-01T20:00:56+00:00",
- "last_fetch_at": "2027-01-01T21:30:50+00:00",
+ "last_fetch_at": "2027-01-01T22:01:06+00:00",
  "next_gap_minutes": 146,
  "health": {
   "sources": {
@@ -3928,7 +4003,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -4028,7 +4103,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4088,7 +4163,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Product Hunt": {
@@ -4120,11 +4195,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    }
   },
