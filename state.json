@@ -3434,7 +3434,15 @@
   "https://bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss": "2027-01-01T01:40:37+00:00",
   "https://aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss": "2027-01-01T01:40:37+00:00",
   "https://aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss": "2027-01-01T01:40:37+00:00",
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSWI2XzBmYWI3LThpNF8xenhjRVRqWWcxRlBESkpDamQ3TWJzajNGa3lZNWI3eTNBNzIyUWZ2Z21DN0tBb1V3eUhMRnFhdG5XbG9FN1hRUmNsNWZJai1OQWRRUlNlbjhOOEI0TGw4WDJ4LXpDMTVyWDAydFA0dU9nSC1TeUxDb2JVMkp3TE9RaHdlME91Q2lVYWJiMDdvNGFINERGenN5R3g0TlZ0VThSZVNOVG5yOWtwb3hXeHIyRQ?oc=5": "2027-01-01T01:40:37+00:00"
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSWI2XzBmYWI3LThpNF8xenhjRVRqWWcxRlBESkpDamQ3TWJzajNGa3lZNWI3eTNBNzIyUWZ2Z21DN0tBb1V3eUhMRnFhdG5XbG9FN1hRUmNsNWZJai1OQWRRUlNlbjhOOEI0TGw4WDJ4LXpDMTVyWDAydFA0dU9nSC1TeUxDb2JVMkp3TE9RaHdlME91Q2lVYWJiMDdvNGFINERGenN5R3g0TlZ0VThSZVNOVG5yOWtwb3hXeHIyRQ?oc=5": "2027-01-01T01:40:37+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13877": "2027-01-01T02:10:38+00:00",
+  "https://simonwillison.net/2027/Jan/1/ben-collins": "2027-01-01T02:10:38+00:00",
+  "https://bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss": "2027-01-01T02:10:38+00:00",
+  "https://aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss": "2027-01-01T02:10:38+00:00",
+  "https://aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss": "2027-01-01T02:10:38+00:00",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQemk4UDVMV09zS1U1d1lmRl9VNVZJQlotcFhPWDQyRUM2U3g0VUZsQW1hZ004TGxxbDdwVUJWMFQwanZqSkJhRXowNTVIeENKeVN6NktoZmRyVkRpMnVZR1Y3OHRwUlMycDBCZThheEVCOFVpUTJPSWlsSnZ3YkxGMEowS29WWkFlaEpnSjI4Y0h5aElVbVVvTDNQV3Ridm15dnhzOUFB?oc=5": "2027-01-01T02:10:38+00:00",
+  "https://bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss": "2027-01-01T02:10:38+00:00",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlB0SmZySTdkNFZDV01COHhGVzd5RTVncVhXb1pXb1NEZE1tYllrbmZTTEZvQXZNMlhnY0R6MnlMQ0FhOFU2RndEUmZ1d2pqdTlGbzkzeGdiakVvZVJUMVZmanBtMHd1SjJIcVlxLTRDMi1NdkFfbHZPWFNPV2hfRFFKMnNJUUU1Z2NkSVc2NGxsRVJuVUJ0S1RvN1paMVF2SHVRdXVjUXptVkRDOWtPVDVPQWd3WG1a?oc=5": "2027-01-01T02:10:38+00:00"
  },
  "queue": [
   {
@@ -3870,7 +3878,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 6,
+  "calls": 7,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3878,7 +3886,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-31T20:35:39+00:00",
- "last_fetch_at": "2027-01-01T01:40:37+00:00",
+ "last_fetch_at": "2027-01-01T02:10:38+00:00",
  "next_gap_minutes": 145,
  "health": {
   "sources": {
