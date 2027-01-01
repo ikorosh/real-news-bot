@@ -1,16 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5": "2026-12-25T07:00:55+00:00",
-  "https://zoomit.ir/accessories/473717-keychron-g6-he-gaming-mouse": "2026-12-25T07:00:55+00:00",
-  "https://digiato.com/artificial-intelligence/ai-agents-cyberattacks-hackers-microsoft": "2026-12-25T07:00:55+00:00",
-  "https://digiato.com/app/whatsapp-is-rolling-out-post-quantum-encryption": "2026-12-25T07:00:55+00:00",
-  "https://twitter.com/wufang40615703/status/2136311263143874671": "2026-12-25T07:00:55+00:00",
-  "https://nithinbekal.com/posts/ruby-4-1": "2026-12-25T07:00:55+00:00",
-  "https://aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss": "2026-12-25T07:00:55+00:00",
-  "https://aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss": "2026-12-25T07:00:55+00:00",
-  "https://aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss": "2026-12-25T07:00:55+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss": "2026-12-25T07:00:55+00:00",
   "https://interestingengineering.com/transportation/tesla-cybercab-could-reach-200-mpge": "2026-12-25T07:30:52+00:00",
   "https://digiato.com/articles/iphone-20-pro-leak-quad-curved-glass": "2026-12-25T07:30:52+00:00",
   "https://zoomit.ir/human-science/473522-lucayan-turtle-pot-discovered-caribbean": "2026-12-25T07:30:52+00:00",
@@ -3448,7 +3438,9 @@
   "https://aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss": "2027-01-01T06:31:02+00:00",
   "https://aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss": "2027-01-01T06:31:02+00:00",
   "https://aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss": "2027-01-01T06:31:02+00:00",
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5": "2027-01-01T06:31:02+00:00"
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5": "2027-01-01T06:31:02+00:00",
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUoyUWJqa2c1V21halJtS0liM3FlUWoxRngxdXJWcF9CdDBmTkVnaHItU2lkWGc2SDFwd3hGN2dLMUxlMU5paWdiRlhDWG91TU9vWUY0SVBxRGhMQVJiZ3B3ekM5YUdEY013SDlIdGxCVjdCaDFQelhBcjE3djhiQmhLeXJwdVhxN1Nr?oc=5": "2027-01-01T07:00:55+00:00",
+  "https://zoomit.ir/mobile/474209-samsung-galaxy-s27-nota-ai": "2027-01-01T07:00:55+00:00"
  },
  "queue": [
   {
@@ -3874,7 +3866,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 23,
+  "calls": 24,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3882,7 +3874,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-31T20:35:39+00:00",
- "last_fetch_at": "2027-01-01T06:31:02+00:00",
+ "last_fetch_at": "2027-01-01T07:00:55+00:00",
  "next_gap_minutes": 145,
  "health": {
   "sources": {
@@ -3915,7 +3907,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3947,23 +3939,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 4,
+    "failures": 5,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 6,
+    "failures": 7,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "The Verge": {
@@ -4015,7 +4007,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4043,7 +4035,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 2,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
@@ -4111,7 +4103,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    }
   },
