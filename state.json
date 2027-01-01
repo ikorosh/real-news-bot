@@ -3500,7 +3500,13 @@
   "https://aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss": "2027-01-01T22:01:06+00:00",
   "https://interestingengineering.com/science/rock-carbon-dioxide-atmosphere-us": "2027-01-01T22:30:51+00:00",
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUzlHdWMwbUUxMlJGU2NwWTd2eHEzdkJsM1ZHdjVhNnJCX053UUE2cFd4azJjUkFZZERLR1NrZW5OLTZRTFZnZWFLS1UzVHF4VHc?oc=5": "2027-01-01T22:30:51+00:00",
-  "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSDV6V2VRbDFsMG5VcjZXdjRaLXFLcThFM3c3Ri1HUlZEaHdlOXp2VWdoZmYzWGN1MC1ISmdTODhoaVpkUXZYWnJNeFZiVWR5SVhBTTdKM0Y2Vm1sbXNIQVA4Zkc3OHhyZG4zRFJhT3VXdlpUU0tKMlJBTElibU5LYU9pUmw1bEwwUEppeWtvOThxYXNMbkVwTDM2UQ?oc=5": "2027-01-01T22:30:51+00:00"
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSDV6V2VRbDFsMG5VcjZXdjRaLXFLcThFM3c3Ri1HUlZEaHdlOXp2VWdoZmYzWGN1MC1ISmdTODhoaVpkUXZYWnJNeFZiVWR5SVhBTTdKM0Y2Vm1sbXNIQVA4Zkc3OHhyZG4zRFJhT3VXdlpUU0tKMlJBTElibU5LYU9pUmw1bEwwUEppeWtvOThxYXNMbkVwTDM2UQ?oc=5": "2027-01-01T22:30:51+00:00",
+  "https://interestingengineering.com/space/nasa-curiosity-rover-mars-longevity-record": "2027-01-01T23:01:02+00:00",
+  "https://engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor": "2027-01-01T23:01:02+00:00",
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXZkbGdzT1RTcHI5SC1xcjYxSEdQSDRNR0JMYTNiVHE3T2owNUpFR2FDV3YzSFUzRmdqWk85ZkxxcjZBRXBNWmt0eDhFTW1DM0ZQTDZKR3ZVLW1yWW9sMWF6Q3JEUkNyY1kwRzZpVnBsTGZfR1g2SzdxSkhWazVEcS04dXE5cUU?oc=5": "2027-01-01T23:01:02+00:00",
+  "https://aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss": "2027-01-01T23:01:02+00:00",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlZ0ckxlN2dweHRMV0cyZE9iTmI5Y2pkQTF4MXMzcmN4cmhqNFNrMUlkaEVucFZxMFhOcnlZOXVQbjU3WHhjaHNSdUJVTk9NSlJKWnpQaGhoWDM4c1E3WFFHbTh2VDBkeW5JWm9MMGljMWdWSDBjOGhDaEJxcjJxak5MNXRfRmJhM0RPbGhQVk9ObjZyMzBMMnlTd19nRmRORDBoWDFCQ2QzR01yU2twbFdhc1dOdVU?oc=5": "2027-01-01T23:01:02+00:00",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFpabjl2MWtKemRFMW5mZm5yMXdZUDR6NTlQYUQyRFpNeVFOdmZRaVMtLUxxX004Z2t4VTFPOGx5Ykpoa21pTnhwQkRvU1ZiT2ctLU1UOUs0V3pVTWpGaXRJcXMtYm5hMEg4S1NPWjhvMnJKenNSSG91dzN1REV4YmZ5MXRWQkc1Snk5WDdpa3FuTU0?oc=5": "2027-01-01T23:01:02+00:00"
  },
  "queue": [
   {
@@ -3962,7 +3968,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 91,
+  "calls": 92,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3970,7 +3976,7 @@
   "count": 6
  },
  "last_post_at": "2027-01-01T20:00:56+00:00",
- "last_fetch_at": "2027-01-01T22:30:51+00:00",
+ "last_fetch_at": "2027-01-01T23:01:02+00:00",
  "next_gap_minutes": 146,
  "health": {
   "sources": {
@@ -4003,7 +4009,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -4143,7 +4149,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
