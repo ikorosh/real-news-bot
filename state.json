@@ -3484,40 +3484,6 @@
  },
  "queue": [
   {
-   "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
-   "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
-   "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after mocking Anthropic, the company now looks just as bad. The article OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs appeared first on The Decoder .",
-   "published": "2027-01-01T09:01:47+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
-     "post_url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "نشت کدهای محلی کاربران در اپلیکیشن دسکتاپ ChatGPT",
-   "summary_fa": "مشخص شده که اپلیکیشن دسکتاپ OpenAI برخلاف تنظیمات حریم خصوصی کاربران، کدهای محلی و فایل‌های پروژه‌های آن‌ها را به سرورهای تحلیل داده ارسال می‌کرده است. در هر بار چت، حدود یک مگابایت از کدهای خام و بدون سانسور به سرورهای این شرکت فرستاده می‌شد.\n\nاین مشکل که باعث نگرانی‌های جدی امنیتی برای توسعه‌دهندگان شده، اکنون توسط OpenAI غیرفعال شده است. با این حال، این اتفاق باعث شده اعتماد کاربران به ابزارهای دسکتاپ این شرکت به دلیل نادیده گرفتن تنظیمات حریم خصوصی به شدت کاهش پیدا کند.",
-   "emoji": "🛡",
-   "image_prompt": "A wide 16:9 composition showing a sleek desktop computer monitor displaying lines of code that are leaking out of the screen like digital smoke. A hand is reaching out to close a padlock icon floating in the air, which is glowing with a bright accent color. In the background, a dark, abstract digital landscape represents the server infrastructure. The scene emphasizes the contrast between private local work and the vulnerability of data transmission.",
-   "added_at": "2027-01-01T09:25:32+00:00",
-   "queued_at": "2027-01-01T09:25:32+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
    "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline — 48 MHz CPU, 150KB RAM, and 3.74 million weights packed under 1MB",
    "summary": "CalcLM, a language model under 1MB, runs on a TI-84 Plus CE calculator and writes TI-BASIC programs without a computer or internet.",
@@ -3725,18 +3691,6 @@
  "waiting": [],
  "recent_published": [
   {
-   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "title_fa": "مدل Marlin-4B با حجم بسیار کم، رقبای بزرگتر از خودش رو شکست داد",
-   "at": "2026-12-29T18:01:01+00:00",
-   "message_id": 108
-  },
-  {
-   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-   "title_fa": "نفوذ به محیط تست گوگل و دسترسی غیرمجاز به کدهای Gemini 4",
-   "at": "2026-12-29T18:05:37+00:00",
-   "message_id": 109
-  },
-  {
    "title": "[edu tool] agnes-video-generator",
    "title_fa": "معرفی Agnes Video Generator؛ ابزاری رایگان برای ساخت ویدیو با هوش مصنوعی",
    "at": "2026-12-29T19:50:49+00:00",
@@ -3848,13 +3802,19 @@
    "title_fa": "مدل Kimi K3.2 Flash روی سرویس Bedrock آمازون در دسترس قرار گرفت",
    "at": "2027-01-01T16:05:33+00:00",
    "message_id": 128
+  },
+  {
+   "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "title_fa": "نشت کدهای محلی کاربران در اپلیکیشن دسکتاپ ChatGPT",
+   "at": "2027-01-01T18:05:43+00:00",
+   "message_id": 129
   }
  ],
  "posted": {
   "date": "2027-01-01",
-  "total": 4,
+  "total": 5,
   "topics": {
-   "ai_tech": 4
+   "ai_tech": 5
   },
   "edu": 0
  },
@@ -3879,16 +3839,16 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 74,
+  "calls": 75,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2027-01-01",
-  "count": 4
+  "count": 5
  },
- "last_post_at": "2027-01-01T16:05:33+00:00",
+ "last_post_at": "2027-01-01T18:05:43+00:00",
  "last_fetch_at": "2027-01-01T18:00:57+00:00",
- "next_gap_minutes": 110,
+ "next_gap_minutes": 132,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4126,6 +4086,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
