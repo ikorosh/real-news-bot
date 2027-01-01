@@ -1,9 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://typesafe.ai/blog/jev-1-16": "2026-12-25T22:30:51+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss": "2026-12-25T22:30:51+00:00",
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTDkwTjBSc051dGVoS0NlSktrYlg2QUszdTFmLVJzNDRiQ1F1bzBLXy1hTkVxaVlPYUZhcjhyWGkxWWhYSjEyRVpndUJEMDhyV2lic3RwOHJuaE5WUVhZSzlDRlBUSTlVSlhPZ2lfeDkxQUxJdndacV9pM1FCbFc4TUxGb1FWdw?oc=5": "2026-12-25T22:30:51+00:00",
   "https://aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss": "2026-12-25T23:01:03+00:00",
   "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing": "2026-12-25T23:30:56+00:00",
   "https://zoomit.ir/wearables/473768-pebble-smartwatch-major-update-rollout": "2026-12-25T23:30:56+00:00",
@@ -3500,7 +3497,10 @@
   "https://zoomit.ir/aviation-aerospace/474177-sri-lanka-autonomous-air-taxis": "2027-01-01T22:01:06+00:00",
   "https://aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss": "2027-01-01T22:01:06+00:00",
   "https://aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss": "2027-01-01T22:01:06+00:00",
-  "https://aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss": "2027-01-01T22:01:06+00:00"
+  "https://aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss": "2027-01-01T22:01:06+00:00",
+  "https://interestingengineering.com/science/rock-carbon-dioxide-atmosphere-us": "2027-01-01T22:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUzlHdWMwbUUxMlJGU2NwWTd2eHEzdkJsM1ZHdjVhNnJCX053UUE2cFd4azJjUkFZZERLR1NrZW5OLTZRTFZnZWFLS1UzVHF4VHc?oc=5": "2027-01-01T22:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSDV6V2VRbDFsMG5VcjZXdjRaLXFLcThFM3c3Ri1HUlZEaHdlOXp2VWdoZmYzWGN1MC1ISmdTODhoaVpkUXZYWnJNeFZiVWR5SVhBTTdKM0Y2Vm1sbXNIQVA4Zkc3OHhyZG4zRFJhT3VXdlpUU0tKMlJBTElibU5LYU9pUmw1bEwwUEppeWtvOThxYXNMbkVwTDM2UQ?oc=5": "2027-01-01T22:30:51+00:00"
  },
  "queue": [
   {
@@ -3962,7 +3962,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 90,
+  "calls": 91,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3970,7 +3970,7 @@
   "count": 6
  },
  "last_post_at": "2027-01-01T20:00:56+00:00",
- "last_fetch_at": "2027-01-01T22:01:06+00:00",
+ "last_fetch_at": "2027-01-01T22:30:51+00:00",
  "next_gap_minutes": 146,
  "health": {
   "sources": {
@@ -4003,7 +4003,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -4103,7 +4103,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4163,7 +4163,7 @@
     "alerted": false
    },
    "Hacker News": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Product Hunt": {
@@ -4195,11 +4195,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    }
   },
