@@ -1,10 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss": "2026-12-25T15:40:43+00:00",
-  "https://aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss": "2026-12-25T15:40:43+00:00",
-  "https://bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss": "2026-12-25T15:40:43+00:00",
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN2VDUjMzRWo0VEdvRWRaUlJITnA3OGlGVG1yM0lCQm9ibThtR3B5a0kwdHlrNlJlZ2dKVXJnZnN5YUJqOEp4RkdqdUNWM1RNV3JOaEE3cmNsd25qVlhQRk1uY3JTd3AwaGVndXRmNDFleEZ6TExNYlZsWVVHOTBsTnczWWlrNzdLQnJxbEM2aDE?oc=5": "2026-12-25T15:40:43+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13712": "2026-12-25T16:10:54+00:00",
   "https://newatlas.com/tiny-houses/ingenious-interiors-2026-roundup": "2026-12-25T16:10:54+00:00",
   "https://simonwillison.net/2026/Dec/25/pelican-brass-band": "2026-12-25T16:10:54+00:00",
@@ -3462,7 +3458,21 @@
   "https://bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss": "2027-01-01T15:10:42+00:00",
   "https://aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss": "2027-01-01T15:10:42+00:00",
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcU5NREhrY2JOY1BObkhvNU10MmtvaU9zeGFNQkxOdkpLYzZCNXBGcUZRUWNURk1Fc1dyR1hNQ1E1NUVwR0RWdEdtSmxiSGhVdU82d0ZzOWdwaDVGYXJUdUhuaGU3eEJ2OUJmTGpybVAzemhUT1VXYjQycThCMmJYbktySklNZ1NvWEk2NXFIWmtOSUxfLTR5ZE4zUVhKSTVnWmxJejcwbWZManRJdHBkdmZoT3ZfQVJMTWhzTFh4N2tCZw?oc=5": "2027-01-01T15:10:42+00:00",
-  "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUV9iajRFUzJtMTZZQ0ZoaXF6Z3BVN0IxeVU0VXU1NXFJYnlDM2RIRjRyc1VoRGVKQWd6ZDA1a2Z2Q2xhemc2QldXVE80RnpibWZnb0wwRjBabExIaHdnQm9TVDN2a1Fyb0RPWVhrMEJJSUlfQkRSTDhlTEQ4Nm1adURoLS10YlpUT3VRUEZtd0t5Z1Z5Qi1mblJPZTliQTZ5?oc=5": "2027-01-01T15:10:42+00:00"
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUV9iajRFUzJtMTZZQ0ZoaXF6Z3BVN0IxeVU0VXU1NXFJYnlDM2RIRjRyc1VoRGVKQWd6ZDA1a2Z2Q2xhemc2QldXVE80RnpibWZnb0wwRjBabExIaHdnQm9TVDN2a1Fyb0RPWVhrMEJJSUlfQkRSTDhlTEQ4Nm1adURoLS10YlpUT3VRUEZtd0t5Z1Z5Qi1mblJPZTliQTZ5?oc=5": "2027-01-01T15:10:42+00:00",
+  "https://interestingengineering.com/military/moog-fires-cannon-guns-drone-sled": "2027-01-01T15:41:00+00:00",
+  "https://tomshardware.com/desktops/pc-building/modder-builds-real-life-kfc-console-gaming-pc-inside-a-7-5l-air-fryer-rtx-5050-blower-mod-keeps-fried-chicken-at-44-6c-during-30-minutes-of-cyberpunk-2077": "2027-01-01T15:41:00+00:00",
+  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMGk3UEVLUFZyQUNhLXlwWl85VnZQNVNuaTU0VC05UzFDQ3hNN01oc01YNjJkWnVIbXRHc3FROTBLbFF5QmZWbzk5YXV0Z01kRzJqRkUyVEF2cXZfMWozZlJNZ2hFNGw4NFJ0ZlNXTll5Rm1YQzBZTmI5Y213a3pnMDA5OC1XeERSd1VRMHRmQ1RaamxTZWx3cW5sZWk4VDBVOXhKaTlSbm5uaWg4RzNONmpnT0V0N3g4ZWxLZUZQNFRYdFM5Q08zQVVtdGs0SzliUkM0dVl1ODJKMnh0TmhJ?oc=5": "2027-01-01T15:41:00+00:00",
+  "https://marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip": "2027-01-01T15:41:00+00:00",
+  "https://zoomit.ir/car/474173-range-rover-rear-suspension-recall": "2027-01-01T15:41:00+00:00",
+  "https://entrepreneur.com/business-news/ai-ceo-says-software-engineers-could-be-replaced-in-months/502087": "2027-01-01T15:41:00+00:00",
+  "https://t.me/hiaimediaen/3057": "2027-01-01T15:41:00+00:00",
+  "https://bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss": "2027-01-01T15:41:00+00:00",
+  "https://aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss": "2027-01-01T15:41:00+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss": "2027-01-01T15:41:00+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss": "2027-01-01T15:41:00+00:00",
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY1NhVFV6X0d3SHVtYXQ5VTc0ZkRLTlJwdlRYUjVpRW10bTkyUURLM2J0TUtsQVN5dnBROFduTS1EeWpsUWtMeUZPV2lJR3VTYXctUVQxd2xIdUZfS2J4YmFzYXlJekpDb0YyOG5uUkMxcEdfTDJ1X3dSNjN1OVNiNHQxd0ZSRFRWdFJXMHB0R1ViMG85b3lRLXpR?oc=5": "2027-01-01T15:41:00+00:00",
+  "https://aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss": "2027-01-01T15:41:00+00:00",
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0xwcE9Bc2hLMFc1ZTBFNF84NENKQXRUSXA1Z2FXa25rZWNLbm1IUEI5cU9XclNLS1FvbjZodlFOVDBMNmwzRHV4QVNQdC1zRzc2aUdoVUFhdDBlOFUyc0lYZE43RGFaS29XT2I2cm5kSWZMSGZ1N19SNDJ2TlhrN1lFWC1aQVVxWnhV?oc=5": "2027-01-01T15:41:00+00:00"
  },
  "queue": [
   {
@@ -3896,7 +3906,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 62,
+  "calls": 64,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3904,7 +3914,7 @@
   "count": 3
  },
  "last_post_at": "2027-01-01T13:40:37+00:00",
- "last_fetch_at": "2027-01-01T15:10:42+00:00",
+ "last_fetch_at": "2027-01-01T15:41:00+00:00",
  "next_gap_minutes": 143,
  "health": {
   "sources": {
@@ -3913,7 +3923,7 @@
     "alerted": false
    },
    "Google Blog AI": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Google DeepMind": {
@@ -4037,7 +4047,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
