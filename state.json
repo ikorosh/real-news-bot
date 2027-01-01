@@ -3452,58 +3452,6 @@
  },
  "queue": [
   {
-   "url": "https://river.ai/river-1-base",
-   "title": "River-1-Base: 2.66T-parameter open-weight model",
-   "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 144 # Comments: 30",
-   "published": "2026-12-31T18:35:42+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "https://river.ai/assets/river-1-base-og.jpg?v=4",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://river.ai/river-1-base",
-     "post_url": "https://river.ai/river-1-base"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5DaWRjT3RsZmlHV3hHTHFVdmlsT1lJZFRkVy1QMFEtbWRKS0lRNXdlVW9LaVAzanBuQ1Jr?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5DaWRjT3RsZmlHV3hHTHFVdmlsT1lJZFRkVy1QMFEtbWRKS0lRNXdlVW9LaVAzanBuQ1Jr?oc=5"
-    },
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTk5LNFpMTXVnSjlTb3c1THc4YTRqOEJiTURleGMzWE1fVzFwaEhhUXdaX0hpY0lxc0c5ejFXcFdSdFJhdzJ5eXhHRDg4azZ6X3IydWJ1TzhjSWRLc3ItN1dOVXhRZHJTZGZVZE9iS29pb2tUWjYyQVVOXzFuN2JpZ25XakE0SThKRzZGWHpCYTRUWE43c1U0eGIxcWY2Y2lfU1lIeE5PYVJwRGdKN2VzcEMzdENSS3c1YXJKYlB0blNKNWh0SFp0el9FbnpMek5iYW50bDNhd2NuZmVHb0s5OUlXcHo4VHpFQ3VraEFhYVg1YTBXRXk2VEJkdVFiZDV3enRpLWF5bnNXOXNxWmc?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTk5LNFpMTXVnSjlTb3c1THc4YTRqOEJiTURleGMzWE1fVzFwaEhhUXdaX0hpY0lxc0c5ejFXcFdSdFJhdzJ5eXhHRDg4azZ6X3IydWJ1TzhjSWRLc3ItN1dOVXhRZHJTZGZVZE9iS29pb2tUWjYyQVVOXzFuN2JpZ25XakE0SThKRzZGWHpCYTRUWE43c1U0eGIxcWY2Y2lfU1lIeE5PYVJwRGdKN2VzcEMzdENSS3c1YXJKYlB0blNKNWh0SFp0el9FbnpMek5iYW50bDNhd2NuZmVHb0s5OUlXcHo4VHpFQ3VraEFhYVg1YTBXRXk2VEJkdVFiZDV3enRpLWF5bnNXOXNxWmc?oc=5"
-    }
-   ],
-   "alias_urls": [
-    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5DaWRjT3RsZmlHV3hHTHFVdmlsT1lJZFRkVy1QMFEtbWRKS0lRNXdlVW9LaVAzanBuQ1Jr?oc=5",
-    "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTk5LNFpMTXVnSjlTb3c1THc4YTRqOEJiTURleGMzWE1fVzFwaEhhUXdaX0hpY0lxc0c5ejFXcFdSdFJhdzJ5eXhHRDg4azZ6X3IydWJ1TzhjSWRLc3ItN1dOVXhRZHJTZGZVZE9iS29pb2tUWjYyQVVOXzFuN2JpZ25XakE0SThKRzZGWHpCYTRUWE43c1U0eGIxcWY2Y2lfU1lIeE5PYVJwRGdKN2VzcEMzdENSS3c1YXJKYlB0blNKNWh0SFp0el9FbnpMek5iYW50bDNhd2NuZmVHb0s5OUlXcHo4VHpFQ3VraEFhYVg1YTBXRXk2VEJkdVFiZDV3enRpLWF5bnNXOXNxWmc?oc=5",
-    "https://river.ai/river-1-base"
-   ],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "انتشار مدل هوش مصنوعی River-1-Base با ۲.۶۶ تریلیون پارامتر",
-   "summary_fa": "مدل جدید River-1-Base با ۲.۶۶ تریلیون پارامتر به صورت متن‌باز منتشر شده است. این مدل یکی از بزرگترین مدل‌های زبانی است که تا به امروز با وزن‌های آزاد در دسترس توسعه‌دهندگان قرار گرفته و هدف آن رقابت با مدل‌های پیشرو در پردازش‌های سنگین و استدلال‌های پیچیده است.\n\nاین مدل برای اجرا به سخت‌افزارهای بسیار قدرتمند نیاز دارد و بیشتر برای محققان و شرکت‌هایی مناسب است که قصد دارند مدل‌های اختصاصی خود را بر پایه یک زیربنای عظیم آموزش دهند. دسترسی به وزن‌های این مدل می‌تواند تحولی در پروژه‌های متن‌باز ایجاد کند.",
-   "emoji": "🤖",
-   "image_prompt": "A massive, glowing neural network structure floating in a dark, infinite digital void. Thousands of tiny, interconnected light points form a complex, brain-like shape. A silhouette of a researcher stands in the foreground, looking up at the scale of the structure. The core of the neural network glows with a brilliant, golden light that illuminates the surrounding space. The scene is wide and cinematic, emphasizing the immense scale of the model's architecture.",
-   "added_at": "2026-12-31T20:41:02+00:00",
-   "queued_at": "2026-12-31T20:41:02+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://interestingengineering.com/ai-robotics/openai-55-papers-cosmic-censorship-navier-stokes-mathematics",
    "title": "OpenAI takes on cosmic censorship and Navier-Stokes in sweeping 55-paper release",
    "summary": "OpenAI has made bold claims about some of science’s biggest unanswered questions, challenging assumptions linked...",
@@ -3879,12 +3827,20 @@
    "title_fa": "استفاده از قابلیت Citation formatting برای افزایش دقت و اعتبار پاسخ‌های مدل",
    "at": "2026-12-31T20:35:39+00:00",
    "message_id": 124
+  },
+  {
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "title_fa": "انتشار مدل هوش مصنوعی River-1-Base با ۲.۶۶ تریلیون پارامتر",
+   "at": "2027-01-01T08:10:36+00:00",
+   "message_id": 125
   }
  ],
  "posted": {
   "date": "2027-01-01",
-  "total": 0,
-  "topics": {},
+  "total": 1,
+  "topics": {
+   "ai_tech": 1
+  },
   "edu": 0
  },
  "inbox": {
@@ -3908,16 +3864,16 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 29,
+  "calls": 30,
   "consecutive_failures": 0
  },
  "ai_images": {
-  "date": "2026-12-31",
-  "count": 7
+  "date": "2027-01-01",
+  "count": 1
  },
- "last_post_at": "2026-12-31T20:35:39+00:00",
+ "last_post_at": "2027-01-01T08:10:36+00:00",
  "last_fetch_at": "2027-01-01T08:00:57+00:00",
- "next_gap_minutes": 145,
+ "next_gap_minutes": 147,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4155,6 +4111,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
