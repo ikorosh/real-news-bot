@@ -3428,7 +3428,16 @@
   "https://simonwillison.net/2026/Dec/31/unkernel": "2027-01-01T00:10:41+00:00",
   "https://simonwillison.net/2026/Dec/31/grok-5-river-1": "2027-01-01T00:10:41+00:00",
   "https://news.ycombinator.com/item?id=51139671": "2027-01-01T00:10:41+00:00",
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5": "2027-01-01T00:10:41+00:00"
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5": "2027-01-01T00:10:41+00:00",
+  "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027": "2027-01-01T00:40:59+00:00",
+  "https://newatlas.com/architecture/2026-amazing-buildings": "2027-01-01T00:40:59+00:00",
+  "https://science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions": "2027-01-01T00:40:59+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss": "2027-01-01T00:40:59+00:00",
+  "https://aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss": "2027-01-01T00:40:59+00:00",
+  "https://aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss": "2027-01-01T00:40:59+00:00",
+  "https://aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss": "2027-01-01T00:40:59+00:00",
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5": "2027-01-01T00:40:59+00:00",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVG5DaW83UXJZc1FfTGJnRnJvd2dTTlF0THZPaTdOcEd2aUlnNVZOdFRHdWp4dlVsT3RBWG1BUDhZOFhFbnBycUxPcUZIVkt2eDJ5V3NkYzBYUTJWWjVlenJGaU05WDFGYVBxeEptZVpCdEJxOHFyR0tMdFctbHZPYlF1c2FIbFZrRW1DV0g2VjNDdmtGX2VLN0hrRWtiV3VIQVBPeA?oc=5": "2027-01-01T00:40:59+00:00"
  },
  "queue": [
   {
@@ -3932,7 +3941,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 3,
+  "calls": 4,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3940,7 +3949,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-31T20:35:39+00:00",
- "last_fetch_at": "2027-01-01T00:10:41+00:00",
+ "last_fetch_at": "2027-01-01T00:40:59+00:00",
  "next_gap_minutes": 145,
  "health": {
   "sources": {
@@ -3965,7 +3974,7 @@
     "alerted": false
    },
    "Hugging Face": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "OpenAI": {
@@ -4101,7 +4110,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
