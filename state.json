@@ -3444,7 +3444,9 @@
   "https://historyproblems.com/about": "2027-01-01T04:00:58+00:00",
   "https://news.google.com/rss/articles/CBMiNkFVX3lxTE1JRTBkY0d6emFJTklfMk1FZkEtdnc2dmtQVGhJQUcxb3cxdVZNajFoUnMxbGx1UQ?oc=5": "2027-01-01T04:00:58+00:00",
   "https://newatlas.com/consumer-tech/xteink-x3-x4pro-review-ereader": "2027-01-01T04:30:51+00:00",
-  "https://zoomit.ir/monitor/474164-aoc-agon-ag277qzdp-gaming-monitor": "2027-01-01T04:30:51+00:00"
+  "https://zoomit.ir/monitor/474164-aoc-agon-ag277qzdp-gaming-monitor": "2027-01-01T04:30:51+00:00",
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5": "2027-01-01T05:00:53+00:00",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaUxoZHVSUE9yb1g1M0F6dm5vdmZ1RW55cXRWZ0xMenBCUm53cTFNZE9ONDN3SFg5bDdJbVY1YTVPLUkwWmxnT3BPWGg4XzY0OHp6amxlSEZXamZGbXI2Z1lVYjdZUlhoOWgyWkxYMVRVVjBqdnZleG53S1lMYXAzTHRCUVB0TDlIeUxxczNjcUJOSDExa2hYNDdKNWVhZTBKb3k0MXMtcU5pcVJCR1RramJHMA?oc=5": "2027-01-01T05:00:53+00:00"
  },
  "queue": [
   {
@@ -3890,7 +3892,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 15,
+  "calls": 16,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3898,7 +3900,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-31T20:35:39+00:00",
- "last_fetch_at": "2027-01-01T04:30:51+00:00",
+ "last_fetch_at": "2027-01-01T05:00:53+00:00",
  "next_gap_minutes": 145,
  "health": {
   "sources": {
@@ -3963,23 +3965,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 3,
+    "failures": 4,
     "alerted": false
    },
    "The Verge": {
@@ -4127,7 +4129,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
