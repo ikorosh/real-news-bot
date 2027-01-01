@@ -3466,40 +3466,6 @@
  },
  "queue": [
   {
-   "url": "https://interestingengineering.com/ai-robotics/openai-55-papers-cosmic-censorship-navier-stokes-mathematics",
-   "title": "OpenAI takes on cosmic censorship and Navier-Stokes in sweeping 55-paper release",
-   "summary": "OpenAI has made bold claims about some of science’s biggest unanswered questions, challenging assumptions linked...",
-   "published": "2027-01-01T02:42:11+00:00",
-   "source_name": "Interesting Engineering",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/GettyImages-2273062641.jpg",
-   "sources": [
-    {
-     "name": "Interesting Engineering",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://interestingengineering.com/ai-robotics/openai-55-papers-cosmic-censorship-navier-stokes-mathematics",
-     "post_url": "https://interestingengineering.com/ai-robotics/openai-55-papers-cosmic-censorship-navier-stokes-mathematics"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "انتشار ۵۵ مقاله علمی جدید توسط OpenAI در حوزه‌های فیزیک و ریاضی",
-   "summary_fa": "شرکت OpenAI در یک اقدام غیرمنتظره، ۵۵ مقاله علمی جدید منتشر کرده که به مسائل پیچیده علمی مثل معادلات Navier-Stokes و مفاهیم بنیادی فیزیک می‌پردازه. این شرکت ادعا می‌کنه که مدل‌های هوش مصنوعی اون‌ها حالا می‌تونن در حل مسائل علمی که قبلاً برای انسان‌ها چالش‌برانگیز بوده، نقش مهمی ایفا کنن.\n\nاین مقالات نشون می‌دن که چطور یادگیری ماشین می‌تونه در شبیه‌سازی‌های علمی و پیش‌بینی رفتارهای فیزیکی دقیق‌تر از روش‌های سنتی عمل کنه. این تحقیقات فعلاً در مرحله بررسی و انتشار علمی هستن و هنوز به صورت یک ابزار عمومی برای استفاده روزمره در دسترس قرار نگرفتن.",
-   "emoji": "🧠",
-   "image_prompt": "A vast library hall where ancient stone statues are looking at floating holographic mathematical equations and fluid dynamics simulations. The equations are rendered in glowing light, with one specific complex formula glowing intensely in the center. The scene is wide and cinematic, showing a blend of classical architecture and futuristic data visualization. The focus is on the intersection of human knowledge and machine intelligence, with light streaks connecting the statues to the digital projections.",
-   "added_at": "2027-01-01T03:01:19+00:00",
-   "queued_at": "2027-01-01T03:01:19+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://interestingengineering.com/space/fcc-starcloud-88000-orbital-data-center-satellites",
    "title": "NVIDIA-backed startup gets approval for 88,000 data center satellites in space",
    "summary": "The Federal Communications Commission (FCC) has authorized Starcloud to operate a satellite constellation of up...",
