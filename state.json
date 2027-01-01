@@ -3491,7 +3491,19 @@
   "https://bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss": "2027-01-01T19:00:55+00:00",
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMHhRQk9lLVJfU2RodGRmQXRGSTdNdzBnR2V3bnp5ZVNXMGlrdXFwZXp2YWdBZ3Y3ZVVZWUR2UV9JZnd6eC1fNXp2N2ZGTUZ4ZENPUWEzSW40dlpnUUFjODdkQS1GczI3VVVVZENmQUVMNkVIMlFQbHI3aDdyZzJDeGE4ZXpIajYxWjk0Qi10aFRjX3lhay1tbkxxMTRYeWxsbnc?oc=5": "2027-01-01T19:00:55+00:00",
   "https://bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss": "2027-01-01T19:00:55+00:00",
-  "https://bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss": "2027-01-01T19:00:55+00:00"
+  "https://bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss": "2027-01-01T19:00:55+00:00",
+  "https://tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192": "2027-01-01T19:30:46+00:00",
+  "https://newatlas.com/automotive/review-2026-toyota-rav4-plug-in-hybrid-sport-vs-woodland": "2027-01-01T19:30:46+00:00",
+  "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles": "2027-01-01T19:30:46+00:00",
+  "https://digiato.com/environment/scientists-discover-thousands-of-hidden-species-in-human-homes": "2027-01-01T19:30:46+00:00",
+  "https://digiato.com/iran-technology-news/internet-disruptions-in-iran-the-ministers-promise": "2027-01-01T19:30:46+00:00",
+  "https://zoomit.ir/architecture/474250-futuristic-architecture-projects-2026": "2027-01-01T19:30:46+00:00",
+  "https://lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking": "2027-01-01T19:30:46+00:00",
+  "https://shellzine.net/chongqing-on-cyberpunk-35mm": "2027-01-01T19:30:46+00:00",
+  "https://aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss": "2027-01-01T19:30:46+00:00",
+  "https://bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss": "2027-01-01T19:30:46+00:00",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQODA3T0NMeURZYjFjcGxTUk51YVBzMmZ5NXhQZXl4dWFQdUpaNU5jUHdJZmZZb21YZ3ZiT2g3dFotNldZcHpEUXVyVW9GUllMNlY0SXN5dHdCR3dCQ1JfdmVZT21oN1BMN2Z4UGhuTTdZU2taNmhEWEhEczAyLUs0cm54NlhxTTRHa2ducldSRVkybl9VVXFhenNIeFE?oc=5": "2027-01-01T19:30:46+00:00",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVGVTcGVORmQ1WkFIaGh3YzRodERKenowRnpkWU1iZ3JnSHJzNDU4WTg0cjUwMkdfOEl1QUc5TjA0NXQwM2Zjb0xMOTV0N2Q5Vk5JV3JvNFJ2RzdBNzVXeU9UR0g3bVAyQjVleHFvQnk1VkpWWFNvTklJbDJzRlFKWXVuZWlrSHg3cHFNUA?oc=5": "2027-01-01T19:30:46+00:00"
  },
  "queue": [
   {
@@ -3919,7 +3931,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 80,
+  "calls": 82,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3927,7 +3939,7 @@
   "count": 5
  },
  "last_post_at": "2027-01-01T18:05:43+00:00",
- "last_fetch_at": "2027-01-01T19:00:55+00:00",
+ "last_fetch_at": "2027-01-01T19:30:46+00:00",
  "next_gap_minutes": 132,
  "health": {
   "sources": {
