@@ -3433,7 +3433,13 @@
   "https://aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss": "2027-01-01T00:40:59+00:00",
   "https://aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss": "2027-01-01T00:40:59+00:00",
   "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5": "2027-01-01T00:40:59+00:00",
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVG5DaW83UXJZc1FfTGJnRnJvd2dTTlF0THZPaTdOcEd2aUlnNVZOdFRHdWp4dlVsT3RBWG1BUDhZOFhFbnBycUxPcUZIVkt2eDJ5V3NkYzBYUTJWWjVlenJGaU05WDFGYVBxeEptZVpCdEJxOHFyR0tMdFctbHZPYlF1c2FIbFZrRW1DV0g2VjNDdmtGX2VLN0hrRWtiV3VIQVBPeA?oc=5": "2027-01-01T00:40:59+00:00"
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVG5DaW83UXJZc1FfTGJnRnJvd2dTTlF0THZPaTdOcEd2aUlnNVZOdFRHdWp4dlVsT3RBWG1BUDhZOFhFbnBycUxPcUZIVkt2eDJ5V3NkYzBYUTJWWjVlenJGaU05WDFGYVBxeEptZVpCdEJxOHFyR0tMdFctbHZPYlF1c2FIbFZrRW1DV0g2VjNDdmtGX2VLN0hrRWtiV3VIQVBPeA?oc=5": "2027-01-01T00:40:59+00:00",
+  "https://news.ycombinator.com/item?id=51139409": "2027-01-01T01:10:39+00:00",
+  "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming": "2027-01-01T01:10:39+00:00",
+  "https://aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss": "2027-01-01T01:10:39+00:00",
+  "https://aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss": "2027-01-01T01:10:39+00:00",
+  "https://aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss": "2027-01-01T01:10:39+00:00",
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5": "2027-01-01T01:10:39+00:00"
  },
  "queue": [
   {
@@ -3903,7 +3909,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 4,
+  "calls": 5,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3911,7 +3917,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-31T20:35:39+00:00",
- "last_fetch_at": "2027-01-01T00:40:59+00:00",
+ "last_fetch_at": "2027-01-01T01:10:39+00:00",
  "next_gap_minutes": 145,
  "health": {
   "sources": {
@@ -3936,7 +3942,7 @@
     "alerted": false
    },
    "Hugging Face": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "OpenAI": {
@@ -4072,7 +4078,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
