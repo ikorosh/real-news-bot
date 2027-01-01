@@ -3437,40 +3437,6 @@
  },
  "queue": [
   {
-   "url": "https://digiato.com/robotics/xiaomi-robotics-2-foundation-model-unveiled",
-   "title": "ربات‌های شیائومی با مدل هوش مصنوعی جدید در ۲۰ ساعت ۳۲۹۴ جعبه تا کردند [تماشا کنید]",
-   "summary": "این مدل می‌تواند وظایف جدید را بدون نیاز به آموزش دوباره در محیط‌های واقعی و ناآشنا انجام دهد. The post ربات‌های شیائومی با مدل هوش مصنوعی جدید در ۲۰ ساعت ۳۲۹۴ جعبه تا کردند [تماشا کنید] appeared first on دیجیاتو .",
-   "published": "2026-12-31T11:30:00+00:00",
-   "source_name": "Digiato",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://static.digiato.com/digiato/2026/12/Xiaomi-Robotics-2.webp",
-   "sources": [
-    {
-     "name": "Digiato",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://digiato.com/robotics/xiaomi-robotics-2-foundation-model-unveiled",
-     "post_url": "https://digiato.com/robotics/xiaomi-robotics-2-foundation-model-unveiled"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "ربات‌های شیائومی با هوش مصنوعی جدید؛ یادگیری سریع برای انجام کارهای فیزیکی",
-   "summary_fa": "شیائومی به تازگی مدل هوش مصنوعی جدیدی برای ربات‌هایش معرفی کرده که به آن‌ها اجازه می‌دهه بدون نیاز به آموزش‌های طولانی و مجدد، کارهای فیزیکی جدیدی رو یاد بگیرن. این ربات‌ها در یک تست عملیاتی موفق شدن در عرض ۲۰ ساعت، ۳۲۹۴ جعبه رو به صورت دقیق تا کنن.\n\nنکته مهم اینجاست که این مدل هوش مصنوعی به ربات کمک می‌کنه تا محیط‌های ناآشنا رو درک کنه و وظایفش رو با دقت بالا انجام بده. این پیشرفت می‌تونه سرعت ورود ربات‌های هوشمند به خطوط تولید و محیط‌های کاری رو خیلی بیشتر کنه.",
-   "emoji": "🦾",
-   "image_prompt": "A sleek, multi-jointed robotic arm in a brightly lit industrial workshop, precisely folding a cardboard box. The background features stacks of neatly folded boxes. The scene is captured in a wide 16:9 frame. The robotic arm is made of matte white composite material. A glowing core at the main joint of the robotic arm emits a soft, pulsating blue light, illuminating the surrounding metallic surfaces and the texture of the cardboard.",
-   "added_at": "2026-12-31T13:01:05+00:00",
-   "queued_at": "2026-12-31T13:01:05+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
    "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool — salvaged TU106 GPU hits up to 3.5X the performance in Cyberpunk 2077 with DLSS, 1.4X without",
    "summary": "A GeForce GTX 1650 owner has used the free nv-uefi-unlocker tool to enable 2,304 CUDA cores and dormant Tensor Cores on their card's salvaged Nvidia TU106 GPU, matching the core count of the RTX 2070 using the same chip.",
