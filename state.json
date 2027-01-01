@@ -1,13 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://wired.com/story/this-is-what-a-quantum-guitar-sounds-like": "2026-12-25T10:30:52+00:00",
-  "https://technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects": "2026-12-25T10:30:52+00:00",
-  "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ES1NYbVcxVk95MHpMRWFINVo0UmRGRXczb2VValZZUm9TOUdhSjBEY21JUXVGTEpaTHN5TmVaMzA1OWZtZEVLdXBtclZXVFk?oc=5": "2026-12-25T10:30:52+00:00",
-  "https://zoomit.ir/mobile/473721-ultrasonic-liquid-lens-nanoparticles": "2026-12-25T10:30:52+00:00",
-  "https://aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss": "2026-12-25T10:30:52+00:00",
-  "https://aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss": "2026-12-25T10:30:52+00:00",
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5": "2026-12-25T10:30:52+00:00",
   "https://interestingengineering.com/military/pentagon-backs-f-35-block-4-upgrade": "2026-12-25T11:01:01+00:00",
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSjNqVkpYaDBrVmdiUDQ4a0xjX0lEX25pb21lMVJZZHRjV2NIU1lXUXFLTktoMWRlUG5URGU1ZXlRZlNNMFExYnZyZE1RTUVHQjFFWEExVXAxTDk0X1J2NTItMVJ2d2U2b1FiN3pjTzZTaVIzNWJSNlc4Nl8yckQ0SkJBRVVFOTBiaUlhdjBHNjdCVDY2LUNlUTlEMk8wM3l1cDV1bWZsMFg?oc=5": "2026-12-25T11:01:01+00:00",
   "https://wired.com/story/how-to-buy-the-right-laptop-for-you": "2026-12-25T11:01:01+00:00",
@@ -3528,40 +3521,6 @@
    "message_id": 0
   },
   {
-   "url": "https://digiato.com/artificial-intelligence/spacex-launches-grok-5-beta",
-   "title": "مدل Grok 5 بتا معرفی شد؛ عملکرد فوق‌العاده در مسائل مهندسی تسلا و اسپیس‌ایکس",
-   "summary": "اسپیس‌ایکس نسخه بتای Grok 5 را با توانایی‌های پیشرفته در برنامه‌نویسی و مهندسی منتشر کرد. The post مدل Grok 5 بتا معرفی شد؛ عملکرد فوق‌العاده در مسائل مهندسی تسلا و اسپیس‌ایکس appeared first on دیجیاتو .",
-   "published": "2027-01-01T04:57:25+00:00",
-   "source_name": "Digiato",
-   "tier": "persian",
-   "topic_hint": "iran_internet",
-   "image_url": "https://static.digiato.com/digiato/2027/01/Grok-5-Blue-Wave-Poster.jpg",
-   "sources": [
-    {
-     "name": "Digiato",
-     "tier": "persian",
-     "type": "feed",
-     "url": "https://digiato.com/artificial-intelligence/spacex-launches-grok-5-beta",
-     "post_url": "https://digiato.com/artificial-intelligence/spacex-launches-grok-5-beta"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "نسخه بتای Grok 5 با تمرکز بر حل مسائل مهندسی پیچیده منتشر شد",
-   "summary_fa": "اسپیس‌ایکس نسخه بتای مدل هوش مصنوعی Grok 5 رو عرضه کرده که تمرکز اصلیش روی توانایی‌های پیشرفته در برنامه‌نویسی و حل مسائل مهندسیه. این مدل طوری آموزش دیده که بتونه چالش‌های فنی مرتبط با پروژه‌های تسلا و اسپیس‌ایکس رو با دقت بالاتری نسبت به نسخه‌های قبلی تحلیل و حل کنه.\n\nاین مدل جدید در تست‌های استدلال منطقی و نوشتن کدهای پیچیده مهندسی، عملکرد قابل‌توجهی از خودش نشون داده. فعلاً دسترسی به این نسخه بتا برای کاربران خاصی فراهم شده تا بتونن در محیط‌های کاری واقعی ازش استفاده کنن و بازخورد بدن.",
-   "emoji": "🤖",
-   "image_prompt": "A high-tech workspace featuring a complex holographic blueprint of a rocket engine floating in the center. A sleek, minimalist terminal screen displays lines of glowing code that seem to merge with the blueprint. A pair of human hands is visible in the foreground, interacting with the light interface. The background is a dark, clean laboratory setting. The central holographic engine core glows with a bright, intense accent light, illuminating the surrounding technical diagrams and the silhouette of a person standing in the distance.",
-   "added_at": "2027-01-01T05:31:04+00:00",
-   "queued_at": "2027-01-01T05:31:04+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sZTl2T2o3MHlVRXViUVAtY25JRTM1QUwtdV96MFYzenNheDFqOC1BSk8yWFplcW0wVkZCNFFlYmQ0TUZzM3NNVVpidTQxTTVMWVVxcXJWd2QyRHkwU2IzQmlLYWZqZ3IwQWdhWS1hN0E4endRWGVLSjZMSQ?oc=5",
    "title": "Kimi K3.2 Flash on Bedrock Expands Access",
    "summary": "Kimi K3.2 Flash on Bedrock Expands Access remio",
@@ -3859,13 +3818,19 @@
    "title_fa": "انتشار مدل هوش مصنوعی River-1-Base با ۲.۶۶ تریلیون پارامتر",
    "at": "2027-01-01T08:10:36+00:00",
    "message_id": 125
+  },
+  {
+   "title": "مدل Grok 5 بتا معرفی شد؛ عملکرد فوق‌العاده در مسائل مهندسی تسلا و اسپیس‌ایکس",
+   "title_fa": "نسخه بتای Grok 5 با تمرکز بر حل مسائل مهندسی پیچیده منتشر شد",
+   "at": "2027-01-01T10:35:37+00:00",
+   "message_id": 126
   }
  ],
  "posted": {
   "date": "2027-01-01",
-  "total": 1,
+  "total": 2,
   "topics": {
-   "ai_tech": 1
+   "ai_tech": 2
   },
   "edu": 0
  },
@@ -3890,16 +3855,16 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 36,
+  "calls": 37,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2027-01-01",
-  "count": 1
+  "count": 2
  },
- "last_post_at": "2027-01-01T08:10:36+00:00",
+ "last_post_at": "2027-01-01T10:35:37+00:00",
  "last_fetch_at": "2027-01-01T10:15:39+00:00",
- "next_gap_minutes": 147,
+ "next_gap_minutes": 121,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4137,6 +4102,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
