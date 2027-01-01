@@ -3428,7 +3428,12 @@
   "https://zoomit.ir/ai-articles/474162-us-agencies-warn-cryptography-risks": "2026-12-31T23:40:41+00:00",
   "https://bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss": "2026-12-31T23:40:41+00:00",
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS1JFQ0tsSXdtMHRXaDdBM2MxeFkwZm16TGxmVi1saXhzZ0hBdV9NNEIzLV9Id2dhRnRtTERuRVFYWFBLaEcwYnZpYUpuRGxvNFVTZWY5ZEY3anRpRTNJc3E0WUNTQVl4aUxFV0U2XzQzRnNWRUFfZmcySFdiNldJVFBCNk9VZnFvcGc?oc=5": "2026-12-31T23:40:41+00:00",
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcGMzbExRYWJ5aFd4X2c3SWZBTHl0NEczRmpnM0Uxa0dyenllQ0Jncm1rU21IVXEzY0Z4bGc1aXd1YzF1YmdVMWE4Vi05LVBfZlVJUzJteU55Q25UbGlHLUtjdVM3cVhUQkRGT2h5a2JudTQyLWI5MG1MZU9OMjVHQWtCYWlHQjVzcGNQT0tDWm9EdFJGUGc?oc=5": "2026-12-31T23:40:41+00:00"
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcGMzbExRYWJ5aFd4X2c3SWZBTHl0NEczRmpnM0Uxa0dyenllQ0Jncm1rU21IVXEzY0Z4bGc1aXd1YzF1YmdVMWE4Vi05LVBfZlVJUzJteU55Q25UbGlHLUtjdVM3cVhUQkRGT2h5a2JudTQyLWI5MG1MZU9OMjVHQWtCYWlHQjVzcGNQT0tDWm9EdFJGUGc?oc=5": "2026-12-31T23:40:41+00:00",
+  "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review": "2027-01-01T00:10:41+00:00",
+  "https://simonwillison.net/2026/Dec/31/unkernel": "2027-01-01T00:10:41+00:00",
+  "https://simonwillison.net/2026/Dec/31/grok-5-river-1": "2027-01-01T00:10:41+00:00",
+  "https://news.ycombinator.com/item?id=51139671": "2027-01-01T00:10:41+00:00",
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5": "2027-01-01T00:10:41+00:00"
  },
  "queue": [
   {
@@ -3710,6 +3715,40 @@
  ],
  "waiting": [
   {
+   "url": "https://news.ycombinator.com/item?id=51139671",
+   "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+   "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6 Pretty much untrustable now... Maybe I'll switch to codex. Comments URL: https://news.ycombi",
+   "published": "2026-12-31T22:33:02+00:00",
+   "source_name": "Hacker News",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://news.ycombinator.com/item?id=51139671",
+     "post_url": "https://news.ycombinator.com/item?id=51139671"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "سخت‌گیری مدل Opus 5.5 در رعایت کپی‌رایت و محدودیت‌های لایسنس",
+   "summary_fa": "کاربران گزارش دادن که مدل هوش مصنوعی Opus 5.5 به شکل بسیار سخت‌گیرانه‌ای شروع به بررسی لایسنس‌ها کرده و از تولید یا پردازش کدهایی که با قوانین کپی‌رایت یا محدودیت‌های جغرافیایی تداخل دارن، خودداری می‌کنه. برای مثال، این مدل از کار با کتابخانه‌هایی که استفاده از اون‌ها در آمریکا ممنوع شده، سر باز می‌زنه.\n\nاین رفتار حتی با تغییر تنظیمات یا دستورالعمل‌های ارسالی توسط کاربر هم تغییر نمی‌کنه، چون مدل به صورت داخلی و خودکار این محدودیت‌ها رو در سطح کدهای تولیدی اعمال می‌کنه. این موضوع باعث شده تا توسعه‌دهندگانی که از این مدل استفاده می‌کنن، با چالش‌های جدیدی در پروژه‌هایی که وابستگی‌های پیچیده لایسنسی دارن، مواجه بشن.",
+   "emoji": "🛡",
+   "image_prompt": "A digital shield made of translucent, interlocking geometric plates hovering over a pile of scattered code fragments. A robotic hand is reaching out to touch the shield, which ripples with energy upon contact. The background is a dark, industrial space filled with floating, glowing warning symbols. A single, sharp red light streak cuts across the shield, representing the enforcement of rules. The shield itself glows with a steady, protective amber light, symbolizing the strict adherence to licensing and legal boundaries.",
+   "added_at": "2027-01-01T00:10:41+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
+  {
    "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
    "title": "FCC approves second US data centre project in space",
    "summary": "US regulator approves Starcloud's plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.",
@@ -3898,7 +3937,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 1,
+  "calls": 3,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3906,7 +3945,7 @@
   "count": 7
  },
  "last_post_at": "2026-12-31T20:35:39+00:00",
- "last_fetch_at": "2026-12-31T23:40:41+00:00",
+ "last_fetch_at": "2027-01-01T00:10:41+00:00",
  "next_gap_minutes": 145,
  "health": {
   "sources": {
@@ -4140,7 +4179,7 @@
    }
   },
   "alerts": {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "count": 0,
    "keys": []
   },
