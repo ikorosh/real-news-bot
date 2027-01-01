@@ -3435,7 +3435,23 @@
   "https://wired.com/story/best-humidifiers": "2027-01-01T11:40:57+00:00",
   "https://interestingengineering.com/military/hms-st-albans-first-sea-ceptor-missile-launch": "2027-01-01T11:40:57+00:00",
   "https://zoomit.ir/biology/474191-kea-parrots-laugh-sunny-days": "2027-01-01T11:40:57+00:00",
-  "https://digiato.com/artificial-intelligence/openai-resets-chatgpt-and-codex-usage-limits-again": "2027-01-01T11:40:57+00:00"
+  "https://digiato.com/artificial-intelligence/openai-resets-chatgpt-and-codex-usage-limits-again": "2027-01-01T11:40:57+00:00",
+  "https://newatlas.com/materials/old-carpet-fibers-stronger-concrete": "2027-01-01T12:10:42+00:00",
+  "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing": "2027-01-01T12:10:42+00:00",
+  "https://wired.com/review/hyte-y50": "2027-01-01T12:10:42+00:00",
+  "https://tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added": "2027-01-01T12:10:42+00:00",
+  "https://interestingengineering.com/military/ukraine-neptune-missile-russia-su-34-jet-destroy": "2027-01-01T12:10:42+00:00",
+  "https://tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb": "2027-01-01T12:10:42+00:00",
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeW1hWmFRdzhaendTNlNZUVJvS3Y4UUpXZ0p5Y0d4TnhuX180dE1TcnU0MzBWVWVMQjBUejFfenZFU0x0MVJLSTZxVzVGaEE5RXpQY25QQkE0Vlh3eWNmSURfdVN3M09hMDlFU2dFS0V2NzhjeEZPQW9DWm81cDdReU10amxWUmtUWk1aaFQta1lWVUNDa3hLUF84MDlRSHpfTC1IS2RWNVBjWmYwblNUVjFjUjIzdnFBMUxxbVg0Xzg?oc=5": "2027-01-01T12:10:42+00:00",
+  "https://zoomit.ir/wearables/474193-casio-pro-trek-prj-bw002-leak": "2027-01-01T12:10:42+00:00",
+  "https://zoomit.ir/software-news/474170-google-antigravity-one-million-downloads": "2027-01-01T12:10:42+00:00",
+  "https://aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss": "2027-01-01T12:10:42+00:00",
+  "https://aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss": "2027-01-01T12:10:42+00:00",
+  "https://bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss": "2027-01-01T12:10:42+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss": "2027-01-01T12:10:42+00:00",
+  "https://aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss": "2027-01-01T12:10:42+00:00",
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSmpzdy1TeVFsaFY3MjlzQ1kxWVFsYXVWMFJIUERjSWJPN1NBY3JqNUVaaWl0ZlVhbFZRbndrbXJkZ0htanpFYWVNLWpLajhuZ0xkRFZGUnVOM1VWQUNSY0J1d1BnZTQzTmZPSm1aX0dCMTk1Qm55M2RIbXE1T3loOHFfaXJXbjNCMkJTRGZBTnRPMFUwOHh1OFY3LXl0cmc?oc=5": "2027-01-01T12:10:42+00:00",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5": "2027-01-01T12:10:42+00:00"
  },
  "queue": [
   {
@@ -3612,6 +3628,40 @@
    "image_prompt": "A wide 16:9 composition showing a sleek desktop computer monitor displaying lines of code that are leaking out of the screen like digital smoke. A hand is reaching out to close a padlock icon floating in the air, which is glowing with a bright accent color. In the background, a dark, abstract digital landscape represents the server infrastructure. The scene emphasizes the contrast between private local work and the vulnerability of data transmission.",
    "added_at": "2027-01-01T09:25:32+00:00",
    "queued_at": "2027-01-01T09:25:32+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
+   "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline — 48 MHz CPU, 150KB RAM, and 3.74 million weights packed under 1MB",
+   "summary": "CalcLM, a language model under 1MB, runs on a TI-84 Plus CE calculator and writes TI-BASIC programs without a computer or internet.",
+   "published": "2027-01-01T11:40:00+00:00",
+   "source_name": "Tom's Hardware",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://cdn.mos.cms.futurecdn.net/zzDnCfCN7ArrCjerB4YQ4D-1920-80.jpg",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
+     "post_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "اجرای مدل هوش مصنوعی روی ماشین‌حساب TI-84",
+   "summary_fa": "یک توسعه‌دهنده موفق شده مدل زبانی کوچکی به اسم CalcLM رو روی ماشین‌حساب TI-84 Plus CE اجرا کنه. این مدل که حجمش کمتر از ۱ مگابایته، می‌تونه بدون نیاز به اینترنت یا کامپیوتر، کدهای TI-BASIC بنویسه.\n\nاین ماشین‌حساب از پردازنده ۴۸ مگاهرتزی و تنها ۱۵۰ کیلوبایت رم استفاده می‌کنه که اجرای یک مدل هوش مصنوعی روی اون دستاورد فنی جالبی محسوب می‌شه. این پروژه نشون می‌ده که چطور می‌شه مدل‌های خیلی فشرده رو روی سخت‌افزارهای بسیار قدیمی و محدود هم پیاده‌سازی کرد.",
+   "emoji": "🤖",
+   "image_prompt": "A vintage-style graphing calculator held in two hands, with a glowing green text interface on its small screen showing lines of code. The background is a dark, cluttered desk with scattered electronic components and wires. The screen of the calculator is the main focus, emitting a soft, steady glow that illuminates the user's fingers.",
+   "added_at": "2027-01-01T12:10:42+00:00",
+   "queued_at": "2027-01-01T12:10:42+00:00",
    "attempts": 0,
    "photo_sent": false,
    "reviewed": false,
@@ -3811,7 +3861,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 42,
+  "calls": 45,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3819,7 +3869,7 @@
   "count": 2
  },
  "last_post_at": "2027-01-01T10:35:37+00:00",
- "last_fetch_at": "2027-01-01T11:40:57+00:00",
+ "last_fetch_at": "2027-01-01T12:10:42+00:00",
  "next_gap_minutes": 121,
  "health": {
   "sources": {
@@ -3952,7 +4002,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4044,7 +4094,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
