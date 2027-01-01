@@ -3438,7 +3438,11 @@
   "https://aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss": "2027-01-01T11:15:45+00:00",
   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2M2Njc3NHJpMXcxLWJDMkQ4a3JrR3BSeERhYjNmbHI1TVgtRDNoMl9tYUxQWUZZQXJWSVNvVUE0NFZfTmdPdGFuQnhKTHJRTlVGcTVQTHlMUGxEY3BPYlpaQ2ZvakJ0ekxUT1JWcDBVdlpMZUJMWEotc0swUlJHZzUwX01IcnFVZ3ZCQXMwNnVLZ1g3a3NhLWRJamNRYjJiR3RRLVRWN1lkSkdRVkJtZVBPd3RFdnllWEpJeWRBSnY?oc=5": "2027-01-01T11:15:45+00:00",
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXNHa3pzcEswY0lEVUEwVG1fLWFEdDdRNUdZckNQU3g5aTE1cUZGT0ZoYzVZNXRmVFo0c3MzWjZmREUyS084Q2Fvd2tBbkZKczNONm9RcDFicGVBSm83aEVxcE16aGZwVGkwS3Q5Si01ZHY1emEwTDE0NjlyXzhSVkNDYlpmWmlfbGNtN29oY3ZtS093Y01UVktVbmltck9IZVJyZHdDTVF5UQ?oc=5": "2027-01-01T11:15:45+00:00",
-  "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5": "2027-01-01T11:15:45+00:00"
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5": "2027-01-01T11:15:45+00:00",
+  "https://wired.com/story/best-humidifiers": "2027-01-01T11:40:57+00:00",
+  "https://interestingengineering.com/military/hms-st-albans-first-sea-ceptor-missile-launch": "2027-01-01T11:40:57+00:00",
+  "https://zoomit.ir/biology/474191-kea-parrots-laugh-sunny-days": "2027-01-01T11:40:57+00:00",
+  "https://digiato.com/artificial-intelligence/openai-resets-chatgpt-and-codex-usage-limits-again": "2027-01-01T11:40:57+00:00"
  },
  "queue": [
   {
@@ -3882,7 +3886,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 41,
+  "calls": 42,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3890,7 +3894,7 @@
   "count": 2
  },
  "last_post_at": "2027-01-01T10:35:37+00:00",
- "last_fetch_at": "2027-01-01T11:15:45+00:00",
+ "last_fetch_at": "2027-01-01T11:40:57+00:00",
  "next_gap_minutes": 121,
  "health": {
   "sources": {
@@ -4023,7 +4027,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4115,7 +4119,7 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
