@@ -3498,7 +3498,13 @@
   "https://twitter.com/Senerman/status/2138786177440219534": "2027-01-01T20:00:56+00:00",
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV29xUHFTSFI4ZTQ5UjZQeXl0V3cweXZ3aDY0NDdMTzhXOG84YUlGWlUzUFBiTmJzNm01bWozMExfUmtvbVg4VjZHQzM5VEo5M3BPUlMwMWp2YmpEVl9nUVhLX3lBbFozZ21QX1o5RGhCMUZxXzBZMmJIYUNmOVRid1hpQ2FtUQ?oc=5": "2027-01-01T20:00:56+00:00",
   "https://aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss": "2027-01-01T20:00:56+00:00",
-  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObE1DQ2lmTkxjTnFlemdEWDNWU25yRmNTZjMtNDJrb0JtOTlBb25YRVBZQlFKMGw5QmN5Xzhrc2Y0SDE4ZWh6c2Q5aWM5X3R0WVdRRi1DcE4yLS1xWjdHekNNTm9haGNib3lmUzJYRzRZSElSbEstWnlBZXphdjhhRXN1b1BTYk1HOGxuNlZ0Q3dOTmYxWkpDVW1tWDlGMzZtVEFFbWROa216Q3lkX2VBekR6NzN2VXJtTUdzaE9nSkRHZw?oc=5": "2027-01-01T20:00:56+00:00"
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObE1DQ2lmTkxjTnFlemdEWDNWU25yRmNTZjMtNDJrb0JtOTlBb25YRVBZQlFKMGw5QmN5Xzhrc2Y0SDE4ZWh6c2Q5aWM5X3R0WVdRRi1DcE4yLS1xWjdHekNNTm9haGNib3lmUzJYRzRZSElSbEstWnlBZXphdjhhRXN1b1BTYk1HOGxuNlZ0Q3dOTmYxWkpDVW1tWDlGMzZtVEFFbWROa216Q3lkX2VBekR6NzN2VXJtTUdzaE9nSkRHZw?oc=5": "2027-01-01T20:00:56+00:00",
+  "https://news.ycombinator.com/item?id=51150413": "2027-01-01T20:30:47+00:00",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jNHNPTkV5RmtNbzF5U2ZtTEJ1SFBEenJma1dWRDF0UldGNmpjRWRkYjFSSFMzTm9PXzdvdGNEa01jZlBsMTdBWVF1dDhkYVN3TV9ra205VmZLRXdwcmZUU1Z2V0N1TUU?oc=5": "2027-01-01T20:30:47+00:00",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1ZnT1Y0ZkNVT1R5YXZzWTdZN0F5cE5fWUZ6S0JENXN4V0p3Q0w5YllEN2k2THJhVE9MWlFaVzQ0YWJQWEo2ZzFfMjgwcVJteHUwQ2gydFducjBPYVRJc0IwNXZhS01lcXpPNzQxT09CWlFHZnlmaW5GNWFlQmhmZWJiejMyRzJ6SzNaNF9RTksyeTZEaGZCUm1vczJrckwwdVFHVW02dHR2OG15NDY1WF9sSWxKMDltVFE?oc=5": "2027-01-01T20:30:47+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss": "2027-01-01T20:30:47+00:00",
+  "https://aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss": "2027-01-01T20:30:47+00:00",
+  "https://bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss": "2027-01-01T20:30:47+00:00"
  },
  "queue": [
   {
@@ -3892,7 +3898,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 84,
+  "calls": 85,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3900,7 +3906,7 @@
   "count": 6
  },
  "last_post_at": "2027-01-01T20:00:56+00:00",
- "last_fetch_at": "2027-01-01T20:00:56+00:00",
+ "last_fetch_at": "2027-01-01T20:30:47+00:00",
  "next_gap_minutes": 146,
  "health": {
   "sources": {
@@ -4033,7 +4039,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4139,6 +4145,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
