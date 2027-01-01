@@ -3447,7 +3447,14 @@
   "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8zbFZLTmlvQV92TXBRZ1JoakZqWFA1NGJTWGxTTGVvVmJWNVhnNmItd0VuOGpmb0Z4eUZ5REhnWURuelU?oc=5": "2027-01-01T08:30:48+00:00",
   "https://aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss": "2027-01-01T08:30:48+00:00",
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ?oc=5": "2027-01-01T08:30:48+00:00",
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXYzLXhmREJvSWo5V3FneGZhZ01UcnR6eTM4OHp3V1JDS1Q0OEg2NVpHT1dicXoyOVduZGNnbmhzN2JseGg5NVkwUnNhcURfRk53a0FxS0lZY0dvQ1ZqR2pqdm1MTy1MT3FfZHZ3S01YdEZDREZERjNDXzdpZTA3dmlwWndIcDQ2T3lsMjhPM0ZPUFJhSGhOUWZ3RHVOcjFsV3g3Smhn?oc=5": "2027-01-01T08:30:48+00:00"
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXYzLXhmREJvSWo5V3FneGZhZ01UcnR6eTM4OHp3V1JDS1Q0OEg2NVpHT1dicXoyOVduZGNnbmhzN2JseGg5NVkwUnNhcURfRk53a0FxS0lZY0dvQ1ZqR2pqdm1MTy1MT3FfZHZ3S01YdEZDREZERjNDXzdpZTA3dmlwWndIcDQ2T3lsMjhPM0ZPUFJhSGhOUWZ3RHVOcjFsV3g3Smhn?oc=5": "2027-01-01T08:30:48+00:00",
+  "https://zoomit.ir/monitor/474167-hisense-ux32-monitor-launch": "2027-01-01T08:55:52+00:00",
+  "https://digiato.com/mobile/iphone-18-new-renders-redesigned-rear-panel-unchanged-dynamic-island": "2027-01-01T08:55:52+00:00",
+  "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana": "2027-01-01T08:55:52+00:00",
+  "https://aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss": "2027-01-01T08:55:52+00:00",
+  "https://aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss": "2027-01-01T08:55:52+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss": "2027-01-01T08:55:52+00:00",
+  "https://bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss": "2027-01-01T08:55:52+00:00"
  },
  "queue": [
   {
@@ -3857,7 +3864,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 31,
+  "calls": 32,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3865,7 +3872,7 @@
   "count": 1
  },
  "last_post_at": "2027-01-01T08:10:36+00:00",
- "last_fetch_at": "2027-01-01T08:30:48+00:00",
+ "last_fetch_at": "2027-01-01T08:55:52+00:00",
  "next_gap_minutes": 147,
  "health": {
   "sources": {
@@ -3898,7 +3905,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -4026,7 +4033,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "MarkTechPost": {
@@ -4038,7 +4045,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -4090,11 +4097,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
