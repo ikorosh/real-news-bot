@@ -3658,40 +3658,6 @@
    "message_id": 0
   },
   {
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
-   "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
-   "summary": "In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 and P-521 at risk, urging immediate mitigation of the most vulnerable algorithms and a rapid transition to post-quantum cryptography. P-256, which secures most web TLS certificates, SSH keys, and even digital car keys, has the broadest impact. Chrome, Firefox, and Edge will stop trusting P-256 certificate authorities by March 15, 2027.",
-   "published": "2026-12-31T19:52:04+00:00",
-   "source_name": "Tom's Hardware",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.mos.cms.futurecdn.net/aQBvudA5G9cbEMbhQSGxE6-1920-80.jpg",
-   "sources": [
-    {
-     "name": "Tom's Hardware",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
-     "post_url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 9,
-   "topic": "ai_tech",
-   "category": "technology",
-   "title_fa": "هشدار جدی نهادهای امنیتی آمریکا درباره آسیب‌پذیری رمزنگاری توسط هوش مصنوعی",
-   "summary_fa": "نهادهای امنیتی آمریکا از جمله NSA و NIST اعلام کرده‌اند که مدل‌های هوش مصنوعی پیشرفته توانسته‌اند ضعف‌های امنیتی جدیدی در روش‌های رمزنگاری کلاسیک پیدا کنند. این موضوع باعث شده تا استانداردهای قدیمی مانند P-256 در معرض خطر قرار بگیرند و سازمان‌ها ملزم به مهاجرت سریع به سمت رمزنگاری‌های مقاوم در برابر کامپیوترهای کوانتومی شوند.\n\nاین هشدار به این معناست که بسیاری از پروتکل‌های امنیتی فعلی که وب‌سایت‌ها و مرورگرها از آن‌ها استفاده می‌کنند، دیگر امن نیستند. مرورگرهایی مثل Chrome و Firefox قرار است پشتیبانی از گواهی‌های P-256 را تا مارس ۲۰۲۷ متوقف کنند تا از حملات احتمالی جلوگیری شود.",
-   "emoji": "🛡",
-   "image_prompt": "A complex digital network of glowing nodes and interconnected lines representing encryption keys, being unraveled by a swarm of abstract geometric shapes. In the center, a large, intricate padlock is cracking open, with light leaking from the fissures. A silhouette of a person in a dark room is seen from behind, looking at a wall of monitors displaying code. The central padlock glows with a fierce, pulsating red light, symbolizing the urgent security threat.",
-   "added_at": "2026-12-31T20:41:02+00:00",
-   "queued_at": "2026-12-31T20:41:02+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://river.ai/river-1-base",
    "title": "River-1-Base: 2.66T-parameter open-weight model",
    "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 144 # Comments: 30",
@@ -3908,12 +3874,10 @@
   }
  ],
  "posted": {
-  "date": "2026-12-31",
-  "total": 6,
-  "topics": {
-   "ai_tech": 6
-  },
-  "edu": 1
+  "date": "2027-01-01",
+  "total": 0,
+  "topics": {},
+  "edu": 0
  },
  "inbox": {
   "offset": 946222563,
@@ -3935,8 +3899,8 @@
   "last_try_at": "2026-12-31T20:35:39+00:00"
  },
  "gemini": {
-  "date": "2026-12-31",
-  "calls": 106,
+  "date": "2027-01-01",
+  "calls": 1,
   "consecutive_failures": 0
  },
  "ai_images": {
