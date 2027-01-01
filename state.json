@@ -3476,40 +3476,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sZTl2T2o3MHlVRXViUVAtY25JRTM1QUwtdV96MFYzenNheDFqOC1BSk8yWFplcW0wVkZCNFFlYmQ0TUZzM3NNVVpidTQxTTVMWVVxcXJWd2QyRHkwU2IzQmlLYWZqZ3IwQWdhWS1hN0E4endRWGVLSjZMSQ?oc=5",
-   "title": "Kimi K3.2 Flash on Bedrock Expands Access",
-   "summary": "Kimi K3.2 Flash on Bedrock Expands Access remio",
-   "published": "2027-01-01T05:56:40+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sZTl2T2o3MHlVRXViUVAtY25JRTM1QUwtdV96MFYzenNheDFqOC1BSk8yWFplcW0wVkZCNFFlYmQ0TUZzM3NNVVpidTQxTTVMWVVxcXJWd2QyRHkwU2IzQmlLYWZqZ3IwQWdhWS1hN0E4endRWGVLSjZMSQ?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sZTl2T2o3MHlVRXViUVAtY25JRTM1QUwtdV96MFYzenNheDFqOC1BSk8yWFplcW0wVkZCNFFlYmQ0TUZzM3NNVVpidTQxTTVMWVVxcXJWd2QyRHkwU2IzQmlLYWZqZ3IwQWdhWS1hN0E4endRWGVLSjZMSQ?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل Kimi K3.2 Flash روی سرویس Bedrock آمازون در دسترس قرار گرفت",
-   "summary_fa": "مدل هوش مصنوعی Kimi K3.2 Flash حالا به پلتفرم ابری Bedrock آمازون اضافه شده تا توسعه‌دهنده‌ها بتونن راحت‌تر از قابلیت‌های این مدل در اپلیکیشن‌های خودشون استفاده کنن. این مدل که به سرعت بالا معروفه، برای پردازش‌های سریع و بهینه طراحی شده.\n\nبا اضافه شدن این مدل به Bedrock، دسترسی به اون برای طیف وسیعی از کسب‌وکارها فراهم شده. این یعنی می‌تونید از قدرت پردازشی Kimi در مقیاس بالا و با زیرساخت‌های امن آمازون بهره ببرید که برای کارهای حساس و پروژه‌هایی که نیاز به پاسخ‌دهی آنی دارن، گزینه خیلی مناسبی محسوب می‌شه.",
-   "emoji": "🤖",
-   "image_prompt": "A sleek, minimalist server rack in a high-tech data center, with a glowing blue digital stream flowing from a central processor unit into a cloud-shaped interface floating above. The scene is wide and cinematic, featuring silhouettes of engineers working in the background. The central processor unit glows with a bright, intense cyan light, symbolizing the integration of the AI model into the cloud infrastructure.",
-   "added_at": "2027-01-01T06:01:08+00:00",
-   "queued_at": "2027-01-01T06:01:08+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
    "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
    "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after mocking Anthropic, the company now looks just as bad. The article OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs appeared first on The Decoder .",
@@ -3875,13 +3841,19 @@
    "title_fa": "نمایش توانایی‌های نسل سوم ربات Optimus تسلا در فوتبال و جابه‌جایی اشیا",
    "at": "2027-01-01T13:40:37+00:00",
    "message_id": 127
+  },
+  {
+   "title": "Kimi K3.2 Flash on Bedrock Expands Access",
+   "title_fa": "مدل Kimi K3.2 Flash روی سرویس Bedrock آمازون در دسترس قرار گرفت",
+   "at": "2027-01-01T16:05:33+00:00",
+   "message_id": 128
   }
  ],
  "posted": {
   "date": "2027-01-01",
-  "total": 3,
+  "total": 4,
   "topics": {
-   "ai_tech": 3
+   "ai_tech": 4
   },
   "edu": 0
  },
@@ -3906,16 +3878,16 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 64,
+  "calls": 65,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2027-01-01",
-  "count": 3
+  "count": 4
  },
- "last_post_at": "2027-01-01T13:40:37+00:00",
+ "last_post_at": "2027-01-01T16:05:33+00:00",
  "last_fetch_at": "2027-01-01T15:41:00+00:00",
- "next_gap_minutes": 143,
+ "next_gap_minutes": 110,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4153,6 +4125,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
