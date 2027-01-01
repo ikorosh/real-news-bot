@@ -3444,7 +3444,17 @@
   "https://aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss": "2027-01-01T13:40:37+00:00",
   "https://aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss": "2027-01-01T13:40:37+00:00",
   "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVRrbVd5LXBSd2R5LVBBMWFtNmJaUnJJS1VtZDZ1ZHMzVURFdHI1V0IyMy1UN2lqYTVmNE9LOHJoUXM0NjZBbEdVeTh5SDNpYTN1dXFrTE5FNjh0TWM3amZOcTFHazZraGw2Q3hZQXZxLWVSREU0Z00tWjgwdGtCcFBfRVE4RDhlUTRqQ2t5R0xWRnBnRTRnOW14SQ?oc=5": "2027-01-01T13:40:37+00:00",
-  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XeG5tdDVhZDlzUGFRajhIcnVDQkRQRVBvUjQ2Z2dRQ0d5b3BubW9ITVFnYi1CbXZoRmxiQ3pCbDVmNERGTE11ZnVVMzc3UmI2V19GXzZqUENnOHVYQ2x0c1FtYmFOWHg0?oc=5": "2027-01-01T13:40:37+00:00"
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XeG5tdDVhZDlzUGFRajhIcnVDQkRQRVBvUjQ2Z2dRQ0d5b3BubW9ITVFnYi1CbXZoRmxiQ3pCbDVmNERGTE11ZnVVMzc3UmI2V19GXzZqUENnOHVYQ2x0c1FtYmFOWHg0?oc=5": "2027-01-01T13:40:37+00:00",
+  "https://zoomit.ir/laptop/474172-ram-prices-ces-laptop-trends": "2027-01-01T14:10:41+00:00",
+  "https://digiato.com/artificial-intelligence/spacex-wont-limit-new-grok-model-in-rival-ai-research": "2027-01-01T14:10:41+00:00",
+  "https://news.ycombinator.com/item?id=51145835": "2027-01-01T14:10:41+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss": "2027-01-01T14:10:41+00:00",
+  "https://aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss": "2027-01-01T14:10:41+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss": "2027-01-01T14:10:41+00:00",
+  "https://aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss": "2027-01-01T14:10:41+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/1/2026-al-jazeeras-year-in-numbers?traffic_source=rss": "2027-01-01T14:10:41+00:00",
+  "https://aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss": "2027-01-01T14:10:41+00:00",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5": "2027-01-01T14:10:41+00:00"
  },
  "queue": [
   {
@@ -3888,7 +3898,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 54,
+  "calls": 56,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3896,7 +3906,7 @@
   "count": 3
  },
  "last_post_at": "2027-01-01T13:40:37+00:00",
- "last_fetch_at": "2027-01-01T13:40:37+00:00",
+ "last_fetch_at": "2027-01-01T14:10:41+00:00",
  "next_gap_minutes": 143,
  "health": {
   "sources": {
@@ -4135,6 +4145,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
