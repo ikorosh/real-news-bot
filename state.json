@@ -1,13 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://interestingengineering.com/innovation/wristwatch-vacuum-power-atmospheric-pressure": "2026-12-25T20:00:56+00:00",
-  "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use": "2026-12-25T20:00:56+00:00",
-  "https://digiato.com/astronomy/universe-created-its-own-time-machines": "2026-12-25T20:00:56+00:00",
-  "https://freenet.org/about/news/freenet-1-0": "2026-12-25T20:00:56+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss": "2026-12-25T20:00:56+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss": "2026-12-25T20:00:56+00:00",
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5": "2026-12-25T20:00:56+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13713": "2026-12-25T20:30:51+00:00",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEF4WFhQeGdrVW82OXg2Qms3MkNnSC01Q0NGcWwwckJ1X3hHcF9RTnBKd01RbnJSMXlqcXZrQTd4NWFDVVBvMG1XcVVob2lfMjVVSDdEQU5RWkRwWFBCNVlWenJIWDI5UzFwdUJNeVN5SE0yU3IxY3JHaVRVYnktS2FJVlZLNGFtRjFRUVhLVzgwUTNmR0tmaU5rdE5qdw?oc=5": "2026-12-25T20:30:51+00:00",
   "https://zoomit.ir/car/473725-rivian-r2-police-suv-hedfleet": "2026-12-25T20:30:51+00:00",
@@ -3498,7 +3491,14 @@
   "https://aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss": "2027-01-01T19:30:46+00:00",
   "https://bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss": "2027-01-01T19:30:46+00:00",
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxQODA3T0NMeURZYjFjcGxTUk51YVBzMmZ5NXhQZXl4dWFQdUpaNU5jUHdJZmZZb21YZ3ZiT2g3dFotNldZcHpEUXVyVW9GUllMNlY0SXN5dHdCR3dCQ1JfdmVZT21oN1BMN2Z4UGhuTTdZU2taNmhEWEhEczAyLUs0cm54NlhxTTRHa2ducldSRVkybl9VVXFhenNIeFE?oc=5": "2027-01-01T19:30:46+00:00",
-  "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVGVTcGVORmQ1WkFIaGh3YzRodERKenowRnpkWU1iZ3JnSHJzNDU4WTg0cjUwMkdfOEl1QUc5TjA0NXQwM2Zjb0xMOTV0N2Q5Vk5JV3JvNFJ2RzdBNzVXeU9UR0g3bVAyQjVleHFvQnk1VkpWWFNvTklJbDJzRlFKWXVuZWlrSHg3cHFNUA?oc=5": "2027-01-01T19:30:46+00:00"
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVGVTcGVORmQ1WkFIaGh3YzRodERKenowRnpkWU1iZ3JnSHJzNDU4WTg0cjUwMkdfOEl1QUc5TjA0NXQwM2Zjb0xMOTV0N2Q5Vk5JV3JvNFJ2RzdBNzVXeU9UR0g3bVAyQjVleHFvQnk1VkpWWFNvTklJbDJzRlFKWXVuZWlrSHg3cHFNUA?oc=5": "2027-01-01T19:30:46+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13894": "2027-01-01T20:00:56+00:00",
+  "https://zoomit.ir/car/474176-chevy-c8-corvette-future-plans": "2027-01-01T20:00:56+00:00",
+  "https://ooopsie.dev": "2027-01-01T20:00:56+00:00",
+  "https://twitter.com/Senerman/status/2138786177440219534": "2027-01-01T20:00:56+00:00",
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV29xUHFTSFI4ZTQ5UjZQeXl0V3cweXZ3aDY0NDdMTzhXOG84YUlGWlUzUFBiTmJzNm01bWozMExfUmtvbVg4VjZHQzM5VEo5M3BPUlMwMWp2YmpEVl9nUVhLX3lBbFozZ21QX1o5RGhCMUZxXzBZMmJIYUNmOVRid1hpQ2FtUQ?oc=5": "2027-01-01T20:00:56+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss": "2027-01-01T20:00:56+00:00",
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObE1DQ2lmTkxjTnFlemdEWDNWU25yRmNTZjMtNDJrb0JtOTlBb25YRVBZQlFKMGw5QmN5Xzhrc2Y0SDE4ZWh6c2Q5aWM5X3R0WVdRRi1DcE4yLS1xWjdHekNNTm9haGNib3lmUzJYRzRZSElSbEstWnlBZXphdjhhRXN1b1BTYk1HOGxuNlZ0Q3dOTmYxWkpDVW1tWDlGMzZtVEFFbWROa216Q3lkX2VBekR6NzN2VXJtTUdzaE9nSkRHZw?oc=5": "2027-01-01T20:00:56+00:00"
  },
  "queue": [
   {
@@ -3704,40 +3704,6 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdUtUcUVoSXFsbUx2bmo0NFc1cHl1Y2VxQ1QtaVZvVHMzUjF4MGZIVWxTd0tram1NWWY5Z1UycHNYeUY0bTQzT29IMXAxbUpsSVJfZnA5eEVXNmtkb3pxcUNzTDdvNFZhSzFERjhxbnRaVFhOZk1xQmVITEFoalVUYzhFM3JPcWFOTDFNVjFQLUhTdk1IN09kcDBMLXRWNGxjUkJrRjdPd2FhRHU1d1Z3Q3hHM1hra210MENxY2dXNm5VS1lOWU85cUx2YUVQTUFyMzdZNkdKREE5aFctS01jSmdGNmk1UdIB6wFBVV95cUxPMkR3NktNZVMzS3plazY5a3VhVWpRWkhoYjdwQXlBWjJXRVAwdGdaTDdjRkY1eHk5dnNTYV9KbC1oaHBvenJTZDlTQnJSYmEtZHJ4Z0dnSmRRS1IyRm5MeVp6N2NkRnNncklXTkJlcFBCNU5CV0k4WmlxbkZoRzNQMS1hamwwZFZvZW9HM0R5T2R6eVdiVUpMVWlSWlk2ZFJ2NFVkMTVScWxmanVCQm9WcS1WYmxHSVBOR0puajV5Vm5nV2RCOUl1cVhHQ2kxQnNTU3ZjdGt6OGNEN1FabV85WjdCODU1S2xKY3g4?oc=5",
-   "title": "Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context",
-   "summary": "Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context Wccftech",
-   "published": "2027-01-01T18:07:41+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdUtUcUVoSXFsbUx2bmo0NFc1cHl1Y2VxQ1QtaVZvVHMzUjF4MGZIVWxTd0tram1NWWY5Z1UycHNYeUY0bTQzT29IMXAxbUpsSVJfZnA5eEVXNmtkb3pxcUNzTDdvNFZhSzFERjhxbnRaVFhOZk1xQmVITEFoalVUYzhFM3JPcWFOTDFNVjFQLUhTdk1IN09kcDBMLXRWNGxjUkJrRjdPd2FhRHU1d1Z3Q3hHM1hra210MENxY2dXNm5VS1lOWU85cUx2YUVQTUFyMzdZNkdKREE5aFctS01jSmdGNmk1UdIB6wFBVV95cUxPMkR3NktNZVMzS3plazY5a3VhVWpRWkhoYjdwQXlBWjJXRVAwdGdaTDdjRkY1eHk5dnNTYV9KbC1oaHBvenJTZDlTQnJSYmEtZHJ4Z0dnSmRRS1IyRm5MeVp6N2NkRnNncklXTkJlcFBCNU5CV0k4WmlxbkZoRzNQMS1hamwwZFZvZW9HM0R5T2R6eVdiVUpMVWlSWlk2ZFJ2NFVkMTVScWxmanVCQm9WcS1WYmxHSVBOR0puajV5Vm5nV2RCOUl1cVhHQ2kxQnNTU3ZjdGt6OGNEN1FabV85WjdCODU1S2xKY3g4?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdUtUcUVoSXFsbUx2bmo0NFc1cHl1Y2VxQ1QtaVZvVHMzUjF4MGZIVWxTd0tram1NWWY5Z1UycHNYeUY0bTQzT29IMXAxbUpsSVJfZnA5eEVXNmtkb3pxcUNzTDdvNFZhSzFERjhxbnRaVFhOZk1xQmVITEFoalVUYzhFM3JPcWFOTDFNVjFQLUhTdk1IN09kcDBMLXRWNGxjUkJrRjdPd2FhRHU1d1Z3Q3hHM1hra210MENxY2dXNm5VS1lOWU85cUx2YUVQTUFyMzdZNkdKREE5aFctS01jSmdGNmk1UdIB6wFBVV95cUxPMkR3NktNZVMzS3plazY5a3VhVWpRWkhoYjdwQXlBWjJXRVAwdGdaTDdjRkY1eHk5dnNTYV9KbC1oaHBvenJTZDlTQnJSYmEtZHJ4Z0dnSmRRS1IyRm5MeVp6N2NkRnNncklXTkJlcFBCNU5CV0k4WmlxbkZoRzNQMS1hamwwZFZvZW9HM0R5T2R6eVdiVUpMVWlSWlk2ZFJ2NFVkMTVScWxmanVCQm9WcS1WYmxHSVBOR0puajV5Vm5nV2RCOUl1cVhHQ2kxQnNTU3ZjdGt6OGNEN1FabV85WjdCODU1S2xKY3g4?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 8,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "اجرای مدل DeepSeek V4.1 روی کارت‌های گرافیک قدیمی بدون نیاز به CUDA",
-   "summary_fa": "یک دستاورد فنی جالب نشون داده که می‌شه مدل هوش مصنوعی DeepSeek V4.1 Flash رو روی چهار کارت گرافیک NVIDIA مدل ۲۰۱۷ اجرا کرد. نکته مهم اینه که این کار بدون استفاده از پلتفرم CUDA انجام شده و از یک موتور مبتنی بر زبان برنامه‌نویسی Rust استفاده می‌کنه.\n\nاین سیستم می‌تونه تا ۲۸۴ توکن در ثانیه تولید کنه و از پنجره متنی ۱۰.۵ میلیون توکنی پشتیبانی می‌کنه. این یعنی سخت‌افزارهای قدیمی‌تر هم هنوز می‌تونن برای پردازش‌های سنگین هوش مصنوعی با بهینه‌سازی‌های نرم‌افزاری مناسب، کارایی بالایی داشته باشن.",
-   "emoji": "⚡",
-   "image_prompt": "Four vintage graphics cards arranged in a row, connected by glowing data cables. A silhouette of a person stands in front of them, observing a holographic projection of a massive data stream floating in the air. The central graphics card has a bright, glowing core that illuminates the entire scene, highlighting the contrast between old hardware and modern, advanced AI processing capabilities.",
-   "added_at": "2027-01-01T19:00:55+00:00",
-   "queued_at": "2027-01-01T19:00:55+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
   }
  ],
  "waiting": [
@@ -3889,13 +3855,19 @@
    "title_fa": "نشت کدهای محلی کاربران در اپلیکیشن دسکتاپ ChatGPT",
    "at": "2027-01-01T18:05:43+00:00",
    "message_id": 129
+  },
+  {
+   "title": "Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context",
+   "title_fa": "اجرای مدل DeepSeek V4.1 روی کارت‌های گرافیک قدیمی بدون نیاز به CUDA",
+   "at": "2027-01-01T20:00:56+00:00",
+   "message_id": 130
   }
  ],
  "posted": {
   "date": "2027-01-01",
-  "total": 5,
+  "total": 6,
   "topics": {
-   "ai_tech": 5
+   "ai_tech": 6
   },
   "edu": 0
  },
@@ -3920,16 +3892,16 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 82,
+  "calls": 84,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2027-01-01",
-  "count": 5
+  "count": 6
  },
- "last_post_at": "2027-01-01T18:05:43+00:00",
- "last_fetch_at": "2027-01-01T19:30:46+00:00",
- "next_gap_minutes": 132,
+ "last_post_at": "2027-01-01T20:00:56+00:00",
+ "last_fetch_at": "2027-01-01T20:00:56+00:00",
+ "next_gap_minutes": 146,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4167,6 +4139,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
