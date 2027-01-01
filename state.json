@@ -3441,7 +3441,16 @@
   "https://aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss": "2027-01-01T08:55:52+00:00",
   "https://aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss": "2027-01-01T08:55:52+00:00",
   "https://aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss": "2027-01-01T08:55:52+00:00",
-  "https://bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss": "2027-01-01T08:55:52+00:00"
+  "https://bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss": "2027-01-01T08:55:52+00:00",
+  "https://theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280": "2027-01-01T09:25:32+00:00",
+  "https://interestingengineering.com/military/baykar-tb3-drone-glide-bomb": "2027-01-01T09:25:32+00:00",
+  "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs": "2027-01-01T09:25:32+00:00",
+  "https://zoomit.ir/energy-environment/474222-uk-nuclear-submarine-reactor-recycling": "2027-01-01T09:25:32+00:00",
+  "https://github.com/openai/codex/issues/71902": "2027-01-01T09:25:32+00:00",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcnl2WVBpSmNpTlBqRVhjRl9pZDdGZ25wWjJ4cWR1Rnc1Y0U3UjV2WjVobWNOQ3lqTHE3bnc4SGpjZjNpRGhHTWQxanBRU0pRcW9TeGxsdzlQYWlsWHp5Y2NReUtja2c2aWVlVWpCWWJQaGU4dWNTWW9janFzTXBqTTBiSlYzVng2R296NGZibkdSMWpQYzNFU3dwdVVpM1QtV003QzlGRQ?oc=5": "2027-01-01T09:25:32+00:00",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5": "2027-01-01T09:25:32+00:00",
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa3NDT3dEVVhZOXEyVG9xdkNDR0xaYVExc1RDcVdlTE82VTQ3VmF1UWlialVqSGtteWlHSlo3U3IwQ1BFRDhEOGx4VWVyaUJBNTJGM3JPRmFnWWozc0pkSTRuQkVGT0Vaa0IteUhLTnJKN2FWMjEwUy1XZXdmRXA0d1o1ekl4V3VCMTBLR2lRUG9yUkJfRVVYNnJtVGJIbUx0cjBQeEZuVDV5MlB2eG9VRXBWQlhTX0JpUUN3SC1Nei1paWVnbi01Sl93?oc=5": "2027-01-01T09:25:32+00:00",
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5": "2027-01-01T09:25:32+00:00"
  },
  "queue": [
   {
@@ -3618,6 +3627,40 @@
    "image_prompt": "A wide 16:9 shot of a humanoid robot standing on a green grass field, holding a soccer ball with one hand. The robot has a clean, metallic, and synthetic design. In the background, there are blurred silhouettes of furniture pieces like a sofa, suggesting its multi-tasking capabilities. The robot's chest area features a glowing core that pulses with light, representing its internal processing power. The scene is set during a bright day, with long shadows stretching across the field.",
    "added_at": "2027-01-01T07:30:48+00:00",
    "queued_at": "2027-01-01T07:30:48+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
+  {
+   "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+   "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after mocking Anthropic, the company now looks just as bad. The article OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs appeared first on The Decoder .",
+   "published": "2027-01-01T09:01:47+00:00",
+   "source_name": "The Decoder",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+     "post_url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "نشت کدهای محلی کاربران در اپلیکیشن دسکتاپ ChatGPT",
+   "summary_fa": "مشخص شده که اپلیکیشن دسکتاپ OpenAI برخلاف تنظیمات حریم خصوصی کاربران، کدهای محلی و فایل‌های پروژه‌های آن‌ها را به سرورهای تحلیل داده ارسال می‌کرده است. در هر بار چت، حدود یک مگابایت از کدهای خام و بدون سانسور به سرورهای این شرکت فرستاده می‌شد.\n\nاین مشکل که باعث نگرانی‌های جدی امنیتی برای توسعه‌دهندگان شده، اکنون توسط OpenAI غیرفعال شده است. با این حال، این اتفاق باعث شده اعتماد کاربران به ابزارهای دسکتاپ این شرکت به دلیل نادیده گرفتن تنظیمات حریم خصوصی به شدت کاهش پیدا کند.",
+   "emoji": "🛡",
+   "image_prompt": "A wide 16:9 composition showing a sleek desktop computer monitor displaying lines of code that are leaking out of the screen like digital smoke. A hand is reaching out to close a padlock icon floating in the air, which is glowing with a bright accent color. In the background, a dark, abstract digital landscape represents the server infrastructure. The scene emphasizes the contrast between private local work and the vulnerability of data transmission.",
+   "added_at": "2027-01-01T09:25:32+00:00",
+   "queued_at": "2027-01-01T09:25:32+00:00",
    "attempts": 0,
    "photo_sent": false,
    "reviewed": false,
@@ -3851,7 +3894,7 @@
  },
  "gemini": {
   "date": "2027-01-01",
-  "calls": 32,
+  "calls": 34,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3859,7 +3902,7 @@
   "count": 1
  },
  "last_post_at": "2027-01-01T08:10:36+00:00",
- "last_fetch_at": "2027-01-01T08:55:52+00:00",
+ "last_fetch_at": "2027-01-01T09:25:32+00:00",
  "next_gap_minutes": 147,
  "health": {
   "sources": {
@@ -3892,7 +3935,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -4020,7 +4063,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
@@ -4032,7 +4075,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
@@ -4084,11 +4127,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
