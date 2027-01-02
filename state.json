@@ -3494,7 +3494,15 @@
   "https://bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss": "2027-01-02T14:15:36+00:00",
   "https://bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss": "2027-01-02T14:15:36+00:00",
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1c0QWM5dlV5dndXUkVTbGFpVlo3Zk5vSzM0Uks1TFRnZ04tVlBSb3kwVTVEMlgzZU1FM01fWk14Z2JtcVlsS3lZdld1SU1CdzEyX0hoUUxhaEJwaUd6amF4SENDaksxT1QzUjhfdENoZVdxNC0xeGdVbXhFMGRXdTU5V0ZOU2hpZFIwWGVQN3pOUFFta1lNUF81bTlzZUE2RkZZT1RtWQ?oc=5": "2027-01-02T14:15:36+00:00",
-  "https://aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss": "2027-01-02T14:15:36+00:00"
+  "https://aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss": "2027-01-02T14:15:36+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13916": "2027-01-02T14:40:58+00:00",
+  "https://interestingengineering.com/military/us-lasers-microwave-weapons-nuclear-facilities": "2027-01-02T14:40:58+00:00",
+  "https://engadget.com/2348063/boost-youtube-tv-audio-quality-settings": "2027-01-02T14:40:58+00:00",
+  "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect": "2027-01-02T14:40:58+00:00",
+  "https://tomshardware.com/gift-guides-seasonal-sales/go-ad-free-on-toms-hardware-in-2027-with-a-premium-subscription-get-bonus-content-long-form-deep-dives-and-access-to-our-benchmarking-database": "2027-01-02T14:40:58+00:00",
+  "https://engadget.com/2357670/how-to-turn-off-siri-on-apple-watch": "2027-01-02T14:40:58+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss": "2027-01-02T14:40:58+00:00",
+  "https://aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss": "2027-01-02T14:40:58+00:00"
  },
  "queue": [
   {
@@ -3722,7 +3730,7 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 48,
+  "calls": 49,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3730,7 +3738,7 @@
   "count": 3
  },
  "last_post_at": "2027-01-02T13:40:37+00:00",
- "last_fetch_at": "2027-01-02T14:15:36+00:00",
+ "last_fetch_at": "2027-01-02T14:40:58+00:00",
  "next_gap_minutes": 131,
  "health": {
   "sources": {
@@ -3763,7 +3771,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3863,7 +3871,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -3903,7 +3911,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Simon Willison": {
@@ -3911,11 +3919,11 @@
     "alerted": false
    },
    "Zoomit": {
-    "failures": 10,
+    "failures": 11,
     "alerted": false
    },
    "Digiato": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "GitHub Trending": {
@@ -3955,11 +3963,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
