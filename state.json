@@ -3512,7 +3512,12 @@
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xNmxGNlVQRUd3UGxaaTlZSzI4bjZ4WWpLTzViYjhHYWJiM3BfNEwyMWhaQWNjY1JtWWtDam94OVV6M0o1SUY3VS04TnNzdzlRTFVlSFlEQ09reDREUFdPbkoxdmlQdUpzMS1lVi1qWlN5RnRoM3U5d000NDA?oc=5": "2027-01-02T11:30:48+00:00",
   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObFhUTEhWVE04eXRKYjd6aUhfSkRyblNLUXZTYy05V0tfZ0k3U2lKMEhxYTBrZHplUm1iRmtILXViNFh1QUw2Zm5CaWs2UjhsQlczRHJlVnVibHY3aEdPMTlJaVptMWdtV3RDMzc1UExyUFJYMHFqcXBRLTdyY0M4cGhDZXZYa2hMS19YUE1mLTRvaWNDcmt4WVpUVW4ydmdGbkxzWTREaG5aOVprT0NHRDFPeDdLOVFDN3gwRkJaRGNrZ3c?oc=5": "2027-01-02T11:30:48+00:00",
   "https://aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss": "2027-01-02T11:30:48+00:00",
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5": "2027-01-02T11:30:48+00:00"
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5": "2027-01-02T11:30:48+00:00",
+  "https://interestingengineering.com/military/ukraine-interceptor-missile-teaser": "2027-01-02T11:55:56+00:00",
+  "https://wired.com/story/exoskeletons-are-coming-for-your-knees": "2027-01-02T11:55:56+00:00",
+  "https://wired.com/story/best-handheld-vacuums": "2027-01-02T11:55:56+00:00",
+  "https://tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times": "2027-01-02T11:55:56+00:00",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcU9tTmxUT0VkOTBCR3dQODJGV3RVUno2Q284WkhZdkdTMnlFLWV4X3hnc3FjRzdQSm8wT3hxd0kxODcwYWNBU2RVdWJKTVZURFFhNy01MXhWSUdtMmc5MW5rLTFMQ3Y5RHptNWxnR0pzNlZYSXBwT0NfcVh5aFBXMVBVcHNSWUFwZkMxUWlQdmw4WlY1T2RHVmJBY3VZNy1zLUpOeWtSRDlfd21NN3c?oc=5": "2027-01-02T11:55:56+00:00"
  },
  "queue": [
   {
@@ -3557,7 +3562,7 @@
    "source_name": "Asian AI labs",
    "tier": "media",
    "topic_hint": "ai_tech",
-   "image_url": "",
+   "image_url": "https://cdn.mos.cms.futurecdn.net/YNhTgEAw2goVDjJyKTy62f-1920-80.png",
    "sources": [
     {
      "name": "Asian AI labs",
@@ -3565,9 +3570,19 @@
      "type": "feed",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZnlMazROaWNMRWc3a3VpU0ZTcmVxYWpqYU5qbC1KZnhSMnhlZURJRlYwWVlBbDBRcC1iWnpPMElHOUhUQ21mU3dXeFYyRndRTGtnRHBxSDVPcDFaY0h0Y3Rtc1lKZTgyTlJEQTJ1UXhZb3N5Ukk5RFUtMmh5MFo1em1DVEFWWXBtOUtHZHI0V3JNV25mV1lheHEwR00xWTZTRDJUMg?oc=5",
      "post_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZnlMazROaWNMRWc3a3VpU0ZTcmVxYWpqYU5qbC1KZnhSMnhlZURJRlYwWVlBbDBRcC1iWnpPMElHOUhUQ21mU3dXeFYyRndRTGtnRHBxSDVPcDFaY0h0Y3Rtc1lKZTgyTlJEQTJ1UXhZb3N5Ukk5RFUtMmh5MFo1em1DVEFWWXBtOUtHZHI0V3JNV25mV1lheHEwR00xWTZTRDJUMg?oc=5"
+    },
+    {
+     "name": "Tom's Hardware",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+     "post_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times"
     }
    ],
-   "alias_urls": [],
+   "alias_urls": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZnlMazROaWNMRWc3a3VpU0ZTcmVxYWpqYU5qbC1KZnhSMnhlZURJRlYwWVlBbDBRcC1iWnpPMElHOUhUQ21mU3dXeFYyRndRTGtnRHBxSDVPcDFaY0h0Y3Rtc1lKZTgyTlJEQTJ1UXhZb3N5Ukk5RFUtMmh5MFo1em1DVEFWWXBtOUtHZHI0V3JNV25mV1lheHEwR00xWTZTRDJUMg?oc=5",
+    "https://tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times"
+   ],
    "importance": 7,
    "topic": "ai_tech",
    "category": "ai",
@@ -3765,7 +3780,7 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 35,
+  "calls": 37,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3773,7 +3788,7 @@
   "count": 2
  },
  "last_post_at": "2027-01-02T10:35:30+00:00",
- "last_fetch_at": "2027-01-02T11:30:48+00:00",
+ "last_fetch_at": "2027-01-02T11:55:56+00:00",
  "next_gap_minutes": 148,
  "health": {
   "sources": {
@@ -3906,7 +3921,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -3954,11 +3969,11 @@
     "alerted": false
    },
    "Zoomit": {
-    "failures": 4,
+    "failures": 5,
     "alerted": false
    },
    "Digiato": {
-    "failures": 4,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Trending": {
