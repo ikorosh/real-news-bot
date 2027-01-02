@@ -3513,40 +3513,6 @@
  },
  "queue": [
   {
-   "url": "https://interestingengineering.com/science/google-reverse-quantum-scrambling-49-qubits",
-   "title": "Google scientists reverse quantum scrambling, measure magnetic field using 49 qubits",
-   "summary": "Researchers at Google Quantum AI and the Unitary Foundation have successfully reversed quantum scrambling using...",
-   "published": "2027-01-01T12:58:33+00:00",
-   "source_name": "Interesting Engineering",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/Quantum-computer-1.jpg",
-   "sources": [
-    {
-     "name": "Interesting Engineering",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://interestingengineering.com/science/google-reverse-quantum-scrambling-49-qubits",
-     "post_url": "https://interestingengineering.com/science/google-reverse-quantum-scrambling-49-qubits"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "science",
-   "title_fa": "موفقیت دانشمندان گوگل در معکوس‌سازی درهم‌تنیدگی کوانتومی",
-   "summary_fa": "تیم تحقیقاتی Google Quantum AI به همراه Unitary Foundation تونستن فرآیند درهم‌تنیدگی کوانتومی رو معکوس کنن. اون‌ها با استفاده از ۴۹ کیوبیت، موفق شدن میدان مغناطیسی رو با دقت اندازه‌گیری کنن که یک دستاورد مهم در کنترل سیستم‌های کوانتومی محسوب می‌شه.\n\nدرهم‌تنیدگی کوانتومی معمولاً باعث آشفتگی و از دست رفتن اطلاعات می‌شه، اما این روش جدید به محققان اجازه می‌ده تا این آشفتگی رو به عقب برگردونن و اطلاعات رو بازیابی کنن. این تکنیک می‌تونه در آینده برای ساخت کامپیوترهای کوانتومی پایدارتر و دقیق‌تر بسیار حیاتی باشه.",
-   "emoji": "🔬",
-   "image_prompt": "A conceptual representation of a quantum processor chip floating in a vacuum chamber. Geometric light patterns and data streams flow in reverse, converging toward the center of the chip. A classical marble statue of a hand reaches out toward the chip. The core of the quantum processor glows with a brilliant, pulsing violet light, symbolizing the reversal of quantum scrambling.",
-   "added_at": "2027-01-01T13:10:37+00:00",
-   "queued_at": "2027-01-01T13:10:37+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
    "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
    "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic appeared first on The Decoder .",
