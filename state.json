@@ -3510,7 +3510,12 @@
   "https://aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss": "2027-01-02T03:11:03+00:00",
   "https://aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss": "2027-01-02T03:11:03+00:00",
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGo4UUc0UUp1MEt2NlI3bFR3NUJTRTdjNFNReUdEUzVxN2dBM1ZfeDlNckRIT0VIcmlNbFdGbVdQczliVExjR3BwTUM4REowck9HRFR4QVF3dmFVNjRIcnpPTURyUjhPaFZxclRDSzNFempaOVRWVHpQSDdmMXZ6TGxMdWZrcGIyVUduZFFObGUtVHdld1JCYUJtS21ZSHNs?oc=5": "2027-01-02T03:11:03+00:00",
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxNdGlsdXd1RGN2RmR6Y1ZESzZwZDcwUmsybzduQlJqQk9hRWdobEdURmlBY21ZRU83c0l0cF8zZlVWM3c0ZFV3N0huT21NZlg4QUQtRUpjXzJtQ0p3Y3R2V05sa3RaOU8zQWtfMENjb0dwdVNKdURHaDNIV3AwNmJEdFExYVJabm5PQWlzYnNvcVUwNElKVm1rRWxZWGZ5Zw?oc=5": "2027-01-02T03:11:03+00:00"
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxNdGlsdXd1RGN2RmR6Y1ZESzZwZDcwUmsybzduQlJqQk9hRWdobEdURmlBY21ZRU83c0l0cF8zZlVWM3c0ZFV3N0huT21NZlg4QUQtRUpjXzJtQ0p3Y3R2V05sa3RaOU8zQWtfMENjb0dwdVNKdURHaDNIV3AwNmJEdFExYVJabm5PQWlzYnNvcVUwNElKVm1rRWxZWGZ5Zw?oc=5": "2027-01-02T03:11:03+00:00",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaHRhZlB5NFYyemtMcHl0bV9lOUtNY21OV1hTdWdObE10T09mMldzMlNqMTkyVWJldG1CZUxuTWlVWnZNREpzMlZ6T3pVVm5oYWNlekdhb2I3Z25VNEEtMEhuTFNKTWR0ZWU2YURzSGdpNlcxZFVKenBYd3lHQTdjLUpzTHNuUnNVZ0MwWGEyT1RNRzRHN3VtUEc2Qnc2aXdaMFJNRVZhRGVIVjBuNkNENmtVaXZWdw?oc=5": "2027-01-02T03:40:36+00:00",
+  "https://petervijeh.com/projects/iran-strike": "2027-01-02T03:40:36+00:00",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0VsZ25Sdm1DQXdLWktHaDdFWDQ0eVphaXlqWTVZMndPdlJVNHdzcEVZT28wWTEwX0hmU1FhdlpkQjJhQk5pUDNfc1NqRzhwbG9Wc2JybmxLQktSVkdOaWFqTEw3Z1RVOGtzVlFKcHRDOE85YjVGc1NxLXRKSGtxMTdRZmdGczFYWkhVZTZBR0pnbmdrbC1z?oc=5": "2027-01-02T03:40:36+00:00",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZEk0SnQtZ2ZTS0hmU28yNUxsaC1PTTVFenhhaG8tQ1RidUNPX3BLd0Jzd3dKNUJRSWRkbkUwWHVnU2FZQS1ZMnVxbXZpblk2N3pqLW42RjFPaVlIb3NIRHRMVW85X01laE1zZVQwTDJLLS1fSHBRN19JN0VyXzJQMWNTaWJQUUhvQ0RkVHp5Sk1Ga0YxTlBVMmROYkFzMXBBQ1BhbQ?oc=5": "2027-01-02T03:40:36+00:00",
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRMTGp1empxeVZVYVJTZG9oNWdZbHdvdDh4YnZjdmJBRFpvRUhDOEFhUVNQeF9LQVZiYlZFODdJc3lUaXc5NTZja1ZlS29qMnpjUkh6LUF1LU82aWdpdDlndmRmRTYtT1AzUVFMdWVDWnpmdUtVOUVpRjF2blpMSFVZdTdnaEYzYjlhZ0ZTZmNSZm9yZGpPWmV3VktBdG0wTWI5Y0czMWwwTG0zWG8tR1JYMkdMUUFoSTJJ?oc=5": "2027-01-02T03:40:36+00:00"
  },
  "queue": [
   {
@@ -3799,7 +3804,7 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 8,
+  "calls": 9,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3807,7 +3812,7 @@
   "count": 6
  },
  "last_post_at": "2027-01-01T20:00:56+00:00",
- "last_fetch_at": "2027-01-02T03:11:03+00:00",
+ "last_fetch_at": "2027-01-02T03:40:36+00:00",
  "next_gap_minutes": 146,
  "health": {
   "sources": {
@@ -3872,7 +3877,7 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "DeepMind YouTube": {
@@ -3880,15 +3885,15 @@
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "The Verge": {
@@ -3968,7 +3973,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
