@@ -3522,7 +3522,10 @@
   "https://aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss": "2027-01-02T09:35:30+00:00",
   "https://aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss": "2027-01-02T09:35:30+00:00",
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd3ZXNDdJQXczeDBsVkxKSlBZTzViWGJrbjJQdkdlaGVKYVVtb3RVSDBSSnpLV1Nvcy1OUmp6clBtaV9kT05JSDVUM1Atdl9id19wVk5aX2ZuLWh5RUpnaW9xTnZNQ1FsMmNXYWU0Xzg4SVpTWkR4Q3NCeUVDTVJlNXd1Z0wwanZfOHhoNHBjOU9PdDh5bEZUd0pFRkFmeFl1YlpUV1Fqa0RUQVVrRGlUMWpR?oc=5": "2027-01-02T09:35:30+00:00",
-  "https://bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss": "2027-01-02T09:35:30+00:00"
+  "https://bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss": "2027-01-02T09:35:30+00:00",
+  "https://insideevs.com/news/820615/norway-december-ev-sales-record": "2027-01-02T10:00:57+00:00",
+  "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher": "2027-01-02T10:00:57+00:00",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1o1cVY2dWktYnpiZUptaTFISWtUZU5kMEtEOWNWTWx1ZEhtQkJHRHFuTXNLdTgxTWJxbEdDRjd2YnFjcjk2T3lzV1l0bFZ1bmZXTkxxVEp6YTNrYjNQTldrQ0ZJU3N4VVEwV2taWEhNeFc3dWxMRlNmUTh0ekJRSWJDMnhxRlAwRmZ0cmhxMkVnR0Z3czJGR19yaHcxX1BGclNOT2l4WQ?oc=5": "2027-01-02T10:00:57+00:00"
  },
  "queue": [
   {
@@ -3848,7 +3851,7 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 29,
+  "calls": 30,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3856,7 +3859,7 @@
   "count": 1
  },
  "last_post_at": "2027-01-02T08:10:40+00:00",
- "last_fetch_at": "2027-01-02T09:35:30+00:00",
+ "last_fetch_at": "2027-01-02T10:00:57+00:00",
  "next_gap_minutes": 114,
  "health": {
   "sources": {
@@ -4029,7 +4032,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -4037,11 +4040,11 @@
     "alerted": false
    },
    "Zoomit": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Digiato": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Trending": {
@@ -4085,7 +4088,7 @@
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
