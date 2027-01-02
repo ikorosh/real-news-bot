@@ -3597,42 +3597,7 @@
    "message_id": 0
   }
  ],
- "waiting": [
-  {
-   "url": "https://www.producthunt.com/products/iclare-mail",
-   "title": "iClare Mail",
-   "summary": "Open-source email client with an AI agent you control Discussion | Link",
-   "published": "2027-01-02T03:11:47+00:00",
-   "source_name": "Product Hunt",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Product Hunt",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://www.producthunt.com/products/iclare-mail",
-     "post_url": "https://www.producthunt.com/products/iclare-mail"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "معرفی iClare Mail؛ کلاینت ایمیل متن‌باز با دستیار هوش مصنوعی شخصی",
-   "summary_fa": "ابزار iClare Mail یک کلاینت ایمیل جدید و متن‌باز است که یک دستیار هوش مصنوعی داخلی دارد. تفاوت اصلی این ابزار با سرویس‌های مشابه این است که کنترل کامل روی این ایجنت هوش مصنوعی در اختیار خود کاربر است و حریم خصوصی در اولویت قرار دارد.\n\nاین برنامه به شما کمک می‌کند ایمیل‌های طولانی را خلاصه کنید، پاسخ‌های پیشنهادی بنویسید و مدیریت صندوق ورودی خود را هوشمندتر کنید. چون پروژه متن‌باز است، می‌توانید آن را از گیت‌هاب دریافت کرده و روی سیستم خود اجرا کنید تا خیالتان از بابت دسترسی به داده‌های شخصی راحت باشد.",
-   "emoji": "🛠",
-   "image_prompt": "A clean, modern desktop workspace featuring a glowing, translucent digital interface floating above a keyboard. The interface displays abstract email threads and data nodes connected by thin, luminous lines. A silhouette of a person sits at the desk, hands resting near the keyboard. In the center, a stylized, glowing core representing the AI agent emits a soft, steady light that illuminates the surrounding workspace, casting long, gentle shadows across the desk surface.",
-   "added_at": "2027-01-02T08:15:37+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  }
- ],
+ "waiting": [],
  "recent_published": [
   {
    "title": "Moonshot launches Kimi research toolkit with more than 10 biomedical database connections",
