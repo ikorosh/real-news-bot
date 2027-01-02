@@ -3514,7 +3514,17 @@
   "https://wired.com/story/best-laptops": "2027-01-02T11:00:53+00:00",
   "https://wired.com/story/meet-the-veterinarians-fighting-the-illegal-wildlife-trade": "2027-01-02T11:00:53+00:00",
   "https://bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss": "2027-01-02T11:00:53+00:00",
-  "https://aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss": "2027-01-02T11:00:53+00:00"
+  "https://aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss": "2027-01-02T11:00:53+00:00",
+  "https://interestingengineering.com/military/iran-fordow-nuclear-facility-attack": "2027-01-02T11:30:48+00:00",
+  "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability": "2027-01-02T11:30:48+00:00",
+  "https://wired.com/gallery/the-best-juicer-2027": "2027-01-02T11:30:48+00:00",
+  "https://interestingengineering.com/military/declassified-iran-intelligence-missile-plots": "2027-01-02T11:30:48+00:00",
+  "https://tomshardware.com/software/linux/linux-kernel-dev-revives-his-47-year-old-sun-3-workstation-by-cleaning-up-bit-rot-in-motorola-68000-cpu-code-claude-helps-fix-linux-code-for-sun-3-macintosh-and-palm-pilot-with-smp-support": "2027-01-02T11:30:48+00:00",
+  "https://aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss": "2027-01-02T11:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xNmxGNlVQRUd3UGxaaTlZSzI4bjZ4WWpLTzViYjhHYWJiM3BfNEwyMWhaQWNjY1JtWWtDam94OVV6M0o1SUY3VS04TnNzdzlRTFVlSFlEQ09reDREUFdPbkoxdmlQdUpzMS1lVi1qWlN5RnRoM3U5d000NDA?oc=5": "2027-01-02T11:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObFhUTEhWVE04eXRKYjd6aUhfSkRyblNLUXZTYy05V0tfZ0k3U2lKMEhxYTBrZHplUm1iRmtILXViNFh1QUw2Zm5CaWs2UjhsQlczRHJlVnVibHY3aEdPMTlJaVptMWdtV3RDMzc1UExyUFJYMHFqcXBRLTdyY0M4cGhDZXZYa2hMS19YUE1mLTRvaWNDcmt4WVpUVW4ydmdGbkxzWTREaG5aOVprT0NHRDFPeDdLOVFDN3gwRkJaRGNrZ3c?oc=5": "2027-01-02T11:30:48+00:00",
+  "https://aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss": "2027-01-02T11:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5": "2027-01-02T11:30:48+00:00"
  },
  "queue": [
   {
@@ -3772,7 +3782,7 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 34,
+  "calls": 35,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3780,7 +3790,7 @@
   "count": 2
  },
  "last_post_at": "2027-01-02T10:35:30+00:00",
- "last_fetch_at": "2027-01-02T11:00:53+00:00",
+ "last_fetch_at": "2027-01-02T11:30:48+00:00",
  "next_gap_minutes": 148,
  "health": {
   "sources": {
@@ -3961,11 +3971,11 @@
     "alerted": false
    },
    "Zoomit": {
-    "failures": 3,
+    "failures": 4,
     "alerted": false
    },
    "Digiato": {
-    "failures": 3,
+    "failures": 4,
     "alerted": false
    },
    "GitHub Trending": {
