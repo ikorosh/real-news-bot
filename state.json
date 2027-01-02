@@ -3502,7 +3502,11 @@
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1htOWtST0FNTUgwaUVLZ0FiazRPTV9xQkxwQkZwUjg0YXlYMXhVaG5RTDh1QVgtZmhRbDRSZUtjV2JWM3NOZUFxSnRDRmd5cF9FUC1pQXpfLVNIWk1pZ0FlLVptMFRZWTVFNGR1R294U1JvSENxUkQtay1lbmoxWjNaaTlmMzJnZ3RwckdLN1FiZDBUTVZid2FveV9uSG54NGNQZFRlM0toVjQ?oc=5": "2027-01-02T12:50:38+00:00",
   "https://aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss": "2027-01-02T12:50:38+00:00",
   "https://aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss": "2027-01-02T12:50:38+00:00",
-  "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBJQmVmQkNENXZhMGRlTFh2Mkh6cUhHc2REN3prU2RDdkNlSHZ5bDRoZDVrUG9ieVpGMXM5VmZVMWFhWXM?oc=5": "2027-01-02T12:50:38+00:00"
+  "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBJQmVmQkNENXZhMGRlTFh2Mkh6cUhHc2REN3prU2RDdkNlSHZ5bDRoZDVrUG9ieVpGMXM5VmZVMWFhWXM?oc=5": "2027-01-02T12:50:38+00:00",
+  "https://spectrum.ieee.org/poetry-for-engineers-uncle-jacks-last-invention": "2027-01-02T13:15:58+00:00",
+  "https://tomshardware.com/tech-industry/cyber-security/source-code-for-first-malware-that-broke-the-internet-finally-uncovered-1988-morris-bug-archive-reveals-six-versions-a-23-minute-self-destruct-bug-and-no-internet-mapping-code": "2027-01-02T13:15:58+00:00",
+  "https://aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss": "2027-01-02T13:15:58+00:00",
+  "https://aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss": "2027-01-02T13:15:58+00:00"
  },
  "queue": [
   {
@@ -3765,7 +3769,7 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 40,
+  "calls": 41,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3773,7 +3777,7 @@
   "count": 2
  },
  "last_post_at": "2027-01-02T10:35:30+00:00",
- "last_fetch_at": "2027-01-02T12:50:38+00:00",
+ "last_fetch_at": "2027-01-02T13:15:58+00:00",
  "next_gap_minutes": 148,
  "health": {
   "sources": {
@@ -3806,7 +3810,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3946,7 +3950,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -3954,11 +3958,11 @@
     "alerted": false
    },
    "Zoomit": {
-    "failures": 7,
+    "failures": 8,
     "alerted": false
    },
    "Digiato": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "GitHub Trending": {
@@ -3998,11 +4002,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
