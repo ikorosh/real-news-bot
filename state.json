@@ -3524,7 +3524,12 @@
   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqTzRPM0hnN3hCb0doaHN2OVJhMXhES1M3bmZoUDAwM0ZsaEVyMWxtbC1MN1ZjUWVPYmhoVXBsSFRHTThuRHE2bnE2SUFhazFEbFNVeE9FN1RrUUNVNDMtcUI4OTdxTnc?oc=5": "2027-01-02T07:20:40+00:00",
   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FTVYzc1kzdTJoSUd0alhLZUtIY2FDeGl2bm9UQTg1blRCSTlRZDVIcWpQZGhFUGc1aFU5YkRBMXctWFZnUmdoZldvcWZzaEFkaE81eVlPa1NzN0NSaWVCSGxKel9kaXc?oc=5": "2027-01-02T07:20:40+00:00",
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXBQT050RkxLQkNpTmZJWmZSaTB0dFZyLWxtaFlUcU5WT0ZGMHlYaGxucVVycEdWN04wdXJvemh6SExzMVdQdFpQb1k0WmR3d1JjMEFzVTZTYVc2d2QtdTJzVlI5V29oQmdQdDVEVHVBeGpIb3U0a3gxRVlqekJtNVh5YndaaC1GZ1JHeWJhMGF5WWo1a0ZaRmxnWnY0S05xek1ibzJvM0l2QUVJN1FXMDlHNVZ3aGVHWFJjZU1B?oc=5": "2027-01-02T07:20:40+00:00",
-  "https://bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss": "2027-01-02T07:20:40+00:00"
+  "https://bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss": "2027-01-02T07:20:40+00:00",
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGU2xValZ4TVFJT3FzT3lobk9fZDRSWDlUMEVzMzlhc2tKTm5pbF9YWmdoQlpPa0dHaEJDTXh2Ulk0ZWptbzkwUFBWN1NWbmozOWVjUUVnS1Q2X005WndxWkcySUtXTDhKaU1rUEcxX0MzRGNXaGYyUTRNR2l1UQ?oc=5": "2027-01-02T07:45:42+00:00",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMGRTWUV2LXNfRHJLcGZCenczQ3AteHNvamRCV2hIQlFkalZEbV9ELWgySUh3VXcwZXdNVWpYWDdlQzN5cm5lUzgxcUtkZ2s3MUZOaUpLWTVINGktcURwcW05VzF4RlEtZ1ZsVGxOYTIyUlFZLUF6OTNwVlpYTzhmLUcxdkxwSzhPQXBGdElTSlVOMlRNVGZkYkNDSWhlSnBrN3hESlQ0S3FuSFpkVWczWk81aGVuUQ?oc=5": "2027-01-02T07:45:42+00:00",
+  "https://aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss": "2027-01-02T07:45:42+00:00",
+  "https://aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss": "2027-01-02T07:45:42+00:00",
+  "https://aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss": "2027-01-02T07:45:42+00:00"
  },
  "queue": [
   {
@@ -3813,7 +3818,7 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 20,
+  "calls": 21,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3821,7 +3826,7 @@
   "count": 6
  },
  "last_post_at": "2027-01-01T20:00:56+00:00",
- "last_fetch_at": "2027-01-02T07:20:40+00:00",
+ "last_fetch_at": "2027-01-02T07:45:42+00:00",
  "next_gap_minutes": 146,
  "health": {
   "sources": {
@@ -3886,23 +3891,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 2,
-    "alerted": false
-   },
-   "DeepMind YouTube": {
     "failures": 3,
     "alerted": false
    },
+   "DeepMind YouTube": {
+    "failures": 4,
+    "alerted": false
+   },
    "NVIDIA YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 6,
+    "failures": 7,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 6,
+    "failures": 7,
     "alerted": false
    },
    "The Verge": {
