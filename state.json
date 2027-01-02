@@ -3520,40 +3520,6 @@
  },
  "queue": [
   {
-   "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
-   "title": "Meet Blood, an agent-first programming language coders actually enjoy",
-   "summary": "Anomaly's agent-first Blood draws 31k GitHub stars despite pre-alpha growing pains.",
-   "published": "2027-01-01T16:30:00+00:00",
-   "source_name": "The Register",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://image.theregister.com/?imageId=5318780&width=800",
-   "sources": [
-    {
-     "name": "The Register",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
-     "post_url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "معرفی Blood؛ زبان برنامه‌نویسی جدید برای تعامل بهتر با ایجنت‌های هوش مصنوعی",
-   "summary_fa": "زبان برنامه‌نویسی Blood به تازگی معرفی شده که تمرکز اصلی‌اش روی ساختار ایجنت‌های هوش مصنوعی است. این زبان طوری طراحی شده که برنامه‌نویس‌ها بتونن خیلی راحت‌تر با مدل‌های هوش مصنوعی تعامل کنن و کدهای بهینه‌تری برای سیستم‌های خودمختار بنویسن.\n\nاین پروژه که در گیت‌هاب حسابی سر و صدا کرده و بیش از ۳۱ هزار ستاره گرفته، فعلاً در مرحله پیش‌تولید یا همان pre-alpha قرار داره. با وجود اینکه هنوز جای کار داره، اما به خاطر رویکرد متفاوتش در مدیریت ایجنت‌ها، توجه خیلی از توسعه‌دهنده‌ها رو به خودش جلب کرده.",
-   "emoji": "🛠",
-   "image_prompt": "A minimalist workspace featuring a glowing, abstract code structure floating above a sleek metallic keyboard. A silhouette of a programmer sits at the desk, hands hovering over the glowing code. The scene is set in a dark, high-tech studio with soft ambient light. The central code structure, representing the new programming language, glows with a vibrant, intense accent color, casting light on the surrounding tools and hardware components scattered on the desk.",
-   "added_at": "2027-01-01T16:40:58+00:00",
-   "queued_at": "2027-01-01T16:40:58+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUnNnaEM3X1ZNVVZ0eVFLQTJldnZsYzR3V2piTzJDbDNmSmxUU0FvNEtYaXdLeEdsWi1kVEdJMTE3b1VEdUpUQzN1cExiOFJ6cWhwdEMyVXRmTkZNOFk1N0psVmljVVg1VzdMVDNucUF6cmZTZm55NWRQUUROZHNNbXlkazNjTmlRVXgtOGlBVWU?oc=5",
    "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: $1.20 vs $0.60",
    "summary": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: $1.20 vs $0.60 shattered.io",
