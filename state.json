@@ -3508,7 +3508,11 @@
   "https://aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss": "2027-01-02T00:25:32+00:00",
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5": "2027-01-02T00:25:32+00:00",
   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5": "2027-01-02T00:25:32+00:00",
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbW9EeVlkVjluOEpHaUU4UmVBYUotSnJIMnM1Wm1nWkl0dWpqeDhBRFBFek8yRXVYTmVVZzR5NkZBbE9mUEdNcEVUNGN4a2U2YjYyOGt1T0NJSFRtRUpidF83U3NkRmNiWEE4XzRtaFhDSEZZelhmMmhEYjhSZFY2dUxKclVjS1NObTRpbjBMZDJCV3RlYTRGNFIzOU1CLWlOUG9ReG9BMEdObERodS1MMWwwclZiZw?oc=5": "2027-01-02T00:25:32+00:00"
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbW9EeVlkVjluOEpHaUU4UmVBYUotSnJIMnM1Wm1nWkl0dWpqeDhBRFBFek8yRXVYTmVVZzR5NkZBbE9mUEdNcEVUNGN4a2U2YjYyOGt1T0NJSFRtRUpidF83U3NkRmNiWEE4XzRtaFhDSEZZelhmMmhEYjhSZFY2dUxKclVjS1NObTRpbjBMZDJCV3RlYTRGNFIzOU1CLWlOUG9ReG9BMEdObERodS1MMWwwclZiZw?oc=5": "2027-01-02T00:25:32+00:00",
+  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2FtWlRhYkxwRmhrRUV5WkY5RnFWeHhyNDJhNWNteG5TcWlnUjlzM1l4em5Wb3BKODdob0VoMGdmUm4xdV83RHh5ajJGYm1nT2VaZlZHWUtTN1U2dThRSU5oX1JLYnlOdnV4SlRrb3AydjNWV1NuTjU0OEJCdnZvX3U2b1M0aWdULXZtZ251cmN1bkZlWEdGVkVyaUlkNXJxNnUyZEt3Nm9YSWpNbW43TTJRQko2WE44Y3B1NExpWVdHSXdER1NxTmQ4OEZuWkZh?oc=5": "2027-01-02T00:50:39+00:00",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdXE1b1daUWVjZGowZmxvaUkwNXFtd1VfaEZDTmhncUgwSGRqNVNTTzM1OE1qUmxRdlpqc0pLX1BacW5sbHZwWE95WGlpei1qXzlJemU1NkRfTDEwSXhrcmpwWm4wUmZNRDRsb3ZOVkktdW92SUw0LXh5dkJpMGJlTVFZcVFiYlJjbHYxaQ?oc=5": "2027-01-02T00:50:39+00:00",
+  "https://zoomit.ir/tech-iran/474255-netblocks-iran-internet-shutdown-report": "2027-01-02T00:50:39+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss": "2027-01-02T00:50:39+00:00"
  },
  "queue": [
   {
@@ -3899,7 +3903,7 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 1,
+  "calls": 2,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3907,7 +3911,7 @@
   "count": 6
  },
  "last_post_at": "2027-01-01T20:00:56+00:00",
- "last_fetch_at": "2027-01-02T00:25:32+00:00",
+ "last_fetch_at": "2027-01-02T00:50:39+00:00",
  "next_gap_minutes": 146,
  "health": {
   "sources": {
