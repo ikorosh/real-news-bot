@@ -3509,40 +3509,6 @@
  },
  "queue": [
   {
-   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
-   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
-   "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic appeared first on The Decoder .",
-   "published": "2027-01-01T13:23:51+00:00",
-   "source_name": "The Decoder",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png",
-   "sources": [
-    {
-     "name": "The Decoder",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
-     "post_url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "مدل هوش مصنوعی Grok 5 در نسخه بتا عرضه شد",
-   "summary_fa": "مدل جدید Grok 5 به عنوان پرچمدار تازه هوش مصنوعی در پلتفرم اسپیس‌اکس منتشر شده است. این مدل تمرکز ویژه‌ای روی کارهای مهندسی، کدنویسی و پردازش دانش دارد و طبق تست‌های اولیه، پیشرفت‌های قابل توجهی نسبت به نسخه قبلی خود داشته است.\n\nاگرچه این مدل در حال حاضر در مرحله بتا قرار دارد و هنوز در رقابت با مدل‌های برتر OpenAI و Anthropic در حال تلاش برای رسیدن به جایگاه آن‌هاست، اما قابلیت‌های جدیدش آن را به ابزاری جدی برای کاربران حرفه‌ای تبدیل کرده است. البته این مدل در حال حاضر به صورت محدود و در نسخه بتا در دسترس است.",
-   "emoji": "🤖",
-   "image_prompt": "A digital brain structure composed of glowing geometric nodes and interconnected lines floating in a dark void. The central core of the brain is emitting a bright, warm golden light. Surrounding the brain are abstract representations of code snippets and engineering blueprints fading into the background. A classical marble bust of a thinker is positioned to the side, looking towards the glowing brain. The entire scene is set in a wide 16:9 frame with a focus on the central glowing core.",
-   "added_at": "2027-01-01T13:40:37+00:00",
-   "queued_at": "2027-01-01T13:40:37+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 122,
-   "message_id": 0
-  },
-  {
    "url": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
    "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs — claims up to 30% speed lead over Nvidia, but only at native 4K",
    "summary": "Apex Compute adds Super Resolution and Ray Reconstruction to its free DLSS alternative for Nvidia, AMD, and Intel GPUs.",
