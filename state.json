@@ -3506,7 +3506,11 @@
   "https://spectrum.ieee.org/poetry-for-engineers-uncle-jacks-last-invention": "2027-01-02T13:15:58+00:00",
   "https://tomshardware.com/tech-industry/cyber-security/source-code-for-first-malware-that-broke-the-internet-finally-uncovered-1988-morris-bug-archive-reveals-six-versions-a-23-minute-self-destruct-bug-and-no-internet-mapping-code": "2027-01-02T13:15:58+00:00",
   "https://aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss": "2027-01-02T13:15:58+00:00",
-  "https://aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss": "2027-01-02T13:15:58+00:00"
+  "https://aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss": "2027-01-02T13:15:58+00:00",
+  "https://aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss": "2027-01-02T13:45:49+00:00",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbElfV3kwaDZ1dVg1MktlUlNodkdLbVlKLVhISmg2UzJFU21kTy04R05BQy1xc1BvbURRbGpmaGVKc1RwR1RfT0JNQ1Uyd2xTZjRrdjhmRmV5WnY4ekZkTWt1am9BWmh3WmVSWjE3TWhOdUhGa1dLYUl2bEhWOVdfRGJyd183c3VfSXFJUmpJVG9uSk95ejJhVGs1U2k?oc=5": "2027-01-02T13:45:49+00:00",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZml5Yk9PZWF3SFN6RDlCYTBUVUpCdDFjUGxkQS1INnFLSF9veEFhWUtZZGE2UUprYjNWWDhzSE1WNjJwSDdvdlBvbnlZdmFtOExxMl9TMjJObWk3US1NS2o3RzF4OC1XZldmOW92bTJfME5aaERfMnFyVFNWQ1J5TFJzYXlvN0xqSEdvMGd1eGU0Mkd5YjR5OTE1OEprMDk5SUZobUpKMHJmcllSandWUzlPRQ?oc=5": "2027-01-02T13:45:49+00:00",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYTcyeFc4NS1uLU9MblZzRmZ5R3JTQzlwSXVyTTFLQlotc0E0VmxCM3BjUU5IRnY3c2l6c3FHY1NsODR5WFJuZmpmSmU2dEN5NGEtRlBlaHZtTWp4OVhSS1VlVzdrdkxGdWc5dk1yVjd3VnZzY21uOXNFTzVTZW04R0lHOXBNaUY3UDZrTVFBRzJkQQ?oc=5": "2027-01-02T13:45:49+00:00"
  },
  "queue": [
   {
@@ -3591,12 +3595,6 @@
   }
  ],
  "recent_published": [
-  {
-   "title": "1X’s NEO humanoid robot finally leaves the factory floor for first home deliveries",
-   "title_fa": "ربات انسان‌نمای NEO شرکت 1X راهی خانه‌ها شد",
-   "at": "2026-12-30T13:40:51+00:00",
-   "message_id": 114
-  },
   {
    "title": "Moonshot launches Kimi research toolkit with more than 10 biomedical database connections",
    "title_fa": "ابزار تحقیقاتی جدید Moonshot برای دسترسی به پایگاه‌های داده زیست‌پزشکی",
@@ -3741,7 +3739,7 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 42,
+  "calls": 44,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3749,7 +3747,7 @@
   "count": 3
  },
  "last_post_at": "2027-01-02T13:40:37+00:00",
- "last_fetch_at": "2027-01-02T13:15:58+00:00",
+ "last_fetch_at": "2027-01-02T13:45:49+00:00",
  "next_gap_minutes": 131,
  "health": {
   "sources": {
@@ -3782,7 +3780,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3882,7 +3880,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -3922,7 +3920,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
@@ -3930,11 +3928,11 @@
     "alerted": false
    },
    "Zoomit": {
-    "failures": 8,
+    "failures": 9,
     "alerted": false
    },
    "Digiato": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Trending": {
@@ -3974,11 +3972,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
@@ -3988,6 +3986,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
