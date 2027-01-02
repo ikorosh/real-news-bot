@@ -3510,40 +3510,6 @@
  },
  "queue": [
   {
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeHZDQ0ZWYUNmZkE4cE8zQzNKMXUzOHJLMFN0NWtFdnBMd1h3TGd6aHIxaV9NU1FySVdvSEZ3TzRBemt1YnJPcEgwaEJWazcwRWRyVWp1aTJSSXlFdzRFUXE1MWxKcHNJVkpNZkE2Mkc1NmlZQXhtdXB3akN5dXo4TGtxc3RraG9vWEJYV0VpVmNnR2Zj?oc=5",
-   "title": "Higgsfield wants to turn your Claude chat into a creative studio",
-   "summary": "Higgsfield wants to turn your Claude chat into a creative studio Yahoo Tech",
-   "published": "2027-01-02T03:20:00+00:00",
-   "source_name": "Asian AI labs",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Asian AI labs",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeHZDQ0ZWYUNmZkE4cE8zQzNKMXUzOHJLMFN0NWtFdnBMd1h3TGd6aHIxaV9NU1FySVdvSEZ3TzRBemt1YnJPcEgwaEJWazcwRWRyVWp1aTJSSXlFdzRFUXE1MWxKcHNJVkpNZkE2Mkc1NmlZQXhtdXB3akN5dXo4TGtxc3RraG9vWEJYV0VpVmNnR2Zj?oc=5",
-     "post_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeHZDQ0ZWYUNmZkE4cE8zQzNKMXUzOHJLMFN0NWtFdnBMd1h3TGd6aHIxaV9NU1FySVdvSEZ3TzRBemt1YnJPcEgwaEJWazcwRWRyVWp1aTJSSXlFdzRFUXE1MWxKcHNJVkpNZkE2Mkc1NmlZQXhtdXB3akN5dXo4TGtxc3RraG9vWEJYV0VpVmNnR2Zj?oc=5"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "تبدیل چت‌های Claude به استودیوی خلاق با ابزار جدید Higgsfield",
-   "summary_fa": "شرکت Higgsfield ابزار جدیدی معرفی کرده که به کاربران اجازه می‌دهد خروجی‌های متنی مدل Claude را به محتوای بصری و ویدئویی تبدیل کنند. این ابزار در واقع یک استودیوی خلاق است که با اتصال به چت‌بات، ایده‌های متنی شما را به پروژه‌های ویدئویی تبدیل می‌کند.\n\nاین سرویس برای کسانی که می‌خواهند بدون دانش فنی پیچیده، از هوش مصنوعی برای تولید محتوای ویدئویی استفاده کنند، بسیار کاربردی است. کاربران می‌توانند با توصیف سناریو در چت، خروجی‌های بصری دریافت کنند و آن‌ها را ویرایش کنند.",
-   "emoji": "🎬",
-   "image_prompt": "A digital workspace showing a glowing chat interface on a screen, with colorful, abstract video frames emerging from the text bubbles and floating into the air. A silhouette of a person sits in front of the screen, interacting with the floating visuals. The background is a dark, minimalist studio setting. The central glowing element is a vibrant, multi-colored light streak that connects the chat interface to the emerging video frames, creating a sense of dynamic creation in a wide 16:9 frame.",
-   "added_at": "2027-01-02T05:30:48+00:00",
-   "queued_at": "2027-01-02T05:30:48+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZnlMazROaWNMRWc3a3VpU0ZTcmVxYWpqYU5qbC1KZnhSMnhlZURJRlYwWVlBbDBRcC1iWnpPMElHOUhUQ21mU3dXeFYyRndRTGtnRHBxSDVPcDFaY0h0Y3Rtc1lKZTgyTlJEQTJ1UXhZb3N5Ukk5RFUtMmh5MFo1em1DVEFWWXBtOUtHZHI0V3JNV25mV1lheHEwR00xWTZTRDJUMg?oc=5",
    "title": "PewDiePie Releases Ajax, an Uncensored AI That Runs on Your PC",
    "summary": "PewDiePie Releases Ajax, an Uncensored AI That Runs on Your PC Pasquale Pillitteri",
@@ -3738,13 +3704,19 @@
    "title_fa": "اجرای استنتاج هوش مصنوعی روی پردازنده‌های NVIDIA Volta بدون نیاز به CUDA",
    "at": "2027-01-02T10:35:30+00:00",
    "message_id": 132
+  },
+  {
+   "title": "Higgsfield wants to turn your Claude chat into a creative studio",
+   "title_fa": "تبدیل چت‌های Claude به استودیوی خلاق با ابزار جدید Higgsfield",
+   "at": "2027-01-02T13:40:37+00:00",
+   "message_id": 133
   }
  ],
  "posted": {
   "date": "2027-01-02",
-  "total": 2,
+  "total": 3,
   "topics": {
-   "ai_tech": 2
+   "ai_tech": 3
   },
   "edu": 0
  },
@@ -3769,16 +3741,16 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 41,
+  "calls": 42,
   "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2027-01-02",
-  "count": 2
+  "count": 3
  },
- "last_post_at": "2027-01-02T10:35:30+00:00",
+ "last_post_at": "2027-01-02T13:40:37+00:00",
  "last_fetch_at": "2027-01-02T13:15:58+00:00",
- "next_gap_minutes": 148,
+ "next_gap_minutes": 131,
  "health": {
   "sources": {
    "Apple ML": {
@@ -4016,6 +3988,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": true
+  "activity_since_post": false
  }
 }
