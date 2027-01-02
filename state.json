@@ -3510,7 +3510,15 @@
   "https://aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss": "2027-01-01T23:56:59+00:00",
   "https://aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss": "2027-01-01T23:56:59+00:00",
   "https://aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss": "2027-01-01T23:56:59+00:00",
-  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZktGYUM1bVZ4R21jZFRqSUVtUG5oeXVUei1lNUZLbVBKRTJYYmpvWVZ0Mk12eGNoWDYzbVBKQWwtNktrRnVNSURQQTlTX0RjOWxzODJxV3JEQ1gyMkExTjlTZ012NHNRMUY3d1FyN3NVVVR4M2k3MTFYLTU2aGlvNElTMi1RN1o3dFBRdw?oc=5": "2027-01-01T23:56:59+00:00"
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZktGYUM1bVZ4R21jZFRqSUVtUG5oeXVUei1lNUZLbVBKRTJYYmpvWVZ0Mk12eGNoWDYzbVBKQWwtNktrRnVNSURQQTlTX0RjOWxzODJxV3JEQ1gyMkExTjlTZ012NHNRMUY3d1FyN3NVVVR4M2k3MTFYLTU2aGlvNElTMi1RN1o3dFBRdw?oc=5": "2027-01-01T23:56:59+00:00",
+  "https://interestingengineering.com/ai-robotics/phantom-mkii-humanoid-robot-holiday-walk": "2027-01-02T00:25:32+00:00",
+  "https://newatlas.com/architecture/wallmakers-bee-hive-kerala": "2027-01-02T00:25:32+00:00",
+  "https://zoomit.ir/tech-iran/474254-iran-crypto-exchanges-security-measures": "2027-01-02T00:25:32+00:00",
+  "https://arxiv.org/abs/2612.49265": "2027-01-02T00:25:32+00:00",
+  "https://aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss": "2027-01-02T00:25:32+00:00",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5": "2027-01-02T00:25:32+00:00",
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5": "2027-01-02T00:25:32+00:00",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbW9EeVlkVjluOEpHaUU4UmVBYUotSnJIMnM1Wm1nWkl0dWpqeDhBRFBFek8yRXVYTmVVZzR5NkZBbE9mUEdNcEVUNGN4a2U2YjYyOGt1T0NJSFRtRUpidF83U3NkRmNiWEE4XzRtaFhDSEZZelhmMmhEYjhSZFY2dUxKclVjS1NObTRpbjBMZDJCV3RlYTRGNFIzOU1CLWlOUG9ReG9BMEdObERodS1MMWwwclZiZw?oc=5": "2027-01-02T00:25:32+00:00"
  },
  "queue": [
   {
@@ -3935,8 +3943,8 @@
   "last_try_at": "2026-12-31T20:35:39+00:00"
  },
  "gemini": {
-  "date": "2027-01-01",
-  "calls": 95,
+  "date": "2027-01-02",
+  "calls": 1,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3944,7 +3952,7 @@
   "count": 6
  },
  "last_post_at": "2027-01-01T20:00:56+00:00",
- "last_fetch_at": "2027-01-01T23:56:59+00:00",
+ "last_fetch_at": "2027-01-02T00:25:32+00:00",
  "next_gap_minutes": 146,
  "health": {
   "sources": {
@@ -4178,7 +4186,7 @@
    }
   },
   "alerts": {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "count": 0,
    "keys": []
   },
