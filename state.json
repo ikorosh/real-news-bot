@@ -3521,7 +3521,16 @@
   "https://bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss": "2027-01-02T06:55:33+00:00",
   "https://bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss": "2027-01-02T06:55:33+00:00",
   "https://bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss": "2027-01-02T06:55:33+00:00",
-  "https://bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss": "2027-01-02T06:55:33+00:00"
+  "https://bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss": "2027-01-02T06:55:33+00:00",
+  "https://digiato.com/articles/banks-schedule-12-day-1405": "2027-01-02T07:20:40+00:00",
+  "https://digiato.com/articles/protection-from-aerial-attacks": "2027-01-02T07:20:40+00:00",
+  "https://digiato.com/iran-technology-news/nuclear-site-fordo-qom": "2027-01-02T07:20:40+00:00",
+  "https://ghost.hack.build": "2027-01-02T07:20:40+00:00",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPdnREeXgxVHdTeUxrZTQzVGtzbEtxRVljSGwyR2wwaU1Sc05zajRWM1hyNnhGRXljd3h6MlgyaUxRN1dZNUo5SGRRcUlNMkhaVXVia191eUMtZkZTLWNrWnhfZGtsNmM?oc=5": "2027-01-02T07:20:40+00:00",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqTzRPM0hnN3hCb0doaHN2OVJhMXhES1M3bmZoUDAwM0ZsaEVyMWxtbC1MN1ZjUWVPYmhoVXBsSFRHTThuRHE2bnE2SUFhazFEbFNVeE9FN1RrUUNVNDMtcUI4OTdxTnc?oc=5": "2027-01-02T07:20:40+00:00",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FTVYzc1kzdTJoSUd0alhLZUtIY2FDeGl2bm9UQTg1blRCSTlRZDVIcWpQZGhFUGc1aFU5YkRBMXctWFZnUmdoZldvcWZzaEFkaE81eVlPa1NzN0NSaWVCSGxKel9kaXc?oc=5": "2027-01-02T07:20:40+00:00",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXBQT050RkxLQkNpTmZJWmZSaTB0dFZyLWxtaFlUcU5WT0ZGMHlYaGxucVVycEdWN04wdXJvemh6SExzMVdQdFpQb1k0WmR3d1JjMEFzVTZTYVc2d2QtdTJzVlI5V29oQmdQdDVEVHVBeGpIb3U0a3gxRVlqekJtNVh5YndaaC1GZ1JHeWJhMGF5WWo1a0ZaRmxnWnY0S05xek1ibzJvM0l2QUVJN1FXMDlHNVZ3aGVHWFJjZU1B?oc=5": "2027-01-02T07:20:40+00:00",
+  "https://bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss": "2027-01-02T07:20:40+00:00"
  },
  "queue": [
   {
@@ -3810,7 +3819,7 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 19,
+  "calls": 20,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3818,7 +3827,7 @@
   "count": 6
  },
  "last_post_at": "2027-01-01T20:00:56+00:00",
- "last_fetch_at": "2027-01-02T06:55:33+00:00",
+ "last_fetch_at": "2027-01-02T07:20:40+00:00",
  "next_gap_minutes": 146,
  "health": {
   "sources": {
@@ -3883,23 +3892,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 1,
-    "alerted": false
-   },
-   "DeepMind YouTube": {
     "failures": 2,
     "alerted": false
    },
-   "NVIDIA YouTube": {
+   "DeepMind YouTube": {
     "failures": 3,
     "alerted": false
    },
+   "NVIDIA YouTube": {
+    "failures": 0,
+    "alerted": false
+   },
    "Tesla YouTube": {
-    "failures": 5,
+    "failures": 6,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 5,
+    "failures": 6,
     "alerted": false
    },
    "The Verge": {
