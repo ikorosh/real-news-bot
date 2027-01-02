@@ -3518,7 +3518,13 @@
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMGRTWUV2LXNfRHJLcGZCenczQ3AteHNvamRCV2hIQlFkalZEbV9ELWgySUh3VXcwZXdNVWpYWDdlQzN5cm5lUzgxcUtkZ2s3MUZOaUpLWTVINGktcURwcW05VzF4RlEtZ1ZsVGxOYTIyUlFZLUF6OTNwVlpYTzhmLUcxdkxwSzhPQXBGdElTSlVOMlRNVGZkYkNDSWhlSnBrN3hESlQ0S3FuSFpkVWczWk81aGVuUQ?oc=5": "2027-01-02T07:45:42+00:00",
   "https://aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss": "2027-01-02T07:45:42+00:00",
   "https://aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss": "2027-01-02T07:45:42+00:00",
-  "https://aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss": "2027-01-02T07:45:42+00:00"
+  "https://aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss": "2027-01-02T07:45:42+00:00",
+  "https://producthunt.com/products/iclare-mail": "2027-01-02T08:15:37+00:00",
+  "https://aljazeera.com/sports/2027/1/2/sabalenka-brisbane-international-federer-former-coach?traffic_source=rss": "2027-01-02T08:15:37+00:00",
+  "https://aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss": "2027-01-02T08:15:37+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss": "2027-01-02T08:15:37+00:00",
+  "https://aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss": "2027-01-02T08:15:37+00:00",
+  "https://aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss": "2027-01-02T08:15:37+00:00"
  },
  "queue": [
   {
@@ -3624,14 +3630,43 @@
    "message_id": 0
   }
  ],
- "waiting": [],
- "recent_published": [
+ "waiting": [
   {
-   "title": "DeepSeek's latest open-weight AI tops hacking benchmark with a 23-cent break-in — but 13 frontier models refused to attack",
-   "title_fa": "مدل جدید DeepSeek در تست‌های امنیت سایبری رکورد زد",
-   "at": "2026-12-30T08:10:41+00:00",
-   "message_id": 111
-  },
+   "url": "https://www.producthunt.com/products/iclare-mail",
+   "title": "iClare Mail",
+   "summary": "Open-source email client with an AI agent you control Discussion | Link",
+   "published": "2027-01-02T03:11:47+00:00",
+   "source_name": "Product Hunt",
+   "tier": "signal",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Product Hunt",
+     "tier": "signal",
+     "type": "feed",
+     "url": "https://www.producthunt.com/products/iclare-mail",
+     "post_url": "https://www.producthunt.com/products/iclare-mail"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "معرفی iClare Mail؛ کلاینت ایمیل متن‌باز با دستیار هوش مصنوعی شخصی",
+   "summary_fa": "ابزار iClare Mail یک کلاینت ایمیل جدید و متن‌باز است که یک دستیار هوش مصنوعی داخلی دارد. تفاوت اصلی این ابزار با سرویس‌های مشابه این است که کنترل کامل روی این ایجنت هوش مصنوعی در اختیار خود کاربر است و حریم خصوصی در اولویت قرار دارد.\n\nاین برنامه به شما کمک می‌کند ایمیل‌های طولانی را خلاصه کنید، پاسخ‌های پیشنهادی بنویسید و مدیریت صندوق ورودی خود را هوشمندتر کنید. چون پروژه متن‌باز است، می‌توانید آن را از گیت‌هاب دریافت کرده و روی سیستم خود اجرا کنید تا خیالتان از بابت دسترسی به داده‌های شخصی راحت باشد.",
+   "emoji": "🛠",
+   "image_prompt": "A clean, modern desktop workspace featuring a glowing, translucent digital interface floating above a keyboard. The interface displays abstract email threads and data nodes connected by thin, luminous lines. A silhouette of a person sits at the desk, hands resting near the keyboard. In the center, a stylized, glowing core representing the AI agent emits a soft, steady light that illuminates the surrounding workspace, casting long, gentle shadows across the desk surface.",
+   "added_at": "2027-01-02T08:15:37+00:00",
+   "queued_at": "",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  }
+ ],
+ "recent_published": [
   {
    "title": "Moonshot AI launches a Kimi life sciences suite and keeps its model weights open",
    "title_fa": "عرضه مجموعه ابزارهای تخصصی Kimi برای علوم زیستی توسط Moonshot AI",
@@ -3781,7 +3816,7 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 22,
+  "calls": 24,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3789,7 +3824,7 @@
   "count": 1
  },
  "last_post_at": "2027-01-02T08:10:40+00:00",
- "last_fetch_at": "2027-01-02T07:45:42+00:00",
+ "last_fetch_at": "2027-01-02T08:15:37+00:00",
  "next_gap_minutes": 114,
  "health": {
   "sources": {
@@ -3822,7 +3857,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3854,23 +3889,23 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 3,
+    "failures": 0,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 4,
+    "failures": 0,
     "alerted": false
    },
    "NVIDIA YouTube": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 7,
+    "failures": 0,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 7,
+    "failures": 0,
     "alerted": false
    },
    "The Verge": {
@@ -3962,7 +3997,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -3974,7 +4009,7 @@
     "alerted": false
    },
    "Digiato": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Trending": {
@@ -4014,11 +4049,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
@@ -4028,6 +4063,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
