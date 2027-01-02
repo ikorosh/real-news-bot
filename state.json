@@ -3522,7 +3522,11 @@
   "https://aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss": "2027-01-02T10:30:47+00:00",
   "https://aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss": "2027-01-02T10:30:47+00:00",
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5": "2027-01-02T10:30:47+00:00",
-  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMDJCdm9yVGNGOXJKS21kR21MeUs5WXlUNXVKSnZZbkZDMWFNY2hnb2hkXzE3cGx4X0dnRmR5MlpCLXpPWld1cHg1Y2o2VlJuSDZhRV9DVWxUSHF3SVdVUmFjMzZSS3lEZGhSTDMydVFkSTJIVWdOeHZnN1Q3YVY0ZmpHazQ5Y0hnVHhGM0FwWXU4WjJRMm0xVVRUWEUxcVY4RGU4MVRJYW1QZFp2V0ttSGF4dE1IX2NhMkItMHZOcjEtVUxXVzMxQXoyQTNmLUhTUHc?oc=5": "2027-01-02T10:30:47+00:00"
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMDJCdm9yVGNGOXJKS21kR21MeUs5WXlUNXVKSnZZbkZDMWFNY2hnb2hkXzE3cGx4X0dnRmR5MlpCLXpPWld1cHg1Y2o2VlJuSDZhRV9DVWxUSHF3SVdVUmFjMzZSS3lEZGhSTDMydVFkSTJIVWdOeHZnN1Q3YVY0ZmpHazQ5Y0hnVHhGM0FwWXU4WjJRMm0xVVRUWEUxcVY4RGU4MVRJYW1QZFp2V0ttSGF4dE1IX2NhMkItMHZOcjEtVUxXVzMxQXoyQTNmLUhTUHc?oc=5": "2027-01-02T10:30:47+00:00",
+  "https://wired.com/story/best-laptops": "2027-01-02T11:00:53+00:00",
+  "https://wired.com/story/meet-the-veterinarians-fighting-the-illegal-wildlife-trade": "2027-01-02T11:00:53+00:00",
+  "https://bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss": "2027-01-02T11:00:53+00:00",
+  "https://aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss": "2027-01-02T11:00:53+00:00"
  },
  "queue": [
   {
@@ -3780,7 +3784,7 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 33,
+  "calls": 34,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3788,7 +3792,7 @@
   "count": 2
  },
  "last_post_at": "2027-01-02T10:35:30+00:00",
- "last_fetch_at": "2027-01-02T10:30:47+00:00",
+ "last_fetch_at": "2027-01-02T11:00:53+00:00",
  "next_gap_minutes": 148,
  "health": {
   "sources": {
@@ -3969,11 +3973,11 @@
     "alerted": false
    },
    "Zoomit": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "Digiato": {
-    "failures": 2,
+    "failures": 3,
     "alerted": false
    },
    "GitHub Trending": {
@@ -4027,6 +4031,6 @@
    "keys": []
   },
   "first_run_at": "2026-12-21T23:33:41+00:00",
-  "activity_since_post": false
+  "activity_since_post": true
  }
 }
