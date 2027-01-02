@@ -1,14 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYkEzaTl0SkFqWGhRWnpMWlhQUndyc1VVdkRFeDVzU3pVa1RITERwck1nWVF6NndZbUxlQUFmZFRQZzBYUHZ2WVEzd1JBZkNsTUtqcGFDRWNwUmQzREpWZFE1UE5xQUlwdFFqQk13dFBjSHljdTc1OGJXTXQyNXJYQ19rN0VsY0xLT0ZYOFVrazJReFN3aFJRZFI3dXZfZEUwbmJHS01ONm9WR2FydjB5Q1Z3QWdGdw?oc=5": "2026-12-26T05:00:59+00:00",
-  "https://interestingengineering.com/innovation/spacex-us-patent-laser-phone-data-transfer": "2026-12-26T05:00:59+00:00",
-  "https://newatlas.com/automotive/alpine-armoring-condort-pickup-truck": "2026-12-26T05:00:59+00:00",
-  "https://zoomit.ir/accessories/473770-lenovo-legion-y5-pro-mouse-launch": "2026-12-26T05:00:59+00:00",
-  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlN1X3VHTXhQLXZ6TENYM2VrbktRLUdJd2Fab1RLNGZjUjM0aXRpRTJWRWg1MXYxNGxjczJKVVZJRWFsT0w1UHdxekJmRTBYVWdMVGxuZGJZSEs1Y1R1V1o4Q3d6b2Nkak5MLVQ5bDdDUkplVUQ0ek9ZRFp1WXk4cVpJVkUzOUtLMHlPWk1fc3JVWHpCOVBzYUo4RUl4a21EZ1FqZnJLNWllQ2RJSEFLZzdQOA?oc=5": "2026-12-26T05:00:59+00:00",
-  "https://aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss": "2026-12-26T05:00:59+00:00",
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnhTSTB3MUpYMFJjTEJyZ0Y3Ymt1ZmhsUzZJV3hNa0JXdzNQVkRwanZzVVdMNVI5QzQ1YUtoVjd3Y25ZVm5ja3JYa3pobkpjczR0cXk0Nm15OUNrTnh2QjhnYzZxRmZvamhnYk9GdUZrY1QybnVKTU5RTHFwd1NVa2ozOHllNkhySWF3dEJlQjh1ZEN3Nmt0MVVfRHB4OUIySUhRRUN5Z0RHRUhIeDBPWU8weGhtU2c?oc=5": "2026-12-26T05:00:59+00:00",
-  "https://aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss": "2026-12-26T05:00:59+00:00",
   "https://simonwillison.net/2026/Dec/26/sholto-douglas": "2026-12-26T05:30:51+00:00",
   "https://aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss": "2026-12-26T05:30:51+00:00",
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdnFDX0xwZ0Q4VXVDdF93VXdLSzUxbnpuNENPdFVUY0QxSkNPU0x5d3Awa0VqcmR2OUQ5YUNVWVltdGhTOGdDWlp0bzZVUXRJZGxxM0luZVJkR0l6YmtSNUU2aHZ3M0dPYlhJd2t4YkdMak5JZ0MwakNITS1MSVh1MnV1VWJEb3ZJRjhIM1NOR0VhUllJa2VPVWF3?oc=5": "2026-12-26T05:30:51+00:00",
@@ -3771,15 +3763,15 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 11,
-  "consecutive_failures": 0
+  "calls": 12,
+  "consecutive_failures": 1
  },
  "ai_images": {
   "date": "2027-01-01",
   "count": 6
  },
  "last_post_at": "2027-01-01T20:00:56+00:00",
- "last_fetch_at": "2027-01-02T04:35:54+00:00",
+ "last_fetch_at": "2027-01-02T05:01:00+00:00",
  "next_gap_minutes": 146,
  "health": {
   "sources": {
@@ -3812,7 +3804,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3844,11 +3836,11 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 4,
+    "failures": 0,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "NVIDIA YouTube": {
@@ -3856,11 +3848,11 @@
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "The Verge": {
@@ -3912,7 +3904,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -3952,7 +3944,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "Simon Willison": {
@@ -4004,11 +3996,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "AP": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    }
   },
