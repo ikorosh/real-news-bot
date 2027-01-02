@@ -3506,7 +3506,11 @@
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWJKUGZUa1dOT1NHaVEyV2QzOW9EVVU4cUxrR1k0S3FtTmd2MnRiUGQ1MTF5bkZLWlV1MS1OQXZqVFo5NEtHekNzZ1JyR3hWSF9aZ0oxV0FXaWVxb3JHNjd3VUtBLWhONURiZmU4dnpzdV9JSjZmdWwzaFQ5aHZuTHR1VzU1Rl9ETlJua0YwZ0pxakt0d09rTXJsOWt3ZTU1Q2VkdW53T19meTlTNXc?oc=5": "2027-01-02T01:45:37+00:00",
   "https://aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss": "2027-01-02T01:45:37+00:00",
   "https://aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss": "2027-01-02T01:45:37+00:00",
-  "https://aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss": "2027-01-02T01:45:37+00:00"
+  "https://aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss": "2027-01-02T01:45:37+00:00",
+  "https://engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators": "2027-01-02T02:10:38+00:00",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5": "2027-01-02T02:10:38+00:00",
+  "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5": "2027-01-02T02:10:38+00:00",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkF5bHdoMXR0a2VpU0liYnYxaU84eElzdEVvRWVWT25rOXA4dHg0UlAyT241VnBPWTZ2S3FLZzlfcThnQTJZUS1CZC1Da2c4b1Z2OUkxUGEzbmZCQ0lpOVdUUjVfbEtiU3dvSmRhY0pvQVNjWjc2UVpYRHFJdHk2Y2lWRF9WbjhtTV9ZbFIzREVrTTdSNzV3eTZ4MkdjYk54VDFxSjZVT0VYZzlUNXc?oc=5": "2027-01-02T02:10:38+00:00"
  },
  "queue": [
   {
@@ -3863,7 +3867,7 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 5,
+  "calls": 6,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3871,7 +3875,7 @@
   "count": 6
  },
  "last_post_at": "2027-01-01T20:00:56+00:00",
- "last_fetch_at": "2027-01-02T01:45:37+00:00",
+ "last_fetch_at": "2027-01-02T02:10:38+00:00",
  "next_gap_minutes": 146,
  "health": {
   "sources": {
