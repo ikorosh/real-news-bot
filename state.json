@@ -3505,7 +3505,15 @@
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdXE1b1daUWVjZGowZmxvaUkwNXFtd1VfaEZDTmhncUgwSGRqNVNTTzM1OE1qUmxRdlpqc0pLX1BacW5sbHZwWE95WGlpei1qXzlJemU1NkRfTDEwSXhrcmpwWm4wUmZNRDRsb3ZOVkktdW92SUw0LXh5dkJpMGJlTVFZcVFiYlJjbHYxaQ?oc=5": "2027-01-02T00:50:39+00:00",
   "https://zoomit.ir/tech-iran/474255-netblocks-iran-internet-shutdown-report": "2027-01-02T00:50:39+00:00",
   "https://aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss": "2027-01-02T00:50:39+00:00",
-  "https://aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss": "2027-01-02T01:15:42+00:00"
+  "https://aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss": "2027-01-02T01:15:42+00:00",
+  "https://interestingengineering.com/military/us-israel-fresh-strikes-iran-2027": "2027-01-02T01:45:37+00:00",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNXFtN2dsNFN3eDJOU05hTXcwWG5ZdnhWNXJCVVVzYlo1RnRldXJQY3IyTHhuSWg0QkE2VjlWbXFCVmx1bktkZVlGcy1qTnhyYVliWWRGZzlQNWtwZFBkX29HUUxCd2JoZVU0WXZ1TWk4Y2ZKYm5HLTRTUDhkR3Q3T1lOMk5iUEJMN0psTUVFdk5aWVotXzB1Z2lqaHVyZHNiRjEzV21tcw?oc=5": "2027-01-02T01:45:37+00:00",
+  "https://simonwillison.net/2027/Jan/1/2026-in-llms": "2027-01-02T01:45:37+00:00",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQbXM5eVprVGZVbWUzczZDanhmblZzMUpMUXJxMFJNTlp6TEQ2MklNRC1kR1hmX3RWMkhkdDFwUzFsbC1TWjdOMF9mNXBRUG8waVhCcE81Y2lkZk9vVUtQTmgyS2RadFE?oc=5": "2027-01-02T01:45:37+00:00",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWJKUGZUa1dOT1NHaVEyV2QzOW9EVVU4cUxrR1k0S3FtTmd2MnRiUGQ1MTF5bkZLWlV1MS1OQXZqVFo5NEtHekNzZ1JyR3hWSF9aZ0oxV0FXaWVxb3JHNjd3VUtBLWhONURiZmU4dnpzdV9JSjZmdWwzaFQ5aHZuTHR1VzU1Rl9ETlJua0YwZ0pxakt0d09rTXJsOWt3ZTU1Q2VkdW53T19meTlTNXc?oc=5": "2027-01-02T01:45:37+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss": "2027-01-02T01:45:37+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss": "2027-01-02T01:45:37+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss": "2027-01-02T01:45:37+00:00"
  },
  "queue": [
   {
@@ -3677,6 +3685,40 @@
    "reviewed": false,
    "reply_to": 0,
    "message_id": 0
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNXFtN2dsNFN3eDJOU05hTXcwWG5ZdnhWNXJCVVVzYlo1RnRldXJQY3IyTHhuSWg0QkE2VjlWbXFCVmx1bktkZVlGcy1qTnhyYVliWWRGZzlQNWtwZFBkX29HUUxCd2JoZVU0WXZ1TWk4Y2ZKYm5HLTRTUDhkR3Q3T1lOMk5iUEJMN0psTUVFdk5aWVotXzB1Z2lqaHVyZHNiRjEzV21tcw?oc=5",
+   "title": "Rust-Based Dyalith Runs Modern AI Inference on NVIDIA Volta GPUs Without CUDA",
+   "summary": "Rust-Based Dyalith Runs Modern AI Inference on NVIDIA Volta GPUs Without CUDA SSBCrack",
+   "published": "2027-01-02T01:00:14+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNXFtN2dsNFN3eDJOU05hTXcwWG5ZdnhWNXJCVVVzYlo1RnRldXJQY3IyTHhuSWg0QkE2VjlWbXFCVmx1bktkZVlGcy1qTnhyYVliWWRGZzlQNWtwZFBkX29HUUxCd2JoZVU0WXZ1TWk4Y2ZKYm5HLTRTUDhkR3Q3T1lOMk5iUEJMN0psTUVFdk5aWVotXzB1Z2lqaHVyZHNiRjEzV21tcw?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNXFtN2dsNFN3eDJOU05hTXcwWG5ZdnhWNXJCVVVzYlo1RnRldXJQY3IyTHhuSWg0QkE2VjlWbXFCVmx1bktkZVlGcy1qTnhyYVliWWRGZzlQNWtwZFBkX29HUUxCd2JoZVU0WXZ1TWk4Y2ZKYm5HLTRTUDhkR3Q3T1lOMk5iUEJMN0psTUVFdk5aWVotXzB1Z2lqaHVyZHNiRjEzV21tcw?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "technology",
+   "title_fa": "اجرای مدل‌های هوش مصنوعی روی کارت‌های گرافیک قدیمی با Dyalith",
+   "summary_fa": "پروژه جدید Dyalith که با زبان Rust نوشته شده، امکان اجرای مدل‌های هوش مصنوعی مدرن را روی پردازنده‌های گرافیکی قدیمی سری NVIDIA Volta فراهم کرده است. این ابزار بدون نیاز به پلتفرم CUDA، به توسعه‌دهندگان اجازه می‌دهد از سخت‌افزارهای قدیمی‌تر برای کارهای سنگین هوش مصنوعی استفاده کنند.\n\nاین ابزار برای کسانی که به سخت‌افزارهای جدید دسترسی ندارند یا می‌خواهند هزینه‌های پردازشی خود را کاهش دهند، بسیار کاربردی است. Dyalith با دور زدن محدودیت‌های نرم‌افزاری انویدیا، کارایی اجرای استنتاج (Inference) را روی معماری‌های قدیمی‌تر بهبود می‌بخشد و دسترسی به تکنولوژی‌های هوش مصنوعی را دموکراتیزه می‌کند.",
+   "emoji": "⚡",
+   "image_prompt": "A close-up of a vintage graphics card circuit board resting on a dark metallic surface. A glowing core of light emanates from the center of the GPU chip, casting soft blue light onto surrounding capacitors and resistors. In the background, a silhouette of a developer working at a desk is visible, with lines of code floating in the air like digital dust. The scene is wide and cinematic, focusing on the intersection of old hardware and modern software efficiency.",
+   "added_at": "2027-01-02T01:45:37+00:00",
+   "queued_at": "2027-01-02T01:45:37+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
   }
  ],
  "waiting": [],
@@ -3828,7 +3870,7 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 3,
+  "calls": 5,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3836,7 +3878,7 @@
   "count": 6
  },
  "last_post_at": "2027-01-01T20:00:56+00:00",
- "last_fetch_at": "2027-01-02T01:15:42+00:00",
+ "last_fetch_at": "2027-01-02T01:45:37+00:00",
  "next_gap_minutes": 146,
  "health": {
   "sources": {
