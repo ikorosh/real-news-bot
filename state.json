@@ -3514,40 +3514,6 @@
  },
  "queue": [
   {
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
-   "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline — 48 MHz CPU, 150KB RAM, and 3.74 million weights packed under 1MB",
-   "summary": "CalcLM, a language model under 1MB, runs on a TI-84 Plus CE calculator and writes TI-BASIC programs without a computer or internet.",
-   "published": "2027-01-01T11:40:00+00:00",
-   "source_name": "Tom's Hardware",
-   "tier": "media",
-   "topic_hint": "ai_tech",
-   "image_url": "https://cdn.mos.cms.futurecdn.net/zzDnCfCN7ArrCjerB4YQ4D-1920-80.jpg",
-   "sources": [
-    {
-     "name": "Tom's Hardware",
-     "tier": "media",
-     "type": "feed",
-     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
-     "post_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "اجرای مدل هوش مصنوعی روی ماشین‌حساب TI-84",
-   "summary_fa": "یک توسعه‌دهنده موفق شده مدل زبانی کوچکی به اسم CalcLM رو روی ماشین‌حساب TI-84 Plus CE اجرا کنه. این مدل که حجمش کمتر از ۱ مگابایته، می‌تونه بدون نیاز به اینترنت یا کامپیوتر، کدهای TI-BASIC بنویسه.\n\nاین ماشین‌حساب از پردازنده ۴۸ مگاهرتزی و تنها ۱۵۰ کیلوبایت رم استفاده می‌کنه که اجرای یک مدل هوش مصنوعی روی اون دستاورد فنی جالبی محسوب می‌شه. این پروژه نشون می‌ده که چطور می‌شه مدل‌های خیلی فشرده رو روی سخت‌افزارهای بسیار قدیمی و محدود هم پیاده‌سازی کرد.",
-   "emoji": "🤖",
-   "image_prompt": "A vintage-style graphing calculator held in two hands, with a glowing green text interface on its small screen showing lines of code. The background is a dark, cluttered desk with scattered electronic components and wires. The screen of the calculator is the main focus, emitting a soft, steady glow that illuminates the user's fingers.",
-   "added_at": "2027-01-01T12:10:42+00:00",
-   "queued_at": "2027-01-01T12:10:42+00:00",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  },
-  {
    "url": "https://interestingengineering.com/science/google-reverse-quantum-scrambling-49-qubits",
    "title": "Google scientists reverse quantum scrambling, measure magnetic field using 49 qubits",
    "summary": "Researchers at Google Quantum AI and the Unitary Foundation have successfully reversed quantum scrambling using...",
