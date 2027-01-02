@@ -1,16 +1,6 @@
 {
  "version": 1,
  "processed": {
-  "https://github.com/ggml-org/llama.cpp/releases/tag/b13716": "2026-12-26T00:30:51+00:00",
-  "https://interestingengineering.com/military/china-shandong-aircraft-carrier-dry-dock-release": "2026-12-26T00:30:51+00:00",
-  "https://newatlas.com/cancer/pill-flush-radioactive-metals-first-trial": "2026-12-26T00:30:51+00:00",
-  "https://highcaffeinecontent.com/blog/20261224-End-Of-An-Era": "2026-12-26T00:30:51+00:00",
-  "https://news.ycombinator.com/item?id=51053147": "2026-12-26T00:30:51+00:00",
-  "https://washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss": "2026-12-26T00:30:51+00:00",
-  "https://aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss": "2026-12-26T00:30:51+00:00",
-  "https://aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss": "2026-12-26T00:30:51+00:00",
-  "https://aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss": "2026-12-26T00:30:51+00:00",
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUhRYkY4MXFjOXRScGhGNWJodFFjbzh2Q1RMNzhPVk5Ib05MRURKWm5GQUtQQS1FSjNsSUs4NEdTeHp2NWxtc0o0Q3R5S3hhcmhSZ0tvYzQ3NHhLX2duYlBKLXpsdXIxbkdnUldmMGFBb25DTl92ODl6Sy1XZUhad3VsZHVDczJHaUE?oc=5": "2026-12-26T00:30:51+00:00",
   "https://github.com/ggml-org/llama.cpp/releases/tag/b13717": "2026-12-26T01:00:58+00:00",
   "https://github.com/daedlock/hyperbox": "2026-12-26T01:00:58+00:00",
   "https://github.com/Tencent-Hunyuan/Hy4.1-flash": "2026-12-26T01:00:58+00:00",
@@ -3760,42 +3750,7 @@
    "message_id": 0
   }
  ],
- "waiting": [
-  {
-   "url": "https://microsoft.github.io/TRELLIS.3/",
-   "title": "TRELLIS.3",
-   "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 131 # Comments: 47",
-   "published": "2027-01-01T17:06:58+00:00",
-   "source_name": "Hacker News",
-   "tier": "signal",
-   "topic_hint": "ai_tech",
-   "image_url": "",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "tier": "signal",
-     "type": "feed",
-     "url": "https://microsoft.github.io/TRELLIS.3/",
-     "post_url": "https://microsoft.github.io/TRELLIS.3/"
-    }
-   ],
-   "alias_urls": [],
-   "importance": 7,
-   "topic": "ai_tech",
-   "category": "ai",
-   "title_fa": "معرفی ابزار TRELLIS.3 برای تولید مدل‌های سه‌بعدی با هوش مصنوعی",
-   "summary_fa": "پروژه TRELLIS.3 که توسط مایکروسافت منتشر شده، ابزاری جدید برای تولید مدل‌های سه‌بعدی با استفاده از هوش مصنوعی است. این ابزار به کاربران اجازه می‌دهد با استفاده از مدل‌های یادگیری ماشین، اشیاء و ساختارهای سه‌بعدی با کیفیت بالا تولید کنند.\n\nاین پروژه به صورت متن‌باز در گیت‌هاب قرار گرفته و برای توسعه‌دهندگان و علاقه‌مندان به گرافیک سه‌بعدی و هوش مصنوعی طراحی شده است. می‌توانید با مراجعه به مخزن گیت‌هاب این پروژه، مستندات و نحوه اجرای آن را بررسی کنید.",
-   "emoji": "🤖",
-   "image_prompt": "A complex 3D wireframe of a geometric object floating in the center of a dark, digital void. A robotic hand reaches out towards the object, as if sculpting it from light. The background is filled with faint, glowing lines of code. The core of the 3D object glows with a vibrant, intense light, representing the generative power of the AI model.",
-   "added_at": "2027-01-01T18:30:50+00:00",
-   "queued_at": "",
-   "attempts": 0,
-   "photo_sent": false,
-   "reviewed": false,
-   "reply_to": 0,
-   "message_id": 0
-  }
- ],
+ "waiting": [],
  "recent_published": [
   {
    "title": "DeepSeek's latest open-weight AI tops hacking benchmark with a 23-cent break-in — but 13 frontier models refused to attack",
