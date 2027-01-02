@@ -3508,7 +3508,15 @@
   "https://interestingengineering.com/space/asteroid-mining-rocket-propellant-darpa": "2027-01-02T04:35:54+00:00",
   "https://newatlas.com/sports/smc2-fit-arena-transformable-gym": "2027-01-02T04:35:54+00:00",
   "https://nytimes.com/2027/01/01/us/stewart-brand-dead.html": "2027-01-02T04:35:54+00:00",
-  "https://aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss": "2027-01-02T04:35:54+00:00"
+  "https://aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss": "2027-01-02T04:35:54+00:00",
+  "https://interestingengineering.com/innovation/china-diffuse-electron-lithography-4nm-patterning": "2027-01-02T05:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeHZDQ0ZWYUNmZkE4cE8zQzNKMXUzOHJLMFN0NWtFdnBMd1h3TGd6aHIxaV9NU1FySVdvSEZ3TzRBemt1YnJPcEgwaEJWazcwRWRyVWp1aTJSSXlFdzRFUXE1MWxKcHNJVkpNZkE2Mkc1NmlZQXhtdXB3akN5dXo4TGtxc3RraG9vWEJYV0VpVmNnR2Zj?oc=5": "2027-01-02T05:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTTVsZVlKbzlUVFkwRWJNOVlEU0xDOFVJblp3MG9yRldnRThvZTRlbnZCd3hZQVhCVFh4aUpBTWJuaVUyM3VLdXUycU1sM3lhdVVPR3gwQkp6RVhGbnd0MWtjalJKMFdZZ0F0N3BuRnBrWjZaSUpYY3lVY1RQYW1NUWU2UHlCTUg4Um4zeHFnQ1FhYXBDZ0J4VWQ1VVhpZkJoQ1JiaFBfbWJvNlBSS29QTzNXQlRpUFhYTk8zMFByNmNHd0hXYmc?oc=5": "2027-01-02T05:30:48+00:00",
+  "https://aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss": "2027-01-02T05:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZVzB2REFnMHM0b2dEQTJLbWZHWE90aHh6M2JiUWM0WHFBdVZId1B2MUdQSFBSa1IydDc0U2w5SC11bGNuVW9QY3Rldw?oc=5": "2027-01-02T05:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxPck5CRW9VaWFlZTJuUmRQSDMydFJ2MHc2X080LU9TTnNheHhkeXZXVklGTUNvWHNNdzRhb2R4LVN6emJRNUZBTEZReGlsWmJXeVpCWHk5ZXZ3UWJOQXRON3VoclVPX3lGU0loQUlRU2pNTmZRQVM3WDg4aUdvX3U3bTNQUmxwTmxJMlIyOFVhZjBsRW43NzRkMEZB?oc=5": "2027-01-02T05:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOWVIbTFEZm5MX2xHU3I1anNBLUZIWlFhWW9jSnVYN3NsTVlQMWJGbTdhOVBxNEJ6WmdiRlg0Q1RDYmFrcXR4cndtcU5LTGtjZHRmV1A1c0R5MWN1eWVmZEVLSFBjem5EMFk4aWdMb3RhVHVydTJ6bEZxZjRobzlsdWpmaTMwLU15QVM0UFF0aHNHZEhmTlM3cGh2Q2drdHdhMlZrNDN3cjRHQWwwYU9rMlJxZmdReWhSQldj?oc=5": "2027-01-02T05:30:48+00:00",
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN3N0eFBJdDJnR3lkOUtLRmhWcGdod0NwM2ZPVFYxY3lWT3ZCdjk5enlycW93azN4eUsteldQaFJ0MFhOa0pYck1TM0Q0MzV0U1BoMjZfeGZFejRjWEZmRnR2d213TzRvekVoRlZnb3hCWjFyQW9qc0FUZ0JXVlNDd0JMY3V3SE05R2czMkdBbkpYOHhONHF2bHBnOEphMm9UblZ1aUVZSklOQQ?oc=5": "2027-01-02T05:30:48+00:00"
  },
  "queue": [
   {
@@ -3607,6 +3615,40 @@
    "image_prompt": "A close-up of a vintage graphics card circuit board resting on a dark metallic surface. A glowing core of light emanates from the center of the GPU chip, casting soft blue light onto surrounding capacitors and resistors. In the background, a silhouette of a developer working at a desk is visible, with lines of code floating in the air like digital dust. The scene is wide and cinematic, focusing on the intersection of old hardware and modern software efficiency.",
    "added_at": "2027-01-02T01:45:37+00:00",
    "queued_at": "2027-01-02T01:45:37+00:00",
+   "attempts": 0,
+   "photo_sent": false,
+   "reviewed": false,
+   "reply_to": 0,
+   "message_id": 0
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeHZDQ0ZWYUNmZkE4cE8zQzNKMXUzOHJLMFN0NWtFdnBMd1h3TGd6aHIxaV9NU1FySVdvSEZ3TzRBemt1YnJPcEgwaEJWazcwRWRyVWp1aTJSSXlFdzRFUXE1MWxKcHNJVkpNZkE2Mkc1NmlZQXhtdXB3akN5dXo4TGtxc3RraG9vWEJYV0VpVmNnR2Zj?oc=5",
+   "title": "Higgsfield wants to turn your Claude chat into a creative studio",
+   "summary": "Higgsfield wants to turn your Claude chat into a creative studio Yahoo Tech",
+   "published": "2027-01-02T03:20:00+00:00",
+   "source_name": "Asian AI labs",
+   "tier": "media",
+   "topic_hint": "ai_tech",
+   "image_url": "",
+   "sources": [
+    {
+     "name": "Asian AI labs",
+     "tier": "media",
+     "type": "feed",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeHZDQ0ZWYUNmZkE4cE8zQzNKMXUzOHJLMFN0NWtFdnBMd1h3TGd6aHIxaV9NU1FySVdvSEZ3TzRBemt1YnJPcEgwaEJWazcwRWRyVWp1aTJSSXlFdzRFUXE1MWxKcHNJVkpNZkE2Mkc1NmlZQXhtdXB3akN5dXo4TGtxc3RraG9vWEJYV0VpVmNnR2Zj?oc=5",
+     "post_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeHZDQ0ZWYUNmZkE4cE8zQzNKMXUzOHJLMFN0NWtFdnBMd1h3TGd6aHIxaV9NU1FySVdvSEZ3TzRBemt1YnJPcEgwaEJWazcwRWRyVWp1aTJSSXlFdzRFUXE1MWxKcHNJVkpNZkE2Mkc1NmlZQXhtdXB3akN5dXo4TGtxc3RraG9vWEJYV0VpVmNnR2Zj?oc=5"
+    }
+   ],
+   "alias_urls": [],
+   "importance": 7,
+   "topic": "ai_tech",
+   "category": "ai",
+   "title_fa": "تبدیل چت‌های Claude به استودیوی خلاق با ابزار جدید Higgsfield",
+   "summary_fa": "شرکت Higgsfield ابزار جدیدی معرفی کرده که به کاربران اجازه می‌دهد خروجی‌های متنی مدل Claude را به محتوای بصری و ویدئویی تبدیل کنند. این ابزار در واقع یک استودیوی خلاق است که با اتصال به چت‌بات، ایده‌های متنی شما را به پروژه‌های ویدئویی تبدیل می‌کند.\n\nاین سرویس برای کسانی که می‌خواهند بدون دانش فنی پیچیده، از هوش مصنوعی برای تولید محتوای ویدئویی استفاده کنند، بسیار کاربردی است. کاربران می‌توانند با توصیف سناریو در چت، خروجی‌های بصری دریافت کنند و آن‌ها را ویرایش کنند.",
+   "emoji": "🎬",
+   "image_prompt": "A digital workspace showing a glowing chat interface on a screen, with colorful, abstract video frames emerging from the text bubbles and floating into the air. A silhouette of a person sits in front of the screen, interacting with the floating visuals. The background is a dark, minimalist studio setting. The central glowing element is a vibrant, multi-colored light streak that connects the chat interface to the emerging video frames, creating a sense of dynamic creation in a wide 16:9 frame.",
+   "added_at": "2027-01-02T05:30:48+00:00",
+   "queued_at": "2027-01-02T05:30:48+00:00",
    "attempts": 0,
    "photo_sent": false,
    "reviewed": false,
@@ -3763,15 +3805,15 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 12,
-  "consecutive_failures": 1
+  "calls": 14,
+  "consecutive_failures": 0
  },
  "ai_images": {
   "date": "2027-01-01",
   "count": 6
  },
  "last_post_at": "2027-01-01T20:00:56+00:00",
- "last_fetch_at": "2027-01-02T05:01:00+00:00",
+ "last_fetch_at": "2027-01-02T05:30:48+00:00",
  "next_gap_minutes": 146,
  "health": {
   "sources": {
@@ -3836,11 +3878,11 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "DeepMind YouTube": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "NVIDIA YouTube": {
@@ -3848,11 +3890,11 @@
     "alerted": false
    },
    "Tesla YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "Boston Dynamics YouTube": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "The Verge": {
