@@ -3510,7 +3510,13 @@
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRMTGp1empxeVZVYVJTZG9oNWdZbHdvdDh4YnZjdmJBRFpvRUhDOEFhUVNQeF9LQVZiYlZFODdJc3lUaXc5NTZja1ZlS29qMnpjUkh6LUF1LU82aWdpdDlndmRmRTYtT1AzUVFMdWVDWnpmdUtVOUVpRjF2blpMSFVZdTdnaEYzYjlhZ0ZTZmNSZm9yZGpPWmV3VktBdG0wTWI5Y0czMWwwTG0zWG8tR1JYMkdMUUFoSTJJ?oc=5": "2027-01-02T03:40:36+00:00",
   "https://interestingengineering.com/ai-robotics/anthropic-claude-chat-titles-location-data-sift": "2027-01-02T04:10:39+00:00",
   "https://aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss": "2027-01-02T04:10:39+00:00",
-  "https://news.google.com/rss/articles/CBMiRkFVX3lxTE50a25Nc3cyeDNMMGlPNEVMU19HcXFkeHI1MkpNb0F4ZmRKVVVuaV9vMm9JU1d0TTBOa3JmWDJSMnMzQ1F4RHc?oc=5": "2027-01-02T04:10:39+00:00"
+  "https://news.google.com/rss/articles/CBMiRkFVX3lxTE50a25Nc3cyeDNMMGlPNEVMU19HcXFkeHI1MkpNb0F4ZmRKVVVuaV9vMm9JU1d0TTBOa3JmWDJSMnMzQ1F4RHc?oc=5": "2027-01-02T04:10:39+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13897": "2027-01-02T04:35:54+00:00",
+  "https://interestingengineering.com/ai-robotics/torso-4-humanoid-robot-fluid-muscles-clone-robotics": "2027-01-02T04:35:54+00:00",
+  "https://interestingengineering.com/space/asteroid-mining-rocket-propellant-darpa": "2027-01-02T04:35:54+00:00",
+  "https://newatlas.com/sports/smc2-fit-arena-transformable-gym": "2027-01-02T04:35:54+00:00",
+  "https://nytimes.com/2027/01/01/us/stewart-brand-dead.html": "2027-01-02T04:35:54+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss": "2027-01-02T04:35:54+00:00"
  },
  "queue": [
   {
@@ -3799,7 +3805,7 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 10,
+  "calls": 11,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3807,7 +3813,7 @@
   "count": 6
  },
  "last_post_at": "2027-01-01T20:00:56+00:00",
- "last_fetch_at": "2027-01-02T04:10:39+00:00",
+ "last_fetch_at": "2027-01-02T04:35:54+00:00",
  "next_gap_minutes": 146,
  "health": {
   "sources": {
@@ -3840,7 +3846,7 @@
     "alerted": false
    },
    "Anthropic": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "GitHub Blog AI": {
@@ -3872,7 +3878,7 @@
     "alerted": false
    },
    "OpenAI YouTube": {
-    "failures": 3,
+    "failures": 4,
     "alerted": false
    },
    "DeepMind YouTube": {
@@ -3940,7 +3946,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -3980,7 +3986,7 @@
     "alerted": false
    },
    "Asian AI labs": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "Simon Willison": {
@@ -4032,11 +4038,11 @@
     "alerted": false
    },
    "Reuters": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    },
    "AP": {
-    "failures": 0,
+    "failures": 1,
     "alerted": false
    }
   },
