@@ -3527,7 +3527,15 @@
   "https://aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss": "2027-01-02T09:05:49+00:00",
   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcHVJLTREWWxFM29vbmRTWWJiYUhVZTRBZ1ZMZTBpVFREbEFtYURreDllTnkyb1F2OFRPUzFtMS0wVlJQOHB1M2g1LUtPWDZxWk1KS19CdzV4cE1xd2J1MDRnT2NaejMxcC1SYWJITDlHc2dORXVySjJvVkZyV0lweGhPWExjMngwN0ZiT3lyX05MSENWalNPZlowbjdPd2pxOE11THlPUFEtU1M3alRIY0hPbEF1a0sxNDFfSEJUc0otc28?oc=5": "2027-01-02T09:05:49+00:00",
   "https://aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss": "2027-01-02T09:05:49+00:00",
-  "https://aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss": "2027-01-02T09:05:49+00:00"
+  "https://aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss": "2027-01-02T09:05:49+00:00",
+  "https://newatlas.com/photography/twogather-da1-screenless-camera-thermal-printer": "2027-01-02T09:35:30+00:00",
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJdVRMVVRFbjVqVzRiZmxUQmRPTlZyNEVwRnk2cXBab3hPM2x6N1ktLTZjMXphbnJJY2pyU2Q0THFabU9YNC1IRk5NalBGT0lva1VlbTlZb2Vxc1pvSklVamV1bHliYUpR?oc=5": "2027-01-02T09:35:30+00:00",
+  "https://zoomit.ir/iran-news/474263-two-percent-internet-access-in-iran": "2027-01-02T09:35:30+00:00",
+  "https://zoomit.ir/iran-news/474262-advice-social-media": "2027-01-02T09:35:30+00:00",
+  "https://aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss": "2027-01-02T09:35:30+00:00",
+  "https://aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss": "2027-01-02T09:35:30+00:00",
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd3ZXNDdJQXczeDBsVkxKSlBZTzViWGJrbjJQdkdlaGVKYVVtb3RVSDBSSnpLV1Nvcy1OUmp6clBtaV9kT05JSDVUM1Atdl9id19wVk5aX2ZuLWh5RUpnaW9xTnZNQ1FsMmNXYWU0Xzg4SVpTWkR4Q3NCeUVDTVJlNXd1Z0wwanZfOHhoNHBjOU9PdDh5bEZUd0pFRkFmeFl1YlpUV1Fqa0RUQVVrRGlUMWpR?oc=5": "2027-01-02T09:35:30+00:00",
+  "https://bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss": "2027-01-02T09:35:30+00:00"
  },
  "queue": [
   {
@@ -3853,7 +3861,7 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 28,
+  "calls": 29,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3861,7 +3869,7 @@
   "count": 1
  },
  "last_post_at": "2027-01-02T08:10:40+00:00",
- "last_fetch_at": "2027-01-02T09:05:49+00:00",
+ "last_fetch_at": "2027-01-02T09:35:30+00:00",
  "next_gap_minutes": 114,
  "health": {
   "sources": {
@@ -3994,7 +4002,7 @@
     "alerted": false
    },
    "The Register": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "IEEE Spectrum": {
@@ -4022,7 +4030,7 @@
     "alerted": false
    },
    "The Decoder": {
-    "failures": 1,
+    "failures": 0,
     "alerted": false
    },
    "MarkTechPost": {
