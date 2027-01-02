@@ -3501,7 +3501,14 @@
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xb1hyMnBoRm1yVnNFbU1tNkx4UDRuY3ZpN2FUd210aXdNTW5aS25HSkdIdFpwRW44Vkc0Zm9RWUhKdHFkX2h1VzduaW5wdw?oc=5": "2027-01-02T12:25:31+00:00",
   "https://font.subf.dev?v=8": "2027-01-02T12:25:31+00:00",
   "https://aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss": "2027-01-02T12:25:31+00:00",
-  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVUQyN3MwOFJvODRzR1UwajE1QVVseGhRZnRkQnVlZVB2VWdMUE91RnBFdEUwQ1NKZzhfVDBIdEZmbzB2dnlab0ZTeXAtQlI2eTI2aERCeDB6SVRERmtfYWhWMUFYcUNNZFZHY202RjU4d0swdUFkTlhyMTRJMHNYUlJyMW9PUkcySDlB?oc=5": "2027-01-02T12:25:31+00:00"
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVUQyN3MwOFJvODRzR1UwajE1QVVseGhRZnRkQnVlZVB2VWdMUE91RnBFdEUwQ1NKZzhfVDBIdEZmbzB2dnlab0ZTeXAtQlI2eTI2aERCeDB6SVRERmtfYWhWMUFYcUNNZFZHY202RjU4d0swdUFkTlhyMTRJMHNYUlJyMW9PUkcySDlB?oc=5": "2027-01-02T12:25:31+00:00",
+  "https://github.com/ggml-org/llama.cpp/releases/tag/b13909": "2027-01-02T12:50:38+00:00",
+  "https://tomshardware.com/software/maps/scientists-played-a-driving-game-in-an-fmri-to-fully-map-the-brains-navigation-functions-volunteers-drove-through-a-virtual-city-for-up-to-seven-hours-gpu-accelerated-math-crunched-50gb-of-brain-data-every-10-minutes": "2027-01-02T12:50:38+00:00",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxNczB2NEZiUHJZZy13Z0lJcFgwX2pxcFNfQjZvR2xXMXpfb3prOEdnWXFfWmw5X1p1dmRZWHcxNUtqd01fYXdfNUxuSFk4MmsweG9MbU9ZUG5SYW9QRUZkQ1M5ZWNUNldTNzZLMlo2Qzc4NGNHNEVZSW9hT0NSLU43WlBTVDBfUTg4bnNzVk1ybw?oc=5": "2027-01-02T12:50:38+00:00",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1htOWtST0FNTUgwaUVLZ0FiazRPTV9xQkxwQkZwUjg0YXlYMXhVaG5RTDh1QVgtZmhRbDRSZUtjV2JWM3NOZUFxSnRDRmd5cF9FUC1pQXpfLVNIWk1pZ0FlLVptMFRZWTVFNGR1R294U1JvSENxUkQtay1lbmoxWjNaaTlmMzJnZ3RwckdLN1FiZDBUTVZid2FveV9uSG54NGNQZFRlM0toVjQ?oc=5": "2027-01-02T12:50:38+00:00",
+  "https://aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss": "2027-01-02T12:50:38+00:00",
+  "https://aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss": "2027-01-02T12:50:38+00:00",
+  "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBJQmVmQkNENXZhMGRlTFh2Mkh6cUhHc2REN3prU2RDdkNlSHZ5bDRoZDVrUG9ieVpGMXM5VmZVMWFhWXM?oc=5": "2027-01-02T12:50:38+00:00"
  },
  "queue": [
   {
@@ -3764,7 +3771,7 @@
  },
  "gemini": {
   "date": "2027-01-02",
-  "calls": 39,
+  "calls": 40,
   "consecutive_failures": 0
  },
  "ai_images": {
@@ -3772,7 +3779,7 @@
   "count": 2
  },
  "last_post_at": "2027-01-02T10:35:30+00:00",
- "last_fetch_at": "2027-01-02T12:25:31+00:00",
+ "last_fetch_at": "2027-01-02T12:50:38+00:00",
  "next_gap_minutes": 148,
  "health": {
   "sources": {
@@ -3953,11 +3960,11 @@
     "alerted": false
    },
    "Zoomit": {
-    "failures": 6,
+    "failures": 7,
     "alerted": false
    },
    "Digiato": {
-    "failures": 1,
+    "failures": 2,
     "alerted": false
    },
    "GitHub Trending": {
